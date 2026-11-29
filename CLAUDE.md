@@ -61,6 +61,13 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - **EPISOD KHAS Kertas 1 DONE (2026-11-26)** — `episodes/epkhas_k1.js` → `output/00_Episod_Khas_Kertas1_Wajib_30plus.mp4` (2:52, QC pass),
   cover id `khas_k1`, caption in docs/Episod_Khas_Kertas1_Thumbnail_Caption.md. Standalone SPM-strategy episode, posted BEFORE Bab 5 Pengenalan.
   Kertas 1 format used: 40 soalan objektif, 4 pilihan A–D, 40 markah, 1 jam. ElevenLabs credits nearly used up (~650 left) until reset 15 Dec 2026.
+- **EPISOD KHAS Kertas 2 — SCRIPT & VISUALS READY, VOICE PENDING (2026-11-29)** — `episodes/epkhas_k2.js` (41 scenes, ~14–15 min with
+  ElevenLabs; 18:26 with the mbrola preview). Needs **13,349 ElevenLabs characters**; only ~1,950 left until the reset on 15 Dec 2026.
+  Build when credits allow: `TS_TTS=eleven node engine/build.mjs khas_k2` → `output/00_Episod_Khas_Kertas2_Cara_Menjawab_KBAT.mp4`,
+  then add cover id `khas_k2`, caption file, QC. Posted BEFORE Bab 6 Pengenalan (Bab 6 = Ancaman Komunis dan Perisytiharan Darurat).
+  Format used: 2 jam 30 minit, 100 m; A = 4 struktur × 10 m (wajib); B = 5 esei, jawab 3 × 20 m; B ceraian (a) 4 · (b) 8 / 6+6 · (c) KBAT 8.
+  PESAT = Politik, Ekonomi, Sosial, Agama/nilai, Teknologi (KBAT idea generator). Formula = ISI + HURAIAN + CONTOH/KESAN.
+- Voice ID override: per episode `voice: { voice: '<id>' }`, or env `TS_ELEVEN_VOICE=<id>`; global default in engine/tts.py (EL_VOICE) + build.mjs (voiceTag).
 - Bab 4 order: 4.1 BMA · 4.2 Gagasan Malayan Union · 4.3 Reaksi MU · 4.4 Penyerahan Sarawak · 4.5 Reaksi Sarawak · 4.6 Penyerahan Sabah · 4.7 Reaksi Sabah.
 ## Earlier status notes
 - The user has released all Chapter 1 and Chapter 2 videos themselves.
