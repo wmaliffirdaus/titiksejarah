@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah Bundle RM14</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+@font-face{font-family:'Typewriter';src:url(fonts/SpecialElite.woff2) format('woff2')}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63;font-family:'Baloo'}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 108px,rgba(201,52,54,.4) 108px,rgba(201,52,54,.4) 111px,transparent 111px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.chip{display:inline-block;background:#C93436;color:#F3EBDD;font-family:'Marker';font-size:40px;padding:6px 28px 10px;border-radius:14px;border:4px solid #172C63;box-shadow:6px 7px 0 #172C63}
+.h1{font-family:'Marker';font-size:84px;line-height:1.02;white-space:nowrap}
+.hl{background:linear-gradient(to bottom,transparent 52%,#F5C928 52%,#F5C928 94%,transparent 94%);padding:0 14px}
+.sub{left:120px;width:840px;text-align:center;font-weight:700;font-size:32px;line-height:1.3}
+.sub b{color:#C93436;font-weight:800}
+.rc{left:640px;top:640px;width:360px;box-sizing:border-box;background:#FFFDF7;border:4px solid #172C63;padding:20px 24px 22px;font-family:'Typewriter';font-size:28px;line-height:1.55;transform:rotate(3deg);box-shadow:7px 8px 0 #172C63}
+.rc .row{display:flex;justify-content:space-between}
+.rc .tot{border-top:3px dashed #172C63;margin-top:8px;padding-top:8px;font-size:32px}
+.rc .tot s{text-decoration-color:#C93436;text-decoration-thickness:4px;color:rgba(23,44,99,.6)}
+.rc .h{font-family:'Marker';font-size:28px;color:#C93436;text-align:center;margin-bottom:6px}
+.badge{display:inline-block;background:#172C63;color:#F5C928;font-family:'Marker';font-size:46px;padding:6px 30px 10px;border-radius:999px;transform:rotate(-2deg)}
+.price{font-weight:800;font-size:360px;line-height:.9;color:#C93436;letter-spacing:-10px;text-shadow:16px 16px 0 #172C63}
+.price small{font-size:120px;letter-spacing:0;margin-right:10px;color:#172C63;text-shadow:none}
+.only{font-family:'Marker';font-size:64px;line-height:1}
+.urg{left:0;width:1080px;display:flex;justify-content:center}
+.urg .box{display:flex;align-items:center;gap:12px;background:#172C63;color:#F3EBDD;border-radius:16px;padding:8px 26px 10px;font-weight:800;font-size:30px;transform:rotate(-1deg)}
+.urg .box svg{width:44px;display:block}
+.cta{left:110px;width:860px;box-sizing:border-box;background:#C93436;color:#F3EBDD;border:6px solid #172C63;border-radius:24px;box-shadow:10px 12px 0 #172C63;padding:14px 26px 18px;display:flex;align-items:center;justify-content:center;gap:20px;transform:rotate(-1.5deg)}
+.cta .t{font-family:'Marker';font-size:56px;line-height:1.05;color:#F3EBDD}
+.cta .t span{color:#F5C928}
+.cta svg{width:76px;display:block;flex:none}
+.foot{left:0;width:1080px;top:1745px;display:flex;justify-content:center;align-items:center;gap:16px}
+.foot .dp{width:90px;height:90px;border:5px solid #172C63;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:6px 7px 0 #172C63;flex:none}
+.foot .t{font-family:'Marker';font-size:42px;line-height:.95}
+.foot .tg{font-family:'Caveat';font-weight:700;font-size:30px;color:#C93436;margin-top:4px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(1400);
+
+// 1) Headline (user's wording)
+add('<span class="chip">PROMO BUNDLE · SPM SEJARAH</span>', 'top:140px;transform:rotate(-2deg)', 'abs ctr');
+add('ESOK DAH EXAM <span class="red">SPM</span>,', 'top:245px;transform:rotate(-2deg)', 'abs ctr h1');
+add('<span class="hl">NOTA MASIH BERSEPAH?</span>', 'top:335px;transform:rotate(-2deg);font-size:72px', 'abs ctr h1');
+add('Susah nak ingat <b>20 bab Tingkatan 4 &amp; 5</b>? Kami dah sediakan nota lengkap + infografik untuk ulang kaji last minute!', 'top:470px', 'abs sub');
+
+// 2) The two materials + receipt with original prices
+add(D.book('NOTA', C.red, { size: 40, y: 148 }), 'left:90px;top:630px;width:200px;transform:rotate(-8deg)');
+add('<div style="font-family:Marker;font-size:110px;color:#C93436;line-height:1">+</div>', 'left:290px;top:705px');
+add(D.book('PETA|MINDA', C.navy, { size: 30, y: 132 }), 'left:360px;top:640px;width:200px;transform:rotate(6deg)');
+add(`<div class="h">HARGA ASAL</div>
+  <div class="row"><span>Nota</span><span>RM8.95</span></div>
+  <div class="row"><span>Peta Minda</span><span>RM6.45</span></div>
+  <div class="row tot"><span>Jumlah</span><s>RM15.40</s></div>`, '', 'abs rc');
+
+// 3) RM14 hero
+add('<span class="badge">PROMO BUNDLE</span>', 'top:975px', 'abs ctr');
+add('<small>RM</small>14', 'top:1045px;transform:rotate(-3deg)', 'abs ctr price');
+add('SAHAJA!', 'top:1350px;transform:rotate(-3deg)', 'abs ctr only');
+add(D.star(C.gold), 'left:120px;top:1095px;width:110px;transform:rotate(-14deg)');
+add(D.star(C.red), 'left:870px;top:1115px;width:86px;transform:rotate(12deg)');
+
+// 4) Urgency
+const clock = svg(60, 60, R.circle(30, 30, 52, { fill: '#F3EBDD', stroke: '#F3EBDD', strokeWidth: 3 }) + R.line(30, 30, 30, 12, { stroke: C.navy, strokeWidth: 5 }) + R.line(30, 30, 44, 36, { stroke: C.red, strokeWidth: 5 }));
+add(`<div class="box">${clock}Exam esok. Dapatkan malam ni, terus ulang kaji!</div>`, 'top:1445px', 'abs urg');
+
+// 5) CTA (user's wording)
+add(`<svg viewBox="0 0 120 110"><path d="M10 14 Q10 4 22 4 L98 4 Q110 4 110 16 L110 64 Q110 76 98 76 L50 76 L24 102 L28 76 L22 76 Q10 76 10 64 Z" fill="#F3EBDD" stroke="#172C63" stroke-width="5"/><circle cx="38" cy="40" r="7" fill="#C93436"/><circle cx="60" cy="40" r="7" fill="#C93436"/><circle cx="82" cy="40" r="7" fill="#C93436"/></svg>
+  <div class="t">DAPATKAN SEKARANG!<br><span>PM KAMI!</span></div>`, 'top:1530px', 'abs cta');
+
+// 6) Brand
+add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs foot');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>
