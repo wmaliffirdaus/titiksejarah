@@ -47,9 +47,9 @@ export default {
       draw(S, { D }) {
         S.add('<div style="text-align:center"><span class="pill">BAB 6</span></div>', { anim: 'pop', x: 40, y: 330, w: 1000, at: 0 });
         S.text('ANCAMAN KOMUNIS &amp;<br>PERISYTIHARAN <span class="red">DARURAT</span>', { size: 'title', x: 30, y: 430, w: 1020, align: 'center', at: 0, d: 0.4, dur: 1.2, style: 'font-size:72px' });
-        S.svg(D.underline(560), { x: 260, y: 655, w: 560, at: 0, d: 1.4, dur: 0.6 });
-        S.text('Sejarah Tingkatan 4 • KSSM', { size: 'label', x: 60, y: 715, w: 960, align: 'center', at: 0.4 });
-        S.mascot({ x: 110, y: 810, w: 330, at: 0.5, say: '12 tahun <b class="red">darurat</b>, 1948 hingga 1960!', bx: 470, by: 860, bw: 480 });
+        S.svg(D.underline(560), { x: 260, y: 735, w: 560, at: 0, d: 1.4, dur: 0.6 });
+        S.text('Sejarah Tingkatan 4 • KSSM', { size: 'label', x: 60, y: 790, w: 960, align: 'center', at: 0.4 });
+        S.mascot({ x: 110, y: 870, w: 330, at: 0.5, say: '12 tahun <b class="red">darurat</b>, 1948 hingga 1960!', bx: 470, by: 920, bw: 480 });
       },
     },
     {
