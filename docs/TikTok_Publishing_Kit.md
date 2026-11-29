@@ -254,6 +254,16 @@ Berapa markah anda? Komen di bawah 👇
 ```
 Cover: `06_Bab5_Ulang_Kaji_cover.jpg`
 
+### EPISOD KHAS – Kertas 2: Cara Menjawab, Teknik, Penanda Wacana & KBAT · `00_Episod_Khas_Kertas2_Cara_Menjawab_KBAT.mp4` (siarkan SEBELUM Pengenalan Bab 6)
+```
+Hafal fakta sampai lunyai, tapi markah Kertas 2 tetap rendah? Masalahnya cara menjawab 📝
+
+Episod khas: struktur Kertas 2, kata tugas, cara jawab Bahagian A & B, formula KBAT "PESAT", penanda wacana & formula ISI + HURAIAN + CONTOH. Simpan video ni & tonton ikut bahagian. Soalan KBAT mana yang paling susah bagi anda? Komen 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #Kertas2 #KBAT #SPM2026 #TipsSPM
+```
+Cover: `00_Episod_Khas_Kertas2_Cara_Menjawab_KBAT_cover.jpg`
+
 ## Setting the cover
 - **TikTok app:** after selecting the video, tap **Edit cover**. If the app offers to add a cover from your gallery or photos, choose the matching `_cover.jpg`. If it doesn't, pick the frame with the large headline (the first 1–2 seconds).
 - **TikTok Studio (computer, tiktok.com/tiktokstudio):** upload the video, then **Edit cover** → upload the image, if that option is shown for your account.
