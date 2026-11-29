@@ -65,6 +65,11 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   (17:30, 41 scenes, QC pass), cover id `khas_k2`, caption in docs/Episod_Khas_Kertas2_Thumbnail_Caption.md. Posted BEFORE Bab 6 Pengenalan
   (Bab 6 = Ancaman Komunis dan Perisytiharan Darurat). Format used: 2 jam 30 minit, 100 m; A = 4 struktur × 10 m (wajib);
   B = 5 esei, jawab 3 × 20 m. PESAT = Politik, Ekonomi, Sosial, Agama/nilai, Teknologi. Formula = ISI + HURAIAN + CONTOH/KESAN.
+- **Chapter 6 (Form 4) – Ancaman Komunis dan Perisytiharan Darurat (2026-11-29)** — 6 episodes `episodes/epb6_01.js`…`epb6_06.js`
+  (+ Bab 6 doodles `episodes/b6lib.js`: soldier, police, gerila, icCard, kampungBaru, balai, train, dredge, radio, leaflet, wire, clock, badge).
+  Subtopics (textbook p.146–163): 6.1 Kemasukan Pengaruh Komunis · 6.2 Ancaman Komunis · 6.3 Usaha Menangani (9 langkah) · 6.4 Kesan Zaman Darurat.
+  Facts checked against textbook pages (e.g. "Ladang Ephil" textbook spelling; currency "$" not ringgit). ~15.5k ElevenLabs characters.
+  Covers b6_01…b6_06, captions in docs/Bab6_Thumbnail_Caption.md. NEXT: wait for the user (Chapter 3 or Chapter 7).
 - **ElevenLabs key switched (2026-11-29)** to the user's second account (40k credits) via the environment network secret for
   api.elevenlabs.io (header xi-api-key). That key lacks `user_read`, so `/v1/user/subscription` returns 401 — credit balance must be checked
   by the user in the ElevenLabs dashboard. The ElevenLabs MCP connector is a separate (old) account; the build does NOT use it.
