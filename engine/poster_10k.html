@@ -70,13 +70,16 @@ add('THANK <span style="color:#F5C928">YOUUUU</span> FOR', 'top:150px;transform:
     }
   }
   // ribbon at the bottom of the wreath
-  s += R.poly([[110, 640], [190, 640], [190, 720], [110, 720], [140, 680]], { fill: RD, stroke: N, strokeWidth: 4 });
-  s += R.poly([[690, 640], [610, 640], [610, 720], [690, 720], [660, 680]], { fill: RD, stroke: N, strokeWidth: 4 });
-  s += R.path('M170 620 Q400 590 630 620 L630 710 Q400 680 170 710 Z', { fill: RD, stroke: N, strokeWidth: 5 });
+  s += R.poly([[50, 645], [150, 645], [150, 725], [50, 725], [88, 685]], { fill: RD, stroke: N, strokeWidth: 4 });
+  s += R.poly([[130, 712], [150, 712], [150, 732]], { fill: N, stroke: N, strokeWidth: 2 });
+  s += R.poly([[750, 645], [650, 645], [650, 725], [750, 725], [712, 685]], { fill: RD, stroke: N, strokeWidth: 4 });
+  s += R.poly([[670, 712], [650, 712], [650, 732]], { fill: N, stroke: N, strokeWidth: 2 });
+  s += R.path('M130 618 Q400 586 670 618 L670 712 Q400 680 130 712 Z', { fill: RD, stroke: N, strokeWidth: 5, roughness: 0.6 });
+  s += `<defs><path id="ribtxt" d="M140 678 Q400 646 660 678"/></defs>`;
+  s += `<text font-family="Marker" font-size="37" letter-spacing="2" fill="${CR}" text-anchor="middle"><textPath href="#ribtxt" startOffset="50%">PENCAPAIAN TERBESAR</textPath></text>`;
   add(svg(800, 800, s), 'left:140px;top:300px;width:800px');
 }
 add('10K', 'top:500px;transform:rotate(-3deg)', 'abs ctr k');
-add('PENCAPAIAN TERBESAR', 'top:932px;transform:rotate(-1deg)', 'abs ctr rib');
 
 // 4) FOLLOWERS!
 add('FOLLOWERS!', 'top:1115px;transform:rotate(-2deg)', 'abs ctr h2');
