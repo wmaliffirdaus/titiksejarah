@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah Tahniah Selepas Paper</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+@font-face{font-family:'Typewriter';src:url(fonts/SpecialElite.woff2) format('woff2')}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63;font-family:'Baloo'}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 108px,rgba(201,52,54,.4) 108px,rgba(201,52,54,.4) 111px,transparent 111px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.chip{display:inline-block;background:#172C63;color:#F5C928;font-family:'Marker';font-size:42px;padding:6px 30px 10px;border-radius:14px;box-shadow:6px 7px 0 #C93436}
+.big{font-family:'Marker';font-size:200px;line-height:1;white-space:nowrap;color:#C93436;text-shadow:12px 13px 0 #172C63}
+.h2{font-family:'Marker';font-size:62px;line-height:1.08;white-space:nowrap}
+.hl{background:linear-gradient(to bottom,transparent 52%,#F5C928 52%,#F5C928 94%,transparent 94%);padding:0 14px}
+.paper{left:330px;top:780px;width:420px;height:520px;box-sizing:border-box;background:#FFFDF7;border:5px solid #172C63;box-shadow:10px 12px 0 #172C63;transform:rotate(-4deg);padding:26px 30px}
+.paper .t{font-family:'Typewriter';font-size:26px;letter-spacing:2px;text-align:center}
+.paper .t b{display:block;font-family:'Marker';font-weight:normal;font-size:40px;letter-spacing:1px;color:#172C63}
+.stamp{font-family:'Marker';color:#C93436;border:9px double #C93436;border-radius:14px;padding:4px 24px 8px;background:rgba(255,253,247,.88);font-size:62px;letter-spacing:3px;line-height:1.05;text-align:center;white-space:nowrap}
+.stamp small{display:block;font-size:34px;letter-spacing:2px}
+.note{font-family:'Caveat';font-weight:700;font-size:54px;color:#C93436;line-height:1.15}
+.foot{left:0;width:1080px;top:1740px;display:flex;justify-content:center;align-items:center;gap:18px}
+.foot .dp{width:100px;height:100px;border:5px solid #172C63;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:6px 7px 0 #172C63;flex:none}
+.foot .t{font-family:'Marker';font-size:46px;line-height:.95}
+.foot .tg{font-family:'Caveat';font-weight:700;font-size:34px;color:#C93436;margin-top:4px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(1130);
+const N = C.navy, G = C.gold, RD = C.red;
+
+// 1) Sunburst + confetti
+add(D.burst(), 'left:-460px;top:-60px;width:2000px', 'abs');
+{
+  let k = 5; const r = () => ((k = (k * 16807) % 2147483647) / 2147483647);
+  let s = ''; const P = [N, G, RD];
+  for (let i = 0; i < 46; i++) {
+    const x = r() * 1080, y = 120 + r() * 1500; if (x > 260 && x < 820 && y > 760 && y < 1340) continue;
+    if (x > 140 && x < 940 && ((y > 220 && y < 700) || (y > 1390 && y < 1640))) continue;
+    const col = P[i % 3], t = r();
+    s += t < .4 ? `<rect x="${x}" y="${y}" width="16" height="30" rx="3" fill="${col}" transform="rotate(${Math.round(r() * 180)} ${x + 8} ${y + 15})"/>`
+      : t < .7 ? `<circle cx="${x}" cy="${y}" r="9" fill="${col}"/>` : `<path d="M${x} ${y} q8 -12 16 0 t16 0" stroke="${col}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+  }
+  add(svg(1080, 1920, s), 'left:0;top:0;width:1080px');
+}
+
+// 2) Headline
+add('<span class="chip">SELEPAS PAPER SEJARAH</span>', 'top:140px;transform:rotate(-2deg)', 'abs ctr');
+add('TAHNIAH!', 'top:235px;transform:rotate(-3deg)', 'abs ctr big');
+add('ANDA SUDAH LAKUKAN', 'top:490px;transform:rotate(-2deg)', 'abs ctr h2');
+add('<span class="hl">YANG <span class="red">TERBAIK!</span></span>', 'top:565px;transform:rotate(-2deg);font-size:90px', 'abs ctr h2');
+
+// 3) Finished exam paper with a SELESAI stamp
+{
+  let lines = '';
+  for (let i = 0; i < 8; i++) lines += R.line(0, i * 42, i % 3 === 2 ? 230 : 340, i * 42, { stroke: 'rgba(23,44,99,.35)', strokeWidth: 6, roughness: .8 });
+  add(`<div class="t"><b>SEJARAH</b>KERTAS 1 &amp; 2</div><div style="margin-top:26px">${svg(360, 320, lines)}</div>`, '', 'abs paper');
+}
+add('<div class="stamp">SELESAI!<small>SPM SEJARAH 2026</small></div>', 'left:380px;top:1010px;transform:rotate(-12deg)');
+add(D.check(RD), 'left:690px;top:800px;width:140px;transform:rotate(6deg)');
+
+// 4) Cheering students either side
+add(D.rakyat({ pose: 'cheer' }), 'left:90px;top:900px;width:200px;transform:rotate(-5deg)');
+add(D.wanita({ pose: 'cheer' }), 'left:800px;top:930px;width:200px;transform:rotate(5deg)');
+add(D.heart(RD), 'left:150px;top:820px;width:70px;transform:rotate(-10deg)');
+add(D.star(G), 'left:880px;top:840px;width:80px;transform:rotate(12deg)');
+
+// 5) Warm closing
+add('Penat lelah korang berbaloi.<br>Sekarang rehat dulu, korang layak!', 'top:1400px', 'abs ctr note');
+add('Keputusan serahkan pada Allah. Kami bangga dengan korang semua.', 'top:1580px;font-family:Baloo;font-weight:700;font-size:30px;color:rgba(23,44,99,.85)', 'abs ctr');
+
+// 6) Brand
+add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs foot');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>
