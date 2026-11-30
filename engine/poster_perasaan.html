@@ -19,9 +19,10 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
 .chip{display:inline-block;background:#172C63;color:#F5C928;font-family:'Marker';font-size:42px;padding:6px 30px 10px;border-radius:14px;box-shadow:6px 7px 0 #C93436}
 .h1{font-family:'Marker';font-size:96px;line-height:1.02;white-space:nowrap}
 .hl{background:linear-gradient(to bottom,transparent 52%,#F5C928 52%,#F5C928 94%,transparent 94%);padding:0 14px}
-.faces{left:0;width:1080px;top:610px;display:flex;justify-content:center;gap:34px}
-.face{width:170px;text-align:center}
-.face .l{font-family:'Marker';font-size:30px;line-height:1;margin-top:8px}
+.faces{left:0;width:1080px;top:585px;display:flex;justify-content:center;align-items:center;gap:40px}
+.face{width:230px;text-align:center}
+.face .l{font-family:'Marker';font-size:44px;line-height:1;margin-top:10px}
+.vs{width:120px;height:120px;border-radius:50%;background:#172C63;color:#F5C928;font-family:'Marker';font-size:52px;display:flex;align-items:center;justify-content:center;box-shadow:6px 7px 0 #C93436;transform:rotate(-6deg)}
 /* poll stage: navy panel so TikTok's white poll sticker stands out (same as the kuiz poster) */
 .stage{left:120px;top:940px;width:840px;height:560px;box-sizing:border-box;background:#172C63;border:8px solid #F5C928;border-radius:44px;box-shadow:12px 14px 0 #C93436;overflow:hidden}
 .stage::before{content:'';position:absolute;inset:16px;border:3px dashed rgba(245,201,40,.55);border-radius:30px}
@@ -59,7 +60,7 @@ const happy = face(G, R.path('M48 96 Q80 132 112 96', { strokeWidth: 7 }));
 const ok = face('#FFFDF7', R.line(54, 106, 106, 106, { strokeWidth: 7 }));
 const tired = face('#F3EBDD', R.path('M52 112 q14 -12 28 0 t28 0', { strokeWidth: 6 }), R.path('M126 40 q10 14 0 24 q-10 -10 0 -24 Z', { fill: '#3F5DA8', stroke: N, strokeWidth: 3 }));
 const sad = face(RD, R.path('M50 118 Q80 88 110 118', { strokeWidth: 7, stroke: N }));
-add([[happy, 'Senang!'], [ok, 'Okey je'], [tired, 'Penat...'], [sad, 'Susah!']].map(([f, l]) => `<div class="face">${f}<div class="l">${l}</div></div>`).join(''), '', 'abs faces');
+add(`<div class="face">${happy}<div class="l">SENANG!</div></div><div class="vs">VS</div><div class="face">${sad}<div class="l" style="color:#C93436">SUSAH!</div></div>`, '', 'abs faces');
 
 // 3) Poll stage (940-1500): navy panel, centre left clear for the TikTok poll sticker
 {
