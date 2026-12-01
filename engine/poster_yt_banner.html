@@ -58,7 +58,7 @@ add('', '', 'abs band b');
 // 5) Name, tagline and topic pills (all inside the mobile safe area)
 add('TITIK <span class="red">SEJARAH</span>', '', 'abs title');
 add('Kenali sejarah, fahami masa kini.', '', 'abs tag');
-add('<span class="pill">SEJARAH SPM</span><span class="pill r">TINGKATAN 4 &amp; 5</span><span class="pill">TIPS &amp; ULANG KAJI</span>', '', 'abs pills');
+add('<span class="pill">SEJARAH MALAYSIA</span><span class="pill r">SEMUA TINGKATAN</span><span class="pill">TIPS &amp; ULANG KAJI</span>', '', 'abs pills');
 
 await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
 await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
