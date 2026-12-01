@@ -5,6 +5,8 @@ export { fmt, NAVY, GOLD, RED };
 export { locator, kingdomHeader, fact } from '../lib.js';
 
 export const SRC = 'Sumber: Buku Teks Sejarah Tingkatan 4 KSSM, Bab 2';
+// true only in the YouTube 16:9 compilation (one continuous video, so no "episod seterusnya")
+export const isYT = () => typeof window !== 'undefined' && window.TS_MODE === 'yt';
 export const WORLD = [[-125, -8], [150, 62]];
 export const EUROPE = [[-12, 36], [32, 60]];
 export const ASIA = [[22, -6], [146, 50]];
@@ -124,7 +126,7 @@ export function closingScene(lines, nextLabel, nextTitle, o = {}) {
       const last = lines.length - 1;
       S.mascot({ x: 90, y: o.my ?? 800, w: 360, at: last, d: -0.3 });
       S.arrow(470, (o.my ?? 800) + 140, 600, (o.my ?? 800) + 300, { at: last, d: 0.4, color: RED, bend: -0.25 });
-      S.card(`<div class="t-label" style="color:#C93436">${nextLabel}</div><div class="t-h3" style="font-size:44px">${nextTitle}</div>`, { x: 480, y: (o.my ?? 800) + 320, w: 540, at: last, d: 0.7, rot: 1.5 });
+      S.card(`<div class="t-label" style="color:#C93436">${isYT() && /^Episod/.test(nextLabel) ? 'Seterusnya' : nextLabel}</div><div class="t-h3" style="font-size:44px">${nextTitle}</div>`, { x: 480, y: (o.my ?? 800) + 320, w: 540, at: last, d: 0.7, rot: 1.5 });
     },
   };
 }

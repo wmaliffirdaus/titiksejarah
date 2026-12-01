@@ -70,6 +70,23 @@ html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;backgrou
 #src{position:absolute;left:60px;top:1515px;max-width:860px;font-family:'Typewriter';font-size:23px;color:rgba(23,44,99,.78);background:rgba(255,253,247,.65);padding:4px 12px;border-radius:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #subs .box{background:rgba(23,44,99,.94);color:#FFFDF7;font-family:'Hand';font-size:50px;line-height:1.18;padding:12px 26px 14px;border-radius:20px;text-align:center;max-width:860px;box-sizing:border-box;box-shadow:0 6px 0 rgba(0,0,0,.18)}
 #subs .box b{color:#F5C928;font-weight:normal}
+
+/* ---------- YouTube 16:9 layout ---------- */
+html:has(body.yt),body.yt{width:1920px;height:1080px}
+body.yt #stage{width:1920px;height:1080px}
+body.yt .scene{width:1920px;height:1080px}
+body.yt #chrome{width:1920px;height:1080px}
+body.yt .bg-lined::before{background:
+  linear-gradient(to right,transparent 46px,rgba(201,52,54,.45) 46px,rgba(201,52,54,.45) 49px,transparent 49px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.09) 62px 64px)}
+body.yt #hdr{left:70px;top:38px}
+body.yt #hdr .chip{font-size:32px}
+body.yt #hdr .sub{font-size:42px;max-width:1100px}
+body.yt #brand{right:60px;top:30px;font-size:30px}
+body.yt #prog{left:70px;top:112px;width:1780px;height:9px}
+body.yt #subs{left:160px;top:938px;width:1600px;height:100px}
+body.yt #subs .cap{font-size:74px;-webkit-text-stroke:13px #172C63}
+body.yt #src{left:70px;top:1046px;font-size:19px;max-width:1300px;padding:2px 10px}
 </style>
 <script src="../node_modules/roughjs/bundled/rough.js"></script>
 <script src="../node_modules/d3-array/dist/d3-array.min.js"></script>

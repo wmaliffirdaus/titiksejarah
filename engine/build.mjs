@@ -31,6 +31,9 @@ const CH = BAB === '1'
   ? { dir: 'episodes', out: OUT, docs: path.join(ROOT, 'docs'), build: BUILD, prefix: '', all: ['01', '02', '03', '04', '05', '06'] }
   : { dir: `episodes/bab${BAB}`, out: path.join(OUT, `bab${BAB}`), docs: path.join(ROOT, 'docs', `bab${BAB}`), build: path.join(BUILD, `bab${BAB}`), prefix: `B${BAB}-`,
     all: fs.readdirSync(path.join(ROOT, 'episodes', `bab${BAB}`)).filter((f) => /^ep\d\d\.js$/.test(f)).map((f) => f.slice(2, 4)).sort() };
+const YTMODE = flag('yt');                       // YouTube 16:9 build (1920×1080)
+const VW = YTMODE ? 1920 : 1080, VH = YTMODE ? 1080 : 1920;
+if (YTMODE) { CH.out = path.join(CH.out, 'youtube'); CH.docs = path.join(CH.docs, 'youtube'); }
 const ALL = CH.all;
 let eps = args.filter((a, i) => !a.startsWith('--') && !(i > 0 && args[i - 1].startsWith('--')));
 if (!eps.length || eps.includes('all')) eps = ALL;
@@ -96,6 +99,7 @@ function splitSubs(text, start, end, maxLen = 62) {
 
 // Word-synced caption chunks (1–2 words, TikTok style). Keywords wrapped in **…** are flagged.
 function captionChunks(text, say, words, start, end) {
+  const MAXW = YTMODE ? 4 : 2, MAXL = YTMODE ? 30 : 15;
   const disp = text.split(/\s+/).filter(Boolean);
   const sayN = say.split(/\s+/).filter(Boolean).length; // same token count => use exact word times
   let times;
@@ -120,7 +124,7 @@ function captionChunks(text, say, words, start, end) {
   const flush = () => { if (cur.length) chunks.push(cur); cur = []; };
   for (const tk of toks) {
     const len = cur.reduce((a, c) => a + c.w.length + 1, 0) + tk.w.length;
-    if (cur.length && (cur.length >= 2 || len > 15)) flush();
+    if (cur.length && (cur.length >= MAXW || len > MAXL)) flush();
     cur.push(tk);
     if (/[.,!?:;]$/.test(tk.w)) flush();
   }
@@ -154,10 +158,15 @@ async function buildEpisode(id, srv, browser) {
   items.forEach((it, i) => { it.prev = i ? items[i - 1].text : ''; it.next = i + 1 < items.length ? items[i + 1].text : ''; });
   const jobF = path.join(dir, 'tts.json');
   fs.writeFileSync(jobF, JSON.stringify({ engine: ENGINE, outdir: path.join(BUILD, 'tts-cache'), recordings: path.join(ROOT, 'recordings'), items }));
+  // credit guard (CLAUDE.md): never pay ElevenLabs for lines not already in the cache unless --allow-new-tts
+  if (ENGINE === 'eleven' && !flag('allow-new-tts')) {
+    const miss = items.filter((it) => !fs.existsSync(path.join(BUILD, 'tts-cache', `eleven_${it.key}.wav`)));
+    if (miss.length) { console.error(`[credit guard] ${miss.length} line(s) need NEW ElevenLabs audio – rerun with --allow-new-tts if intended:`); miss.forEach((m) => console.error('  ' + m.id + ': ' + m.text)); process.exit(3); }
+  }
   const tts = JSON.parse(run('python3', [path.join(ROOT, 'engine/tts.py'), jobF]));
   // ---- timeline
   let t = 0;
-  const tl = { episodeUrl: `/${CH.dir}/ep${id}.js`, header: ep.header, scenes: [], subs: [], caps: [] };
+  const tl = { episodeUrl: `/${CH.dir}/ep${id}.js`, header: ep.header, layout: YTMODE ? 'yt' : 'tiktok', scenes: [], subs: [], caps: [] };
   const narration = [];
   scenes.forEach((s, i) => {
     const start = t;
@@ -183,7 +192,7 @@ async function buildEpisode(id, srv, browser) {
   // ---- browser: events (sfx) + stills/frames
   const base = `http://127.0.0.1:${srv.address().port}/engine/player.html`;
   const openPage = async (br) => {
-    const page = await br.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
+    const page = await br.newPage({ viewport: { width: VW, height: VH }, deviceScaleFactor: 1 });
     page.on('pageerror', (e) => console.error('[page error]', e.message));
     page.on('console', (m) => { if (m.type() === 'error') console.error('[console]', m.text()); });
     await page.goto(base);
@@ -274,7 +283,7 @@ function writeDocs(id, ep, scenes, tl, events) {
   const srt = tl.subs.map((s, i) => `${i + 1}\n${srtTime(s.start)} --> ${srtTime(s.end)}\n${plain(s.text)}\n`).join('\n');
   fs.writeFileSync(path.join(CH.out, 'subtitles', ep.file + '.srt'), srt);
   let md = `# Storyboard – Episod ${id}: ${ep.title}\n\n`;
-  md += `> Fail: \`${path.relative(ROOT, CH.out)}/${ep.file}.mp4\` · Tempoh sebenar: **${mmss(tl.duration)}** (${tl.duration.toFixed(1)} s) · 1080×1920, 9:16, ${FPS} fps\n\n`;
+  md += `> Fail: \`${path.relative(ROOT, CH.out)}/${ep.file}.mp4\` · Tempoh sebenar: **${mmss(tl.duration)}** (${tl.duration.toFixed(1)} s) · ${VW}×${VH}, ${YTMODE ? '16:9' : '9:16'}, ${FPS} fps\n\n`;
   md += `**Muzik latar (keseluruhan episod):** ${ep.musicNote || 'Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.'}\n\n`;
   scenes.forEach((s, i) => {
     const st = tl.scenes[i];

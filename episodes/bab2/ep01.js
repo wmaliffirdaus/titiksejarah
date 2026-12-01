@@ -1,5 +1,5 @@
 // BAB 2 · EPISOD 01 – Pengenalan Bab 2: Kebangkitan Nasionalisme (≈ 1.5–2 min)
-import { SRC, RED, NAVY, GOLD, endScene } from './lib2.js';
+import { SRC, RED, NAVY, GOLD, endScene, isYT } from './lib2.js';
 
 const JOURNEY = [[-100, -10], [145, 60]];
 
@@ -186,7 +186,7 @@ export default {
         S.text('Jom <span class="hl">mulakan!</span>', { size: 'title', x: 60, y: 320, w: 960, align: 'center', at: 0 });
         S.mascot({ x: 110, y: 470, w: 420, at: 0, d: 0.2 });
         S.arrow(560, 700, 700, 900, { at: 0, d: 0.7, color: '#C93436', bend: -0.25 });
-        S.card('<div class="t-label" style="color:#C93436">Episod seterusnya</div><div class="t-h3">2.1 Maksud Nasionalisme</div>', { x: 520, y: 920, w: 470, at: 0, d: 0.9 });
+        S.card(`<div class="t-label" style="color:#C93436">${isYT() ? 'Seterusnya' : 'Episod seterusnya'}</div><div class="t-h3">2.1 Maksud Nasionalisme</div>`, { x: 520, y: 920, w: 470, at: 0, d: 0.9 });
       },
     },
     endScene(),

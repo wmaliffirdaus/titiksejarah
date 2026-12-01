@@ -1,5 +1,5 @@
 // BAB 2 · EPISOD 10 – Ulang kaji lengkap Bab 2: Kebangkitan Nasionalisme + kuiz (≈ 4 min)
-import { SRC, RED, NAVY, GOLD, fmt, endScene } from './lib2.js';
+import { SRC, RED, NAVY, GOLD, fmt, endScene, isYT } from './lib2.js';
 
 function quiz(S, D, n, q, a, opts) {
   S.add(`<span class="pill" style="font-size:36px">SOALAN ${n}/3</span>`, { anim: 'pop', x: 60, y: 300, w: 400, at: 0, d: -0.3 });
@@ -178,7 +178,7 @@ export default {
       },
       draw(S, { D }) {
         S.mascot({ x: 330, y: 290, w: 420, at: 0, d: -0.3, anim: 'zoom', dur: 0.8 });
-        const eps = ['EP1 Intro', 'EP2 · 2.1', 'EP3 · 2.2', 'EP4 · 2.3', 'EP5 · 2.4', 'EP6 · 2.5', 'EP7 · 2.6', 'EP8 · 2.7', 'EP9 · 2.8'];
+        const eps = isYT() ? ['Pengenalan', 'Subtopik 2.1', 'Subtopik 2.2', 'Subtopik 2.3', 'Subtopik 2.4', 'Subtopik 2.5', 'Subtopik 2.6', 'Subtopik 2.7', 'Subtopik 2.8'] : ['EP1 Intro', 'EP2 · 2.1', 'EP3 · 2.2', 'EP4 · 2.3', 'EP5 · 2.4', 'EP6 · 2.5', 'EP7 · 2.6', 'EP8 · 2.7', 'EP9 · 2.8'];
         eps.forEach((e, i) => S.add(`<span class="pill" style="font-size:28px;background:${i % 2 ? '#FFFDF7' : '#F5C928'};white-space:nowrap">${e}</span>`, { anim: 'pop', x: 70 + (i % 3) * 320, y: 760 + Math.floor(i / 3) * 80, w: 300, at: 0, d: 1.6 + i * 0.25, sfx: i % 2 ? false : 'pop' }));
         S.card('<div class="t-label" style="color:#C93436">Seterusnya</div><div class="t-h3" style="font-size:40px">Bab 3: Konflik Dunia dan Pendudukan Jepun di Negara Kita</div>', { color: 'gold', anim: 'pop', x: 60, y: 1030, w: 820, at: 1, d: 0.4, rot: -1 });
         S.add(D.star(), { anim: 'pop', x: 890, y: 1050, w: 110, at: 1, d: 1.2, pulse: [{ at: 1, d: 1.8 }], sfx: false });

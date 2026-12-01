@@ -18,7 +18,7 @@ export function fmt(s) {
     .replace(/\n/g, '<br>');
 }
 
-const state = { scenes: [], subs: [], caps: [], duration: 0, events: [], header: null, stage: null, chrome: null, land: null };
+const state = { scenes: [], subs: [], caps: [], duration: 0, events: [], header: null, stage: null, chrome: null, land: null, yt: false, W: 1080, H: 1920, hdrKey: null };
 
 function makeSceneAPI(sc, tl) {
   const recs = sc.recs;
@@ -121,9 +121,11 @@ function makeSceneAPI(sc, tl) {
       const minx = Math.min(x1, x2) - 40, miny = Math.min(y1, y2) - 40;
       const w = Math.abs(x2 - x1) + 80, h = Math.abs(y2 - y1) + 80;
       const svg = D.arrow(x1 - minx, y1 - miny, x2 - minx, y2 - miny, { w, h, ...o });
-      return S.svg(svg, { x: minx, y: miny, w, dur: 0.6, sfx: o.sfx === undefined ? false : o.sfx, ...o });
+      const ael = S.svg(svg, { x: minx, y: miny, w, dur: 0.6, sfx: o.sfx === undefined ? false : o.sfx, ...o });
+      ael.dataset.kind = 'arrow';
+      return ael;
     },
-    endCard(o = {}) { buildEndCard(S, o); },
+    endCard(o = {}) { (state.yt ? buildEndCardYT : buildEndCard)(S, o); },
     illus(o = {}) { return S.add('<span class="twtag">ILUSTRASI</span>', { anim: 'fade', sfx: false, ...o }); },
     tag(name, sub, o = {}) { return S.add(`<div class="ntag"><div class="n">${name}</div>${sub ? `<div class="s">${sub}</div>` : ''}</div>`, { anim: 'pop', sfx: false, ...o }); },
     stamp(txt, o = {}) { return S.add(`<span class="rstamp" style="${o.fs ? 'font-size:' + o.fs + 'px' : ''}">${txt}</span>`, { anim: 'stamp', sfx: 'stamp', rot: -5, ...o }); },
@@ -146,11 +148,71 @@ function buildEndCard(S, o) {
     { anim: 'pop', at: 'start', d: 1.15, x: 40, y: 1245, w: 1000, sfx: false });
 }
 
+function buildEndCardYT(S) {
+  S.bg('lined');
+  S.add(D.burst(), { anim: 'fade', at: 'start', d: -0.3, x: -40, y: -460, w: 2000, dur: 0.8, sfx: false, cls: 'burst' });
+  S.add(`<div style="background:#fff;border:6px solid #172C63;box-shadow:12px 14px 0 #172C63;width:560px"><img src="../assets/brand/titik-sejarah-dp-square.jpg" style="display:block;width:560px;height:auto"></div>`,
+    { anim: 'zoom', at: 'start', d: -0.2, dur: 0.9, x: 200, y: 250, w: 572, sfx: false });
+  S.add(`<div class="t-title" style="font-size:104px;letter-spacing:2px;white-space:nowrap">TITIK <span class="red">SEJARAH</span></div>`, { anim: 'pop', at: 'start', d: 0.35, x: 880, y: 340, w: 980, sfx: 'pop' });
+  S.add(`<div style="font-family:Caveat;font-weight:700;font-size:68px;color:#172C63">“Kenali sejarah, fahami masa kini.”</div>`, { anim: 'wipe', at: 'start', d: 0.75, x: 890, y: 500, w: 980, sfx: false });
+  S.add(`<span style="display:inline-block;background:#C93436;color:#FFFDF7;border:4px solid #172C63;border-radius:999px;padding:14px 34px;font-family:Marker;font-size:38px;white-space:nowrap;box-shadow:6px 7px 0 #172C63">＋ Subscribe untuk lebih banyak ilmu sejarah.</span>`, { anim: 'pop', at: 'start', d: 1.15, x: 890, y: 640, w: 980, sfx: false });
+}
+
+// ---------- widescreen (16:9) layout: fold a 9:16 scene into two balanced panels ----------
+const YT = { top: 150, bottom: 925, left: 70, right: 1850, gap: 60, maxScale: 1.15 };
+function foldLayout(sc) {
+  const div = sc.div;
+  div.style.display = 'block';
+  const items = sc.recs.map((r) => ({ r, el: r.el, x: r.el.offsetLeft, y: r.el.offsetTop, w: r.el.offsetWidth, h: r.el.offsetHeight }))
+    .filter((i) => i.w > 0 && i.h > 0);
+  div.style.display = 'none';
+  if (!items.length) return;
+  const bbox = (arr) => { const x0 = Math.min(...arr.map((i) => i.x)), y0 = Math.min(...arr.map((i) => i.y)), x1 = Math.max(...arr.map((i) => i.x + i.w)), y1 = Math.max(...arr.map((i) => i.y + i.h)); return { x: x0, y: y0, w: x1 - x0, h: y1 - y0 }; };
+  const all = bbox(items);
+  const PH = YT.bottom - YT.top, FULLW = YT.right - YT.left, PW = (FULLW - YT.gap) / 2;
+  const wrap = (arr, cx, cy, s) => {
+    const b = bbox(arr);
+    const g = document.createElement('div');
+    g.style.cssText = `position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0;transform:translate(${(cx - s * (b.x + b.w / 2)).toFixed(1)}px,${(cy - s * (b.y + b.h / 2)).toFixed(1)}px) scale(${s.toFixed(4)})`;
+    div.appendChild(g);
+    for (const i of arr) g.appendChild(i.el);
+  };
+  const cy = (YT.top + YT.bottom) / 2;
+  // short scenes: one centred column, enlarged
+  const s1 = Math.min(YT.maxScale, PH / all.h, FULLW / all.w);
+  if (all.h * Math.min(YT.maxScale, FULLW / all.w) <= PH || sc.fold === false) { wrap(items, 960, cy, s1); return; }
+  // choose the split line that cuts through the fewest / smallest elements and balances the two halves
+  let best = null;
+  for (let y = all.y + all.h * 0.28; y <= all.y + all.h * 0.72; y += 8) {
+    let cross = 0;
+    for (const i of items) if (i.y < y - 4 && i.y + i.h > y + 4 && i.el.dataset.kind !== 'arrow') cross += Math.sqrt(i.w * i.h);
+    const L = items.filter((i) => i.y + i.h / 2 < y), R = items.filter((i) => i.y + i.h / 2 >= y);
+    if (!L.length || !R.length) continue;
+    const hl = bbox(L).h, hr = bbox(R).h;
+    const cost = cross * 6 + Math.abs(hl - hr) + Math.max(hl, hr) * 0.5;
+    if (!best || cost < best.cost) best = { y, cost, L, R };
+  }
+  if (!best) { wrap(items, 960, cy, s1); return; }
+  // arrows that would point from one panel into the other are dropped
+  for (const i of items) if (i.el.dataset.kind === 'arrow' && i.y < best.y - 10 && i.y + i.h > best.y + 10) i.el.style.display = 'none';
+  const bl = bbox(best.L), br = bbox(best.R);
+  const s = Math.min(YT.maxScale, PW / Math.max(bl.w, br.w), PH / Math.max(bl.h, br.h));
+  wrap(best.L, YT.left + PW / 2, cy, s);
+  wrap(best.R, YT.right - PW / 2, cy, s);
+}
+
 async function loadLand() {
   const topo = await (await fetch('../node_modules/world-atlas/land-50m.json')).json();
   state.land = window.topojson.feature(topo, topo.objects.land);
 }
 
+function setHeader(h) {
+  const key = h.chip + '|' + h.sub;
+  if (state.hdrKey === key) return;
+  state.hdrKey = key;
+  state.chrome.querySelector('#hdr .chip').textContent = h.chip;
+  state.chrome.querySelector('#hdr .sub').textContent = h.sub;
+}
 function buildChrome() {
   const c = document.createElement('div');
   c.id = 'chrome';
@@ -160,8 +222,7 @@ function buildChrome() {
   <div id="subs"></div><div id="src"></div>`;
   state.stage.appendChild(c);
   state.chrome = c;
-  c.querySelector('#hdr .chip').textContent = state.header.chip;
-  c.querySelector('#hdr .sub').textContent = state.header.sub;
+  setHeader(state.header);
   c.querySelector('#brand div:last-child').style.lineHeight = '0.95';
 }
 
@@ -220,12 +281,12 @@ function applyTransition(cur, prev, p, kind) {
   switch (kind) {
     case 'flip':
       prev.div.style.zIndex = 2; cur.div.style.zIndex = 1;
-      prev.div.style.transform = `translateX(${(-e * 1180).toFixed(1)}px) rotate(${(-e * 9).toFixed(2)}deg)`;
+      prev.div.style.transform = `translateX(${(-e * (state.W + 100)).toFixed(1)}px) rotate(${(-e * 9).toFixed(2)}deg)`;
       prev.div.style.boxShadow = '20px 0 40px rgba(0,0,0,.25)';
       break;
     case 'slideUp':
       cur.div.style.zIndex = 2; prev.div.style.zIndex = 1;
-      cur.div.style.transform = `translateY(${((1 - e) * 1920).toFixed(1)}px)`;
+      cur.div.style.transform = `translateY(${((1 - e) * state.H).toFixed(1)}px)`;
       prev.div.style.transform = `translateY(${(-e * 300).toFixed(1)}px)`;
       break;
     case 'zoom':
@@ -240,7 +301,7 @@ function applyTransition(cur, prev, p, kind) {
     case 'paper':
     default:
       cur.div.style.zIndex = 2; prev.div.style.zIndex = 1;
-      cur.div.style.transform = `translateX(${((1 - e) * 1150).toFixed(1)}px) rotate(${((1 - e) * 7).toFixed(2)}deg)`;
+      cur.div.style.transform = `translateX(${((1 - e) * (state.W + 70)).toFixed(1)}px) rotate(${((1 - e) * 7).toFixed(2)}deg)`;
       cur.div.style.boxShadow = '-18px 0 40px rgba(0,0,0,.22)';
       break;
   }
@@ -256,29 +317,35 @@ export const TS = {
     state.subs = tl.subs;
     state.caps = tl.caps || [];
     state.header = tl.header;
+    state.yt = tl.layout === 'yt';
+    if (state.yt) { state.W = 1920; state.H = 1080; document.body.classList.add('yt'); window.TS_MODE = 'yt'; }
     await document.fonts.ready;
     await loadLand();
     const mod = await import(tl.episodeUrl + '?v=' + Date.now());
     const ep = mod.default;
     setSeed(1);
+    const toFold = [];
     tl.scenes.forEach((stl, i) => {
       const def = ep.scenes[i];
       const div = document.createElement('div');
       div.className = 'scene bg-' + (def.bg || 'lined');
       div.style.display = 'none';
       state.stage.appendChild(div);
-      const sc = { div, recs: [], src: stl.src, start: stl.start, end: stl.end, tr: def.transition || (i === 0 ? 'none' : 'paper'), chrome: def.chrome !== false, id: def.id };
+      const sc = { div, recs: [], src: stl.src, start: stl.start, end: stl.end, tr: def.transition || (i === 0 ? 'none' : 'paper'), chrome: def.chrome !== false, id: def.id, header: def.header || tl.header, fold: def.fold };
       state.scenes.push(sc);
       const S = makeSceneAPI(sc, stl);
       def.draw(S, TS);
+      if (state.yt && !def.native && def.id !== 'akhir') toFold.push(sc);
     });
     buildChrome();
     wipeBand = document.createElement('div');
-    wipeBand.style.cssText = 'position:absolute;top:-100px;width:150px;height:2120px;background:#F5C928;border-left:6px solid #172C63;border-right:6px solid #172C63;z-index:5;visibility:hidden;transform:skewX(-8deg)';
+    wipeBand.style.cssText = `position:absolute;top:-100px;width:150px;height:${state.H + 200}px;background:#F5C928;border-left:6px solid #172C63;border-right:6px solid #172C63;z-index:5;visibility:hidden;transform:skewX(-8deg)`;
     state.stage.appendChild(wipeBand);
     await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
     const imgs = [...document.images];
     await Promise.all(imgs.map((im) => (im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; }))));
+    // widescreen layout runs after images load, so the mascot sticker is measured at its real size
+    for (const sc of toFold) foldLayout(sc);
     return true;
   },
   events() {
@@ -309,10 +376,11 @@ export const TS = {
     // yellow band for the wipe transition
     if (showPrev && cur.tr === 'wipe') {
       wipeBand.style.visibility = 'visible';
-      wipeBand.style.left = (easeInOut(pTr) * 1080 - 75).toFixed(1) + 'px';
+      wipeBand.style.left = (easeInOut(pTr) * state.W - 75).toFixed(1) + 'px';
     } else wipeBand.style.visibility = 'hidden';
     // chrome
     const hdrOn = cur.chrome;
+    if (hdrOn) setHeader(cur.header);
     const hdr = state.chrome.querySelector('#hdr'), brand = state.chrome.querySelector('#brand'), prog = state.chrome.querySelector('#prog');
     for (const n of [hdr, brand, prog]) n.style.visibility = hdrOn ? 'visible' : 'hidden';
     const q = Math.floor(t * 2) / 2;
