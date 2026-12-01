@@ -37,6 +37,11 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   EP4 candidates are recorded in `assets/archive/ep04/SOURCES.json`. User-supplied photos are the reliable route.
 
 ## YouTube 16:9 compilations
+- **User rule: every full-chapter YouTube video follows the Bab 1 template** (`episodes/epB1.js` / `episodes/bab2/epB2.js`):
+  episodes compiled unchanged in textbook order; navy "BAHAGIAN n / N" divider cards with the "Peta Bab N" checklist between subtopics
+  (the only place the chapter map appears); per-section music + brand sting; one brand end card at the end ("Follow untuk lebih banyak
+  ilmu sejarah."); file `BabN_<Tajuk>_PENUH_16x9` + `_chapters.txt` + SRT + 1280×720 thumbnail from the `thumb_yt` template;
+  publishing kit `YouTube_BabN_Penuh.md`; 0 new ElevenLabs credits (credit guard).
 - Bab 1 full video: `episodes/epB1.js` compiles ep01–ep06 unchanged (section dividers replace the in-between end cards), with `landscape: true`.
   Build: `TS_TTS=eleven node engine/build.mjs B1`. Output `output/Bab1_Warisan_Negara_Bangsa_PENUH_16x9.mp4` + chapters/SRT/thumbnail;
   publishing kit `docs/YouTube_Bab1_Penuh.md`.
