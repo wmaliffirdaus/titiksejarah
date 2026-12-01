@@ -31,9 +31,8 @@ const CH = BAB === '1'
   ? { dir: 'episodes', out: OUT, docs: path.join(ROOT, 'docs'), build: BUILD, prefix: '', all: ['01', '02', '03', '04', '05', '06'] }
   : { dir: `episodes/bab${BAB}`, out: path.join(OUT, `bab${BAB}`), docs: path.join(ROOT, 'docs', `bab${BAB}`), build: path.join(BUILD, `bab${BAB}`), prefix: `B${BAB}-`,
     all: fs.readdirSync(path.join(ROOT, 'episodes', `bab${BAB}`)).filter((f) => /^ep\d\d\.js$/.test(f)).map((f) => f.slice(2, 4)).sort() };
-const YTMODE = flag('yt');                       // YouTube 16:9 build (1920×1080)
-const VW = YTMODE ? 1920 : 1080, VH = YTMODE ? 1080 : 1920;
-if (YTMODE) { CH.out = path.join(CH.out, 'youtube'); CH.docs = path.join(CH.docs, 'youtube'); }
+let YTMODE = flag('yt');                       // YouTube 16:9 build (1920×1080)
+let VW = YTMODE ? 1920 : 1080, VH = YTMODE ? 1080 : 1920;
 const ALL = CH.all;
 let eps = args.filter((a, i) => !a.startsWith('--') && !(i > 0 && args[i - 1].startsWith('--')));
 if (!eps.length || eps.includes('all')) eps = ALL;
@@ -142,6 +141,7 @@ async function buildEpisode(id, srv, browser) {
   const t0 = Date.now();
   const epFile = path.join(ROOT, CH.dir, `ep${id}.js`);
   const ep = (await import(pathToFileURL(epFile).href + '?v=' + Date.now())).default;
+  if (ep.landscape) { YTMODE = true; VW = 1920; VH = 1080; }   // YouTube 16:9 compilation (Bab 1 template)
   const dir = path.join(CH.build, 'ep' + id);
   fs.mkdirSync(dir, { recursive: true });
   // ---- lines + TTS
@@ -184,7 +184,7 @@ async function buildEpisode(id, srv, browser) {
     let end = tt + (s.tail ?? 0.4);
     if (s.minDur) end = Math.max(end, start + s.minDur);
     if (s.hold) end += s.hold;
-    tl.scenes.push({ id: s.id, start, end, lineStarts, lineEnds, src: s.src || ep.src || `Sumber: Buku Teks Sejarah Tingkatan 4 KSSM, Bab ${BAB}` });
+    tl.scenes.push({ id: s.id, sec: s.section ?? 0, start, end, lineStarts, lineEnds, src: s.src || ep.src || `Sumber: Buku Teks Sejarah Tingkatan 4 KSSM, Bab ${BAB}` });
     t = end;
   });
   tl.duration = t;
@@ -206,6 +206,8 @@ async function buildEpisode(id, srv, browser) {
   events.push({ t: 0.05, sfx: 'intro' });
   const endScene = tl.scenes[tl.scenes.length - 1];
   events.push({ t: endScene.start + 0.1, sfx: 'outro' });
+  // compilation: brand sting at every section divider
+  if (ep.sections) tl.scenes.forEach((s) => { if (s.id.startsWith('bahagian-')) events.push({ t: s.start + 0.3, sfx: 'intro' }); });
   events.sort((a, b) => a.t - b.t);
 
   const stills = opt('stills', null);
@@ -225,12 +227,18 @@ async function buildEpisode(id, srv, browser) {
   await page.close();
 
   writeDocs(id, ep, scenes, tl, events);
+  if (ep.sections) writeChapters(ep, tl);
   if (flag('docs')) return { id, duration: tl.duration };
 
   // ---- audio
   const audioJob = path.join(dir, 'audio.json');
   const wav = path.join(dir, 'audio.wav');
-  fs.writeFileSync(audioJob, JSON.stringify({ duration: tl.duration, narration, events, out: wav, ...(ep.music || {}) }));
+  // compilation: each section keeps its own episode's music bed
+  const musicSegments = ep.sections ? ep.sections.map((sec, k) => {
+    const ss = tl.scenes.filter((s) => s.sec === k);
+    return { t0: ss[0].start, t1: ss[ss.length - 1].end, ...sec.music };
+  }) : undefined;
+  fs.writeFileSync(audioJob, JSON.stringify({ duration: tl.duration, narration, events, out: wav, ...(ep.music || {}), musicSegments }));
   run('python3', [path.join(ROOT, 'engine/audio.py'), audioJob]);
 
   // ---- frames (parallel workers, each its own browser process)
@@ -276,6 +284,22 @@ const TRANS = {
   zoom: 'Zoom masuk lembut dengan fade.', wipe: 'Sapuan pen penanda kuning dari kiri ke kanan (marker wipe).',
 };
 const SFXN = { pencil: 'lakaran pensel', scribble: 'tulisan tangan', pop: 'pop lembut', stamp: 'cop/stamp', swish: 'swish ringan', ding: 'ding penekanan', paper: 'kertas', page: 'selak halaman', whoosh: 'whoosh', intro: 'sting jenama (pembuka)', outro: 'sting jenama (penutup)' };
+
+function writeChapters(ep, tl) {
+  const rows = [];
+  ep.sections.forEach((sec, k) => {
+    const ss = tl.scenes.filter((s) => s.sec === k);
+    rows.push([k === 0 ? 0 : ss[0].start, sec.yt]);
+    const q = ss.find((s) => s.id === 'q1');
+    if (q) rows.push([q.start, 'Kuiz – 3 Soalan']);
+    const end = ss.find((s) => s.id === 'penutup' && k === ep.sections.length - 1);
+    if (end) rows.push([end.start, 'Penutup']);
+  });
+  const txt = rows.map(([t, n]) => `${mmss(t)} ${n}`).join('\n') + '\n';
+  fs.mkdirSync(CH.out, { recursive: true });
+  fs.writeFileSync(path.join(CH.out, ep.file + '_chapters.txt'), txt);
+  console.log(txt);
+}
 
 function writeDocs(id, ep, scenes, tl, events) {
   fs.mkdirSync(path.join(CH.out, 'subtitles'), { recursive: true });

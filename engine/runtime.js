@@ -155,7 +155,7 @@ function buildEndCardYT(S) {
     { anim: 'zoom', at: 'start', d: -0.2, dur: 0.9, x: 200, y: 250, w: 572, sfx: false });
   S.add(`<div class="t-title" style="font-size:104px;letter-spacing:2px;white-space:nowrap">TITIK <span class="red">SEJARAH</span></div>`, { anim: 'pop', at: 'start', d: 0.35, x: 880, y: 340, w: 980, sfx: 'pop' });
   S.add(`<div style="font-family:Caveat;font-weight:700;font-size:68px;color:#172C63">“Kenali sejarah, fahami masa kini.”</div>`, { anim: 'wipe', at: 'start', d: 0.75, x: 890, y: 500, w: 980, sfx: false });
-  S.add(`<span style="display:inline-block;background:#C93436;color:#FFFDF7;border:4px solid #172C63;border-radius:999px;padding:14px 34px;font-family:Marker;font-size:38px;white-space:nowrap;box-shadow:6px 7px 0 #172C63">＋ Subscribe untuk lebih banyak ilmu sejarah.</span>`, { anim: 'pop', at: 'start', d: 1.15, x: 890, y: 640, w: 980, sfx: false });
+  S.add(`<span style="display:inline-block;background:#C93436;color:#FFFDF7;border:4px solid #172C63;border-radius:999px;padding:14px 34px;font-family:Marker;font-size:38px;white-space:nowrap;box-shadow:6px 7px 0 #172C63">Follow untuk lebih banyak ilmu sejarah.</span>`, { anim: 'pop', at: 'start', d: 1.15, x: 890, y: 640, w: 980, sfx: false });
 }
 
 // ---------- widescreen (16:9) layout: fold a 9:16 scene into two balanced panels ----------

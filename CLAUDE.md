@@ -70,8 +70,9 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - Episodes live in `episodes/bab2/ep01–ep12.js` (chapter mode): `TS_TTS=eleven node engine/build.mjs --bab 2 <id>`.
 - EP11/EP12 = Latihan KBAT Bahagian A (Struktur) / B (Esei). Pronunciation map `SAY` in engine/build.mjs: KBAT → "Kei-Bat" (kay+bat),
   esei → "Ései" (/ˈe.sei/). Note PDF: `output/bab2/Nota_Latihan_KBAT_Bab2.pdf`.
-- YouTube 16:9 full chapter: `episodes/bab2/epYT.js` compiles EP01–EP10 unchanged (narration identical → stored audio, 0 credits);
-  short native "Peta Bab 2" journey cards (`peta-*`, silent) are the only place the chapter map appears — no sidebar.
-  Build: `TS_TTS=eleven node engine/build.mjs --bab 2 YT --yt --workers 4` → `output/bab2/youtube/` (MP4 gitignored, >100 MB);
-  thumbnail `node engine/cover_yt.mjs`; title/description/chapters/tags `node engine/yt_chapters.mjs` → `docs/bab2/youtube/YouTube_Publishing.md`.
+- YouTube 16:9 full chapter (same template as Bab 1): `episodes/bab2/epB2.js` compiles EP01–EP10 unchanged (section dividers
+  "BAHAGIAN n / 10" with the "Peta Bab 2" chapter map replace the in-between end cards; per-section music; brand sting per divider).
+  Build: `TS_TTS=eleven node engine/build.mjs --bab 2 B2 --workers 4` → `output/bab2/Bab2_Kebangkitan_Nasionalisme_PENUH_16x9.mp4`
+  (gitignored, >100 MB) + `_chapters.txt` + SRT; thumbnail `node engine/cover_yt.mjs <minutes>` (template `engine/thumb_yt_bab2.html`);
+  publishing kit `docs/bab2/YouTube_Bab2_Penuh.md`.
 - Credit guard: `engine/build.mjs` aborts (exit 3) if any ElevenLabs line is not cached, unless `--allow-new-tts` is passed.
