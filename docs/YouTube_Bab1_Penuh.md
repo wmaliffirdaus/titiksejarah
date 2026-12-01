@@ -2,7 +2,7 @@
 
 | Item | File |
 |---|---|
-| Video (1920×1080, 30 fps, −14 LUFS) | `output/Bab1_Warisan_Negara_Bangsa_PENUH_16x9.mp4` |
+| Video (1920×1080, 30 fps, 21:20, −14.9 LUFS, −2.3 dBTP) | `output/Bab1_Warisan_Negara_Bangsa_PENUH_16x9.mp4` |
 | Thumbnail (1280×720) | `output/covers/Bab1_Warisan_Negara_Bangsa_PENUH_16x9_thumbnail.jpg` |
 | Subtitle (upload as CC, Bahasa Melayu) | `output/subtitles/Bab1_Warisan_Negara_Bangsa_PENUH_16x9.srt` |
 | Chapters | `output/Bab1_Warisan_Negara_Bangsa_PENUH_16x9_chapters.txt` |
@@ -31,11 +31,11 @@ Bab:
 0:00 Pengenalan – Warisan Negara Bangsa
 1:06 1.1 Latar Belakang Negara Bangsa Sebelum Kedatangan Barat
 6:17 1.2 Ciri-ciri Negara Bangsa Kesultanan Melayu Melaka
-10:07 1.3 Keunggulan Sistem Pentadbiran dan Undang-undang
-15:22 1.4 Peranan Pemerintah dan Rakyat
-18:22 Ulang Kaji Bab 1
-20:22 Kuiz – 3 Soalan
-21:02 Penutup
+10:09 1.3 Keunggulan Sistem Pentadbiran dan Undang-undang
+15:23 1.4 Peranan Pemerintah dan Rakyat
+18:24 Ulang Kaji Bab 1
+20:25 Kuiz – 3 Soalan
+21:05 Penutup
 
 Sumber fakta: Buku Teks Sejarah Tingkatan 4 KSSM, Bab 1.
 Titik Sejarah – "Kenali sejarah, fahami masa kini."
