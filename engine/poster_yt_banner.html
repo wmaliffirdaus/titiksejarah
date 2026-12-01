@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah YouTube Banner</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+html,body{margin:0;width:2560px;height:1440px;overflow:hidden}
+/* 2560x1440 YouTube banner. Mobile safe area = centre 1546x423 (x 507-2053, y 508-931) */
+#c{position:relative;width:2560px;height:1440px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63;font-family:'Baloo'}
+#c::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.red{color:#C93436}
+.title{left:540px;top:545px;font-family:'Marker';font-size:128px;line-height:1;white-space:nowrap;text-shadow:10px 11px 0 #F5C928}
+.tag{left:555px;top:700px;font-family:'Caveat';font-weight:700;font-size:74px;line-height:1;color:#C93436;white-space:nowrap}
+.pills{left:550px;top:805px;display:flex;gap:18px}
+.pill{background:#172C63;color:#F5C928;font-family:'Marker';font-size:32px;line-height:1;padding:10px 26px 14px;border-radius:999px;white-space:nowrap}
+.pill.r{background:#C93436;color:#F3EBDD}
+.mascot{left:1300px;top:245px;width:1150px;mix-blend-mode:multiply}
+.mascot img{display:block;width:100%}
+.band{left:0;width:2560px;height:70px;background:#172C63;z-index:2}
+.band.b{top:1370px;border-top:10px solid #F5C928}
+.band.t{top:0;border-bottom:10px solid #C93436}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+await document.fonts.ready;
+setSeed(2560);
+
+// 1) Gold sunburst radiating from behind the mascot
+add(D.burst(), 'left:780px;top:-460px;width:2400px;opacity:.9', 'abs');
+
+// 2) Brand bands top/bottom (visible on TV/desktop only)
+add('', '', 'abs band t');
+add('', '', 'abs band b');
+
+// 3) Doodles outside the safe area (decoration for wide screens)
+add(D.book('SEJARAH', C.navy, { size: 26, y: 145 }), 'left:150px;top:520px;width:220px;transform:rotate(-8deg)');
+add(D.scroll('KSSM', { ts: 36 }), 'left:180px;top:900px;width:190px;transform:rotate(6deg)');
+add(D.crown(), 'left:200px;top:250px;width:170px;transform:rotate(-10deg)');
+add(D.star(C.red), 'left:440px;top:330px;width:90px;transform:rotate(12deg)');
+add(D.star(C.gold), 'left:460px;top:1120px;width:110px;transform:rotate(-12deg)');
+add(D.heart(C.red), 'left:2380px;top:300px;width:110px;transform:rotate(10deg)');
+
+// 4) Official mascot artwork (unaltered; multiply blend lets its white background take the paper colour)
+add('<img src="../assets/brand/mascot-figure.jpg">', '', 'abs mascot');
+add('', '', 'abs band b');
+
+// 5) Name, tagline and topic pills (all inside the mobile safe area)
+add('TITIK <span class="red">SEJARAH</span>', '', 'abs title');
+add('Kenali sejarah, fahami masa kini.', '', 'abs tag');
+add('<span class="pill">SEJARAH SPM</span><span class="pill r">TINGKATAN 4 &amp; 5</span><span class="pill">TIPS &amp; ULANG KAJI</span>', '', 'abs pills');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>
