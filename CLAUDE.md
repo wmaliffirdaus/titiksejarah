@@ -77,6 +77,11 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   user for the dashboard balance before Chapter 8). Parti Perikatan = Oktober 1954 (textbook body text). User posts one episode per day.
   Covers b7_01…b7_07 (`node engine/covers.mjs b7_` renders only that prefix), captions in docs/Bab7_Thumbnail_Caption.md.
   NEXT: Chapter 8 (p.194, online 202) or Chapter 3 — check credits first.
+- **Chapter 8 (Form 4) – Pilihan Raya DONE (2026-12-01)** — 6 episodes `episodes/epb8_01.js`…`epb8_06.js` (reuses b7lib).
+  Subtopics (textbook p.196–207): 8.1 Perkembangan Pilihan Raya · 8.2 Proses PRU Pertama · 8.3 Majlis Perundangan Persekutuan ·
+  8.4 Kabinet Pertama. Lengths: 01 1:27 · 02 2:24 · 03 2:22 · 04 1:57 · 05 1:38 · 06 2:18. QC pass (EP4 audio −0.3 dB for ≤ −1 dBTP).
+  ~8.1k ElevenLabs characters; the key still worked on 2026-12-01. Covers b8_01…b8_06, captions in docs/Bab8_Thumbnail_Caption.md.
+  NEXT: Chapter 9 Perlembagaan Persekutuan Tanah Melayu 1957 (p.214, online 222; Drive notes "Nota T4 – Bab 09", id 19SEZJsKdLfa7y6gc55Kg0nzQDjHoUf1M).
 - **ElevenLabs key switched (2026-11-29)** to the user's second account (40k credits) via the environment network secret for
   api.elevenlabs.io (header xi-api-key). That key lacks `user_read`, so `/v1/user/subscription` returns 401 — credit balance must be checked
   by the user in the ElevenLabs dashboard. The ElevenLabs MCP connector is a separate (old) account; the build does NOT use it.
