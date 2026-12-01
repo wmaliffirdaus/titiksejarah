@@ -16,6 +16,8 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - This replaces the doodle-notebook look used for EP1–EP3 (from EP4 onward).
 
 ## Non-negotiables
+- **Every time a video is delivered, give the ready-to-paste caption(s) in the chat reply** (user instruction): platform caption +
+  hashtags (YouTube: title + description with chapters + tags; TikTok/IG: short caption + hashtags). Also save it in the docs.
 - Facts must match the KSSM Sejarah textbook; follow chapter/subtopic order. If the next topic is unclear, ask the user; don't guess.
 - 35–60 s per episode; split long subtopics.
 - Frame 1 is a complete, striking image with hook text; voice starts within ~0.2 s; hook within 3 s; no greeting or channel intro first.
