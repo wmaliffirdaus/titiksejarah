@@ -70,6 +70,13 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   Subtopics (textbook p.146–163): 6.1 Kemasukan Pengaruh Komunis · 6.2 Ancaman Komunis · 6.3 Usaha Menangani (9 langkah) · 6.4 Kesan Zaman Darurat.
   Facts checked against textbook pages (e.g. "Ladang Ephil" textbook spelling; currency "$" not ringgit). ~15.5k ElevenLabs characters.
   Covers b6_01…b6_06, captions in docs/Bab6_Thumbnail_Caption.md. NEXT: wait for the user (Chapter 3 or Chapter 7).
+- **Chapter 7 (Form 4) – Usaha ke Arah Kemerdekaan DONE (2026-12-01)** — 7 episodes `episodes/epb7_01.js`…`epb7_07.js`
+  (+ doodles `episodes/b7lib.js`: school, sailboat, ballot, badge). Subtopics (textbook p.172–187): 7.1 Idea Negara Merdeka · 7.2 CLC ·
+  7.3 Sistem Ahli · 7.4 Sistem Pendidikan Kebangsaan · 7.5 Penubuhan Parti Politik. Lengths: 01 1:23 · 02 2:25 · 03 2:09 · 04 1:54 ·
+  05 2:20 · 06 2:14 · 07 2:32. QC pass. ~10k ElevenLabs characters (tight scripts; second account estimated near empty now — ask the
+  user for the dashboard balance before Chapter 8). Parti Perikatan = Oktober 1954 (textbook body text). User posts one episode per day.
+  Covers b7_01…b7_07 (`node engine/covers.mjs b7_` renders only that prefix), captions in docs/Bab7_Thumbnail_Caption.md.
+  NEXT: Chapter 8 (p.194, online 202) or Chapter 3 — check credits first.
 - **ElevenLabs key switched (2026-11-29)** to the user's second account (40k credits) via the environment network secret for
   api.elevenlabs.io (header xi-api-key). That key lacks `user_read`, so `/v1/user/subscription` returns 401 — credit balance must be checked
   by the user in the ElevenLabs dashboard. The ElevenLabs MCP connector is a separate (old) account; the build does NOT use it.
