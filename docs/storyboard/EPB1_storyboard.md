@@ -1,6 +1,6 @@
 # Storyboard – Episod B1: Bab 1 Warisan Negara Bangsa – Video Penuh (Pengenalan, 1.1–1.4, Ulang Kaji & Kuiz)
 
-> Fail: `output/Bab1_Warisan_Negara_Bangsa_PENUH_16x9.mp4` · Tempoh sebenar: **21:17** (1277.4 s) · 1920×1080, 16:9, 30 fps
+> Fail: `output/Bab1_Warisan_Negara_Bangsa_PENUH_16x9.mp4` · Tempoh sebenar: **21:20** (1280.4 s) · 1920×1080, 16:9, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
@@ -92,21 +92,21 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:06 – 1:09 (3.4 s) |
+| Masa | 1:06 – 1:10 (4.0 s) |
 | Narasi | — (tiada narasi) |
-| Visual | Halaman navy bergrid; kad kertas koyak di tengah dengan nombor subtopik dan tajuk; peta jalan bab di panel kanan bertukar ke bahagian baharu. |
-| Ilustrasi doodle | Kad kertas koyak, garis bawah tulisan tangan. |
+| Visual | Halaman navy bergrid. Kiri: kad kertas koyak dengan nombor subtopik dan tajuk. Kanan: kad "Peta Bab 1" – bahagian selesai ditanda ✓, bahagian baharu diserlah kuning dengan anak panah. |
+| Ilustrasi doodle | Kad kertas koyak, tanda ✓, anak panah lakaran, garis serlah. |
 | Teks & kata kunci di skrin | BAHAGIAN 2 / 6 · 1.1 · Latar Belakang Negara Bangsa Sebelum Kedatangan Barat |
-| Animasi | Selak halaman masuk; label fade; kad pop; tajuk kecil ditulis. |
+| Animasi | Selak halaman masuk; kad tajuk pop; senarai peta bab meluncur masuk satu demi satu; bahagian semasa berdenyut. |
 | Transisi masuk | Halaman buku nota diselak ke kiri (page flip). |
-| Kesan bunyi | selak halaman, sting jenama (pembuka), pop lembut |
+| Kesan bunyi | selak halaman, sting jenama (pembuka), pop lembut, swish ringan, ding penekanan |
 | Muzik latar | Sting jenama; muzik bahagian baharu bermula. |
 
 ## Adegan 8 – Hook – Eropah 1648 lawan Alam Melayu
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:09 – 1:25 (15.5 s) |
+| Masa | 1:10 – 1:26 (15.5 s) |
 | Narasi | Tahukah anda? Di Eropah, konsep negara bangsa moden dikaitkan dengan Perjanjian Westphalia pada tahun 1648. Tetapi di Alam Melayu, kerajaan yang tersusun sudah wujud lebih seribu tahun lebih awal! |
 | Visual | Skrin dibahagi dua: dokumen perjanjian 1648 (kiri) lawan candi Alam Melayu (kanan) dengan lencana "VS"; garis masa ringkas di bawah. |
 | Ilustrasi doodle | Dokumen perjanjian bercop merah "1648", candi bertingkat, glob, lencana VS merah. |
@@ -120,7 +120,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:25 – 1:34 (8.8 s) |
+| Masa | 1:26 – 1:34 (8.8 s) |
 | Narasi | Ini Titik Sejarah, Subtopik 1.1: Latar Belakang Negara Bangsa Sebelum Kedatangan Barat. |
 | Visual | Kad tajuk besar dengan nombor subtopik dan maskot rasmi di sudut bawah. |
 | Ilustrasi doodle | Pil "SUBTOPIK 1.1", garis bawah merah, pelekat maskot. |
@@ -134,7 +134,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:34 – 1:56 (22.6 s) |
+| Masa | 1:34 – 1:57 (22.6 s) |
 | Narasi | Apa itu negara bangsa? Ia ialah negara yang berdaulat, mempunyai wilayah dengan sempadan, kerajaan yang memerintah, dan rakyat yang berkongsi identiti seperti bahasa, budaya dan sejarah. Perkataan negara sendiri berasal daripada bahasa Sanskrit, nagara, yang bermaksud kota atau bandar. |
 | Visual | Persamaan visual: NEGARA + BANGSA = NEGARA BANGSA, diikuti nota asal usul perkataan "nagara". |
 | Ilustrasi doodle | Kad bertindih gaya nota lekat, ikon mahkota, glob, istana, dan watak rakyat; skrol kecil "nagara". |
@@ -148,7 +148,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:56 – 2:13 (16.3 s) |
+| Masa | 1:57 – 2:13 (16.3 s) |
 | Narasi | Kerajaan awal di Alam Melayu sudah memiliki ciri-ciri negara bangsa: ada pemerintah yang berdaulat, wilayah dan rakyat, sistem pentadbiran, undang-undang, serta hubungan luar dengan kuasa lain seperti China dan India. |
 | Visual | Senarai semak bergambar 6 petak (grid 2×3) seperti halaman nota. |
 | Ilustrasi doodle | Mahkota, peta mini, watak rakyat, istana, skrol undang-undang, kapal dagang; tanda semak hijau pada setiap petak. |
@@ -162,7 +162,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:13 – 2:30 (17.3 s) |
+| Masa | 2:13 – 2:31 (17.3 s) |
 | Narasi | Mari kita lihat tujuh kerajaan awal ini di peta. Funan, Champa dan Angkor di tanah besar Asia Tenggara. Srivijaya di Sumatera, dan Majapahit di Jawa. Kedah Tua dan Gangga Nagara di Semenanjung Tanah Melayu. |
 | Visual | Peta lakaran Asia Tenggara dengan tujuh penanda kerajaan muncul mengikut kawasan. |
 | Ilustrasi doodle | Peta lukisan tangan (garis pantai navy, daratan kuning pudar, laut navy pudar), penanda lokasi merah/kuning/navy, label tulisan tangan. |
@@ -176,7 +176,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:30 – 2:56 (25.6 s) |
+| Masa | 2:31 – 2:56 (25.6 s) |
 | Narasi | Kerajaan pertama, Funan, wujud sekitar abad pertama Masihi di lembah Sungai Mekong, kini Kemboja dan selatan Vietnam. Funan maju dalam pertanian padi kerana mempunyai sistem tali air dan terusan. Pelabuhannya, Oc Eo, menjadi tempat persinggahan pedagang dari China dan India. Rajanya, Fan Shih Man, pula meluaskan pengaruh Funan hingga ke Segenting Kra. |
 | Visual | Profil kerajaan: tajuk + era + lokasi (kiri atas), peta lokasi mini (kanan atas), ilustrasi sawah & sungai, empat kad fakta. |
 | Ilustrasi doodle | Sungai Mekong, pokok padi, kapal dagang, watak raja. |
@@ -190,7 +190,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:56 – 3:20 (24.5 s) |
+| Masa | 2:56 – 3:21 (24.5 s) |
 | Narasi | Champa pula diasaskan pada tahun 192 Masihi di pesisir tengah Vietnam. Orang Cham bertutur dalam bahasa yang serumpun dengan bahasa Melayu. Champa ialah kerajaan maritim yang berdagang hasil hutan seperti kayu gaharu. Kompleks candi My Son menjadi pusat keagamaan dan bukti kehebatan seni binanya. |
 | Visual | Profil kerajaan dengan menara candi bata merah dan kapal maritim. |
 | Ilustrasi doodle | Candi bata (warna merah pudar), kapal layar, buih kata "Cham ≈ Melayu". |
@@ -204,7 +204,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:20 – 3:53 (32.7 s) |
+| Masa | 3:21 – 3:54 (32.7 s) |
 | Narasi | Srivijaya muncul pada abad ketujuh, berpusat di Palembang, Sumatera. Ia menguasai Selat Melaka dan Selat Sunda, lalu menjadi pelabuhan entrepot dan kuasa maritim yang hebat. Batu bersurat Kedukan Bukit, tahun 683 Masihi, dan Kota Kapur, tahun 686 Masihi, membuktikan kedaulatan raja dan undang-undang yang mesti dipatuhi rakyat. Sami China, I-Ching, pula mencatatkan Srivijaya sebagai pusat pengajian agama Buddha. |
 | Visual | Profil kerajaan maritim: dua batu bersurat bertarikh, stupa Buddha dan kapal. |
 | Ilustrasi doodle | Batu bersurat (683 M, 686 M), stupa, kapal layar, watak sami China dengan skrol. |
@@ -218,7 +218,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:53 – 4:24 (31.2 s) |
+| Masa | 3:54 – 4:25 (31.2 s) |
 | Narasi | Di Kemboja, kerajaan Angkor diasaskan oleh Jayavarman Kedua pada tahun 802 Masihi. Raja Angkor dianggap dewaraja, iaitu raja yang berkuasa mutlak dan disanjung seperti dewa. Angkor ialah kerajaan agraria. Takungan air besar yang dipanggil baray membolehkan padi ditanam dengan banyak. Kemegahannya terserlah pada Angkor Wat, yang dibina pada zaman Suryavarman Kedua. |
 | Visual | Profil kerajaan: siluet Angkor Wat lima menara, watak raja bermahkota, sawah padi. |
 | Ilustrasi doodle | Angkor Wat (5 menara bunga teratai), raja dewaraja, pokok padi, takungan air (baray). |
@@ -232,7 +232,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:24 – 4:47 (23.3 s) |
+| Masa | 4:25 – 4:48 (23.3 s) |
 | Narasi | Majapahit diasaskan oleh Raden Wijaya pada tahun 1293 di Jawa Timur. Di bawah Raja Hayam Wuruk dan Patih Gajah Mada, yang terkenal dengan Sumpah Palapa, Majapahit meluaskan pengaruh ke seluruh Nusantara. Kitab Negarakertagama mencatatkan wilayah naungannya yang luas dan pentadbirannya yang tersusun. |
 | Visual | Profil kerajaan: Gajah Mada mengangkat sumpah, kitab Negarakertagama, candi Jawa. |
 | Ilustrasi doodle | Watak Patih Gajah Mada (tanjak merah, keris), buku merah "Negarakertagama", candi kuning. |
@@ -246,7 +246,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:47 – 5:17 (29.7 s) |
+| Masa | 4:48 – 5:18 (29.7 s) |
 | Narasi | Di Semenanjung Tanah Melayu, Kedah Tua berpusat di Lembah Bujang. Tapak arkeologi Sungai Batu menunjukkan aktiviti peleburan besi dan perdagangan sejak lebih dua ribu tahun lalu. Gunung Jerai menjadi panduan pelayar, dan pelabuhannya menjadi pusat entrepot yang dikunjungi pedagang dari India, China dan Arab. Candi Bukit Batu Pahat pula membuktikan pengaruh Hindu-Buddha di sini. |
 | Visual | Profil kerajaan: Gunung Jerai sebagai penanda pelayar, kapal dagang, candi batu. |
 | Ilustrasi doodle | Gunung Jerai (hijau, puncak berawan), kapal, candi Bukit Batu Pahat (warna batu). |
@@ -260,7 +260,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:17 – 5:40 (22.5 s) |
+| Masa | 5:18 – 5:40 (22.5 s) |
 | Narasi | Gangga Nagara pula dipercayai terletak di Beruas, Perak. Kerajaan ini disebut dalam Sejarah Melayu, yang mengisahkan serangan Raja Suran ke atas Gangga Nagara. Penemuan artifak di sekitar Beruas, seperti tembikar dan batu nisan lama, menunjukkan kawasan ini pernah menjadi petempatan penting. |
 | Visual | Profil kerajaan: buku Sejarah Melayu, kanta pembesar di atas artifak, peta lokasi Beruas. |
 | Ilustrasi doodle | Buku "Sejarah Melayu", kanta pembesar, tembikar, batu nisan. |
@@ -274,7 +274,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:40 – 5:57 (17.7 s) |
+| Masa | 5:40 – 5:58 (17.7 s) |
 | Narasi | Secara ringkas, ada kerajaan yang kuat dalam pertanian, seperti Angkor, ada yang kuat dalam perdagangan maritim, seperti Srivijaya, Champa dan Kedah Tua, dan ada yang menggabungkan kedua-duanya, seperti Funan dan Majapahit. |
 | Visual | Rajah Venn dua bulatan: PERTANIAN (kiri) dan PERDAGANGAN MARITIM (kanan), kawasan bertindih untuk kerajaan yang menggabungkan kedua-duanya. |
 | Ilustrasi doodle | Pokok padi dan kapal di atas bulatan; label kerajaan tulisan tangan. |
@@ -288,7 +288,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:57 – 6:17 (19.6 s) |
+| Masa | 5:58 – 6:17 (19.6 s) |
 | Narasi | Kesimpulannya, sebelum kedatangan Barat, kerajaan di Alam Melayu sudah mempunyai pemerintah berdaulat, wilayah, rakyat, pentadbiran dan undang-undang. Inilah asas warisan negara bangsa kita. Seterusnya, kita kaji ciri-ciri negara bangsa Kesultanan Melayu Melaka! |
 | Visual | Kad kesimpulan bertanda bintang dengan 5 kata kunci; maskot rasmi muncul memperkenalkan episod seterusnya. |
 | Ilustrasi doodle | Bintang emas, pelekat maskot, istana Melaka kecil. |
@@ -302,21 +302,21 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:17 – 6:20 (3.4 s) |
+| Masa | 6:17 – 6:21 (4.0 s) |
 | Narasi | — (tiada narasi) |
-| Visual | Halaman navy bergrid; kad kertas koyak di tengah dengan nombor subtopik dan tajuk; peta jalan bab di panel kanan bertukar ke bahagian baharu. |
-| Ilustrasi doodle | Kad kertas koyak, garis bawah tulisan tangan. |
+| Visual | Halaman navy bergrid. Kiri: kad kertas koyak dengan nombor subtopik dan tajuk. Kanan: kad "Peta Bab 1" – bahagian selesai ditanda ✓, bahagian baharu diserlah kuning dengan anak panah. |
+| Ilustrasi doodle | Kad kertas koyak, tanda ✓, anak panah lakaran, garis serlah. |
 | Teks & kata kunci di skrin | BAHAGIAN 3 / 6 · 1.2 · Ciri-ciri Negara Bangsa Kesultanan Melayu Melaka |
-| Animasi | Selak halaman masuk; label fade; kad pop; tajuk kecil ditulis. |
+| Animasi | Selak halaman masuk; kad tajuk pop; senarai peta bab meluncur masuk satu demi satu; bahagian semasa berdenyut. |
 | Transisi masuk | Halaman buku nota diselak ke kiri (page flip). |
-| Kesan bunyi | selak halaman, sting jenama (pembuka), pop lembut |
+| Kesan bunyi | selak halaman, sting jenama (pembuka), pop lembut, swish ringan, ding penekanan |
 | Muzik latar | Sting jenama; muzik bahagian baharu bermula. |
 
 ## Adegan 23 – Hook – rahsia kekuatan Melaka
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:20 – 6:34 (14.1 s) |
+| Masa | 6:21 – 6:36 (14.1 s) |
 | Narasi | Pernah tertanya-tanya bagaimana Kesultanan Melayu Melaka boleh menjadi sebuah kerajaan yang begitu kuat? Rahsianya: Melaka memiliki enam ciri sebuah negara bangsa. |
 | Visual | Pondok nelayan kecil "berkembang" menjadi istana megah; enam bintang muncul di sekelilingnya. |
 | Ilustrasi doodle | Pondok nelayan, istana Melaka bertingkat, kapal, enam bintang emas, anak panah tumbesaran. |
@@ -330,7 +330,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:34 – 6:43 (8.2 s) |
+| Masa | 6:36 – 6:44 (8.2 s) |
 | Narasi | Subtopik 1.2: Ciri-ciri Negara Bangsa Kesultanan Melayu Melaka. Jom kita kupas satu demi satu. |
 | Visual | Tajuk subtopik di atas; enam ikon ciri disusun dalam bulatan mengelilingi maskot. |
 | Ilustrasi doodle | Glob (wilayah), mahkota (kedaulatan), payung (lambang), skrol (undang-undang), rakyat, istana (kerajaan). |
@@ -344,7 +344,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:43 – 7:18 (35.4 s) |
+| Masa | 6:44 – 7:19 (35.4 s) |
 | Narasi | Ciri pertama: wilayah pengaruh, iaitu kawasan yang berada di bawah kekuasaan atau naungan sesebuah kerajaan. Wilayah penting kerana ia menentukan sempadan kuasa, sumber ekonomi dan jumlah rakyat. Pada zaman kegemilangannya, wilayah Melaka meliputi sebahagian besar Semenanjung Tanah Melayu, seperti Pahang, Terengganu dan Johor, serta pantai timur Sumatera seperti Kampar, Siak dan Inderagiri. Wilayah ini diperoleh melalui peperangan, perkahwinan diraja dan diplomasi. |
 | Visual | Peta lakaran Semenanjung & pantai timur Sumatera dengan penanda jajahan Melaka; tiga kad "cara meluaskan wilayah" di kanan. |
 | Ilustrasi doodle | Peta tulisan tangan, penanda Melaka (bintang kuning), penanda jajahan merah, ikon pedang, hati, kapal. |
@@ -358,7 +358,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:18 – 7:54 (35.9 s) |
+| Masa | 7:19 – 7:55 (35.9 s) |
 | Narasi | Ciri kedua: kedaulatan, iaitu kuasa tertinggi untuk memerintah tanpa campur tangan kuasa luar. Di Melaka, kedaulatan terletak pada Sultan. Rakyat percaya Sultan mempunyai daulat, dan menentang Sultan dianggap derhaka. Melaka juga mendapat pengiktirafan daripada Maharaja China pada awal abad ke-15, yang membantu Melaka bebas daripada ancaman Siam. Kedaulatan ini terbukti apabila serangan Siam berjaya dipatahkan pada zaman Sultan Muzaffar Syah. |
 | Visual | Sultan di tengah dengan konsep DAULAT lawan DERHAKA; kapal China membawa pengiktirafan; perisai menahan serangan Siam. |
 | Ilustrasi doodle | Watak Sultan bermahkota, kad DAULAT (kuning) & DERHAKA (merah), jong China, cop mohor, perisai. |
@@ -372,7 +372,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:54 – 8:23 (28.8 s) |
+| Masa | 7:55 – 8:24 (28.8 s) |
 | Narasi | Ciri ketiga: lambang kebesaran, iaitu simbol yang menunjukkan kebesaran dan kedaulatan pemerintah. Contohnya, alat kebesaran diraja seperti nobat, payung, keris dan cop mohor. Warna kuning dijadikan warna larangan untuk raja, dan bahasa istana seperti santap dan beradu digunakan untuk memuliakan Sultan. Adat istiadat istana ini disusun dengan teliti pada zaman Sultan Muhammad Syah. |
 | Visual | Papan pameran alat kebesaran diraja (4 petak), petak warna kuning larangan, belon kata bahasa istana. |
 | Ilustrasi doodle | Nobat (gendang merah berjalur emas), payung kuning, keris berlok, cop mohor merah; sampel warna kuning; belon "santap · beradu". |
@@ -386,7 +386,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 8:23 – 8:50 (27.8 s) |
+| Masa | 8:24 – 8:52 (27.8 s) |
 | Narasi | Ciri keempat: keunggulan undang-undang. Negara bangsa mempunyai undang-undang yang dipatuhi oleh semua. Melaka mempunyai Hukum Kanun Melaka untuk urusan di darat, dan Undang-Undang Laut Melaka untuk urusan di laut. Undang-undang ini berasaskan hukum Islam dan adat, lalu menjamin keadilan dan keamanan. Butirannya kita kupas dalam Subtopik 1.3. |
 | Visual | Dua skrol undang-undang (DARAT & LAUT) mengapit neraca keadilan; dua sumber hukum di bawah. |
 | Ilustrasi doodle | Skrol "Hukum Kanun Melaka" (latar istana) & skrol "Undang-Undang Laut" (latar kapal) dan neraca keadilan di tengah. |
@@ -400,7 +400,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 8:50 – 9:19 (28.7 s) |
+| Masa | 8:52 – 9:20 (28.7 s) |
 | Narasi | Ciri kelima: rakyat, iaitu penduduk yang menetap dalam sesebuah negara dan taat setia kepada pemerintah. Rakyat Melaka terdiri daripada pelbagai golongan seperti petani, nelayan, tukang dan pedagang. Melaka juga menjadi tumpuan pedagang dari Arab, India, China dan Nusantara, dan bahasa Melayu menjadi lingua franca yang menyatukan mereka. |
 | Visual | Barisan watak rakyat pelbagai golongan; peniaga asing berkumpul di gerai pelabuhan; belon kata "Bahasa Melayu". |
 | Ilustrasi doodle | Petani (caping & cangkul), nelayan (ikan), wanita bertudung, pedagang berserban, pegawai China, gerai pasar. |
@@ -414,7 +414,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 9:19 – 9:46 (26.7 s) |
+| Masa | 9:20 – 9:47 (26.7 s) |
 | Narasi | Ciri keenam: kerajaan, iaitu badan yang mentadbir dan mengurus negara. Kerajaan Melaka diketuai oleh Sultan, dibantu oleh pembesar seperti Bendahara, Penghulu Bendahari, Temenggung dan Laksamana. Susunan ini dikenali sebagai Sistem Pembesar Empat Lipatan, yang akan kita bincangkan dalam Subtopik 1.3. |
 | Visual | Carta organisasi ringkas: Sultan di atas, empat pembesar di bawah dengan garis penghubung. |
 | Ilustrasi doodle | Watak Sultan, Bendahara, Penghulu Bendahari, Temenggung, Laksamana (setiap satu dengan pakaian & alatan berbeza). |
@@ -428,7 +428,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 9:46 – 10:07 (21.6 s) |
+| Masa | 9:47 – 10:09 (21.6 s) |
 | Narasi | Jadi, enam ciri negara bangsa Melaka ialah: wilayah pengaruh, kedaulatan, lambang kebesaran, keunggulan undang-undang, rakyat dan kerajaan. Gabungan enam ciri inilah yang menjadikan Melaka kuat dan disegani. Seterusnya: keunggulan sistem pentadbiran dan undang-undang! |
 | Visual | Roda enam ciri mengelilingi istana Melaka; maskot menunjuk ke kad episod seterusnya. |
 | Ilustrasi doodle | Istana, enam label berwarna di sekeliling bulatan, pelekat maskot. |
@@ -442,21 +442,21 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 10:07 – 10:11 (3.4 s) |
+| Masa | 10:09 – 10:13 (4.0 s) |
 | Narasi | — (tiada narasi) |
-| Visual | Halaman navy bergrid; kad kertas koyak di tengah dengan nombor subtopik dan tajuk; peta jalan bab di panel kanan bertukar ke bahagian baharu. |
-| Ilustrasi doodle | Kad kertas koyak, garis bawah tulisan tangan. |
+| Visual | Halaman navy bergrid. Kiri: kad kertas koyak dengan nombor subtopik dan tajuk. Kanan: kad "Peta Bab 1" – bahagian selesai ditanda ✓, bahagian baharu diserlah kuning dengan anak panah. |
+| Ilustrasi doodle | Kad kertas koyak, tanda ✓, anak panah lakaran, garis serlah. |
 | Teks & kata kunci di skrin | BAHAGIAN 4 / 6 · 1.3 · Keunggulan Sistem Pentadbiran dan Undang-undang |
-| Animasi | Selak halaman masuk; label fade; kad pop; tajuk kecil ditulis. |
+| Animasi | Selak halaman masuk; kad tajuk pop; senarai peta bab meluncur masuk satu demi satu; bahagian semasa berdenyut. |
 | Transisi masuk | Halaman buku nota diselak ke kiri (page flip). |
-| Kesan bunyi | selak halaman, sting jenama (pembuka), pop lembut |
+| Kesan bunyi | selak halaman, sting jenama (pembuka), pop lembut, swish ringan, ding penekanan |
 | Muzik latar | Sting jenama; muzik bahagian baharu bermula. |
 
 ## Adegan 33 – Hook – siapa membantu Sultan?
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 10:11 – 10:24 (12.9 s) |
+| Masa | 10:13 – 10:26 (12.9 s) |
 | Narasi | Siapa sebenarnya yang membantu Sultan mentadbir Kesultanan Melayu Melaka? Jawapannya: satu sistem yang sangat tersusun, iaitu Sistem Pembesar Empat Lipatan! |
 | Visual | Sultan di tengah; empat bayang-bayang watak misteri di sekeliling bertanda soal; kemudian cop merah nama sistem. |
 | Ilustrasi doodle | Watak Sultan bermahkota, empat siluet navy dengan tanda soal merah, cop getah merah. |
@@ -470,7 +470,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 10:24 – 10:33 (8.9 s) |
+| Masa | 10:26 – 10:34 (8.9 s) |
 | Narasi | Subtopik 1.3: Keunggulan Sistem Pentadbiran dan Undang-undang. Ini antara topik paling penting dalam Bab 1! |
 | Visual | Kad tajuk; dua ikon besar mewakili dua bahagian episod: istana (pentadbiran) dan neraca (undang-undang). |
 | Ilustrasi doodle | Istana Melaka, neraca keadilan, pelekat maskot, bintang "PENTING". |
@@ -484,7 +484,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 10:33 – 10:56 (22.9 s) |
+| Masa | 10:34 – 10:57 (22.9 s) |
 | Narasi | Mulakan dengan Sultan. Sultan ialah ketua negara, ketua kerajaan dan ketua agama Islam. Sultan berkuasa mutlak: melantik pembesar, mengisytiharkan perang, menjalinkan hubungan luar dan menjadi sumber undang-undang. Malah, hanya Sultan yang berkuasa menjatuhkan hukuman bunuh. |
 | Visual | Sultan di tengah sebagai hab; enam kad peranan tersusun mengelilinginya; cop merah "HUKUMAN BUNUH: SULTAN SAHAJA". |
 | Ilustrasi doodle | Watak Sultan (mahkota, baju kuning, jubah merah), anak panah ke setiap kad peranan. |
@@ -498,7 +498,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 10:56 – 11:17 (21.3 s) |
+| Masa | 10:57 – 11:19 (21.3 s) |
 | Narasi | Sultan dibantu oleh Sistem Pembesar Empat Lipatan. Ia terdiri daripada Pembesar Berempat, Pembesar Berlapan, Pembesar Enam Belas dan Pembesar Tiga Puluh Dua. Semakin ke bawah, jumlahnya berganda. Pembesar Berempat ialah yang paling kanan dan paling berpengaruh. |
 | Visual | Rajah piramid hierarki: mahkota Sultan di puncak, empat lapisan pembesar (4 → 8 → 16 → 32) bertambah lebar ke bawah. |
 | Ilustrasi doodle | Piramid berlapis warna (navy, merah, kuning, krim), ikon kepala kecil mewakili bilangan pembesar, anak panah "berganda". |
@@ -512,7 +512,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 11:17 – 11:41 (24.5 s) |
+| Masa | 11:19 – 11:43 (24.5 s) |
 | Narasi | Pembesar paling kanan ialah Bendahara, ketua kepada semua pembesar. Bendahara menjadi penasihat Sultan, ketua pentadbiran, ketua hakim dan panglima perang. Bendahara juga memangku jawatan Sultan jika Sultan mangkat dan bakal penggantinya masih kecil. Contoh terkenal ialah Tun Perak, Bendahara yang berkhidmat di bawah empat orang Sultan. |
 | Visual | Profil watak: Bendahara (kiri) dengan tag nama; kad tugas meluncur masuk di kanan satu demi satu. |
 | Ilustrasi doodle | Bendahara bertengkolok putih, baju navy, samping kuning, memegang skrol; label "ILUSTRASI". |
@@ -526,7 +526,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 11:41 – 11:58 (16.8 s) |
+| Masa | 11:43 – 12:00 (16.8 s) |
 | Narasi | Kedua, Penghulu Bendahari. Beliau menguruskan perbendaharaan dan kewangan negara, termasuk mengutip cukai. Penghulu Bendahari juga mengetuai semua Syahbandar dan menjadi ketua urus setia istana, termasuk mengawasi hamba raja. |
 | Visual | Profil watak (kanan) dengan longgokan syiling; kad tugas di kiri. |
 | Ilustrasi doodle | Penghulu Bendahari bertengkolok kuning, baju merah, memegang syiling emas; ikon syiling. |
@@ -540,7 +540,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 11:58 – 12:17 (18.8 s) |
+| Masa | 12:00 – 12:19 (18.8 s) |
 | Narasi | Ketiga, Temenggung, yang menjaga keamanan dalam negeri. Temenggung ialah ketua polis dan penjara. Beliau menangkap penjenayah dan menjaga ketenteraman bandar. Temenggung juga mengawasi timbangan dan sukatan di pasar supaya urusan jual beli adil. |
 | Visual | Profil watak (kiri) dengan lembing; kad tugas di kanan; ikon penjara dan neraca kecil. |
 | Ilustrasi doodle | Temenggung bertanjak navy, memegang lembing; jeriji penjara; neraca timbangan. |
@@ -554,7 +554,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 12:17 – 12:42 (25.0 s) |
+| Masa | 12:19 – 12:44 (25.0 s) |
 | Narasi | Keempat, Laksamana, ketua angkatan laut. Laksamana menjaga keselamatan perairan dan Selat Melaka, mengetuai angkatan tentera ketika perang, serta mengiringi rombongan diraja. Laksamana juga menjadi pengawal peribadi Sultan. Jawatan ini diwujudkan pada zaman Sultan Mansur Syah, dan Hang Tuah ialah Laksamana yang paling terkenal. |
 | Visual | Profil watak (kanan) berlatar kapal; kad tugas di kiri. |
 | Ilustrasi doodle | Laksamana bertanjak merah, baju navy, keris; kapal layar; sauh. |
@@ -568,7 +568,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 12:42 – 13:09 (27.5 s) |
+| Masa | 12:44 – 13:11 (27.5 s) |
 | Narasi | Jadi, bagaimana hubungan Sultan dengan Pembesar Berempat? Sultan melantik pembesar dan mengurniakan gelaran serta kawasan pegangan. Sebagai balasan, pembesar taat setia, menasihati Sultan dan melaksanakan perintah baginda. Bendahara pula mengetuai pembesar lain, dan setiap pembesar ada bidang tugas sendiri. Hasilnya, pentadbiran berjalan lancar dan teratur. |
 | Visual | Rajah dua hala: Sultan di atas, empat pembesar di bawah; anak panah merah ke bawah (lantikan) dan anak panah kuning ke atas (taat setia). |
 | Ilustrasi doodle | Sultan, Bendahara, Penghulu Bendahari, Temenggung, Laksamana; dua anak panah tebal; label tugas ringkas di bawah setiap pembesar. |
@@ -582,7 +582,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 13:09 – 13:28 (18.7 s) |
+| Masa | 13:11 – 13:30 (18.7 s) |
 | Narasi | Selain itu, ada pegawai lain seperti Syahbandar, yang mengurus pelabuhan: menerima pedagang, memeriksa timbangan dan menguruskan gudang. Melaka mempunyai empat orang Syahbandar, mengikut kumpulan pedagang dari kawasan yang berbeza. |
 | Visual | Pelabuhan Melaka dari atas: empat jeti dengan kapal berbeza dan label kumpulan pedagang. |
 | Ilustrasi doodle | Empat kapal (jong China, kapal layar), jeti, gudang, watak Syahbandar dengan skrol. |
@@ -596,7 +596,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 13:28 – 14:00 (31.7 s) |
+| Masa | 13:30 – 14:02 (31.7 s) |
 | Narasi | Sekarang, undang-undang. Hukum Kanun Melaka, juga dikenali sebagai Undang-Undang Darat Melaka, mula disusun pada zaman Sultan Muhammad Syah dan dilengkapkan pada zaman Sultan Muzaffar Syah. Ia mengandungi peraturan tentang bidang kuasa raja dan pembesar, pantang larang dalam kalangan rakyat, hukuman jenayah, hukum kekeluargaan seperti nikah kahwin, serta urusan jual beli. Hukum Kanun Melaka berasaskan hukum Islam dan adat. |
 | Visual | Skrol besar "Hukum Kanun Melaka" di kiri; lima kandungan utama dalam kad berikon di kanan; garis masa dua Sultan di atas. |
 | Ilustrasi doodle | Skrol kuning, mahkota (bidang kuasa), tanda larangan (pantang larang), jeriji (jenayah), hati (kekeluargaan), syiling (jual beli). |
@@ -610,7 +610,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 14:00 – 14:18 (18.4 s) |
+| Masa | 14:02 – 14:20 (18.4 s) |
 | Narasi | Contohnya, rakyat biasa dilarang memakai pakaian berwarna kuning, kerana kuning ialah warna larangan diraja. Pesalah boleh dihukum. Bagi kesalahan seperti mencuri pula, Hukum Kanun Melaka menyebut hukuman mengikut hukum Islam dan juga mengikut adat. |
 | Visual | Komik dua panel: (1) rakyat berbaju kuning ditegur Temenggung; (2) kes mencuri dengan dua laluan hukuman: Hukum Islam & Adat. |
 | Ilustrasi doodle | Watak rakyat berbaju kuning, Temenggung dengan lembing, tanda "!", neraca, dua papan tanda. |
@@ -624,7 +624,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 14:18 – 14:41 (22.8 s) |
+| Masa | 14:20 – 14:43 (22.8 s) |
 | Narasi | Undang-Undang Laut Melaka pula mengatur urusan pelayaran dan perdagangan di laut. Ia menetapkan tugas anak kapal, cara berjual beli di atas kapal, dan hukuman bagi kesalahan di laut. Di laut, nakhoda berkuasa penuh, ibarat raja di atas kapalnya, dibantu oleh malim sebagai pemandu arah, serta jurumudi dan tukang. |
 | Visual | Kapal besar di tengah dengan tag nama anak kapal (nakhoda, malim, jurumudi, tukang); tiga kad kandungan di atas. |
 | Ilustrasi doodle | Kapal layar besar, ombak, tag nama berpanah; mahkota kecil di atas tag nakhoda. |
@@ -638,7 +638,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 14:41 – 15:07 (26.0 s) |
+| Masa | 14:43 – 15:09 (26.0 s) |
 | Narasi | Kenapa undang-undang ini penting? Ia menjamin keadilan dan keamanan, menjadi panduan kepada pemerintah dan pembesar, serta mengawal tingkah laku rakyat. Pedagang asing pula berasa yakin dan selamat untuk berdagang di Melaka. Malah, Hukum Kanun Melaka menjadi asas kepada undang-undang negeri Melayu lain seperti Pahang, Johor dan Kedah. |
 | Visual | Grid empat manfaat berikon; kemudian rajah aliran: Hukum Kanun Melaka ➜ Pahang, Johor, Kedah. |
 | Ilustrasi doodle | Neraca (keadilan), perisai (keamanan), buku (panduan), kapal (pedagang yakin); skrol HKM bercabang tiga anak panah. |
@@ -652,7 +652,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 15:07 – 15:22 (14.6 s) |
+| Masa | 15:09 – 15:23 (14.6 s) |
 | Narasi | Kesimpulannya, sistem pentadbiran yang tersusun dan undang-undang bertulis menjadikan Melaka kerajaan yang stabil, adil dan maju. Seterusnya: peranan pemerintah dan rakyat! |
 | Visual | Persamaan visual: PENTADBIRAN + UNDANG-UNDANG = MELAKA STABIL, ADIL, MAJU; maskot rasmi & kad episod seterusnya. |
 | Ilustrasi doodle | Istana, neraca, tiga cop kata kunci, pelekat maskot. |
@@ -666,21 +666,21 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 15:22 – 15:25 (3.4 s) |
+| Masa | 15:23 – 15:27 (4.0 s) |
 | Narasi | — (tiada narasi) |
-| Visual | Halaman navy bergrid; kad kertas koyak di tengah dengan nombor subtopik dan tajuk; peta jalan bab di panel kanan bertukar ke bahagian baharu. |
-| Ilustrasi doodle | Kad kertas koyak, garis bawah tulisan tangan. |
+| Visual | Halaman navy bergrid. Kiri: kad kertas koyak dengan nombor subtopik dan tajuk. Kanan: kad "Peta Bab 1" – bahagian selesai ditanda ✓, bahagian baharu diserlah kuning dengan anak panah. |
+| Ilustrasi doodle | Kad kertas koyak, tanda ✓, anak panah lakaran, garis serlah. |
 | Teks & kata kunci di skrin | BAHAGIAN 5 / 6 · 1.4 · Peranan Pemerintah dan Rakyat |
-| Animasi | Selak halaman masuk; label fade; kad pop; tajuk kecil ditulis. |
+| Animasi | Selak halaman masuk; kad tajuk pop; senarai peta bab meluncur masuk satu demi satu; bahagian semasa berdenyut. |
 | Transisi masuk | Halaman buku nota diselak ke kiri (page flip). |
-| Kesan bunyi | selak halaman, sting jenama (pembuka), pop lembut |
+| Kesan bunyi | selak halaman, sting jenama (pembuka), pop lembut, swish ringan, ding penekanan |
 | Muzik latar | Sting jenama; muzik bahagian baharu bermula. |
 
 ## Adegan 49 – Hook – raja zalim atau rakyat derhaka?
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 15:25 – 15:35 (10.2 s) |
+| Masa | 15:27 – 15:38 (10.2 s) |
 | Narasi | Apa jadi kalau raja bertindak zalim, atau rakyat pula derhaka? Orang Melayu dahulu sudah ada perjanjian untuk mengelakkannya! |
 | Visual | Raja dan rakyat berdiri berhadapan dengan petir merah di antara mereka; kemudian skrol perjanjian muncul dan menenangkan keadaan. |
 | Ilustrasi doodle | Watak raja (muka marah), watak rakyat (muka sedih), petir merah, skrol kuning "WAADAT". |
@@ -694,7 +694,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 15:35 – 15:41 (5.6 s) |
+| Masa | 15:38 – 15:43 (5.6 s) |
 | Narasi | Subtopik 1.4: Peranan Pemerintah dan Rakyat. |
 | Visual | Tajuk; Sultan dan rakyat berdiri di dua sisi dengan dua anak panah melengkung membentuk kitaran. |
 | Ilustrasi doodle | Sultan, rakyat, ikon kitaran merah-kuning, pelekat maskot. |
@@ -708,7 +708,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 15:41 – 15:59 (18.2 s) |
+| Masa | 15:43 – 16:01 (18.2 s) |
 | Narasi | Masyarakat Melaka terbahagi kepada dua golongan. Golongan pemerintah, iaitu Sultan, kerabat diraja dan pembesar. Dan golongan yang diperintah, iaitu rakyat biasa dan hamba. Hamba pula terbahagi kepada hamba raja, hamba berhutang dan hamba abdi. |
 | Visual | Carta dua tingkat: kotak navy (pemerintah) di atas, kotak kuning (diperintah) di bawah, dengan watak dalam setiap kotak. |
 | Ilustrasi doodle | Sultan, puteri/kerabat, pembesar; petani, nelayan, pedagang, hamba (watak sederhana). |
@@ -722,7 +722,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 15:59 – 16:24 (24.8 s) |
+| Masa | 16:01 – 16:26 (24.8 s) |
 | Narasi | Apakah peranan golongan pemerintah? Sultan dan pembesar bertanggungjawab melindungi rakyat dan mempertahankan negeri daripada musuh. Mereka juga perlu memerintah dengan adil, menjaga kebajikan rakyat, menguatkuasakan undang-undang, dan memajukan ekonomi, terutamanya perdagangan di pelabuhan. Sultan juga memelihara dan menyebarkan agama Islam. |
 | Visual | Sultan di kiri; senarai semak bergambar enam peranan di kanan. |
 | Ilustrasi doodle | Perisai (lindungi), pedang bersilang (pertahan negeri), neraca (adil), hati (kebajikan), skrol (undang-undang), kapal (ekonomi), bintang (agama Islam). |
@@ -736,7 +736,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 16:24 – 16:48 (23.8 s) |
+| Masa | 16:26 – 16:50 (23.8 s) |
 | Narasi | Golongan rakyat pula memberikan taat setia yang tidak berbelah bahagi kepada Sultan. Rakyat membayar cukai dan menjalankan kerahan tenaga, contohnya membina istana, jalan dan kubu. Ketika perang, rakyat menjadi tentera untuk mempertahankan negeri. Rakyat juga menggerakkan ekonomi sebagai petani, nelayan, tukang dan pedagang. |
 | Visual | Empat panel kecil bergambar seperti papan cerita: taat setia, bayar cukai, kerahan tenaga, menjadi tentera; jalur ekonomi di bawah. |
 | Ilustrasi doodle | Rakyat menjunjung (taat), syiling (cukai), rakyat dengan cangkul membina (kerah), rakyat dengan lembing (tentera); petani, nelayan, pedagang. |
@@ -750,7 +750,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 16:48 – 17:01 (13.9 s) |
+| Masa | 16:50 – 17:04 (13.9 s) |
 | Narasi | Pembesar pula menjadi penghubung antara Sultan dengan rakyat. Mereka mentadbir kawasan pegangan masing-masing, memungut cukai, dan mengerahkan tenaga rakyat apabila diperlukan oleh Sultan. |
 | Visual | Rajah aliran menegak tiga tingkat: Sultan ➜ Pembesar ➜ Rakyat, dengan tiga tugas pembesar di sisi. |
 | Ilustrasi doodle | Sultan, Bendahara (mewakili pembesar), kumpulan rakyat; peta kecil kawasan pegangan, syiling, cangkul. |
@@ -764,7 +764,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 17:01 – 17:29 (27.7 s) |
+| Masa | 17:04 – 17:32 (27.7 s) |
 | Narasi | Hubungan ini diikat oleh waadat, iaitu perjanjian antara Sang Sapurba dengan Demang Lebar Daun, seperti yang dicatatkan dalam Sejarah Melayu. Mengikut waadat, raja tidak boleh menzalimi atau memalukan rakyat. Sebaliknya, rakyat tidak boleh derhaka kepada raja, walaupun raja itu zalim. Kedua-dua pihak bersetuju, dan sesiapa yang melanggar waadat dipercayai akan ditimpa bencana. |
 | Visual | Dua watak bersalaman di atas skrol perjanjian; dua kad syarat di bawah (syarat raja, syarat rakyat). |
 | Ilustrasi doodle | Sang Sapurba (bermahkota) dan Demang Lebar Daun (bertanjak), skrol "WAADAT", buku "Sejarah Melayu", label "ILUSTRASI". |
@@ -778,7 +778,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 17:29 – 17:45 (15.4 s) |
+| Masa | 17:32 – 17:47 (15.4 s) |
 | Narasi | Inilah hubungan timbal balik: pemerintah melindungi rakyat dan berlaku adil, manakala rakyat pula taat setia. Kepercayaan kepada daulat dan takut akan derhaka mengukuhkan lagi kesetiaan rakyat kepada Sultan. |
 | Visual | Rajah kitaran besar: PEMERINTAH (atas) ⇄ RAKYAT (bawah); anak panah merah "lindungi & adil" turun, anak panah kuning "taat setia" naik; dua cop daulat/derhaka. |
 | Ilustrasi doodle | Sultan, rakyat, dua anak panah melengkung tebal, perisai & hati kecil di atas anak panah. |
@@ -792,7 +792,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 17:45 – 18:02 (17.7 s) |
+| Masa | 17:47 – 18:05 (17.7 s) |
 | Narasi | Hasilnya? Kestabilan politik. Apabila negeri aman, pedagang berasa selamat, ekonomi berkembang, dan Melaka menjadi pelabuhan entrepot yang terkenal. Sebaliknya, jika hubungan ini rosak, kerajaan akan menjadi lemah. |
 | Visual | Rantai sebab-akibat menurun (4 kotak bersambung anak panah): Aman ➜ Pedagang selamat ➜ Ekonomi berkembang ➜ Melaka gemilang; amaran kecil di bawah. |
 | Ilustrasi doodle | Perisai, kapal, syiling, istana; tanda amaran merah. |
@@ -806,7 +806,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 18:02 – 18:22 (19.3 s) |
+| Masa | 18:05 – 18:24 (19.3 s) |
 | Narasi | Hari ini, semangat ini diteruskan melalui prinsip Kesetiaan kepada Raja dan Negara dalam Rukun Negara, di bawah sistem Raja Berperlembagaan. Itulah maksud: kenali sejarah, fahami masa kini. Seterusnya, kita ulang kaji keseluruhan Bab 1! |
 | Visual | Garis masa "DAHULU ➜ KINI": waadat di kiri, Rukun Negara di kanan; maskot dan kad ulang kaji di bawah. |
 | Ilustrasi doodle | Skrol waadat, buku "Rukun Negara", anak panah garis masa, pelekat maskot. |
@@ -820,21 +820,21 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 18:22 – 18:25 (3.4 s) |
+| Masa | 18:24 – 18:28 (4.0 s) |
 | Narasi | — (tiada narasi) |
-| Visual | Halaman navy bergrid; kad kertas koyak di tengah dengan nombor subtopik dan tajuk; peta jalan bab di panel kanan bertukar ke bahagian baharu. |
-| Ilustrasi doodle | Kad kertas koyak, garis bawah tulisan tangan. |
+| Visual | Halaman navy bergrid. Kiri: kad kertas koyak dengan nombor subtopik dan tajuk. Kanan: kad "Peta Bab 1" – bahagian selesai ditanda ✓, bahagian baharu diserlah kuning dengan anak panah. |
+| Ilustrasi doodle | Kad kertas koyak, tanda ✓, anak panah lakaran, garis serlah. |
 | Teks & kata kunci di skrin | BAHAGIAN 6 / 6 · ULANG KAJI · Apa Yang Kita Perlu Ingat? + Kuiz 3 Soalan |
-| Animasi | Selak halaman masuk; label fade; kad pop; tajuk kecil ditulis. |
+| Animasi | Selak halaman masuk; kad tajuk pop; senarai peta bab meluncur masuk satu demi satu; bahagian semasa berdenyut. |
 | Transisi masuk | Halaman buku nota diselak ke kiri (page flip). |
-| Kesan bunyi | selak halaman, sting jenama (pembuka), pop lembut |
+| Kesan bunyi | selak halaman, sting jenama (pembuka), pop lembut, swish ringan, ding penekanan |
 | Muzik latar | Sting jenama; muzik bahagian baharu bermula. |
 
 ## Adegan 60 – Hook – ulang kaji pantas
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 18:25 – 18:31 (6.4 s) |
+| Masa | 18:28 – 18:34 (6.4 s) |
 | Narasi | Ada ujian Sejarah tak lama lagi? Jom ulang kaji seluruh Bab 1 dalam masa kurang tiga minit! |
 | Visual | Jam loceng doodle berdering di sebelah buku nota Bab 1; cop "ULANG KAJI". |
 | Ilustrasi doodle | Jam loceng, buku merah "BAB 1", garis getaran, cop merah. |
@@ -848,7 +848,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 18:31 – 18:48 (16.2 s) |
+| Masa | 18:34 – 18:51 (16.2 s) |
 | Narasi | Satu titik satu. Sebelum kedatangan Barat, kerajaan awal Alam Melayu sudah ada ciri negara bangsa. Ingat tujuh nama: Funan, Champa, Srivijaya, Angkor, Majapahit, Kedah Tua dan Gangga Nagara. |
 | Visual | Peta mini Asia Tenggara dengan tujuh penanda pop pantas; senarai tujuh nama di sisi. |
 | Ilustrasi doodle | Peta lakaran, penanda berwarna, senarai bernombor tulisan tangan. |
@@ -862,7 +862,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 18:48 – 19:02 (14.6 s) |
+| Masa | 18:51 – 19:05 (14.6 s) |
 | Narasi | 1.2. Kesultanan Melayu Melaka mempunyai enam ciri negara bangsa: wilayah pengaruh, kedaulatan, lambang kebesaran, keunggulan undang-undang, rakyat dan kerajaan. |
 | Visual | Grid enam petak bernombor, setiap satu dengan ikon kecil. |
 | Ilustrasi doodle | Glob, mahkota, payung, skrol, watak rakyat, istana. |
@@ -876,7 +876,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 19:02 – 19:24 (22.1 s) |
+| Masa | 19:05 – 19:27 (22.1 s) |
 | Narasi | 1.3. Sultan berkuasa mutlak, dibantu Sistem Pembesar Empat Lipatan: Bendahara, Penghulu Bendahari, Temenggung dan Laksamana. Undang-undangnya ialah Hukum Kanun Melaka di darat, dan Undang-Undang Laut Melaka di laut, berasaskan hukum Islam dan adat. |
 | Visual | Carta organisasi mini (Sultan + 4 pembesar) di atas; dua skrol undang-undang (DARAT / LAUT) di bawah. |
 | Ilustrasi doodle | Watak Sultan & empat pembesar, dua skrol, cop "ISLAM + ADAT". |
@@ -890,7 +890,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 19:24 – 19:40 (15.4 s) |
+| Masa | 19:27 – 19:43 (15.4 s) |
 | Narasi | 1.4. Pemerintah melindungi rakyat dan berlaku adil; rakyat pula taat setia, membayar cukai dan menjalankan kerahan. Hubungan timbal balik ini, yang diikat oleh waadat, menjamin kestabilan politik. |
 | Visual | Ikon kitaran besar dengan Sultan dan rakyat; kata kunci waadat & kestabilan di bawah. |
 | Ilustrasi doodle | Sultan, rakyat, anak panah kitaran merah-kuning, skrol waadat. |
@@ -904,7 +904,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 19:40 – 20:03 (23.3 s) |
+| Masa | 19:43 – 20:06 (23.3 s) |
 | Narasi | Bagaimana keempat-empat subtopik ini berkait? Kerajaan awal menjadi asas. Melaka menyempurnakan ciri negara bangsa. Pentadbiran dan undang-undang menguatkannya. Dan hubungan pemerintah dengan rakyat mengekalkan kestabilannya. Semua ini ialah warisan negara bangsa yang kita warisi hari ini. |
 | Visual | Peta minda beranimasi: hab "WARISAN NEGARA BANGSA" di tengah; empat cabang 1.1–1.4 dengan kata kerja penghubung (asas ➜ sempurna ➜ kukuh ➜ kekal). |
 | Ilustrasi doodle | Hab navy, empat kad cabang berwarna, anak panah melengkung berangka. |
@@ -918,7 +918,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 20:03 – 20:22 (19.2 s) |
+| Masa | 20:06 – 20:25 (19.2 s) |
 | Narasi | Kata kunci dan nama penting yang wajib diingat: Westphalia 1648, dewaraja, Kedukan Bukit, Sumpah Palapa, daulat, derhaka, waadat, Tun Perak, Hang Tuah, Syahbandar dan nakhoda. |
 | Visual | Dinding nota lekat: sebelas kad kata kunci berwarna ditampal dengan pita. |
 | Ilustrasi doodle | Kad kertas kecil, pita kuning, bintang. |
@@ -932,7 +932,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 20:22 – 20:36 (13.5 s) |
+| Masa | 20:25 – 20:39 (13.5 s) |
 | Narasi | Kuiz pantas! Soalan satu: Apakah sistem yang membantu Sultan mentadbir Melaka? Jawapannya: Sistem Pembesar Empat Lipatan! |
 | Visual | Kad soalan kertas koyak; tiga pilihan jawapan; jam undur 3-2-1; tanda semak pada jawapan betul. |
 | Ilustrasi doodle | Bulatan kuning undur masa, tanda semak hijau, cop jawapan. |
@@ -946,7 +946,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 20:36 – 20:47 (11.5 s) |
+| Masa | 20:39 – 20:50 (11.5 s) |
 | Narasi | Soalan dua: Siapakah pembesar yang mengetuai angkatan laut Melaka? Jawapannya: Laksamana! |
 | Visual | Format kuiz yang sama untuk konsistensi. |
 | Ilustrasi doodle | Undur masa, tanda semak, cop jawapan. |
@@ -960,7 +960,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 20:47 – 21:02 (14.5 s) |
+| Masa | 20:50 – 21:05 (14.5 s) |
 | Narasi | Soalan tiga: Apakah nama perjanjian antara Sang Sapurba dengan Demang Lebar Daun? Jawapannya: Waadat! Berapa markah anda? |
 | Visual | Format kuiz yang sama untuk konsistensi. |
 | Ilustrasi doodle | Undur masa, tanda semak, cop jawapan. |
@@ -974,7 +974,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 21:02 – 21:12 (10.3 s) |
+| Masa | 21:05 – 21:15 (10.3 s) |
 | Narasi | Nak faham dengan lebih mendalam? Tonton semula Episod 1 hingga 5 dalam siri ini. Terima kasih kerana belajar bersama Titik Sejarah. Jumpa lagi! |
 | Visual | Maskot rasmi Titik Sejarah tampil besar di tengah; lima "kad episod" kecil tersusun di bawah sebagai jemputan menonton semula. |
 | Ilustrasi doodle | Pelekat maskot besar (imej asal), lima kad episod bernombor, bintang. |
@@ -988,7 +988,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 21:12 – 21:17 (5.0 s) |
+| Masa | 21:15 – 21:20 (5.0 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin. |
 | Ilustrasi doodle | — |

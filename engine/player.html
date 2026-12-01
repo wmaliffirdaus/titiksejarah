@@ -73,39 +73,22 @@ html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;backgrou
 #src{position:absolute;left:60px;top:1515px;max-width:860px;font-family:'Typewriter';font-size:23px;color:rgba(23,44,99,.78);background:rgba(255,253,247,.65);padding:4px 12px;border-radius:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #subs .box{background:rgba(23,44,99,.94);color:#FFFDF7;font-family:'Hand';font-size:50px;line-height:1.18;padding:12px 26px 14px;border-radius:20px;text-align:center;max-width:860px;box-sizing:border-box;box-shadow:0 6px 0 rgba(0,0,0,.18)}
 #subs .box b{color:#F5C928;font-weight:normal}
-/* ---------- LANDSCAPE 16:9 (YouTube compilations) ---------- */
+/* ---------- LANDSCAPE 16:9 (YouTube compilations): full-frame notebook page, content re-laid out per scene ---------- */
 html.land,html.land body{width:1920px;height:1080px}
-#land{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#F3EBDD url(paper.jpg);font-family:'Hand',sans-serif;color:#172C63}
-#land::before{content:'';position:absolute;inset:0;background:radial-gradient(rgba(23,44,99,.13) 2.5px,transparent 3px) 0 0/44px 44px}
-#land .frame{position:absolute;left:46px;top:52px;width:906px;height:971px;border:5px solid #172C63;border-radius:16px;background:#172C63;box-shadow:12px 14px 0 rgba(23,44,99,.9)}
-#land .tape{position:absolute;width:150px;height:38px;background:rgba(245,201,40,.8);border-left:2px dashed rgba(23,44,99,.25);border-right:2px dashed rgba(23,44,99,.25);z-index:3}
-#win{position:absolute;left:56px;top:62px;width:1080px;height:1160px;overflow:hidden;transform:scale(.82);transform-origin:0 0;border-radius:12px}
-html.land #stage{position:absolute;left:0;top:-250px}
-html.land #chrome{display:none}
-#panel{position:absolute;left:1010px;top:52px;width:862px;height:980px}
-#panel .brand{display:flex;align-items:center;gap:22px}
-#panel .brand .dp{width:112px;height:112px;border:5px solid #172C63;background:#fff;box-shadow:6px 7px 0 #172C63;flex:none}
-#panel .brand .dp img{display:block;width:100%;height:100%}
-#panel .brand .nm{font-family:'Marker';font-size:58px;line-height:1}
-#panel .brand .tg{font-family:'Caveat';font-weight:700;font-size:38px;line-height:1.1;margin-top:6px}
-#panel .bab{margin-top:26px;display:flex;align-items:center;gap:16px}
-#panel .bab .chip{background:#172C63;color:#F5C928;font-family:'Marker';font-size:32px;padding:8px 20px;border-radius:14px;transform:rotate(-2deg);white-space:nowrap}
-#panel .bab .sub{font-family:'Caveat';font-weight:700;font-size:40px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#panel .rm{margin-top:20px;display:flex;flex-direction:column;gap:6px}
-#panel .rmi{display:flex;align-items:center;gap:16px;padding:4px 14px;border:3px solid transparent;border-radius:14px;font-family:'Hand';font-size:31px;line-height:1.1;opacity:.5}
-#panel .rmi .n{width:44px;height:44px;flex:none;border-radius:50%;border:3px solid #172C63;display:flex;align-items:center;justify-content:center;font-family:'Marker';font-size:24px;background:#FFFDF7}
-#panel .rmi.done{opacity:.9}
-#panel .rmi.done .n{background:#C93436;color:#FFFDF7;border-color:#C93436}
-#panel .rmi.cur{opacity:1;background:#F5C928;border-color:#172C63;box-shadow:6px 7px 0 #172C63;font-family:'Marker';font-size:29px;transform:rotate(-.6deg)}
-#panel .rmi.cur .n{background:#172C63;color:#F5C928}
-#panel .cc{position:absolute;left:0;top:712px;width:862px;height:196px;box-sizing:border-box;background:#172C63;border-radius:20px 24px 18px 26px;box-shadow:8px 9px 0 rgba(23,44,99,.35);display:flex;align-items:center;justify-content:center;padding:16px 34px}
-#panel .cc .tx{font-family:'Hand';font-size:44px;line-height:1.2;color:#FFFDF7;text-align:center}
-#panel .cc .tx .hl{background:none;color:#F5C928;padding:0}
-#panel .cc .tx .red{color:#F5C928}
-#panel .src{position:absolute;left:0;top:928px;width:862px;font-family:'Typewriter';font-size:21px;color:rgba(23,44,99,.8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#panel .pg{position:absolute;left:0;top:966px;width:862px;height:14px;border-radius:8px;background:rgba(23,44,99,.13);overflow:hidden}
-#panel .pg i{display:block;height:100%;width:0;background:#F5C928;border-right:3px solid #172C63}
-#panel .pg b{position:absolute;top:0;width:3px;height:14px;background:#172C63}
+html.land #stage,html.land .scene,html.land #chrome{width:1920px;height:1080px}
+.scene .inner{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+html.land .bg-lined::before{background:
+  linear-gradient(to right,transparent 108px,rgba(201,52,54,.45) 108px,rgba(201,52,54,.45) 111px,transparent 111px),
+  repeating-linear-gradient(to bottom,transparent 0 54px,rgba(23,44,99,.09) 54px 56px)}
+html.land #hdr{left:150px;top:26px}
+html.land #hdr .chip{font-size:30px}
+html.land #hdr .sub{font-size:38px;max-width:900px}
+html.land #brand{right:44px;top:22px;font-size:27px}
+html.land #brand .dot{width:54px;height:54px}
+html.land #prog{display:none}
+html.land #subs{left:60px;top:892px;width:1800px;height:120px}
+html.land #subs .cap{font-size:80px;-webkit-text-stroke:14px #172C63}
+html.land #src{left:150px;top:1032px;max-width:1500px;font-size:20px}
 /* ---------- DOCUMENTARY THEME (EP4+) ---------- */
 #stage.doc{background:#0d0e12}
 #stage.doc .scene{background:#0d0e12;color:#F3EBDD}

@@ -19,7 +19,7 @@ export function fmt(s) {
     .replace(/\n/g, '<br>');
 }
 
-const state = { scenes: [], subs: [], caps: [], duration: 0, events: [], header: null, stage: null, chrome: null, land: null };
+const state = { W: 1080, H: 1920, sections: null, hdrSec: -1, scenes: [], subs: [], caps: [], duration: 0, events: [], header: null, stage: null, chrome: null, land: null };
 
 function makeSceneAPI(sc, tl) {
   const recs = sc.recs;
@@ -54,7 +54,7 @@ function makeSceneAPI(sc, tl) {
       if (o.z) el.style.zIndex = o.z;
       if (o.align) el.style.textAlign = o.align;
       if (o.style) el.setAttribute('style', el.getAttribute('style') + ';' + o.style);
-      sc.div.appendChild(el);
+      (sc.inner || sc.div).appendChild(el);
       const anim = o.anim || 'fade';
       const r = {
         el, anim, t0: cue(o), dur: o.dur ?? DEFAULT_DUR[anim] ?? 0.5,
@@ -285,12 +285,12 @@ function applyTransition(cur, prev, p, kind) {
   switch (kind) {
     case 'flip':
       prev.div.style.zIndex = 2; cur.div.style.zIndex = 1;
-      prev.div.style.transform = `translateX(${(-e * 1180).toFixed(1)}px) rotate(${(-e * 9).toFixed(2)}deg)`;
+      prev.div.style.transform = `translateX(${(-e * (state.W + 100)).toFixed(1)}px) rotate(${(-e * 9).toFixed(2)}deg)`;
       prev.div.style.boxShadow = '20px 0 40px rgba(0,0,0,.25)';
       break;
     case 'slideUp':
       cur.div.style.zIndex = 2; prev.div.style.zIndex = 1;
-      cur.div.style.transform = `translateY(${((1 - e) * 1920).toFixed(1)}px)`;
+      cur.div.style.transform = `translateY(${((1 - e) * state.H).toFixed(1)}px)`;
       prev.div.style.transform = `translateY(${(-e * 300).toFixed(1)}px)`;
       break;
     case 'zoom':
@@ -318,7 +318,7 @@ function applyTransition(cur, prev, p, kind) {
     case 'paper':
     default:
       cur.div.style.zIndex = 2; prev.div.style.zIndex = 1;
-      cur.div.style.transform = `translateX(${((1 - e) * 1150).toFixed(1)}px) rotate(${((1 - e) * 7).toFixed(2)}deg)`;
+      cur.div.style.transform = `translateX(${((1 - e) * (state.W + 70)).toFixed(1)}px) rotate(${((1 - e) * 7).toFixed(2)}deg)`;
       cur.div.style.boxShadow = '-18px 0 40px rgba(0,0,0,.22)';
       break;
   }
@@ -326,47 +326,55 @@ function applyTransition(cur, prev, p, kind) {
 
 let wipeBand = null;
 
-// 16:9 layout: the notebook page plays in a framed window on the left; a brand panel on the right carries
-// the chapter roadmap, the current section, sentence captions, the source line and a sectioned progress bar.
-function buildLandscape(ep, tl) {
-  document.documentElement.classList.add('land');
-  const land = document.createElement('div');
-  land.id = 'land';
-  document.body.appendChild(land);
-  const secStart = ep.sections.map((_, k) => (tl.scenes.find((s) => (s.sec || 0) === k) || { start: 0 }).start);
-  land.innerHTML = `<div class="frame"></div><div id="win"></div>
-  <div class="tape" style="left:20px;top:40px;transform:rotate(-38deg)"></div><div class="tape" style="left:830px;top:40px;transform:rotate(36deg)"></div>
-  <div id="panel">
-    <div class="brand"><div class="dp"><img src="../assets/brand/titik-sejarah-dp-square.jpg"></div>
-      <div><div class="nm">TITIK <span class="red">SEJARAH</span></div><div class="tg">“Kenali sejarah, fahami masa kini.”</div></div></div>
-    <div class="bab"><div class="chip"></div><div class="sub"></div></div>
-    <div class="rm">${ep.sections.map((s, k) => `<div class="rmi"><div class="n">${k + 1}</div><div>${s.label}</div></div>`).join('')}</div>
-    <div class="cc"><div class="tx"></div></div>
-    <div class="src"></div>
-    <div class="pg"><i></i>${secStart.slice(1).map((t) => `<b style="left:${((t / tl.duration) * 100).toFixed(2)}%"></b>`).join('')}</div>
-  </div>`;
-  land.querySelector('#win').appendChild(state.stage);
-  state.land2 = { el: land, ep, rmi: [...land.querySelectorAll('.rmi')], chip: land.querySelector('.bab .chip'), sub: land.querySelector('.bab .sub'),
-    tx: land.querySelector('.cc .tx'), src: land.querySelector('.src'), pg: land.querySelector('.pg i'), sec: -1, si: -2, q: -1 };
+// 16:9 layout: every portrait scene is re-laid out to fill the widescreen page. Elements are grouped into
+// horizontal bands (things that overlap vertically stay together, so arrows/pins keep their targets); a short top
+// band becomes a full-width title, the remaining bands flow into one or two columns, scaled to fit the content area.
+const AREA = { x: 60, y: 104, w: 1800, h: 776 };
+function relayout(sc) {
+  sc.div.style.display = 'block';
+  const boxes = [], bgs = [];
+  for (const el of sc.inner.children) {
+    const b = { el, x: el.offsetLeft, y: el.offsetTop, w: el.offsetWidth, h: el.offsetHeight };
+    if (b.w >= 1400 || b.h >= 1500) bgs.push(b); else boxes.push(b);
+  }
+  sc.div.style.display = 'none';
+  if (!boxes.length) return;
+  boxes.sort((a, b) => a.y - b.y);
+  const bands = [];
+  for (const b of boxes) {
+    const L = bands[bands.length - 1];
+    if (L && b.y < L.y1 + 4) { L.items.push(b); L.y1 = Math.max(L.y1, b.y + b.h); } else bands.push({ y0: b.y, y1: b.y + b.h, items: [b] });
+  }
+  const grp = (bs) => { const it = bs.flatMap((b) => b.items); const x0 = Math.min(...it.map((b) => b.x)), x1 = Math.max(...it.map((b) => b.x + b.w));
+    return { bs, it, x0, w: x1 - x0, y0: bs[0].y0, h: bs[bs.length - 1].y1 - bs[0].y0 }; };
+  const TG = 34, CG = 110;
+  // option A: single column (everything stacked, as in the original)
+  const one = grp(bands);
+  let best = { s: Math.min(1.0, AREA.w / one.w, AREA.h / one.h), cols: [one], title: null };
+  // option B: optional title band + two columns
+  let title = null, rest = bands;
+  if (bands.length > 2 && bands[0].y1 - bands[0].y0 < 230) { title = grp([bands[0]]); rest = bands.slice(1); }
+  for (let k = 1; k < rest.length; k++) {
+    const L = grp(rest.slice(0, k)), R = grp(rest.slice(k));
+    const th = title ? title.h + TG : 0;
+    const s2 = Math.min(1.0, (AREA.w - CG) / (L.w + R.w), AREA.h / (th + Math.max(L.h, R.h)), title ? AREA.w / title.w : 9);
+    // two columns win unless they make the content much smaller than the single column
+    if (s2 >= best.s * 0.8 && (!best.two || s2 > best.s)) best = { s: s2, cols: [L, R], title, two: true };
+  }
+  const s = best.s;
+  sc.scale = s;
+  sc.inner.style.transform = `scale(${s.toFixed(4)})`;
+  const th = best.title ? best.title.h + TG : 0;
+  const colH = Math.max(...best.cols.map((c) => c.h));
+  let y = AREA.y + (AREA.h - s * (th + colH)) / 2;
+  const place = (g, px, py) => { for (const b of g.it) { b.el.style.left = (px / s + b.x - g.x0).toFixed(1) + 'px'; b.el.style.top = (py / s + b.y - g.y0).toFixed(1) + 'px'; } };
+  if (best.title) { place(best.title, 960 - (s * best.title.w) / 2, y); y += s * th; }
+  const totW = best.cols.reduce((a, c) => a + c.w * s, 0) + CG * (best.cols.length - 1);
+  let x = 960 - totW / 2;
+  for (const c of best.cols) { place(c, x, y + (s * (colH - c.h)) / 2); x += c.w * s + CG; }
+  for (const b of bgs) { b.el.style.left = (960 / s - b.w / 2).toFixed(1) + 'px'; b.el.style.top = (540 / s - b.h / 2).toFixed(1) + 'px'; }
 }
 
-function seekLandscape(cur, t) {
-  const L = state.land2;
-  if (L.sec !== cur.sec) {
-    L.sec = cur.sec;
-    L.rmi.forEach((r, k) => { r.className = 'rmi' + (k < cur.sec ? ' done' : k === cur.sec ? ' cur' : ''); r.firstElementChild.textContent = k < cur.sec ? '✓' : String(k + 1); });
-    const h = L.ep.sections[cur.sec].header;
-    L.chip.textContent = h.chip; L.sub.textContent = h.sub;
-  }
-  let si = -1;
-  for (let k = 0; k < state.subs.length; k++) if (state.subs[k].start - 0.05 <= t && t < state.subs[k].end + 0.25) { si = k; break; }
-  if (si !== L.si) { L.si = si; L.tx.innerHTML = si >= 0 ? fmt(state.subs[si].text) : ''; L.tx.parentElement.style.visibility = si >= 0 ? 'visible' : 'hidden'; }
-  const src = cur.chrome || cur.id.startsWith('bahagian') ? (cur.src || '') : '';
-  if (L.src.textContent !== src) L.src.textContent = src;
-  const q = Math.floor(t);
-  if (q !== L.q) { L.q = q; L.pg.style.width = ((q / state.duration) * 100).toFixed(2) + '%'; }
-  return 'L' + cur.sec + ':' + si + ':' + q + ':' + (src ? 1 : 0);
-}
 
 export const TS = {
   fmt, D, C,
@@ -382,6 +390,7 @@ export const TS = {
     const ep = mod.default;
     if (ep.theme === 'doc') { state.stage.classList.add('doc'); const g = document.createElement('div'); g.id = 'grain'; state.stage.appendChild(g); }
     state.theme = ep.theme || 'notebook';
+    if (ep.landscape) { document.documentElement.classList.add('land'); state.W = 1920; state.H = 1080; state.sections = ep.sections || null; }
     setSeed(1);
     tl.scenes.forEach((stl, i) => {
       const def = ep.scenes[i];
@@ -389,19 +398,29 @@ export const TS = {
       div.className = 'scene bg-' + (def.bg || 'lined');
       div.style.display = 'none';
       state.stage.appendChild(div);
-      const sc = { div, recs: [], sec: stl.sec || 0, src: stl.src, start: stl.start, end: stl.end, tr: def.transition || ep.transition || (i === 0 ? 'none' : 'paper'), chrome: def.chrome !== false, id: def.id, cam: def.cam || ep.cam || null, trSfx: def.trSfx };
+      let inner = null;
+      if (ep.landscape) { inner = document.createElement('div'); inner.className = 'inner'; div.appendChild(inner); if (def.native) { inner.style.width = '1920px'; inner.style.height = '1080px'; } }
+      const sc = { inner, native: !!def.native, div, recs: [], sec: stl.sec || 0, src: stl.src, start: stl.start, end: stl.end, tr: def.transition || ep.transition || (i === 0 ? 'none' : 'paper'), chrome: def.chrome !== false, id: def.id, cam: def.cam || ep.cam || null, trSfx: def.trSfx };
       state.scenes.push(sc);
       const S = makeSceneAPI(sc, stl);
       def.draw(S, TS);
     });
     buildChrome();
-    if (ep.landscape) buildLandscape(ep, tl);
     wipeBand = document.createElement('div');
-    wipeBand.style.cssText = 'position:absolute;top:-100px;width:150px;height:2120px;background:#F5C928;border-left:6px solid #172C63;border-right:6px solid #172C63;z-index:5;visibility:hidden;transform:skewX(-8deg)';
+    wipeBand.style.cssText = 'position:absolute;top:-100px;width:150px;height:'+(state.H+200)+'px;background:#F5C928;border-left:6px solid #172C63;border-right:6px solid #172C63;z-index:5;visibility:hidden;transform:skewX(-8deg)';
     state.stage.appendChild(wipeBand);
     await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
     const imgs = [...document.images];
     await Promise.all(imgs.map((im) => (im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; }))));
+    if (ep.landscape) {
+      // render every scene once so the web fonts actually load before measuring (fallback fonts change line wraps)
+      for (const sc of state.scenes) sc.div.style.display = 'block';
+      document.body.offsetHeight;
+      await document.fonts.ready;
+      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+      for (const sc of state.scenes) sc.div.style.display = 'none';
+      for (const sc of state.scenes) if (!sc.native) relayout(sc);
+    }
     return true;
   },
   events() {
@@ -439,7 +458,7 @@ export const TS = {
     // yellow band for the wipe transition
     if (showPrev && cur.tr === 'wipe') {
       wipeBand.style.visibility = 'visible';
-      wipeBand.style.left = (easeInOut(pTr) * 1080 - 75).toFixed(1) + 'px';
+      wipeBand.style.left = (easeInOut(pTr) * state.W - 75).toFixed(1) + 'px';
     } else wipeBand.style.visibility = 'hidden';
     // chrome
     const hdrOn = cur.chrome;
@@ -465,7 +484,12 @@ export const TS = {
     const srcTxt = hdrOn ? (cur.src || '') : '';
     if (srcEl.textContent !== srcTxt) srcEl.textContent = srcTxt;
     srcEl.style.visibility = srcTxt ? 'visible' : 'hidden';
-    if (state.land2) sig.push(seekLandscape(cur, t));
+    if (state.sections && cur.sec !== state.hdrSec) {   // compilation: header chip follows the current section
+      state.hdrSec = cur.sec;
+      const h = state.sections[cur.sec].header;
+      state.chrome.querySelector('#hdr .chip').textContent = h.chip;
+      state.chrome.querySelector('#hdr .sub').textContent = h.sub;
+    }
     return sig.join('|');
   },
 };

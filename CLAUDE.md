@@ -38,7 +38,8 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - Bab 1 full video: `episodes/epB1.js` compiles ep01–ep06 unchanged (section dividers replace the in-between end cards), with `landscape: true`.
   Build: `TS_TTS=eleven node engine/build.mjs B1`. Output `output/Bab1_Warisan_Negara_Bangsa_PENUH_16x9.mp4` + chapters/SRT/thumbnail;
   publishing kit `docs/YouTube_Bab1_Penuh.md`.
-- Layout: notebook page in a framed window (left) + brand panel (DP, section chip, roadmap, captions, source, progress) on the right.
+- Layout (user rule): NO permanent sidebar/subtopic list. Each portrait scene is auto re-laid out full-frame (runtime `relayout`: bands → title +
+  1–2 columns); the chapter overview appears only on native 16:9 divider scenes (`native: true`).
 - Compilation lines reuse their source episode's audio keys (`build/ep<id>/tts.json`); the build refuses to call ElevenLabs for new lines unless
   `--allow-new-tts` is given. All 175 Bab 1 lines are also in `voice/lines/` (re-renders are free).
 

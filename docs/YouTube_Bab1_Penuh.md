@@ -13,16 +13,11 @@
 - **Content:** Episodes 01–06 compiled **in full and in textbook order**: Pengenalan → 1.1 → 1.2 → 1.3 → 1.4 → Ulang Kaji with the 3-question quiz (3-2-1 countdown, answer reveal).
   - Every scene, narration line, keyword and quiz is reused unchanged (175 narration lines).
   - The only change: the five in-between brand end cards are replaced by short section divider cards ("BAHAGIAN n / 6"). The official brand end card stays once, at the end.
-- **Layout (16:9, no stretching or cropping of video):** every scene is re-rendered from its source as crisp vector graphics.
-  - **Left:** the doodle notebook page plays in a taped, framed window.
-  - **Right:** a brand panel with:
-    - the official DP, unaltered
-    - TITIK SEJARAH and the tagline
-    - the current section chip
-    - a chapter roadmap (✓ done, gold = now)
-    - sentence captions
-    - the source line
-    - a progress bar marked per section
+- **Layout (16:9, full frame, no stretching or cropping of video):** every scene is re-rendered from its source as crisp vector doodles and **re-laid out for widescreen**.
+  - Short titles run across the top. The scene's illustrations, diagrams and keyword cards flow into one or two columns that fill the page.
+  - Things that belong together (arrows, map pins, labels) always stay together.
+  - The usual brand chrome stays: section chip top-left, TITIK SEJARAH + DP top-right, word-synced captions at the bottom.
+  - There is **no permanent sidebar**. The chapter overview ("Peta Bab 1": ✓ done, highlighted = now) appears only on the five animated section divider cards between subtopics.
 - **Audio:** the original Asyraf (ElevenLabs v2) narration is reused from the stored voice lines, so **0 ElevenLabs credits** were used. Each section keeps its own episode's music bed, and there is a brand sting at each divider. Music sits about 23 dB under the voice.
 
 ## Title (≤ 100 chars)
