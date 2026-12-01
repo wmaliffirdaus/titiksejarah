@@ -120,6 +120,17 @@ function captionChunks(text, say, words, start, end) {
 const srtTime = (t) => { const ms = Math.round(t * 1000); const h = Math.floor(ms / 3600000), m = Math.floor((ms % 3600000) / 60000), s = Math.floor((ms % 60000) / 1000); return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')},${String(ms % 1000).padStart(3, '0')}`; };
 const mmss = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
 
+const srcCache = {};
+function srcItems(id) {
+  if (!srcCache[id]) {
+    // durable copy in voice/keys/ (build/ is not committed), else the last local build of that episode
+    let f = path.join(ROOT, 'voice', 'keys', `ep${id}.json`);
+    if (!fs.existsSync(f)) f = path.join(BUILD, 'ep' + id, 'tts.json');
+    srcCache[id] = new Map(fs.existsSync(f) ? JSON.parse(fs.readFileSync(f)).items.map((it) => [it.id, it]) : []);
+  }
+  return srcCache[id];
+}
+
 async function buildEpisode(id, srv, browser) {
   const t0 = Date.now();
   const epFile = path.join(ROOT, 'episodes', `ep${id}.js`);
@@ -141,8 +152,20 @@ async function buildEpisode(id, srv, browser) {
     l.id = `${id}-${String(si + 1).padStart(2, '0')}-${li + 1}`;   // line code used in the recording script
     const voiceTag = ENGINE === 'eleven' ? ['', process.env.TS_ELEVEN_VOICE || 'NHFTLozDZneDWyQjRGAO', process.env.TS_ELEVEN_MODEL || 'eleven_multilingual_v2', process.env.TS_ELEVEN_TAG || '', process.env.TS_ELEVEN_TEMPO || '1.10', process.env.TS_ELEVEN_STYLE || '', process.env.TS_ELEVEN_SPEED || '', 'v2s35y35', process.env.TS_ELEVEN_STABILITY || ''].join('|') : '';
     l.key = crypto.createHash('sha1').update(ENGINE + '|' + l.say + voiceTag + (ENGINE === 'human' ? '|' + l.id : '')).digest('hex').slice(0, 16);
+    // compilation scenes reuse the exact audio of their source episode (same text, same stored voice line)
+    if (s.srcEp) {
+      const src = srcItems(s.srcEp).get(`${s.srcEp}-${String(s.srcIdx + 1).padStart(2, '0')}-${li + 1}`);
+      if (src && src.text === l.say) l.key = src.key;
+      else console.warn(`  ! ${l.id}: no stored source line for "${l.say.slice(0, 50)}"`);
+    }
     items.push({ key: l.key, text: l.say, id: l.id });
   }));
+  // credit guard: never call a paid voice API for a compilation unless explicitly allowed
+  if (ENGINE === 'eleven' && ep.sections) {
+    const missing = items.filter((it) => !fs.existsSync(path.join(BUILD, 'tts-cache', `eleven_${it.key}.wav`)) && !fs.existsSync(path.join(ROOT, 'voice', 'lines', `eleven_${it.key}.flac`)));
+    console.log(`  ${items.length} lines, ${items.length - missing.length} reused from cache, ${missing.length} new`);
+    if (missing.length && !flag('allow-new-tts')) throw new Error(`${missing.length} lines would need new ElevenLabs audio (${missing.reduce((a, m) => a + m.text.length, 0)} chars); rerun with --allow-new-tts`);
+  }
   // neighbouring lines as context (keeps intonation flowing across separately generated lines)
   items.forEach((it, i) => { it.prev = i ? items[i - 1].text : ''; it.next = i + 1 < items.length ? items[i + 1].text : ''; });
   const jobF = path.join(dir, 'tts.json');
@@ -152,6 +175,7 @@ async function buildEpisode(id, srv, browser) {
   // ---- timeline
   let t = 0;
   const tl = { episodeUrl: `/episodes/ep${id}.js`, header: ep.header, scenes: [], subs: [], caps: [] };
+  const VW = ep.landscape ? 1920 : 1080, VH = ep.landscape ? 1080 : 1920;
   const narration = [];
   scenes.forEach((s, i) => {
     const start = t;
@@ -169,7 +193,7 @@ async function buildEpisode(id, srv, browser) {
     let end = tt + (s.tail ?? ep.tail ?? 0.4);
     if (s.minDur) end = Math.max(end, start + s.minDur);
     if (s.hold) end += s.hold;
-    tl.scenes.push({ id: s.id, start, end, lineStarts, lineEnds, src: s.src || ep.src || 'Sumber: Buku Teks Sejarah Tingkatan 4 KSSM, Bab 1' });
+    tl.scenes.push({ id: s.id, sec: s.section ?? 0, start, end, lineStarts, lineEnds, src: s.src || ep.src || 'Sumber: Buku Teks Sejarah Tingkatan 4 KSSM, Bab 1' });
     t = end;
   });
   tl.duration = t;
@@ -177,7 +201,7 @@ async function buildEpisode(id, srv, browser) {
   // ---- browser: events (sfx) + stills/frames
   const base = `http://127.0.0.1:${srv.address().port}/engine/player.html`;
   const openPage = async (br) => {
-    const page = await br.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
+    const page = await br.newPage({ viewport: { width: VW, height: VH }, deviceScaleFactor: 1 });
     page.on('pageerror', (e) => console.error('[page error]', e.message));
     page.on('console', (m) => { if (m.type() === 'error') console.error('[console]', m.text()); });
     await page.goto(base);
@@ -191,6 +215,8 @@ async function buildEpisode(id, srv, browser) {
   if (ep.introSfx !== null) events.push({ t: 0.0, sfx: ep.introSfx || 'intro' });
   const endScene = tl.scenes[tl.scenes.length - 1];
   if (ep.outroSfx !== null) events.push({ t: endScene.start + 0.1, sfx: ep.outroSfx || 'outro' });
+  // compilation: brand sting at every section divider
+  if (ep.sections) tl.scenes.forEach((s) => { if (s.id.startsWith('bahagian-')) events.push({ t: s.start + 0.3, sfx: 'intro' }); });
   events.sort((a, b) => a.t - b.t);
 
   const stills = opt('stills', null);
@@ -208,13 +234,19 @@ async function buildEpisode(id, srv, browser) {
   }
   await page.close();
 
-  writeDocs(id, ep, scenes, tl, events);
+  writeDocs(id, ep, scenes, tl, events, VW, VH);
+  if (ep.sections) writeChapters(ep, tl);
   if (flag('docs')) return { id, duration: tl.duration };
 
   // ---- audio
   const audioJob = path.join(dir, 'audio.json');
   const wav = path.join(dir, 'audio.wav');
-  fs.writeFileSync(audioJob, JSON.stringify({ duration: tl.duration, narration, events, out: wav, ...(ep.music || {}) }));
+  // compilation: each section keeps its own episode's music bed
+  const musicSegments = ep.sections ? ep.sections.map((sec, k) => {
+    const ss = tl.scenes.filter((s) => s.sec === k);
+    return { t0: ss[0].start, t1: ss[ss.length - 1].end, ...sec.music };
+  }) : undefined;
+  fs.writeFileSync(audioJob, JSON.stringify({ duration: tl.duration, narration, events, out: wav, ...(ep.music || {}), musicSegments }));
   run('python3', [path.join(ROOT, 'engine/audio.py'), audioJob]);
 
   // ---- frames (parallel workers, each its own browser process)
@@ -261,13 +293,28 @@ const TRANS = {
 };
 const SFXN = { pencil: 'lakaran pensel', scribble: 'tulisan tangan', pop: 'pop lembut', stamp: 'cop/stamp', swish: 'swish ringan', ding: 'ding penekanan', paper: 'kertas', page: 'selak halaman', whoosh: 'whoosh', intro: 'sting jenama (pembuka)', outro: 'sting jenama (penutup)' };
 
-function writeDocs(id, ep, scenes, tl, events) {
+function writeChapters(ep, tl) {
+  const rows = [];
+  ep.sections.forEach((sec, k) => {
+    const ss = tl.scenes.filter((s) => s.sec === k);
+    rows.push([k === 0 ? 0 : ss[0].start, sec.yt]);
+    const q = ss.find((s) => s.id === 'q1');
+    if (q) rows.push([q.start, 'Kuiz – 3 Soalan']);
+    const end = ss.find((s) => s.id === 'penutup' && k === ep.sections.length - 1);
+    if (end) rows.push([end.start, 'Penutup']);
+  });
+  const txt = rows.map(([t, n]) => `${mmss(t)} ${n}`).join('\n') + '\n';
+  fs.writeFileSync(path.join(OUT, ep.file + '_chapters.txt'), txt);
+  console.log(txt);
+}
+
+function writeDocs(id, ep, scenes, tl, events, VW = 1080, VH = 1920) {
   fs.mkdirSync(path.join(OUT, 'subtitles'), { recursive: true });
   fs.mkdirSync(path.join(ROOT, 'docs', 'storyboard'), { recursive: true });
   const srt = tl.subs.map((s, i) => `${i + 1}\n${srtTime(s.start)} --> ${srtTime(s.end)}\n${plain(s.text)}\n`).join('\n');
   fs.writeFileSync(path.join(OUT, 'subtitles', ep.file + '.srt'), srt);
   let md = `# Storyboard – Episod ${id}: ${ep.title}\n\n`;
-  md += `> Fail: \`output/${ep.file}.mp4\` · Tempoh sebenar: **${mmss(tl.duration)}** (${tl.duration.toFixed(1)} s) · 1080×1920, 9:16, ${FPS} fps\n\n`;
+  md += `> Fail: \`output/${ep.file}.mp4\` · Tempoh sebenar: **${mmss(tl.duration)}** (${tl.duration.toFixed(1)} s) · ${VW}×${VH}, ${VW > VH ? '16:9' : '9:16'}, ${FPS} fps\n\n`;
   md += `**Muzik latar (keseluruhan episod):** ${ep.musicNote || 'Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.'}\n\n`;
   scenes.forEach((s, i) => {
     const st = tl.scenes[i];

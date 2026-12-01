@@ -27,5 +27,10 @@ for (const ep of Object.keys(names)) {
   await page.waitForFunction(() => window.__done === true);
   await page.screenshot({ path: path.join(out, `${names[ep]}_cover.jpg`), type: 'jpeg', quality: 92 });
 }
+// 16:9 YouTube thumbnail for the full Bab 1 compilation (1280x720)
+const yt = await br.newPage({ viewport: { width: 1280, height: 720 } });
+await yt.goto(`http://127.0.0.1:${srv.address().port}/engine/thumb_yt.html`, { waitUntil: 'networkidle' });
+await yt.waitForFunction(() => window.__done === true);
+await yt.screenshot({ path: path.join(out, 'Bab1_Warisan_Negara_Bangsa_PENUH_16x9_thumbnail.jpg'), type: 'jpeg', quality: 92 });
 await br.close(); srv.close();
 console.log('covers ->', out);

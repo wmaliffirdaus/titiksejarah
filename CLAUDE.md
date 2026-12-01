@@ -34,6 +34,14 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - Archival photos: Wikimedia Commons is allowed but its image server (upload.wikimedia.org) returned 429 to this cloud IP; licences for
   EP4 candidates are recorded in `assets/archive/ep04/SOURCES.json`. User-supplied photos are the reliable route.
 
+## YouTube 16:9 compilations
+- Bab 1 full video: `episodes/epB1.js` compiles ep01–ep06 unchanged (section dividers replace the in-between end cards), with `landscape: true`.
+  Build: `TS_TTS=eleven node engine/build.mjs B1`. Output `output/Bab1_Warisan_Negara_Bangsa_PENUH_16x9.mp4` + chapters/SRT/thumbnail;
+  publishing kit `docs/YouTube_Bab1_Penuh.md`.
+- Layout: notebook page in a framed window (left) + brand panel (DP, section chip, roadmap, captions, source, progress) on the right.
+- Compilation lines reuse their source episode's audio keys (`build/ep<id>/tts.json`); the build refuses to call ElevenLabs for new lines unless
+  `--allow-new-tts` is given. All 175 Bab 1 lines are also in `voice/lines/` (re-renders are free).
+
 ## KSSM textbook (Form 4) — READABLE
 - Hosts online.fliphtml5.com / static.fliphtml5.com are allowed on the `titiksejarah` environment (approved by the user).
 - Page images: `https://online.fliphtml5.com/faksy/uqki/files/large/<N>.webp` (1204×1600). **Online page N = printed page + 8.**

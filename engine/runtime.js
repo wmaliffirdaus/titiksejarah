@@ -326,6 +326,48 @@ function applyTransition(cur, prev, p, kind) {
 
 let wipeBand = null;
 
+// 16:9 layout: the notebook page plays in a framed window on the left; a brand panel on the right carries
+// the chapter roadmap, the current section, sentence captions, the source line and a sectioned progress bar.
+function buildLandscape(ep, tl) {
+  document.documentElement.classList.add('land');
+  const land = document.createElement('div');
+  land.id = 'land';
+  document.body.appendChild(land);
+  const secStart = ep.sections.map((_, k) => (tl.scenes.find((s) => (s.sec || 0) === k) || { start: 0 }).start);
+  land.innerHTML = `<div class="frame"></div><div id="win"></div>
+  <div class="tape" style="left:20px;top:40px;transform:rotate(-38deg)"></div><div class="tape" style="left:830px;top:40px;transform:rotate(36deg)"></div>
+  <div id="panel">
+    <div class="brand"><div class="dp"><img src="../assets/brand/titik-sejarah-dp-square.jpg"></div>
+      <div><div class="nm">TITIK <span class="red">SEJARAH</span></div><div class="tg">“Kenali sejarah, fahami masa kini.”</div></div></div>
+    <div class="bab"><div class="chip"></div><div class="sub"></div></div>
+    <div class="rm">${ep.sections.map((s, k) => `<div class="rmi"><div class="n">${k + 1}</div><div>${s.label}</div></div>`).join('')}</div>
+    <div class="cc"><div class="tx"></div></div>
+    <div class="src"></div>
+    <div class="pg"><i></i>${secStart.slice(1).map((t) => `<b style="left:${((t / tl.duration) * 100).toFixed(2)}%"></b>`).join('')}</div>
+  </div>`;
+  land.querySelector('#win').appendChild(state.stage);
+  state.land2 = { el: land, ep, rmi: [...land.querySelectorAll('.rmi')], chip: land.querySelector('.bab .chip'), sub: land.querySelector('.bab .sub'),
+    tx: land.querySelector('.cc .tx'), src: land.querySelector('.src'), pg: land.querySelector('.pg i'), sec: -1, si: -2, q: -1 };
+}
+
+function seekLandscape(cur, t) {
+  const L = state.land2;
+  if (L.sec !== cur.sec) {
+    L.sec = cur.sec;
+    L.rmi.forEach((r, k) => { r.className = 'rmi' + (k < cur.sec ? ' done' : k === cur.sec ? ' cur' : ''); r.firstElementChild.textContent = k < cur.sec ? '✓' : String(k + 1); });
+    const h = L.ep.sections[cur.sec].header;
+    L.chip.textContent = h.chip; L.sub.textContent = h.sub;
+  }
+  let si = -1;
+  for (let k = 0; k < state.subs.length; k++) if (state.subs[k].start - 0.05 <= t && t < state.subs[k].end + 0.25) { si = k; break; }
+  if (si !== L.si) { L.si = si; L.tx.innerHTML = si >= 0 ? fmt(state.subs[si].text) : ''; L.tx.parentElement.style.visibility = si >= 0 ? 'visible' : 'hidden'; }
+  const src = cur.chrome || cur.id.startsWith('bahagian') ? (cur.src || '') : '';
+  if (L.src.textContent !== src) L.src.textContent = src;
+  const q = Math.floor(t);
+  if (q !== L.q) { L.q = q; L.pg.style.width = ((q / state.duration) * 100).toFixed(2) + '%'; }
+  return 'L' + cur.sec + ':' + si + ':' + q + ':' + (src ? 1 : 0);
+}
+
 export const TS = {
   fmt, D, C,
   async load(tl) {
@@ -347,12 +389,13 @@ export const TS = {
       div.className = 'scene bg-' + (def.bg || 'lined');
       div.style.display = 'none';
       state.stage.appendChild(div);
-      const sc = { div, recs: [], src: stl.src, start: stl.start, end: stl.end, tr: def.transition || ep.transition || (i === 0 ? 'none' : 'paper'), chrome: def.chrome !== false, id: def.id, cam: def.cam || ep.cam || null, trSfx: def.trSfx };
+      const sc = { div, recs: [], sec: stl.sec || 0, src: stl.src, start: stl.start, end: stl.end, tr: def.transition || ep.transition || (i === 0 ? 'none' : 'paper'), chrome: def.chrome !== false, id: def.id, cam: def.cam || ep.cam || null, trSfx: def.trSfx };
       state.scenes.push(sc);
       const S = makeSceneAPI(sc, stl);
       def.draw(S, TS);
     });
     buildChrome();
+    if (ep.landscape) buildLandscape(ep, tl);
     wipeBand = document.createElement('div');
     wipeBand.style.cssText = 'position:absolute;top:-100px;width:150px;height:2120px;background:#F5C928;border-left:6px solid #172C63;border-right:6px solid #172C63;z-index:5;visibility:hidden;transform:skewX(-8deg)';
     state.stage.appendChild(wipeBand);
@@ -422,6 +465,7 @@ export const TS = {
     const srcTxt = hdrOn ? (cur.src || '') : '';
     if (srcEl.textContent !== srcTxt) srcEl.textContent = srcTxt;
     srcEl.style.visibility = srcTxt ? 'visible' : 'hidden';
+    if (state.land2) sig.push(seekLandscape(cur, t));
     return sig.join('|');
   },
 };

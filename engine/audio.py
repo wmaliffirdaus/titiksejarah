@@ -271,16 +271,26 @@ def main():
     k = int(0.25 * SR)
     smooth = np.convolve(speech_mask, np.ones(k) / k, mode="same")
     duck = 1.0 - job.get("duckDepth", 0.65) * np.clip(smooth * 1.5, 0, 1)
-    if job.get("style") == "cinematic":
-        mus = cinematic(dur, key=job.get("key", 57), bpm=job.get("bpm", 72))
-    else:
-        mus = music(dur, key=job.get("key", 60), bpm=job.get("bpm", 100), variant=job.get("variant", 0))
-    mus = np.pad(mus, (0, n - len(mus)))
-    # carve a gentle dip in the speech band (1-4 kHz) so the music never masks the narration
-    M = np.fft.rfft(mus)
-    f = np.fft.rfftfreq(len(mus), 1 / SR)
-    M *= 1 - 0.45 * np.exp(-((np.log2(np.maximum(f, 1) / 2000.0)) ** 2) / (2 * 0.6 ** 2))
-    mus = np.fft.irfft(M, n=len(mus))
+    def bed(d, cfg):
+        if cfg.get("style") == "cinematic":
+            m = cinematic(d, key=cfg.get("key", 57), bpm=cfg.get("bpm", 72))
+        else:
+            m = music(d, key=cfg.get("key", 60), bpm=cfg.get("bpm", 100), variant=cfg.get("variant", 0))
+        # carve a gentle dip in the speech band (1-4 kHz) so the music never masks the narration
+        M = np.fft.rfft(m)
+        f = np.fft.rfftfreq(len(m), 1 / SR)
+        M *= 1 - 0.45 * np.exp(-((np.log2(np.maximum(f, 1) / 2000.0)) ** 2) / (2 * 0.6 ** 2))
+        m = np.fft.irfft(M, n=len(m))
+        tt = np.arange(len(m)) / SR
+        return m * np.minimum(1, tt / 1.2) * np.clip((d - tt) / 2.0, 0, 1)
+
+    segs = job.get("musicSegments") or [{"t0": 0.0, "t1": dur, **{k: job[k] for k in ("style", "key", "bpm", "variant") if k in job}}]
+    mus = np.zeros(n)
+    for sg in segs:   # one music bed per section (compilations keep each episode's own bed)
+        m = bed(sg["t1"] - sg["t0"], sg)
+        i = int(sg["t0"] * SR)
+        k2 = min(len(m), n - i)
+        mus[i:i + k2] += m[:k2]
     t = np.arange(n) / SR
     fade = np.minimum(1, t / 1.2) * np.clip((dur - t) / 2.0, 0, 1)
     mus = mus * duck * fade * job.get("musicGain", 0.22)
