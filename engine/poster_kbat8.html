@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah Soalan KBAT 8 Markah</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+@font-face{font-family:'Typewriter';src:url(fonts/SpecialElite.woff2) format('woff2')}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63;font-family:'Baloo'}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 90px,rgba(201,52,54,.4) 90px,rgba(201,52,54,.4) 93px,transparent 93px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.brand{left:0;width:1080px;top:150px;display:flex;justify-content:center;align-items:center;gap:14px}
+.brand .dp{width:70px;height:70px;border:4px solid #172C63;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:4px 5px 0 #172C63}
+.brand .t{font-family:'Marker';font-size:40px;line-height:1}
+.h1{font-family:'Marker';font-size:120px;line-height:1;white-space:nowrap}
+.mk{display:inline-block;background:#C93436;color:#F3EBDD;font-family:'Marker';font-size:64px;padding:4px 34px 10px;border-radius:16px;border:5px solid #172C63;box-shadow:8px 9px 0 #172C63;transform:rotate(-2deg)}
+.card{left:80px;width:920px;top:640px;box-sizing:border-box;background:#FFFDF7;border:6px solid #172C63;border-radius:30px;box-shadow:12px 14px 0 #F5C928;padding:66px 54px 50px}
+.card .q{font-weight:700;font-size:44px;line-height:1.42;color:#172C63}
+.card .q mark{background:linear-gradient(to bottom,transparent 55%,#F5C928 55%,#F5C928 94%,transparent 94%);color:#C93436;font-weight:800;padding:0 4px}
+.qtag{left:120px;top:605px;background:#172C63;color:#F5C928;font-family:'Marker';font-size:36px;padding:4px 22px 8px;border-radius:12px;transform:rotate(-3deg)}
+.keys{left:80px;width:920px;display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.k{display:inline-flex;align-items:center;gap:10px;font-family:'Marker';font-size:30px;padding:6px 20px 10px;border-radius:999px;border:4px solid #172C63;background:#FFFDF7;white-space:nowrap}
+.k.r{background:#C93436;color:#F3EBDD}
+.k.g{background:#F5C928}
+.tag{font-family:'Marker';font-size:48px;line-height:1.15;color:#172C63}
+.tag span{color:#C93436}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(2028);
+const N = C.navy, G = C.gold, RD = C.red, CR = '#F3EBDD', W = '#FFFDF7';
+
+// ---- doodles (brand palette) ----
+const flame = svg(80, 100, R.path('M40 96 Q8 92 10 60 Q12 36 30 18 Q30 40 42 44 Q38 20 54 4 Q58 30 70 44 Q80 60 72 78 Q64 96 40 96 Z', { fill: G, strokeWidth: 4, stroke: N }) +
+  R.path('M40 92 Q24 88 26 70 Q28 58 38 50 Q40 64 48 66 Q58 74 54 84 Q50 92 40 92 Z', { fill: RD, strokeWidth: 3, stroke: N }));
+// Jalur Gemilang (simplified doodle)
+let fl = R.line(12, 10, 12, 250, { strokeWidth: 7 });
+for (let i = 0; i < 7; i++) fl += R.rect(14, 14 + i * 20, 190, 20, { fill: i % 2 ? W : RD, stroke: RD, strokeWidth: 1, roughness: .4 });
+fl += R.rect(14, 14, 190, 140, { fill: 'none', strokeWidth: 4 }) + R.rect(14, 14, 92, 80, { fill: N, stroke: N, roughness: .4 });
+fl += `<circle cx="50" cy="54" r="24" fill="${G}"/><circle cx="58" cy="54" r="20" fill="${N}"/>`;
+fl += `<polygon points="80,40 84,50 95,50 86,57 90,68 80,61 70,68 74,57 65,50 76,50" fill="${G}"/>`;
+const flag = svg(220, 260, fl);
+// justice scale
+const scale = svg(200, 190, R.line(100, 20, 100, 170, { strokeWidth: 7 }) + R.line(30, 50, 170, 50, { strokeWidth: 7 }) + R.ellipse(100, 176, 110, 22, { fill: N, stroke: N }) +
+  R.line(30, 50, 10, 110, { strokeWidth: 3 }) + R.line(30, 50, 50, 110, { strokeWidth: 3 }) + R.line(170, 50, 150, 110, { strokeWidth: 3 }) + R.line(170, 50, 190, 110, { strokeWidth: 3 }) +
+  R.path('M4 110 Q30 140 56 110 Z', { fill: G, strokeWidth: 4 }) + R.path('M144 110 Q170 140 196 110 Z', { fill: G, strokeWidth: 4 }) + R.circle(100, 20, 22, { fill: RD, strokeWidth: 3 }));
+// handcuffs
+const cuffs = svg(220, 120, R.circle(50, 60, 84, { fill: 'none', stroke: '#9AA3B5', strokeWidth: 14 }) + R.circle(170, 60, 84, { fill: 'none', stroke: '#9AA3B5', strokeWidth: 14 }) +
+  R.circle(50, 60, 84, { fill: 'none', strokeWidth: 3 }) + R.circle(170, 60, 84, { fill: 'none', strokeWidth: 3 }) + R.rect(36, 4, 28, 22, { fill: '#9AA3B5', strokeWidth: 3 }) + R.rect(156, 4, 28, 22, { fill: '#9AA3B5', strokeWidth: 3 }) + [0, 1, 2].map((i) => R.ellipse(98 + i * 12, 22, 16, 10, { fill: 'none', strokeWidth: 4 })).join('') + R.line(64, 18, 90, 22, { strokeWidth: 4 }) + R.line(130, 22, 156, 18, { strokeWidth: 4 }));
+// government building (dome)
+let gb = R.path('M70 80 Q110 20 150 80 Z', { fill: G, strokeWidth: 4 }) + R.line(110, 26, 110, 4, { strokeWidth: 4 }) + R.poly([[110, 4], [132, 10], [110, 16]], { fill: RD, strokeWidth: 2 });
+gb += R.rect(40, 80, 140, 18, { fill: N, stroke: N }) + R.rect(30, 150, 160, 20, { fill: N, stroke: N });
+for (const x of [52, 82, 112, 142, 168]) gb += R.rect(x - 7, 98, 14, 52, { fill: W, strokeWidth: 3 });
+const gov = svg(220, 180, gb);
+// classified documents
+const docs = svg(200, 200, `<g transform="rotate(-8 100 100)">${R.rect(30, 30, 140, 160, { fill: '#FAE6A2', strokeWidth: 4 })}</g>` + R.rect(30, 20, 140, 160, { fill: W, strokeWidth: 4 }) +
+  [60, 80, 100, 120].map((y) => R.line(48, y, 150, y, { stroke: 'rgba(23,44,99,.4)', strokeWidth: 4 })).join('') +
+  `<g transform="rotate(-14 100 130)">${R.rect(40, 112, 120, 40, { fill: 'none', stroke: RD, strokeWidth: 5 })}<text x="100" y="142" font-family="Marker" font-size="30" fill="${RD}" text-anchor="middle">SULIT</text></g>`);
+// security shield
+const shield = svg(160, 190, R.path('M80 8 L150 34 Q150 130 80 182 Q10 130 10 34 Z', { fill: N, strokeWidth: 5 }) + R.path('M80 26 L134 46 Q132 120 80 162 Q28 120 26 46 Z', { fill: 'none', stroke: G, strokeWidth: 4 }) +
+  R.path('M52 96 L74 120 L112 70', { stroke: G, strokeWidth: 10, roughness: .5 }));
+
+// 1) Brand + heading
+add('<div class="dp"></div><div class="t">TITIK <span class="red">SEJARAH</span></div>', '', 'abs brand');
+add('SOALAN <span class="red">KBAT</span>', 'top:270px;transform:rotate(-2deg)', 'abs ctr h1');
+add('<span class="mk">8 MARKAH</span>', 'top:420px', 'abs ctr');
+add(flame, 'left:240px;top:415px;width:76px;transform:rotate(-12deg)');
+add(flame, 'left:775px;top:415px;width:76px;transform:rotate(12deg)');
+
+// doodles around the heading
+add(flag, 'left:110px;top:110px;width:130px;transform:rotate(-8deg)');
+add(shield, 'left:870px;top:120px;width:110px;transform:rotate(8deg)');
+
+// 2) The question (exact wording; only key phrases highlighted)
+add('SOALAN:', 'z-index:2', 'abs qtag');
+add(`<div class="q">Pada pendapat anda, apakah tindakan yang wajar diambil terhadap individu yang <mark>mengkhianati negara</mark> melalui perbuatan seperti <mark>pecah amanah</mark>, <mark>penyalahgunaan kuasa</mark> dan <mark>membocorkan maklumat sulit negara</mark>?</div>`, '', 'abs card');
+
+// 3) Keyword tags
+add(['PENGKHIANAT NEGARA:r', 'PECAH AMANAH:g', 'SALAH GUNA KUASA:g', 'MAKLUMAT SULIT:r'].map((s) => { const [t, k] = s.split(':'); return `<span class="k ${k}">${t}</span>`; }).join(''), 'top:1270px', 'abs keys');
+
+// 4) Doodles below the question
+add(scale, 'left:100px;top:1450px;width:170px;transform:rotate(-4deg)');
+add(gov, 'left:340px;top:1455px;width:200px');
+add(docs, 'left:585px;top:1435px;width:170px;transform:rotate(4deg)');
+add(cuffs, 'left:800px;top:1490px;width:190px;transform:rotate(-8deg)');
+
+// 5) Tagline
+add('FIKIRKAN. HURAIKAN.<br><span>JAWAB DENGAN MATANG.</span>', 'top:1700px', 'abs ctr tag');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>
