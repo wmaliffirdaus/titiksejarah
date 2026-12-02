@@ -18,13 +18,18 @@ Brief: `docs/youtube/Bab3_YouTube_16x9_Prompt.md` (user, 2 Dec 2026).
 - `chapterVideo()` joins the parts into one continuous lesson, keeps each part's header and source line, drops the intermediate end
   cards and shows a short **chapter-progress card** (9 numbered circles, current one highlighted) for ~3 s before each subtopic.
   There is **no permanent side navigation panel**.
-- Files: `episodes/epyt301.js` (Pengenalan), `episodes/epyt302.js` (3.1), pilot `episodes/epyt3pilot.js`.
-  Build: `TS_CRF=24 TS_TTS=eleven node engine/build.mjs yt3pilot` → `output/YT_Bab3_PILOT_Intro_3.1.mp4`.
+- Files: `episodes/epyt301.js` (Pengenalan), `epyt302.js` … `epyt310.js` (3.1 … 3.9), `epyt311.js` (Ulang Kaji + Kuiz Bab 3),
+  full chapter `episodes/epyt3.js`, pilot `episodes/epyt3pilot.js`.
+  Build: `TS_CRF=24 TS_TTS=eleven node engine/build.mjs yt3` → `output/YT_Bab3_Konflik_Dunia_dan_Pendudukan_Jepun_FULL.mp4`.
+- `engine/audio.py` mixes in float32 and, for mixes > 20 min, applies the music speech-band dip as a chunked FIR (same curve)
+  so a 51-min mix peaks at ~3.7 GB RAM (the old full-length float64 FFT was killed for lack of memory).
+- The full MP4 (~400 MB) is **not committed** (GitHub 100 MB file limit; listed in `.gitignore`); rebuild it with the command above.
 
 ## Status
-- [x] Pilot: Pengenalan + 3.1 (5:57, 1920×1080, −14.5 LUFS, −1.3 dBTP, 0 new voice calls) — **waiting for user approval**.
-- [ ] 16:9 layouts for 3.2 – 3.9 and Ulang Kaji (`epyt303` … `epyt311`), then the full chapter video `epyt3` (~52 min).
-- [ ] YouTube thumbnail (1280×720), title, description with chapter timestamps.
+- [x] Pilot: Pengenalan + 3.1 (5:57, 1920×1080, −14.5 LUFS, −1.3 dBTP, 0 new voice calls) — approved by the user ("render full chapter").
+- [x] 16:9 layouts for 3.2 – 3.9 and Ulang Kaji (`epyt303` … `epyt311`), every scene checked on still sheets.
+- [x] Full chapter video `epyt3` (51:01) — see QC line in CLAUDE.md.
+- [x] YouTube thumbnail (1280×720), title, description with chapter timestamps: `docs/youtube/Bab3_YouTube_Publishing.md`.
 
 ## Source check (brief §4)
 All content comes from the existing Bab 3 episode scripts (`episodes/ep301.js`–`ep311.js`), which were written from the user's Drive notes

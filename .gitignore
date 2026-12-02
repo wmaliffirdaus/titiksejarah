@@ -1,3 +1,6 @@
 node_modules/
 build/
 __pycache__/
+
+# Full-chapter YouTube renders exceed GitHub's 100 MB limit — rebuild with engine/build.mjs
+output/YT_*_FULL.mp4
