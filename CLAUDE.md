@@ -68,7 +68,7 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - **YouTube 16:9 Bab 3 (user brief 2 Dec 2026, notes in `docs/youtube/`)**: new 16:9 template from the brand (no Bab 1/2 YouTube
   version exists); same narration (0 credits) re-laid out per scene via `widescreen()`; chapter content only; Chapter 1 pace.
   Pilot approved → full chapter `episodes/epyt3.js` (parts `epyt301`–`epyt311`, progress card before each subtopic) →
-  `output/YT_Bab3_Konflik_Dunia_dan_Pendudukan_Jepun_FULL.mp4` (51:01, not in git: >100 MB, rebuild `TS_CRF=24 … build.mjs yt3`).
+  `output/YT_Bab3_Konflik_Dunia_dan_Pendudukan_Jepun_FULL.mp4` (51:01, QC −14.9 LUFS / −1.1 dBTP, not in git: >100 MB, rebuild `TS_CRF=24 … build.mjs yt3`).
   Thumbnail `node engine/ytthumb.mjs`; title/description/chapters in `docs/youtube/Bab3_YouTube_Publishing.md`.
 - NEXT: Chapter 4 (Bab 4 p.92) when the user asks — same long-form format; read the Drive notes + textbook pages first.
 - Credit protection: every ElevenLabs reply is stored in `voice/eleven/`, every finished line in `voice/lines/` — re-renders cost 0 credits;

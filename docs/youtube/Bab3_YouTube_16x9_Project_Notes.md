@@ -28,7 +28,7 @@ Brief: `docs/youtube/Bab3_YouTube_16x9_Prompt.md` (user, 2 Dec 2026).
 ## Status
 - [x] Pilot: Pengenalan + 3.1 (5:57, 1920×1080, −14.5 LUFS, −1.3 dBTP, 0 new voice calls) — approved by the user ("render full chapter").
 - [x] 16:9 layouts for 3.2 – 3.9 and Ulang Kaji (`epyt303` … `epyt311`), every scene checked on still sheets.
-- [x] Full chapter video `epyt3` (51:01) — see QC line in CLAUDE.md.
+- [x] Full chapter video `epyt3`: 51:01, 1920×1080, 30 fps, 391 MB, −14.9 LUFS, −1.1 dBTP (audio −0.4 dB after first QC at −0.8 dBTP), 0 new voice calls.
 - [x] YouTube thumbnail (1280×720), title, description with chapter timestamps: `docs/youtube/Bab3_YouTube_Publishing.md`.
 
 ## Source check (brief §4)
