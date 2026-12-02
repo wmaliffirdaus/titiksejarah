@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah Hero vs Villain</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+@font-face{font-family:'Playfair';src:url(fonts/PlayfairDisplay.woff2) format('woff2');font-weight:400 900}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63;font-family:'Baloo'}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 90px,rgba(201,52,54,.4) 90px,rgba(201,52,54,.4) 93px,transparent 93px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.chip{display:inline-block;background:#172C63;color:#F5C928;font-family:'Marker';font-size:34px;padding:6px 26px 10px;border-radius:14px;box-shadow:6px 7px 0 #C93436}
+.frame{left:255px;top:215px;width:570px;box-sizing:border-box;padding:16px 16px 18px;background:#172C63;border-radius:20px;box-shadow:12px 14px 0 #F5C928;transform:rotate(-2deg)}
+.frame img{display:block;width:100%;border-radius:10px}
+.tape{position:absolute;width:150px;height:44px;background:rgba(243,235,221,.9);border:2px solid rgba(23,44,99,.15)}
+.hv{left:0;width:1080px;top:975px;display:flex;justify-content:center;align-items:center;gap:22px}
+.hv .h{font-family:'Marker';font-size:84px;line-height:1;color:#172C63;background:#F5C928;border:5px solid #172C63;border-radius:16px;padding:0 26px 8px;transform:rotate(-3deg);box-shadow:7px 8px 0 #172C63}
+.hv .v{font-family:'Marker';font-size:84px;line-height:1;color:#F3EBDD;background:#C93436;border:5px solid #172C63;border-radius:16px;padding:0 26px 8px;transform:rotate(3deg);box-shadow:7px 8px 0 #172C63}
+.hv .vs{width:88px;height:88px;border-radius:50%;background:#172C63;color:#F3EBDD;font-family:'Marker';font-size:36px;display:flex;align-items:center;justify-content:center}
+.q{left:70px;width:940px;top:1135px;text-align:center;font-family:'Playfair';font-style:italic;font-weight:600;font-size:44px;line-height:1.22;color:#172C63}
+.q b{font-style:italic;font-weight:900}
+.q .g{color:#C99A12}
+.q .r{color:#C93436}
+.by{left:0;width:1080px;top:1305px;text-align:center;font-family:'Baloo';font-weight:800;font-size:24px;letter-spacing:4px;color:rgba(23,44,99,.75)}
+.ref{left:110px;width:860px;top:1375px;text-align:center;font-family:'Baloo';font-weight:600;font-size:30px;line-height:1.38;color:#172C63}
+.ref b{color:#C93436;font-weight:800}
+.keys{left:80px;width:920px;top:1560px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.k{font-family:'Marker';font-size:28px;padding:4px 18px 8px;border-radius:999px;border:4px solid #172C63;white-space:nowrap}
+.k.r{background:#C93436;color:#F3EBDD}
+.k.g{background:#F5C928;color:#172C63}
+.sig{left:0;width:1080px;top:1740px;display:flex;justify-content:center;align-items:center;gap:16px}
+.sig .dp{width:84px;height:84px;border:5px solid #172C63;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:6px 7px 0 #172C63}
+.sig .t{font-family:'Marker';font-size:44px;line-height:.95}
+.sig .tg{font-family:'Caveat';font-weight:700;font-size:32px;color:#C93436;margin-top:4px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(2029);
+const N = C.navy, G = C.gold, RD = C.red, CR = '#F3EBDD', W = '#FFFDF7';
+
+// ---- doodles (brand palette) ----
+const flame = svg(80, 100, R.path('M40 96 Q8 92 10 60 Q12 36 30 18 Q30 40 42 44 Q38 20 54 4 Q58 30 70 44 Q80 60 72 78 Q64 96 40 96 Z', { fill: G, strokeWidth: 4, stroke: N }) +
+  R.path('M40 92 Q24 88 26 70 Q28 58 38 50 Q40 64 48 66 Q58 74 54 84 Q50 92 40 92 Z', { fill: RD, strokeWidth: 3, stroke: N }));
+// Jalur Gemilang (simplified doodle)
+let fl = R.line(12, 10, 12, 250, { strokeWidth: 7 });
+for (let i = 0; i < 7; i++) fl += R.rect(14, 14 + i * 20, 190, 20, { fill: i % 2 ? W : RD, stroke: RD, strokeWidth: 1, roughness: .4 });
+fl += R.rect(14, 14, 190, 140, { fill: 'none', strokeWidth: 4 }) + R.rect(14, 14, 92, 80, { fill: N, stroke: N, roughness: .4 });
+fl += `<circle cx="50" cy="54" r="24" fill="${G}"/><circle cx="58" cy="54" r="20" fill="${N}"/>`;
+fl += `<polygon points="80,40 84,50 95,50 86,57 90,68 80,61 70,68 74,57 65,50 76,50" fill="${G}"/>`;
+const flag = svg(220, 260, fl);
+// justice scale
+const scale = svg(200, 190, R.line(100, 20, 100, 170, { strokeWidth: 7 }) + R.line(30, 50, 170, 50, { strokeWidth: 7 }) + R.ellipse(100, 176, 110, 22, { fill: N, stroke: N }) +
+  R.line(30, 50, 10, 110, { strokeWidth: 3 }) + R.line(30, 50, 50, 110, { strokeWidth: 3 }) + R.line(170, 50, 150, 110, { strokeWidth: 3 }) + R.line(170, 50, 190, 110, { strokeWidth: 3 }) +
+  R.path('M4 110 Q30 140 56 110 Z', { fill: G, strokeWidth: 4 }) + R.path('M144 110 Q170 140 196 110 Z', { fill: G, strokeWidth: 4 }) + R.circle(100, 20, 22, { fill: RD, strokeWidth: 3 }));
+// handcuffs
+const cuffs = svg(220, 120, R.circle(50, 60, 84, { fill: 'none', stroke: '#9AA3B5', strokeWidth: 14 }) + R.circle(170, 60, 84, { fill: 'none', stroke: '#9AA3B5', strokeWidth: 14 }) +
+  R.circle(50, 60, 84, { fill: 'none', strokeWidth: 3 }) + R.circle(170, 60, 84, { fill: 'none', strokeWidth: 3 }) + R.rect(36, 4, 28, 22, { fill: '#9AA3B5', strokeWidth: 3 }) + R.rect(156, 4, 28, 22, { fill: '#9AA3B5', strokeWidth: 3 }) + [0, 1, 2].map((i) => R.ellipse(98 + i * 12, 22, 16, 10, { fill: 'none', strokeWidth: 4 })).join('') + R.line(64, 18, 90, 22, { strokeWidth: 4 }) + R.line(130, 22, 156, 18, { strokeWidth: 4 }));
+// government building (dome)
+let gb = R.path('M70 80 Q110 20 150 80 Z', { fill: G, strokeWidth: 4 }) + R.line(110, 26, 110, 4, { strokeWidth: 4 }) + R.poly([[110, 4], [132, 10], [110, 16]], { fill: RD, strokeWidth: 2 });
+gb += R.rect(40, 80, 140, 18, { fill: N, stroke: N }) + R.rect(30, 150, 160, 20, { fill: N, stroke: N });
+for (const x of [52, 82, 112, 142, 168]) gb += R.rect(x - 7, 98, 14, 52, { fill: W, strokeWidth: 3 });
+const gov = svg(220, 180, gb);
+// classified documents
+const docs = svg(200, 200, `<g transform="rotate(-8 100 100)">${R.rect(30, 30, 140, 160, { fill: '#FAE6A2', strokeWidth: 4 })}</g>` + R.rect(30, 20, 140, 160, { fill: W, strokeWidth: 4 }) +
+  [60, 80, 100, 120].map((y) => R.line(48, y, 150, y, { stroke: 'rgba(23,44,99,.4)', strokeWidth: 4 })).join('') +
+  `<g transform="rotate(-14 100 130)">${R.rect(40, 112, 120, 40, { fill: 'none', stroke: RD, strokeWidth: 5 })}<text x="100" y="142" font-family="Marker" font-size="30" fill="${RD}" text-anchor="middle">SULIT</text></g>`);
+// security shield
+const shield = svg(160, 190, R.path('M80 8 L150 34 Q150 130 80 182 Q10 130 10 34 Z', { fill: N, strokeWidth: 5 }) + R.path('M80 26 L134 46 Q132 120 80 162 Q28 120 26 46 Z', { fill: 'none', stroke: G, strokeWidth: 4 }) +
+  R.path('M52 96 L74 120 L112 70', { stroke: G, strokeWidth: 10, roughness: .5 }));
+
+
+// broken justice scale: tilted beam, cracked post, one pan fallen
+const broken = svg(220, 200, R.line(100, 30, 96, 100, { strokeWidth: 7 }) + R.line(92, 108, 100, 178, { strokeWidth: 7 }) + R.path('M88 100 L106 104 L94 110', { stroke: RD, strokeWidth: 4 }) +
+  R.ellipse(100, 184, 110, 22, { fill: N, stroke: N }) + R.line(20, 46, 180, 14, { strokeWidth: 7 }) + R.circle(100, 30, 22, { fill: RD, strokeWidth: 3 }) +
+  R.line(20, 46, 4, 100, { strokeWidth: 3 }) + R.line(20, 46, 36, 100, { strokeWidth: 3 }) + R.path('M0 100 Q20 128 40 100 Z', { fill: G, strokeWidth: 4 }) +
+  R.line(180, 14, 186, 60, { strokeWidth: 3, stroke: 'rgba(23,44,99,.4)' }) + `<g transform="rotate(30 180 160)">${R.path('M150 160 Q176 186 202 160 Z', { fill: G, strokeWidth: 4 })}</g>`);
+
+// 1) Label
+add('<span class="chip">RENUNGAN KBAT SEJARAH</span>', 'top:105px;transform:rotate(-2deg)', 'abs ctr');
+
+// 2) The Batman picture (user-supplied, unaltered) as a taped photo
+add('<img src="../assets/cinematic/batman_ref.jpg">', '', 'abs frame');
+add('', 'left:290px;top:198px;transform:rotate(-12deg)', 'tape');
+add('', 'left:650px;top:190px;transform:rotate(9deg)', 'tape');
+
+// 3) Symbolic doodles around the photo
+add(flag, 'left:60px;top:250px;width:150px;transform:rotate(-8deg)');
+add(shield, 'left:880px;top:260px;width:130px;transform:rotate(8deg)');
+add(broken, 'left:40px;top:640px;width:190px;transform:rotate(-6deg)');
+add(docs, 'left:860px;top:640px;width:170px;transform:rotate(6deg)');
+
+// 4) HERO vs VILLAIN
+add('<span class="h">HERO</span><span class="vs">VS</span><span class="v">VILLAIN</span>', '', 'abs hv');
+
+// 5) Quote
+add('&ldquo;You either die a <b class="g">hero</b>, or you live long enough to see yourself become the <b class="r">villain</b>.&rdquo;', '', 'abs q');
+add('&mdash; BATMAN, <i>THE DARK KNIGHT</i> (2008)', '', 'abs by');
+
+// 6) Malay reflection
+add('Kadangkala, individu yang pernah diberi kepercayaan untuk <b>melindungi negara</b> akhirnya menjadi <b>ancaman kepada negara sendiri</b> apabila mereka mula mengkhianati amanah.', '', 'abs ref');
+
+// 7) Keywords
+add('<span class="k r">PECAH AMANAH</span><span class="k g">PENYALAHGUNAAN KUASA</span><span class="k g">RASUAH</span><span class="k r">MEMBOCORKAN MAKLUMAT SULIT</span>', '', 'abs keys');
+
+// 8) Signature
+add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali masa lalu, fahami hari ini.</div></div>', '', 'abs sig');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>
