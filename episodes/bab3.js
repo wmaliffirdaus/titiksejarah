@@ -58,10 +58,21 @@ export const CH1 = {
 const LRED = '#EBA9A3', LNAVY = '#3F5DA8', STONE = '#E2D7C0', KHAKI = '#C9B98A';
 
 // Page heading (top of the notebook page).
-export const head = (S, html, o = {}) => S.text(html, { size: 'h2', x: 70, y: 295, w: 940, at: 0, d: -0.3, ...o });
+export const head = (S, html, o = {}) => S.wide
+  ? S.text(html, { size: 'h2', x: 70, y: 130, w: 1780, at: 0, d: -0.3, ...o, ...(o.wide || {}) })
+  : S.text(html, { size: 'h2', x: 70, y: 295, w: 940, at: 0, d: -0.3, ...o });
 
 // "Ini Titik Sejarah, Subtopik 3.x: …" title card with the official mascot (DP image, unaltered).
 export function titleCard(S, D, no, html, o = {}) {
+  if (S.wide) {   // 16:9: mascot left, pill + title right
+    S.mascot({ x: 200, y: 230, w: 400, at: 0, d: 0.6 });
+    S.add(`<span class="pill">${no}</span>`, { anim: 'pop', x: 720, y: 230, w: 1100, at: 0, d: -0.3 });
+    const nl = (html.match(/<br>/g) || []).length + 1, fsz = Math.round((o.fs || 66) * 1.05);
+    S.text(`<span style="font-size:${fsz}px;line-height:1.1">${html}</span>`, { size: 'h2', x: 720, y: 330, w: 1120, at: 0, dur: 1.4 });
+    S.svg(D.underline(560), { x: 720, y: o.wuy || Math.round(350 + nl * fsz * 1.12), w: 560, at: 0, d: 1.3, dur: 0.5 });
+    if (o.sub) S.text(o.sub, { size: 'label', x: 720, y: (o.wuy || 640) + 60, w: 1120, at: 0, d: 0.9, style: 'font-size:40px' });
+    return;
+  }
   S.add(`<div style="text-align:center"><span class="pill">${no}</span></div>`, { anim: 'pop', x: 40, y: 330, w: 1000, at: 0, d: -0.3 });
   S.text(`<span style="font-size:${o.fs || 66}px;line-height:1.1">${html}</span>`, { size: 'h2', x: 40, y: 430, w: 1000, align: 'center', at: 0, dur: 1.4 });
   S.svg(D.underline(520), { x: 280, y: o.uy || 720, w: 520, at: 0, d: 1.3, dur: 0.5 });
@@ -70,6 +81,17 @@ export function titleCard(S, D, no, html, o = {}) {
 
 // Numbered rows (list / timeline). items: [badge, html, at, color?]. Badge in a circle (short) or pill (dates).
 export function rows(S, items, o = {}) {
+  if (S.wide) {   // 16:9: one column up to 5 rows, otherwise two columns; fits y 240–880 unless o.wide overrides
+    const w = o.wide || {}, n = items.length, cols = w.cols || (n > 5 ? 2 : 1), per = Math.ceil(n / cols);
+    const x0 = w.x0 ?? 70, W = w.w ?? 1780, y0 = w.y0 ?? 250, colW = (W - (cols - 1) * 40) / cols;
+    const gap = w.gap ?? Math.min(150, (w.h ?? 630) / per), bw = w.bw ?? Math.min(o.bw ?? 200, 260), fs = w.fs ?? o.fs ?? 40;
+    items.forEach(([b, html, at, c], i) => {
+      const col = Math.floor(i / per), y = y0 + (i % per) * gap, x = x0 + col * (colW + 40), clr = c || (i % 2 ? NAVY : RED);
+      S.add(`<div style="width:${bw}px;min-height:${Math.min(96, gap - 14)}px;border-radius:${bw > 140 ? '22px' : '50%'};background:${clr};border:5px solid #172C63;display:flex;align-items:center;justify-content:center;text-align:center;font-family:Marker;font-size:${b.length > 9 ? 30 : 38}px;line-height:1.05;color:#F5C928;padding:6px;box-sizing:border-box">${b}</div>`, { anim: 'pop', x, y, w: bw, at, d: o.d ?? 0 });
+      S.card(`<div class="t-body" style="font-size:${fs}px;line-height:1.15">${TSfmt(html)}</div>`, { anim: 'slideR', x: x + bw + 20, y: y - 6, w: colW - bw - 20, at, d: (o.d ?? 0) + 0.15, pad: '12px 22px', rot: i % 2 ? 0.6 : -0.6, sfx: 'swish' });
+    });
+    return;
+  }
   const y0 = o.y0 ?? 410, gap = o.gap ?? 165, bw = o.bw ?? 200, fs = o.fs ?? 40;
   items.forEach(([b, html, at, c], i) => {
     const y = y0 + i * gap, col = c || (i % 2 ? NAVY : RED);
@@ -81,6 +103,12 @@ const TSfmt = (s) => String(s).replace(/\*\*(.+?)\*\*/g, '<span class="hl">$1</s
 
 // Two-column comparison cards.
 export function duo(S, a, b, o = {}) {
+  if (S.wide) {
+    const w = o.wide || {}, y = w.y ?? 250, x0 = w.x0 ?? 70, W = w.w ?? 1780, cw = (W - 60) / 2, fs = w.fs ?? (o.fs || 38) + 4;
+    S.card(`<div class="t-h3 red" style="text-align:center">${a[0]}</div><div class="t-body" style="font-size:${fs}px;line-height:1.18">${TSfmt(a[1])}</div>`, { anim: 'slideL', x: x0, y, w: cw, at: a[2], rot: -1 });
+    S.card(`<div class="t-h3 red" style="text-align:center">${b[0]}</div><div class="t-body" style="font-size:${fs}px;line-height:1.18">${TSfmt(b[1])}</div>`, { anim: 'slideR', x: x0 + cw + 60, y, w: cw, at: b[2], rot: 1 });
+    return;
+  }
   const y = o.y ?? 420, h = o.h ?? '';
   S.card(`<div class="t-h3 red" style="text-align:center">${a[0]}</div><div class="t-body" style="font-size:${o.fs || 38}px;line-height:1.18">${TSfmt(a[1])}</div>`, { anim: 'slideL', x: 50, y, w: 480, at: a[2], rot: -1.2, style: h });
   S.card(`<div class="t-h3 red" style="text-align:center">${b[0]}</div><div class="t-body" style="font-size:${o.fs || 38}px;line-height:1.18">${TSfmt(b[1])}</div>`, { anim: 'slideR', x: 550, y, w: 480, at: b[2], rot: 1.2, style: h });
@@ -89,6 +117,16 @@ export function duo(S, a, b, o = {}) {
 // Conclusion page: keyword pills + navy summary card + mascot + "Seterusnya" card.
 export function kesimpulan(S, D, pills, summary, next, o = {}) {
   head(S, 'Kesimpulan');
+  if (S.wide) {   // 16:9: pills + summary left, mascot + "Seterusnya" right
+    pills.forEach(([k, at], i) => S.add(`<span class="pill" style="font-size:${k.length > 16 ? 28 : 32}px;white-space:nowrap;background:${i % 2 ? '#FFFDF7' : '#F5C928'}">${k}</span>`, { anim: 'pop', x: 70 + (i % 3) * 380, y: 250 + Math.floor(i / 3) * 96, w: 380, at }));
+    const yS = 280 + Math.ceil(pills.length / 3) * 96;
+    S.card(`<div class="t-h3" style="text-align:center;color:#F5C928;font-size:46px">${summary[0]}</div>`, { color: 'navy', anim: 'stamp', x: 70, y: yS, w: 1110, at: summary[1] });
+    if (next) {
+      S.mascot({ x: 1340, y: 190, w: 330, at: next[1], d: -0.2 });
+      S.card(`<div class="t-label red">Seterusnya</div><div class="t-h3" style="font-size:46px">${next[0]}</div>`, { x: 1250, y: 600, w: 600, at: next[1], d: 0.3 });
+    }
+    return;
+  }
   pills.forEach(([k, at], i) => S.add(`<span class="pill" style="font-size:${k.length > 14 ? 26 : 30}px;white-space:nowrap;background:${i % 2 ? '#FFFDF7' : '#F5C928'}">${k}</span>`, { anim: 'pop', x: 50 + (i % 3) * 335, y: 400 + Math.floor(i / 3) * 92, w: 335, at }));
   const yS = 420 + Math.ceil(pills.length / 3) * 92;
   S.card(`<div class="t-h3" style="text-align:center;color:#F5C928;font-size:44px">${summary[0]}</div>`, { color: 'navy', anim: 'stamp', x: 80, y: yS, w: 920, at: summary[1] });
@@ -173,6 +211,17 @@ export function radio(D) {
 // question card, options A–C, 3-2-1 countdown during a 3.4 s pause, tick on the right answer, answer stamp.
 // items: [{ q: question (spoken + shown), opts: [A, B, C], a: correct option text, say?: spoken answer }]
 export function quiz(S, D, n, q, a, opts, total = 3) {
+  if (S.wide) {   // 16:9: question across the top, options below, countdown top-right
+    S.add(`<span class="pill" style="font-size:36px">KUIZ · SOALAN ${n}/${total}</span>`, { anim: 'pop', x: 70, y: 135, w: 600, at: 0, d: -0.3 });
+    S.card(`<div class="t-h3" style="font-size:${q.length > 80 ? 46 : 52}px">${q}</div>`, { tear: true, anim: 'slideU', x: 70, y: 220, w: 1560, at: 0, d: 0.1 });
+    opts.forEach((o, i) => S.card(`<div class="t-body" style="font-size:44px"><b>${'ABC'[i]}.</b> ${o}</div>`, { anim: 'slideR', x: 160, y: 470 + i * 118, w: 1300, at: 0, d: 1.2 + i * 0.3, pad: '10px 24px', notape: true, sfx: 'swish' }));
+    ['3', '2', '1'].forEach((c, i) => S.add(`<div style="width:150px;height:150px;border-radius:50%;background:#F5C928;border:6px solid #172C63;display:flex;align-items:center;justify-content:center;font-family:Marker;font-size:88px;color:#172C63">${c}</div>`, { anim: 'pop', x: 1690, y: 200, w: 150, at: 0.999, d: 0.15 + i, out: { at: 0.999, d: 1.1 + i }, sfx: 'pop' }));
+    const ai = opts.indexOf(a);
+    S.add(D.check(), { anim: 'pop', x: 1480, y: 474 + ai * 118, w: 90, at: 1, sfx: 'ding' });
+    const lab = `JAWAPAN: ${'ABC'[ai]} · ${a}`;
+    S.stamp(lab, { x: 160, y: 830, w: 1300, at: 1, d: 0.1, fs: lab.length > 40 ? 40 : 46, rot: -2, style: 'text-align:center;white-space:nowrap' });
+    return;
+  }
   S.add(`<span class="pill" style="font-size:36px">KUIZ · SOALAN ${n}/${total}</span>`, { anim: 'pop', x: 60, y: 300, w: 520, at: 0, d: -0.3 });
   S.card(`<div class="t-h3" style="font-size:${q.length > 80 ? 44 : 50}px">${q}</div>`, { tear: true, anim: 'slideU', x: 60, y: 390, w: 960, at: 0, d: 0.1 });
   opts.forEach((o, i) => S.card(`<div class="t-body" style="font-size:40px"><b>${'ABC'[i]}.</b> ${o}</div>`, { anim: 'slideR', x: 100, y: 700 + i * 130, w: 880, at: 0, d: 1.2 + i * 0.3, pad: '10px 22px', notape: true, sfx: 'swish' }));
@@ -193,4 +242,49 @@ export function quizScenes(items) {
     board: { name: `Kuiz ${i + 1}/${items.length}`, visual: 'Kad soalan kertas koyak; tiga pilihan A–C; undur 3-2-1 semasa jeda; tanda semak pada jawapan betul; cop jawapan.', doodle: 'Bulatan undur masa, tanda semak, cop.', text: `SOALAN ${i + 1}/${items.length} · ${it.q} · ${it.opts.map((o, k) => 'ABC'[k] + '. ' + o).join(' · ')} · JAWAPAN: ${'ABC'[it.opts.indexOf(it.a)]}`, anim: 'Soalan naik; pilihan meluncur; undur 3-2-1; jawapan dicop dengan ding.' },
     draw(S, { D }) { quiz(S, D, i + 1, it.q, it.a, it.opts, items.length); },
   }));
+}
+
+// ---------------------------------------------------------------------------------------------
+// 16:9 YouTube adaptation (user, 2 Dec 2026): reuse an episode's scenes and narration lines UNCHANGED (cached voice = 0 credits)
+// and give every scene a widescreen draw. Scenes whose draw only uses wide-aware helpers may be listed in `auto`.
+const AUTO = new Set(['tajuk', 'kesimpulan', 'kuiz1', 'kuiz2', 'kuiz3', 'akhir']);
+export function widescreen(base, draws, o = {}) {
+  const scenes = base.scenes.map((s) => {
+    if (draws[s.id]) return { ...s, draw: draws[s.id] };
+    if (AUTO.has(s.id) || (o.auto || []).includes(s.id)) return s;
+    throw new Error(`widescreen(${base.id}): no 16:9 layout for scene "${s.id}"`);
+  });
+  return { ...base, ...o.meta, format: 'wide', scenes };
+}
+
+// Chapter progress card shown briefly between subtopics in the YouTube chapter video (not a permanent panel).
+const SUBT = ['Nasionalisme sebelum Perang', 'Latar Belakang Perang Dunia', 'Perang Dunia Kedua', 'PD2 di Asia Pasifik', 'Kedatangan Jepun', 'Dasar Pendudukan Jepun', 'Menentang Jepun', 'Nasionalisme Tempatan', 'Selepas Jepun Kalah'];
+export function petaBab(n, label) {
+  return {
+    id: `peta-${n}`, chrome: false, bg: 'dots', transition: 'wipe', lines: [], minDur: 2.9,
+    board: { name: `Peta bab · ${label}`, visual: 'Kad kemajuan bab: 9 bulatan subtopik, yang semasa disorot merah; tajuk subtopik seterusnya.', doodle: 'Bulatan bernombor, garis putus-putus.', text: `BAB 3 · ${label}`, anim: 'Bulatan pop; bulatan semasa pulse.' },
+    draw(S) {
+      S.add(`<div style="text-align:center"><span class="pill" style="font-size:40px">BAB 3 · KONFLIK DUNIA &amp; PENDUDUKAN JEPUN</span></div>`, { anim: 'pop', at: 'start', d: -0.3, x: 60, y: 150, w: 1800 });
+      S.add(`<svg viewBox="0 0 1700 20"><line x1="10" y1="10" x2="1690" y2="10" stroke="${NAVY}" stroke-width="6" stroke-dasharray="8 18" stroke-linecap="round"/></svg>`, { anim: 'wipe', at: 'start', d: -0.2, dur: 0.8, x: 110, y: 395, w: 1700, sfx: false });
+      SUBT.forEach((t, i) => {
+        const cur = i + 1 === n, done = i + 1 < n, x = 110 + i * 205;
+        S.add(`<div style="width:${cur ? 150 : 120}px;height:${cur ? 150 : 120}px;border-radius:50%;background:${cur ? RED : done ? GOLD : '#FFFDF7'};border:6px solid ${NAVY};display:flex;align-items:center;justify-content:center;font-family:Marker;font-size:${cur ? 52 : 42}px;color:${cur ? '#FFFDF7' : NAVY}">3.${i + 1}</div>`, { anim: 'pop', at: 'start', d: i * 0.06, x: cur ? x - 15 : x, y: cur ? 330 : 345, w: cur ? 150 : 120, sfx: cur ? 'pop' : false, pulse: cur ? [{ at: 'start', d: 1.1 }] : [] });
+      });
+      S.add(`<div class="t-title" style="text-align:center;font-size:68px;white-space:nowrap">${n <= 9 ? `Subtopik 3.${n}` : 'Ulang Kaji'}: <span class="red">${label}</span></div>`, { anim: 'wipe', at: 'start', d: 0.7, dur: 0.8, x: 60, y: 560, w: 1800, sfx: false });
+    },
+  };
+}
+
+// One continuous chapter video from several widescreen episodes: keeps each scene's header and source line, drops the
+// intermediate end cards, and inserts a short chapter-progress card before each subtopic.
+export function chapterVideo(meta, parts) {
+  const scenes = [];
+  parts.forEach(({ ep, peta }, k) => {
+    if (peta) scenes.push({ ...petaBab(peta[0], peta[1]), header: ep.header, src: ep.src });
+    ep.scenes.forEach((s) => {
+      if (s.id === 'akhir' && k < parts.length - 1) return;
+      scenes.push({ ...s, id: `${ep.id}-${s.id}`, header: ep.header, src: s.src || ep.src });
+    });
+  });
+  return { ...parts[0].ep, ...meta, format: 'wide', scenes };
 }

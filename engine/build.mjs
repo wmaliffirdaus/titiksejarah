@@ -177,7 +177,7 @@ async function buildEpisode(id, srv, browser) {
   // ---- browser: events (sfx) + stills/frames
   const base = `http://127.0.0.1:${srv.address().port}/engine/player.html`;
   const openPage = async (br) => {
-    const page = await br.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
+    const page = await br.newPage({ viewport: ep.format === 'wide' ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
     page.on('pageerror', (e) => console.error('[page error]', e.message));
     page.on('console', (m) => { if (m.type() === 'error') console.error('[console]', m.text()); });
     await page.goto(base);
@@ -267,7 +267,7 @@ function writeDocs(id, ep, scenes, tl, events) {
   const srt = tl.subs.map((s, i) => `${i + 1}\n${srtTime(s.start)} --> ${srtTime(s.end)}\n${plain(s.text)}\n`).join('\n');
   fs.writeFileSync(path.join(OUT, 'subtitles', ep.file + '.srt'), srt);
   let md = `# Storyboard – Episod ${id}: ${ep.title}\n\n`;
-  md += `> Fail: \`output/${ep.file}.mp4\` · Tempoh sebenar: **${mmss(tl.duration)}** (${tl.duration.toFixed(1)} s) · 1080×1920, 9:16, ${FPS} fps\n\n`;
+  md += `> Fail: \`output/${ep.file}.mp4\` · Tempoh sebenar: **${mmss(tl.duration)}** (${tl.duration.toFixed(1)} s) · ${ep.format === 'wide' ? '1920×1080, 16:9' : '1080×1920, 9:16'}, ${FPS} fps\n\n`;
   md += `**Muzik latar (keseluruhan episod):** ${ep.musicNote || 'Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.'}\n\n`;
   scenes.forEach((s, i) => {
     const st = tl.scenes[i];

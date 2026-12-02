@@ -65,6 +65,9 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   publish fixed cut-offs (they change yearly) → always label as ANGGARAN.
 - User has uploaded Bab 3 · 3.1 to TikTok (19 Nov 2026).
   Optional short 3.1 teasers in `output/shorts/`.
+- **YouTube 16:9 Bab 3 (user brief 2 Dec 2026, notes in `docs/youtube/`)**: new 16:9 template from the brand (no Bab 1/2 YouTube
+  version exists); same narration (0 credits) re-laid out per scene via `widescreen()`; chapter content only; Chapter 1 pace.
+  Pilot `output/YT_Bab3_PILOT_Intro_3.1.mp4` done — wait for user approval before building 3.2–3.9 + Revision.
 - NEXT: Chapter 4 (Bab 4 p.92) when the user asks — same long-form format; read the Drive notes + textbook pages first.
 - Credit protection: every ElevenLabs reply is stored in `voice/eleven/`, every finished line in `voice/lines/` — re-renders cost 0 credits;
   only new/changed narration costs credits.
