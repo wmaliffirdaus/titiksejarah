@@ -51,11 +51,9 @@ const land = window.topojson.feature(topo, topo.objects.land);
 await document.fonts.ready;
 setSeed(7);
 const ep = new URLSearchParams(location.search).get('ep');
-const common = (n, sub, tot = '6', bab = 1) => {
-  add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
-  add(`<div class="chip">SEJARAH TING. 4 · ${typeof bab === 'number' ? 'BAB ' + bab : bab}</div>`, '', 'abs top');
-  add(`<span style="font-size:30px">EP</span><b>${n}</b>${tot ? `<span style="font-size:26px">/ ${tot}</span>` : ''}`, '', 'abs ep');
-const common = (n, sub, tot = '6', chip = 'SEJARAH TING. 4 · BAB 1', pre = 'EP') => {
+const common = (n, sub, tot = '6', bab = 1, pre = 'EP') => {
+  // bab: chapter number (8), 'BAB 3' style label, or a full chip text such as 'TIPS SPM · SEJARAH'
+  const chip = typeof bab === 'number' ? 'SEJARAH TING. 4 · BAB ' + bab : /^BAB /.test(bab) ? 'SEJARAH TING. 4 · ' + bab : bab;
   add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
   add(`<div class="chip">${chip}</div>`, '', 'abs top');
   add(`<span style="font-size:30px">${pre}</span><b>${n}</b>${tot ? `<span style="font-size:26px">/ ${tot}</span>` : ''}`, '', 'abs ep');
@@ -360,6 +358,7 @@ const S = {
     add('<div class="stamp" style="font-size:96px;transform:rotate(-7deg);background:#FFFDF7">RM49.90</div>', 'left:470px;top:1120px');
     add('Nota · Bank Soalan · Peta Minda', 'top:1335px', 'abs sub');
     add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+  },
   'tips01': () => {
     common(1, 'Active Recall · Blurting · Feynman · Spaced Repetition', '', 'TIPS SPM · SEJARAH', 'TIPS');
     add('BELAJAR<br><span class="red">SEJARAH</span><br><span class="hl">MASA SINGKAT?</span>', 'top:420px;font-size:112px', 'abs head');

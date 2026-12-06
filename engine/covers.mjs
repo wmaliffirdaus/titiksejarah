@@ -25,18 +25,13 @@ for (const [i, n] of B3.entries()) names['b3-' + String(i + 1).padStart(2, '0')]
 names['b3-04b'] = '04B_Bab3_Episod_Tambahan_Patriotisme_Rasisme_Fasisme';
 names['spm26'] = '02B_Episod_Khas_Analisis_Topik_SPM2026_Sejarah';
 names['gred26'] = '07B_Episod_Khas_Anggaran_Markah_Gred_SPM2026_Sejarah';
+names['tips01'] = 'T01_Tips_Belajar_Sejarah_Masa_Singkat';
+names['promo'] = 'PROMO01_Bahan_Ulang_Kaji_Sejarah_SPM';
 const only = process.argv[2];   // e.g. 'b3' renders only keys starting with b3
-const names = { 'tips01': 'T01_Tips_Belajar_Sejarah_Masa_Singkat', '03s': '03_Bab1_1.2A_Kampung_Nelayan_Jadi_Empayar', '02a': '02_Bab1_1.1A_Siapa_Lebih_Dulu', '01': '01_Bab1_Introduction', '02': '02_Bab1_Subtopik_1.1', '03': '03_Bab1_Subtopik_1.2', '04': '04_Bab1_Subtopik_1.3', '05': '05_Bab1_Subtopik_1.4', '06': '06_Bab1_Complete_Revision' };
 const br = await chromium.launch();
 const page = await br.newPage({ viewport: { width: 1080, height: 1920 } });
 page.on('pageerror', (e) => console.error('[page error]', e.message));
 for (const ep of Object.keys(names).filter((k) => !only || k.startsWith(only))) {
-const names = { promo: 'PROMO01_Bahan_Ulang_Kaji_Sejarah_SPM', '03s': '03_Bab1_1.2A_Kampung_Nelayan_Jadi_Empayar', '02a': '02_Bab1_1.1A_Siapa_Lebih_Dulu', '01': '01_Bab1_Introduction', '02': '02_Bab1_Subtopik_1.1', '03': '03_Bab1_Subtopik_1.2', '04': '04_Bab1_Subtopik_1.3', '05': '05_Bab1_Subtopik_1.4', '06': '06_Bab1_Complete_Revision' };
-const br = await chromium.launch();
-const page = await br.newPage({ viewport: { width: 1080, height: 1920 } });
-page.on('pageerror', (e) => console.error('[page error]', e.message));
-const only = process.argv.slice(2);   // e.g. node engine/covers.mjs promo
-for (const ep of Object.keys(names).filter((k) => !only.length || only.includes(k))) {
   await page.goto(`http://127.0.0.1:${srv.address().port}/engine/cover.html?ep=${ep}`, { waitUntil: 'networkidle' });
   await page.waitForFunction(() => window.__done === true);
   await page.screenshot({ path: path.join(out, `${names[ep]}_cover.jpg`), type: 'jpeg', quality: 92 });
