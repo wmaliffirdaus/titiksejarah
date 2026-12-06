@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah Kuiz Sudah Diupload</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63;font-family:'Baloo'}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 58px,rgba(201,52,54,.4) 58px,rgba(201,52,54,.4) 61px,transparent 61px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.chip{display:inline-block;background:#C93436;color:#F3EBDD;font-family:'Marker';font-size:44px;padding:6px 30px 10px;border-radius:14px;border:4px solid #172C63;box-shadow:6px 7px 0 #172C63}
+.h1{font-family:'Marker';font-size:68px;line-height:1;white-space:nowrap}
+.big{font-family:'Marker';font-size:94px;line-height:1;white-space:nowrap;color:#C93436;text-shadow:9px 10px 0 #172C63}
+.hl{background:linear-gradient(to bottom,transparent 52%,#F5C928 52%,#F5C928 94%,transparent 94%);padding:0 14px}
+.vid{left:315px;top:500px;width:450px;box-sizing:border-box;padding:14px;background:#172C63;border-radius:26px;box-shadow:12px 14px 0 #F5C928;transform:rotate(-2.5deg)}
+.vid img{display:block;width:100%;border-radius:16px}
+.play{position:absolute;left:83%;top:84%;width:130px;height:130px;margin:-65px 0 0 -65px;border-radius:50%;background:#C93436;border:7px solid #F3EBDD;box-shadow:0 7px 0 #172C63;display:flex;align-items:center;justify-content:center}
+.play::after{content:'';margin-left:12px;border-left:44px solid #F3EBDD;border-top:27px solid transparent;border-bottom:27px solid transparent}
+.tape{position:absolute;width:150px;height:44px;background:rgba(243,235,221,.92);border:2px solid rgba(23,44,99,.15)}
+.new{left:700px;top:470px;font-family:'Marker';font-size:44px;color:#F3EBDD;background:#C93436;border:5px solid #F5C928;border-radius:50%;width:150px;height:150px;display:flex;align-items:center;justify-content:center;transform:rotate(12deg);box-shadow:6px 7px 0 #172C63;line-height:1}
+.acts{left:90px;width:900px;display:flex;justify-content:center;gap:26px}
+.act{display:flex;align-items:center;gap:14px;background:#FFFDF7;border:5px solid #172C63;border-radius:22px;box-shadow:8px 9px 0 #172C63;padding:12px 26px 14px;font-family:'Marker';font-size:46px;line-height:1}
+.act svg{width:64px;display:block}
+.sub{font-family:'Caveat';font-weight:700;font-size:50px;color:#C93436;line-height:1.1}
+.foot{left:0;width:1080px;top:1745px;display:flex;justify-content:center;align-items:center;gap:18px}
+.foot .dp{width:96px;height:96px;border:5px solid #172C63;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:6px 7px 0 #172C63;flex:none}
+.foot .t{font-family:'Marker';font-size:44px;line-height:.95}
+.foot .tg{font-family:'Caveat';font-weight:700;font-size:32px;color:#C93436;margin-top:4px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(1249);
+
+// 1) Sunburst + header
+add(D.burst(), 'left:-460px;top:-40px;width:2000px;opacity:.75', 'abs');
+add('<span class="chip">VIDEO BARU!</span>', 'top:140px;transform:rotate(-2deg)', 'abs ctr');
+add('KUIZ <span class="red">SEJARAH</span>', 'top:250px;transform:rotate(-2deg)', 'abs ctr h1');
+add('<span class="hl">SOALAN 1–8</span>', 'top:340px;transform:rotate(-2deg);font-size:96px', 'abs ctr h1');
+
+// 2) The episode cover as a video thumbnail (unaltered image)
+add('<img src="../assets/episod/kuiz1_cover.jpg"><div class="play"></div>', '', 'abs vid');
+add('', 'left:330px;top:485px;transform:rotate(-14deg)', 'tape');
+add('', 'left:600px;top:472px;transform:rotate(10deg)', 'tape');
+add('BARU!', '', 'abs new');
+add(D.star(C.gold), 'left:110px;top:620px;width:110px;transform:rotate(-14deg)');
+add(D.star(C.red), 'left:150px;top:1050px;width:76px;transform:rotate(10deg)');
+add(D.star(C.navy), 'left:850px;top:1100px;width:70px;transform:rotate(-8deg)');
+
+// 3) SUDAH KELUAR!
+add('SUDAH DIUPLOAD!', 'top:1350px;transform:rotate(-2deg)', 'abs ctr big');
+
+// 4) Like + share
+const heart = svg(70, 64, R.path('M35 60 Q4 40 4 22 Q4 4 20 4 Q31 4 35 16 Q39 4 50 4 Q66 4 66 22 Q66 40 35 60 Z', { fill: C.red, strokeWidth: 3 }));
+const share = svg(70, 64, R.path('M6 58 Q10 26 40 22 L40 6 L66 30 L40 54 L40 38 Q20 38 6 58 Z', { fill: C.gold, strokeWidth: 3 }));
+add(`<div class="act">${heart}LIKE</div><div class="act">${share}SHARE</div>`, 'top:1490px', 'abs acts');
+add('kepada rakan-rakan! Jom uji kefahaman Sejarah korang.', 'top:1610px;font-size:42px', 'abs ctr sub');
+
+// 5) Brand
+add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs foot');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>
