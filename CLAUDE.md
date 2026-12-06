@@ -136,6 +136,9 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - The user has released all Chapter 1 and Chapter 2 videos themselves.
 - NEXT: **Chapter 3** — wait for the user to resume. Before scripting, get the Chapter 3 contents/subtopic list from the user
   (textbook pages are not reachable from this environment); do not guess topics.
+- Standalone study-tips series (user request, 2026-11-24): **TIPS SPM #1** `episodes/eptips01.js` →
+  `output/T01_Tips_Belajar_Sejarah_Masa_Singkat.mp4` (59.5 s, normal pace: `tempo: 1.0` — user said the 1.1 stretch was too fast; notebook look, santai tone; sheet `docs/TIPS01_Production.md`).
+  Build with `TS_TTS=eleven node engine/build.mjs tips01`. Does not change the Chapter 3 order.
 - Unfinished draft: `episodes/ep04d.js` (1.2 Part 2 documentary draft) — superseded; voice lines already paid and stored in `voice/`.
 - Chapter 1 and Chapter 2 released by the user.
 - **Chapter 3: COMPLETE — all 11 long-form videos rendered, QC passed (15 Nov 2026).** 17 Nov 2026: subtopic quizzes added and

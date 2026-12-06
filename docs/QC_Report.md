@@ -19,6 +19,8 @@ Generated automatically by `python3 engine/qc.py` (ffprobe + ffmpeg ebur128 + fu
 | `02_Bab6_Subtopik_6.1.mp4` | 3:45 | 30 | 24.9 MB | -14.3 LUFS | -1.1 dBTP | ✅ LULUS |
 | `02_Bab7_Subtopik_7.1.mp4` | 2:25 | 30 | 16.4 MB | -14.6 LUFS | -1.3 dBTP | ✅ LULUS |
 | `02_Bab8_Subtopik_8.1.mp4` | 2:24 | 30 | 15.9 MB | -14.4 LUFS | -1.2 dBTP | ✅ LULUS |
+| `02_Bab1_1.1A_Siapa_Lebih_Dulu.mp4` | 0:46 | 30 | 19.5 MB | -14.5 LUFS | -1.3 dBTP | ✅ LULUS |
+| `02_Bab1_Subtopik_1.1.mp4` | 5:11 | 30 | 34.3 MB | -14.4 LUFS | -1.1 dBTP | ✅ LULUS |
 | `03_Bab1_1.2A_Kampung_Nelayan_Jadi_Empayar.mp4` | 0:53 | 30 | 21.7 MB | -14.5 LUFS | -1.3 dBTP | ✅ LULUS |
 | `03_Bab1_Subtopik_1.2.mp4` | 3:51 | 30 | 24.7 MB | -14.5 LUFS | -1.3 dBTP | ✅ LULUS |
 | `03_Bab4_Subtopik_4.2.mp4` | 5:12 | 30 | 33.4 MB | -14.3 LUFS | -1.2 dBTP | ✅ LULUS |
@@ -72,6 +74,7 @@ Generated automatically by `python3 engine/qc.py` (ffprobe + ffmpeg ebur128 + fu
 | `09_Bab3_Subtopik_3.8.mp4` | 4:49 | 30 | 24.8 MB | -14.4 LUFS | -1.2 dBTP | ✅ LULUS |
 | `10_Bab3_Subtopik_3.9.mp4` | 4:46 | 30 | 25.4 MB | -14.3 LUFS | -1.2 dBTP | ✅ LULUS |
 | `11_Bab3_Complete_Revision.mp4` | 4:24 | 30 | 23.1 MB | -14.5 LUFS | -1.1 dBTP | ✅ LULUS |
+| `T01_Tips_Belajar_Sejarah_Masa_Singkat.mp4` | 0:59 | 30 | 21.9 MB | -14.8 LUFS | -1.6 dBTP | ✅ LULUS |
 
 **Semakan setiap fail:** 1080×1920 · 9:16 · H.264/yuv420p · AAC stereo · Loudness −14±1.5 LUFS · True peak ≤ −1 dBTP · Full decode OK · SRT present
 
