@@ -82,6 +82,15 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   8.4 Kabinet Pertama. Lengths: 01 1:27 · 02 2:24 · 03 2:22 · 04 1:57 · 05 1:38 · 06 2:18. QC pass (EP4 audio −0.3 dB for ≤ −1 dBTP).
   ~8.1k ElevenLabs characters; the key still worked on 2026-12-01. Covers b8_01…b8_06, captions in docs/Bab8_Thumbnail_Caption.md.
   NEXT: Chapter 9 Perlembagaan Persekutuan Tanah Melayu 1957 (p.214, online 222; Drive notes "Nota T4 – Bab 09", id 19SEZJsKdLfa7y6gc55Kg0nzQDjHoUf1M).
+- **SERI BARU: "Titik Sejarah – Episod Latihan Kertas 1" (2026-12-06)** — Set 01 = `T5_Paper1_Set01_Questions.pdf` + `..._AnswerScheme.pdf` (Drive folder
+  `1--VJy_yVHZ1MoZjtIgzPdAB4VqF7kQUC`; "Set 1" there = `T5_Paper1_Set01`; GAB_ sets start at 11). 40 soalan → 5 bahagian × 8 soalan, ~8 min each.
+  Format: per soalan 2 babak (kad soalan + masa berfikir 6 s ➜ jawapan, pangkah pilihan salah ikut penerangan, kad "Kenapa?" + "Tip SPM").
+  Code: `episodes/k1lib.js` (renderer, auto-fit fonts), data `episodes/k1set01_data1..5.js` (single source of truth), wrappers `episodes/eplk1_s01_p1..p5.js`
+  (id `lk1_s01_pN`), script doc generator `node engine/k1doc.mjs` ➜ `docs/Latihan_K1_Set01_Skrip.md`, captions `docs/Latihan_K1_Set01_Thumbnail_Caption.md`,
+  covers `lk1_p1..p5`. Questions copied from PDF via `pdftotext -layout` (the Drive text extractor scrambles tables). All 40 answers verified correct
+  (textbook pages: T4 offset +8, T5 offset +10; T5 book `https://online.fliphtml5.com/llasu/dxpb/files/large/<N>.webp`).
+  Titles/captions must say "Set Latihan Titik Sejarah" — NOT "soalan SPM sebenar/ramalan". ~28k ElevenLabs characters for Set 01.
+  NEXT: Set 02 (`T5_Paper1_Set02_*`) — same pipeline; check credits first.
 - **ElevenLabs key switched (2026-11-29)** to the user's second account (40k credits) via the environment network secret for
   api.elevenlabs.io (header xi-api-key). That key lacks `user_read`, so `/v1/user/subscription` returns 401 — credit balance must be checked
   by the user in the ElevenLabs dashboard. The ElevenLabs MCP connector is a separate (old) account; the build does NOT use it.
