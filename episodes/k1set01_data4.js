@@ -1,0 +1,141 @@
+// Kertas 1 · Set 01 · Soalan 25–32 (T5 Bab 3 – Bab 6). Lihat catatan di data1.
+export default [
+  {
+    n: 25, bab: `T5 Bab 3 · 3.1 Pemerintahan Beraja & Demokrasi Berparlimen`, level: `Sederhana`, dd: `palace`,
+    stem: `Undang-Undang Tubuh Kerajaan Johor 1895 dan Undang-Undang Bagi Diri Kerajaan Terengganu 1911 diperkenalkan sebelum Perang Dunia Kedua. Apakah kepentingan undang-undang tersebut?`,
+    opts: [`Menyerlahkan ciri Raja Berperlembagaan dan menghalang pengaruh British`, `Menyerahkan kuasa raja kepada Residen British`, `Menubuhkan Majlis Raja-Raja`, `Menyatukan Johor dengan Terengganu`], ans: 0,
+    ver: `Skema (T5 hlm. 39): Johor 1895 & Terengganu 1911 — menyerlahkan ciri Raja Berperlembagaan, menghalang pengaruh British. (Majlis Raja-Raja ditubuhkan 1948: Buku Teks T5 hlm. 43.)`,
+    say: {
+      q: `Soalan dua puluh lima. Undang-Undang Tubuh Kerajaan Johor 1895, dan Undang-Undang Bagi Diri Kerajaan Terengganu 1911, diperkenalkan sebelum Perang Dunia Kedua. Apakah kepentingan undang-undang tersebut?`,
+      a: [
+        { t: `Jawapannya A! Dua undang-undang itu menyerlahkan ciri Raja Berperlembagaan dan bertujuan menghalang pengaruh British. Raja kekal sebagai pemerintah berdaulat.` },
+        { t: `B salah. Kuasa raja tidak diserahkan kepada Residen British; sebaliknya undang-undang ini menghalang pengaruh British.`, cross: [1] },
+        { t: `C dan D salah. Majlis Raja-Raja ditubuhkan pada 1948, dan Johor tidak disatukan dengan Terengganu.`, cross: [2, 3] },
+        { t: `Tip: dua undang-undang tubuh negeri ini ialah bukti awal Raja Berperlembagaan di negeri Melayu. Johor 1895, Terengganu 1911.`, tip: true },
+      ],
+    },
+    why: `Johor 1895 &amp; Terengganu 1911 = <b>Raja Berperlembagaan</b> + halang pengaruh <b>British</b>`,
+    tip: `Johor = <b>1895</b> · Terengganu = <b>1911</b>`,
+  },
+  {
+    n: 26, bab: `T5 Bab 3 · 3.2 Sejarah Majlis Raja-Raja`, level: `Sukar`, dd: `crown`,
+    stem: `Peristiwa berikut berkaitan dengan perkembangan institusi Majlis Raja-Raja. Susun peristiwa tersebut mengikut kronologi.`,
+    pre: [[`P`, `Majlis Raja-Raja ditubuhkan secara rasmi dengan kuasa dan sekretariat`], [`Q`, `Durbar pertama diadakan di Kuala Kangsar`], [`R`, `Majlis Sultan-Sultan diperuntukkan dalam Perlembagaan Malayan Union`], [`S`, `Yang di-Pertua Negeri Sarawak dan Sabah menjadi ahli Majlis Raja-Raja`]],
+    seq: [[`Q`, `Durbar pertama, Kuala Kangsar`, `1897`], [`R`, `Majlis Sultan-Sultan (Malayan Union)`, `1946`], [`P`, `Majlis Raja-Raja rasmi`, `1948`], [`S`, `Sarawak & Sabah jadi ahli`, `1963`]], seqAt: 1,
+    opts: [`R, Q, P, S`, `Q, P, R, S`, `R, P, Q, S`, `Q, R, P, S`], ans: 3,
+    ver: `Disahkan: Buku Teks T5 hlm. 43 (Majlis Sultan-Sultan dalam Perlembagaan Malayan Union 1946; Majlis Raja-Raja rasmi 1948); Durbar 1897 & Sarawak/Sabah 1963 daripada skema.`,
+    say: {
+      q: `Soalan dua puluh enam. Susun empat peristiwa perkembangan Majlis Raja-Raja mengikut kronologi. Majlis Raja-Raja ditubuhkan secara rasmi. Durbar pertama di Kuala Kangsar. Majlis Sultan-Sultan dalam Perlembagaan Malayan Union. Dan Sarawak serta Sabah menjadi ahli.`,
+      a: [
+        { t: `Jawapannya D! Susunan yang betul ialah Q, R, P, S.` },
+        { t: `Durbar pertama diadakan di Kuala Kangsar pada 1897. Kemudian Majlis Sultan-Sultan diperuntukkan dalam Perlembagaan Malayan Union pada 1946, tetapi ia tidak pernah diwujudkan.` },
+        { t: `Majlis Raja-Raja ditubuhkan secara rasmi pada 1948, dan Yang di-Pertua Negeri Sarawak dan Sabah menjadi ahli pada 1963.` },
+        { t: `A, B dan C salah kerana susunan Durbar, Majlis Sultan-Sultan dan Majlis Raja-Raja tidak tepat.`, cross: [0, 1, 2] },
+        { t: `Tip: cari yang paling awal. Durbar 1897, iaitu Q. Pilihan A dan C terus gugur. Tinggal B dan D; bandingkan R dengan P.`, tip: true },
+      ],
+    },
+    why: `Durbar 1897 ➜ Majlis Sultan-Sultan 1946 ➜ Majlis Raja-Raja 1948 ➜ Sarawak &amp; Sabah 1963`,
+    tip: `Cari yang <b>paling awal</b> (Durbar 1897) — buang pilihan yang tidak bermula dengannya`,
+  },
+  {
+    n: 27, bab: `T5 Bab 3 · 3.3 Yang di-Pertuan Agong`, level: `Mudah`, dd: `crown`,
+    stem: `Yang di-Pertuan Agong yang pertama ialah`,
+    opts: [`Al-Sultan Abdullah`, `Tuanku Abdul Rahman ibni Almarhum Tuanku Muhammad`, `Tuanku Abdul Halim Mu'adzam Shah`, `Tuanku Syed Putra`], ans: 1,
+    ver: `Skema (T5 hlm. 39): YDPA pertama — Tuanku Abdul Rahman (Negeri Sembilan, 1957–1960); Tuanku Abdul Halim (Kedah) kelima & ke-14; Al-Sultan Abdullah (Pahang) ke-16.`,
+    say: {
+      q: `Soalan dua puluh tujuh. Siapakah Yang di-Pertuan Agong yang pertama?`,
+      a: [
+        { t: `Jawapannya B! Yang di-Pertuan Agong yang pertama ialah Tuanku Abdul Rahman ibni Almarhum Tuanku Muhammad, dari Negeri Sembilan, bagi tempoh 1957 hingga 1960.` },
+        { t: `A, C dan D bukan yang pertama. Tuanku Abdul Halim Mu'adzam Shah dari Kedah ialah yang kelima dan ke-14, manakala Al-Sultan Abdullah dari Pahang ialah yang ke-16.`, cross: [0, 2, 3] },
+        { t: `Tip: hafal tiga nombor. Pertama, Negeri Sembilan. Kelima dan ke-14, Kedah. Ke-16, Pahang.`, tip: true },
+      ],
+    },
+    why: `YDPA <b>pertama</b>: Tuanku Abdul Rahman (Negeri Sembilan, 1957–1960)`,
+    tip: `1 = N. Sembilan · 5 &amp; 14 = Kedah · 16 = Pahang`,
+  },
+  {
+    n: 28, bab: `T5 Bab 4 · 4.1 Latar Belakang Sistem Persekutuan`, level: `Sukar`, dd: `scroll`,
+    stem: `Jadual berikut menunjukkan perkembangan sistem persekutuan di negara kita. Apakah X?`,
+    table: { head: [`Tahap`, `Ciri`], rows: [[`Persekutuan 1896`, `X`], [`Malayan Union 1946`, `Sistem kesatuan dengan kerajaan pusat yang kuat`], [`Persekutuan Tanah Melayu 1948`, `Kuasa Kerajaan Persekutuan dan Kerajaan Negeri ditetapkan`]] },
+    opts: [`Tiga luak bergabung membentuk sebuah konfederasi`, `Gabungan 11 negeri di bawah Pesuruhjaya Tinggi`, `Empat negeri Melayu bergabung dan keputusan dibuat oleh Residen Jeneral`, `Sarawak dan Sabah menyertai Persekutuan`], ans: 2,
+    ver: `Disahkan: Buku Teks T5 hlm. 66 (Persekutuan 1896/NNMB: Perak, Selangor, Negeri Sembilan, Pahang; tiada agihan kuasa khusus; keputusan oleh Residen Jeneral; Konfederasi Seri Menanti = Tampin, Rembau, Seri Menanti).`,
+    say: {
+      q: `Soalan dua puluh lapan. Jadual menunjukkan perkembangan sistem persekutuan di negara kita. Apakah ciri bagi Persekutuan 1896? Itulah X.`,
+      a: [
+        { t: `Jawapannya C! Persekutuan 1896 menggabungkan empat negeri Melayu, iaitu Perak, Selangor, Negeri Sembilan dan Pahang. Keputusan dibuat oleh Residen Jeneral di Kuala Lumpur.` },
+        { t: `A salah. Tiga luak yang bergabung ialah Tampin, Rembau dan Seri Menanti, membentuk Konfederasi Seri Menanti.`, cross: [0] },
+        { t: `B ialah ciri Persekutuan Tanah Melayu 1948, dan D berlaku pada 1963.`, cross: [1, 3] },
+        { t: `Tip: tahun dalam jadual ialah petunjuk. 1896, empat negeri dan Residen Jeneral. 1946, kesatuan. 1948, kuasa ditetapkan. 1963, Sarawak dan Sabah menyertai.`, tip: true },
+      ],
+    },
+    why: `Persekutuan 1896 = <b>4 negeri</b> (Perak, Selangor, N. Sembilan, Pahang) · keputusan oleh <b>Residen Jeneral</b>`,
+    tip: `Padankan <b>tahun</b> dalam jadual dengan ciri`,
+  },
+  {
+    n: 29, bab: `T5 Bab 4 · 4.3 Kerjasama Persekutuan & Negeri`, level: `Sederhana`, dd: `shield`,
+    stem: `Pilih pasangan yang betul antara kawasan keselamatan khas dengan faktanya.`,
+    pairHead: `Kawasan keselamatan khas  |  Fakta`,
+    opts: [[`RASCOM`, `Diisytiharkan oleh Tun Abdul Razak untuk menangani ancaman komunis di Sarawak`], [`ESSCOM`, `Diisytiharkan pada tahun 1972`], [`RASCOM`, `Ditubuhkan selepas pencerobohan di Lahad Datu`], [`ESSCOM`, `Dibubarkan pada tahun 1995`]], ans: 0,
+    ver: `Disahkan: Buku Teks T5 hlm. 78–79 (RASCOM 26 Mac 1972, Tun Razak, bubar 1995; ESSCOM 1 April 2013 selepas pencerobohan Lahad Datu).`,
+    say: {
+      q: `Soalan dua puluh sembilan. Pilih pasangan yang betul antara kawasan keselamatan khas dengan faktanya. Semak satu persatu!`,
+      a: [
+        { t: `Jawapannya A! RASCOM diisytiharkan oleh Tun Abdul Razak pada 26 Mac 1972, untuk menangani ancaman komunis di Bahagian Ketiga Sarawak.` },
+        { t: `B, C dan D menukar fakta antara dua kawasan. ESSCOM ditubuhkan pada 1 April 2013, selepas pencerobohan di Lahad Datu. RASCOM pula dibubarkan pada 1995.`, cross: [1, 2, 3] },
+        { t: `Tip: ini soalan fakta bertukar. RASCOM: Sarawak, 1972, komunis, bubar 1995. ESSCOM: Sabah, 2013, Lahad Datu.`, tip: true },
+      ],
+    },
+    why: `RASCOM = Sarawak · 1972 · komunis · bubar 1995 &nbsp;|&nbsp; ESSCOM = Sabah · 2013 · Lahad Datu`,
+    tip: `Satu kawasan, satu set fakta — jangan <b>bertukar</b>`,
+  },
+  {
+    n: 30, bab: `T5 Bab 5 · 5.3 Reaksi terhadap Pembentukan Malaysia`, level: `Mudah`, dd: `globe`,
+    stem: `Presiden Filipina, Diosdado Macapagal, menentang pembentukan Malaysia. Apakah sebab penentangan tersebut?`,
+    opts: [`Malaysia dianggap satu bentuk penjajahan baharu`, `Filipina menuntut wilayah Sabah`, `Filipina mahu Brunei merdeka terlebih dahulu`, `Malaysia akan menguasai Selat Melaka`], ans: 1,
+    ver: `Skema (T5 hlm. 108): Macapagal menentang kerana Filipina menuntut wilayah Sabah.`,
+    say: {
+      q: `Soalan tiga puluh. Presiden Filipina, Diosdado Macapagal, menentang pembentukan Malaysia. Apakah sebab penentangan tersebut?`,
+      a: [
+        { t: `Jawapannya B! Presiden Macapagal menentang kerana Filipina menuntut wilayah Sabah.` },
+        { t: `A, C dan D bukan alasan penentangan Filipina. Alasannya jelas: tuntutan ke atas Sabah.`, cross: [0, 2, 3] },
+        { t: `Tip: satu negara jiran, satu alasan. Filipina, tuntutan wilayah Sabah.`, tip: true },
+      ],
+    },
+    why: `Filipina (Macapagal) menentang kerana <b>menuntut Sabah</b>`,
+    tip: `Satu negara jiran = satu <b>alasan</b>: Filipina ➜ Sabah`,
+  },
+  {
+    n: 31, bab: `T5 Bab 5 · 5.4 Langkah Pembentukan Malaysia`, level: `Sederhana`, dd: `scales`,
+    stem: `Jadual berikut menunjukkan sebahagian dapatan Laporan Suruhanjaya Cobbold. Apakah X?`,
+    table: { head: [`Aspek`, `Dapatan`], rows: [[`Sokongan penduduk Sarawak dan Sabah`, `X`], [`Asas perlembagaan baharu`, `Perlembagaan Persekutuan Tanah Melayu 1957`], [`Kedudukan Sarawak dan Sabah`, `Kuasa autonomi dan jaminan khas`]] },
+    opts: [`Penduduk sebulat suara menolak Malaysia`, `Separuh penduduk menolak Malaysia`, `Satu pertiga penduduk menyokong Malaysia`, `Dua pertiga penduduk menyokong Malaysia`], ans: 3,
+    ver: `Disahkan: Buku Teks T5 hlm. 100 (Suruhanjaya Cobbold: dua pertiga penduduk menyokong; Perlembagaan 1957 sebagai asas; autonomi & jaminan khas; 35 pusat lawatan — 20 Sarawak, 15 Sabah).`,
+    say: {
+      q: `Soalan tiga puluh satu. Jadual menunjukkan sebahagian dapatan Laporan Suruhanjaya Cobbold. Apakah dapatan tentang sokongan penduduk Sarawak dan Sabah? Itulah X.`,
+      a: [
+        { t: `Jawapannya D! Suruhanjaya Cobbold mendapati dua pertiga penduduk menyokong pembentukan Malaysia.` },
+        { t: `Perhatikan dapatan lain dalam jadual: perlembagaan baharu dan jaminan khas. Itu tanda majoriti menyokong, jadi A, B dan C tidak sesuai.`, cross: [0, 1, 2] },
+        { t: `Tip: Suruhanjaya Cobbold, dipengerusikan Lord Cobbold, melawat 35 pusat. Dapatan utamanya: dua pertiga menyokong. Gunakan konteks jadual untuk buang pilihan yang tidak logik.`, tip: true },
+      ],
+    },
+    why: `Cobbold (1962): <b>dua pertiga</b> menyokong · asas: Perlembagaan 1957 · autonomi &amp; jaminan khas`,
+    tip: `Guna <b>konteks</b> jadual untuk buang pilihan tidak logik`,
+  },
+  {
+    n: 32, bab: `T5 Bab 6 · 6.1 Cabaran Dalaman Malaysia`, level: `Mudah`, dd: `scales`,
+    stem: `Krisis perlembagaan di Sarawak pada tahun 1966 berlaku apabila 21 ahli Council Negri tidak berpuas hati dengan Ketua Menteri`,
+    opts: [`Tawi Sli`, `Abdul Taib Mahmud`, `Stephen Kalong Ningkan`, `Temenggong Jugah anak Barieng`], ans: 2,
+    ver: `Skema (T5 hlm. 118): Stephen Kalong Ningkan dipecat Gabenor, menang di Mahkamah Tinggi, darurat Sept 1966, digantikan Tawi Sli.`,
+    say: {
+      q: `Soalan tiga puluh dua. Krisis perlembagaan di Sarawak pada 1966 berlaku apabila dua puluh satu ahli Council Negri tidak berpuas hati dengan Ketua Menteri yang mana?`,
+      a: [
+        { t: `Jawapannya C, Stephen Kalong Ningkan! Beliau dipecat oleh Gabenor, menang di Mahkamah Tinggi dan kembali menjadi Ketua Menteri. Darurat diisytiharkan di Sarawak pada September 1966.` },
+        { t: `Tawi Sli ialah orang yang menggantikan Ningkan, jadi beliau bukan yang tidak dipuaskan hati.`, cross: [0] },
+        { t: `B dan D juga bukan Ketua Menteri yang ditentang dalam krisis ini.`, cross: [1, 3] },
+        { t: `Tip: Ningkan dipecat, Tawi Sli menggantikan. Kaitkan krisis perlembagaan 1966 dengan Ningkan.`, tip: true },
+      ],
+    },
+    why: `Krisis 1966: <b>Ningkan</b> dipecat ➜ menang mahkamah ➜ darurat ➜ digantikan <b>Tawi Sli</b>`,
+    tip: `Ningkan ➜ dipecat · Tawi Sli ➜ <b>pengganti</b>`,
+  },
+];
