@@ -5,6 +5,7 @@
 //   node engine/build.mjs 01 03               build selected episodes
 //   node engine/build.mjs 02 --stills 5,20    only render PNG stills at given seconds (design check)
 //   options: --workers 3  --fps 30  --docs (only regenerate SRT/storyboards, needs prior TTS cache)
+//            --check-tts (count cached vs new voice lines and estimated credits, then stop: no API call, no render)
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -133,7 +134,9 @@ function srcItems(id) {
     // durable copy in voice/keys/ (build/ is not committed), else the last local build of that episode
     let f = path.join(ROOT, 'voice', 'keys', `ep${id}.json`);
     if (!fs.existsSync(f)) f = path.join(BUILD, 'ep' + id, 'tts.json');
-    srcCache[id] = new Map(fs.existsSync(f) ? JSON.parse(fs.readFileSync(f)).items.map((it) => [it.id, it]) : []);
+    const j = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f)) : null;
+    // ignore a local build made with another voice engine (e.g. a TS_TTS=silent layout check): its keys are not ElevenLabs keys
+    srcCache[id] = new Map(j && (!j.engine || j.engine === ENGINE) ? j.items.map((it) => [it.id, it]) : []);
   }
   return srcCache[id];
 }
@@ -179,6 +182,7 @@ async function buildEpisode(id, srv, browser) {
       process.exit(3);
     }
   }
+  if (flag('check-tts')) { console.log(`ep${id}: check-tts only (no voice calls, no render)`); return { id, duration: 0 }; }
   // neighbouring lines as context (keeps intonation flowing across separately generated lines)
   items.forEach((it, i) => { it.prev = i ? items[i - 1].text : ''; it.next = i + 1 < items.length ? items[i + 1].text : ''; });
   const jobF = path.join(dir, 'tts.json');
@@ -330,13 +334,13 @@ function writeChapters(ep, tl) {
 function writeDocs(id, ep, scenes, tl, events, VW = 1080, VH = 1920) {
   fs.mkdirSync(path.join(OUT, 'subtitles'), { recursive: true });
   fs.mkdirSync(path.join(ROOT, 'docs', 'storyboard'), { recursive: true });
-  if (!tl.subs.length) return writeBoard(id, ep, scenes, tl, events);
+  if (!tl.subs.length) return writeBoard(id, ep, scenes, tl, events, VW, VH);
   const srt = tl.subs.map((s, i) => `${i + 1}\n${srtTime(s.start)} --> ${srtTime(s.end)}\n${plain(s.text)}\n`).join('\n');
   fs.writeFileSync(path.join(OUT, 'subtitles', ep.file + '.srt'), srt);
-  writeBoard(id, ep, scenes, tl, events);
+  writeBoard(id, ep, scenes, tl, events, VW, VH);
 }
 
-function writeBoard(id, ep, scenes, tl, events) {
+function writeBoard(id, ep, scenes, tl, events, VW = 1080, VH = 1920) {
   let md = `# Storyboard – Episod ${id}: ${ep.title}\n\n`;
   md += `> Fail: \`output/${ep.file}.mp4\` · Tempoh sebenar: **${mmss(tl.duration)}** (${tl.duration.toFixed(1)} s) · ${VW}×${VH}, ${VW > VH ? '16:9' : '9:16'}, ${FPS} fps\n\n`;
   md += `**Muzik latar (keseluruhan episod):** ${ep.musicNote || 'Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.'}\n\n`;

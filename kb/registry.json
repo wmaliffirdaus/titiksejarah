@@ -834,6 +834,24 @@
    "notes": ""
   },
   {
+   "id": "Bab4_Era_Peralihan_Kuasa_British_PENUH_16x9",
+   "series": "bab4",
+   "chapter": 4,
+   "kind": "youtube-16x9",
+   "file": "output/Bab4_Era_Peralihan_Kuasa_British_PENUH_16x9.mp4",
+   "cover": null,
+   "srt": "output/subtitles/Bab4_Era_Peralihan_Kuasa_British_PENUH_16x9.srt",
+   "status": "rendered",
+   "published": {
+    "tiktok": null,
+    "youtube": null,
+    "instagram": null,
+    "payhip": null
+   },
+   "caption_doc": "docs/YouTube_Bab4_Penuh.md",
+   "notes": "33:29, QC -14.8 LUFS / -2.3 dBTP. Over 100 MB, not in git. Rebuild (0 credits): TS_TTS=eleven node engine/build.mjs B4"
+  },
+  {
    "id": "01_Bab5_Pengenalan",
    "series": "bab5",
    "chapter": 5,
