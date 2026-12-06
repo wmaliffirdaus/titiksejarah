@@ -20,7 +20,7 @@ Project evidence to apply, not repeat: `docs/Retention_Analysis_EP1_and_Plan.md`
 
 ## Workflow
 
-1. **Precondition:** the episode's QA verdict is `LULUS` and the ledger `03-log-fakta.md` is available. Use no facts outside it.
+1. **Precondition:** the episode's QA verdict is `LULUS` and the ledger the chapter ledger (`kb/ledger/t<T>-bab<NN>.md`) is available. Use no facts outside it.
 2. **Series fit:** confirm the episode follows the previous one in textbook order and that its closing question is answered next. Do not repeat earlier episodes except as a bridge.
 3. **Hooks:** three options (question / contrast / surprising true fact), with strengths and weaknesses, in the style of `docs/EP03_Production.md` §2. The hook must work on frame 1 with the voice starting at once.
 4. **Cover:** produced by `node engine/covers.mjs` from the episode. The headline is at most about 6 words in capitals and sits inside the middle 3:4 area (that part shows in the profile grid). It must be true; no fake "shocked" faces on real people.

@@ -22,7 +22,7 @@ Full checklist by deliverable type: `senarai-semak-qa.md` (this folder). Standar
 ## Workflow
 
 1. **Inventory.** List the deliverable's files against the workflow table. Missing stage file → `GAGAL` (state which).
-2. **Gate evidence.** Open `03-log-fakta.md`: gate LULUS? Zero `PERLU SEMAKAN`? Was the script-mode check done after the latest script version?
+2. **Gate evidence.** Open the chapter ledger (`kb/ledger/t<T>-bab<NN>.md`): gate LULUS? Zero `PERLU SEMAKAN`? Was the script-mode check done after the latest script version?
 3. **Traceability sample.** Check **every** date, number, name and quotation in the final text (script, on-screen text, captions, title, thumbnail, PDF) against the ledger. For long deliverables (more than 40 claims), check all of them anyway. Dates and numbers are where errors hide.
 4. **Consistency.** Does the same fact appear identically everywhere (spelling of names, date formats, numbers)? Do the voiceover text and subtitles match the final script?
 5. **Pedagogy.** Can a student answer "apa, bila, siapa, kenapa, kesannya" after watching or reading? Are textbook terms shown and spelt correctly? Is the iktibar specific to this topic?

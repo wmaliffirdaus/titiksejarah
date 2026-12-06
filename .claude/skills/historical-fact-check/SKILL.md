@@ -6,7 +6,7 @@ argument-hint: "[fail atau teks untuk disemak]"
 
 # Historical Fact Verification
 
-TitikSejarah's credibility depends on this skill. It decides what may be said as fact. Its single output, the **claim ledger** (`03-log-fakta.md`), is the only source of facts that downstream stages may use.
+TitikSejarah's credibility depends on this skill. It decides what may be said as fact. Its single output, the **claim ledger** (the chapter ledger (`kb/ledger/t<T>-bab<NN>.md`)), is the only source of facts that downstream stages may use.
 
 Canonical rules: `references/historical-sources/hierarki-sumber.md` (source tiers, status labels, the never-invent list, citation format). Read it before the first check in a session.
 

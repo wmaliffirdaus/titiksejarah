@@ -8,7 +8,7 @@ argument-hint: "[slug atau topik] [dokumentari|pendek]"
 
 Students remember stories, not lists. This skill finds the story that already exists in the verified facts (people with goals, obstacles, decisions and consequences) and shapes it into a structure. It never invents events to make a story work.
 
-Inputs: the fact ledger `03-log-fakta.md` (gate LULUS) and the syllabus anchor `02-padanan-kssm.md`.
+Inputs: the fact ledger the chapter ledger (`kb/ledger/t<T>-bab<NN>.md`) (gate LULUS) and the syllabus anchor `02-padanan-kssm.md`.
 Output: `content/tingkatan-<T>/<slug>/04a-garis-cerita.md`, consumed by `documentary-scriptwriting`.
 
 ## Responsibilities

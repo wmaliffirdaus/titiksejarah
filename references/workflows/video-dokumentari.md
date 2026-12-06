@@ -26,9 +26,9 @@ The primary format is the **TikTok/Shorts episode (9:16, 35–60 s)** rendered b
 | 0 | Taklimat | producer | — | `00-taklimat.md` (topic, episode ID, part n of m, platform, target length) | Topic follows textbook order; analytics rule respected |
 | 1 | RESEARCH | `historical-researcher` | (own method) + `kssm-research` | `01-penyelidikan.md` | Every fact has a source and page |
 | 2 | SYLLABUS VERIFICATION | `kssm-expert` | `kssm-research` | `02-padanan-kssm.md` | Anchored to chapter/subtopic/pages; enrichment labelled |
-| 3 | HISTORICAL FACT CHECKING | `fact-checker` | `historical-fact-check` | `03-log-fakta.md` | `PERLU SEMAKAN` = 0 in material passed on |
+| 3 | HISTORICAL FACT CHECKING | `fact-checker` | `historical-fact-check` | the chapter ledger (`kb/ledger/t<T>-bab<NN>.md`) | `PERLU SEMAKAN` = 0 in material passed on |
 | 4 | SCRIPTWRITING | `scriptwriter` | `historical-storytelling`, `documentary-scriptwriting` | `04a-garis-cerita.md`, `output/scripts/<slug>.md` | Hook ≤ 3 s; 35–60 s; every factual sentence has a ledger ID |
-| 4b | SCRIPT FACT CHECK | `fact-checker` | `historical-fact-check` (script) | append to `03-log-fakta.md` | No new unverified claim |
+| 4b | SCRIPT FACT CHECK | `fact-checker` | `historical-fact-check` (script) | append to the chapter ledger (`kb/ledger/t<T>-bab<NN>.md`) | No new unverified claim |
 | 5 | STORYBOARD | `video-director` | `storyboard-creation` | `output/storyboards/<slug>.md` + visual requirement list | Frame 1 complete; every scene has visual, text, motion, audio |
 | 6 | VISUAL SOURCE COLLECTION | `visual-researcher` | `visual-source-research` | `output/videos/<slug>/sumber-visual.md`, `aset/` | Every image authenticated, captioned and licence-verified; illustrations labelled |
 | 7 | VOICEOVER | `video-director` | `voiceover-production` | `output/videos/<slug>/voiceover/` + `voice` settings in the episode | Pronunciation guide checked; user approved ElevenLabs spend |
@@ -42,7 +42,7 @@ Stages 5 and 6 may run in parallel after 4b. The engine renders the voice during
 
 1. **Never skip stage 3 or 4b**, even for a 35-second video.
 2. **Changes propagate:** a factual fix goes back to stage 3, then script → episode file → rebuild → QA re-check.
-3. **One source of truth for facts:** `03-log-fakta.md`. The episode file's `lines` must match the approved script word for word (the engine generates subtitles and the storyboard from them).
+3. **One source of truth for facts:** the chapter ledger (`kb/ledger/t<T>-bab<NN>.md`). The episode file's `lines` must match the approved script word for word (the engine generates subtitles and the storyboard from them).
 4. **Human gates:** ElevenLabs generation (credits), uploading or posting, replacing published files, and keeping any `PERLU SEMAKAN` claim.
 5. **Cut-downs** from a verified long video reuse its ledger: run stages 4, 5, 8, 9 and 10 only.
 

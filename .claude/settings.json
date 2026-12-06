@@ -18,9 +18,49 @@
     "Stop": [
       {
         "hooks": [
-          { "type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/memory-snapshot.sh", "timeout": 30 }
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/memory-snapshot.sh",
+            "timeout": 30
+          }
         ]
       }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__Zernio__(posts_.*|call_tool|messages_send.*|comments_reply.*|profiles_(create|update|delete)|media_generate_upload_link)|mcp__payhip__payhip_(create|update|delete)_coupon|mcp__Gmail__(send_message|reply|forward)|mcp__Google_Drive__(share_file|trash_file)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/approval-gate.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "ask": [
+      "mcp__Zernio__posts_create",
+      "mcp__Zernio__posts_publish_now",
+      "mcp__Zernio__posts_cross_post",
+      "mcp__Zernio__posts_update",
+      "mcp__Zernio__posts_edit_post",
+      "mcp__Zernio__posts_delete",
+      "mcp__Zernio__posts_unpublish_post",
+      "mcp__Zernio__posts_retry",
+      "mcp__Zernio__posts_retry_all_failed",
+      "mcp__Zernio__call_tool",
+      "mcp__Zernio__messages_send_inbox_message",
+      "mcp__Zernio__comments_reply_to_inbox_post",
+      "mcp__payhip__payhip_create_coupon",
+      "mcp__payhip__payhip_update_coupon",
+      "mcp__payhip__payhip_delete_coupon",
+      "mcp__Gmail__send_message",
+      "mcp__Gmail__reply",
+      "mcp__Gmail__forward",
+      "mcp__Google_Drive__share_file",
+      "mcp__Google_Drive__trash_file"
     ]
   }
 }

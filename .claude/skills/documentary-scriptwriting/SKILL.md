@@ -9,7 +9,7 @@ argument-hint: "[slug atau topik] [dokumentari|pendek] [tempoh]"
 Converts verified facts and a story outline into a narration script that a voice actor or ElevenLabs can read and a director can storyboard. The story's *design* (angle, arc, tension) comes from `historical-storytelling`. This skill handles the *writing*: sentences, timing, structure and fact traceability.
 
 Inputs required before writing:
-1. `content/tingkatan-<T>/<slug>/03-log-fakta.md` with gate **LULUS**. No log means no script: ask for `historical-fact-check` first.
+1. the chapter ledger `kb/ledger/t<T>-bab<NN>.md` with gate **LULUS**. No log means no script: ask for `historical-fact-check` first.
 2. A story outline from `historical-storytelling`. If none exists, run that skill first, or write a brief outline at the top of the script.
 3. `02-padanan-kssm.md` for scope, textbook terms and the chapter's iktibar.
 
@@ -83,7 +83,7 @@ Indonesia membantah. [F014] Maka Setiausaha Agung PBB, U Thant, menghantar satu 
 ## Example of correct usage
 
 Request: "Tulis skrip episod (≈50 s) tentang kenapa Malaysia lahir 16 September, bukan 31 Ogos."
-→ Check `03-log-fakta.md` for: original date 31 Ogos 1963 (Perjanjian Malaysia), Indonesia's objection at the UN, UNMM set up on 12 Ogos 1963, report finished 14 September 1963, proclamation 16 September 1963 (BT T5 hlm. 103–104). Write about 95 words: hook (date contradiction), 3 beats (agreement → objection and UN mission → report and proclamation), takeaway, then a closing question for the next episode (e.g. who opposed the formation and why), without saying anything "will come out" in SPM.
+→ Check the chapter ledger (`kb/ledger/t<T>-bab<NN>.md`) for: original date 31 Ogos 1963 (Perjanjian Malaysia), Indonesia's objection at the UN, UNMM set up on 12 Ogos 1963, report finished 14 September 1963, proclamation 16 September 1963 (BT T5 hlm. 103–104). Write about 95 words: hook (date contradiction), 3 beats (agreement → objection and UN mission → report and proclamation), takeaway, then a closing question for the next episode (e.g. who opposed the formation and why), without saying anything "will come out" in SPM.
 
 ## Common mistakes to avoid
 

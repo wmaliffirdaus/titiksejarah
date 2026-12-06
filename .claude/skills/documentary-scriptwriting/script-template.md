@@ -8,7 +8,7 @@
 | Platform sasaran | YouTube / TikTok / YouTube Shorts / Reels |
 | Tempoh sasaran | mm:ss (≈ N patah perkataan; rujukan EP3: 98 perkataan / 53 s) |
 | Sauh KSSM | T<T> Bab <N> — <subtopik> (BT hlm. …) |
-| Log fakta | `content/tingkatan-<T>/<slug>/03-log-fakta.md` (gate: LULUS, tarikh) |
+| Log fakta | the chapter ledger `kb/ledger/t<T>-bab<NN>.md` (gate: LULUS, tarikh) |
 | Garis cerita | `historical-storytelling` → `content/tingkatan-<T>/<slug>/04a-garis-cerita.md` |
 | Status | DRAF / SEMAKAN FAKTA / SEMAKAN QA / LULUS |
 | Versi | v1 (YYYY-MM-DD) |

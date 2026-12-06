@@ -174,7 +174,10 @@ for f in md_files:
                                   "-strategist", "-assurance", "-research", "-check", "-writing", "-telling",
                                   "-creation", "-production", "-publishing", "-generation"))
         if looks_like and n not in known_names and n not in ok_kebab:
-            err(f"{rel}: refers to unknown agent/skill `{n}`")
+            if (ROOT / "kb" / "history" / "agents-v1" / f"{n}.md").exists():
+                warn(f"{rel}: refers to archived v1 agent `{n}` (rebuilt in a later phase)")
+            else:
+                err(f"{rel}: refers to unknown agent/skill `{n}`")
 
 # ---------- report ----------
 print(f"skills: {len(skill_names)} ({', '.join(sorted(skill_names))})")
