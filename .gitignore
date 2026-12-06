@@ -8,3 +8,5 @@ output/YT_*_FULL.mp4
 # full-chapter YouTube videos exceed GitHub's 100 MB file limit; rebuild with the commands in CLAUDE.md (0 credits)
 output/*_16x9.mp4
 output/*/*_16x9.mp4
+promo/footage/
+promo/work/
