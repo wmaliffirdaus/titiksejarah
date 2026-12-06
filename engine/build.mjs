@@ -167,11 +167,17 @@ async function buildEpisode(id, srv, browser) {
     }
     items.push({ key: l.key, text: l.say, id: l.id });
   }));
-  // credit guard: never call a paid voice API for a compilation unless explicitly allowed
-  if (ENGINE === 'eleven' && ep.sections) {
+  // credit guard (approval gate G1): never call the paid voice API unless Alep approved the spend and --allow-new-tts is given.
+  // Every episode, not only compilations. eleven_multilingual_v2 costs about 1 credit per character.
+  if (ENGINE === 'eleven') {
     const missing = items.filter((it) => !fs.existsSync(path.join(BUILD, 'tts-cache', `eleven_${it.key}.wav`)) && !fs.existsSync(path.join(ROOT, 'voice', 'lines', `eleven_${it.key}.flac`)));
-    console.log(`  ${items.length} lines, ${items.length - missing.length} reused from cache, ${missing.length} new`);
-    if (missing.length && !flag('allow-new-tts')) throw new Error(`${missing.length} lines would need new ElevenLabs audio (${missing.reduce((a, m) => a + m.text.length, 0)} chars); rerun with --allow-new-tts`);
+    const chars = missing.reduce((a, m) => a + m.text.length, 0);
+    console.log(`  ${items.length} lines, ${items.length - missing.length} reused from cache, ${missing.length} new (~${chars} ElevenLabs credits)`);
+    if (missing.length && !flag('allow-new-tts')) {
+      console.error(`CREDIT GUARD: ep${id} needs ${missing.length} new lines, ~${chars} credits. Ask Alep (gate G1), then rerun with --allow-new-tts.`);
+      for (const m of missing) console.error(`  new: ${m.id}  ${m.text}`);
+      process.exit(3);
+    }
   }
   // neighbouring lines as context (keeps intonation flowing across separately generated lines)
   items.forEach((it, i) => { it.prev = i ? items[i - 1].text : ''; it.next = i + 1 < items.length ? items[i + 1].text : ''; });
