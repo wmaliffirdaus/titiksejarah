@@ -34,6 +34,33 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   2. Caption = TikTok caption (hook line + 1–2 lines of content + "Teka/komen" prompt + hashtags incl. #TitikSejarah #SejarahSPM #SejarahTingkatan4).
   3. Record both in `docs/TikTok_Publishing_Kit.md` AND a per-chapter ready-to-post file (e.g. `docs/Bab4_Thumbnail_Caption.md`).
   4. Send the video + thumbnail + caption file to the user (SendUserFile), and paste the caption text in the reply.
+## VISUAL STYLE RULE (user instruction, 15 Nov 2026)
+- The user wants **all videos to follow the Chapter 1 & 2 style and theme**: the notebook/doodle look of EP1–EP3
+  (paper backgrounds, rough.js doodles, cards, stamps, pills, Marker titles, Baloo captions, compact DP end card),
+  Do NOT use the documentary look/theme unless the user asks.
+- **Episode format = Chapter 1 LONG-FORM** (user, 15 Nov 2026): per chapter → EP1 Introduction (~1–1.5 min) · one 3–6 min
+  episode per subtopic (each ending with a 3-question subtopic quiz) · final Complete Revision with 3-question quiz; numbering restarts per chapter ("EP n/11"); files
+  `NN_BabX_Introduction`, `NN_BabX_Subtopik_X.Y`, `NN_BabX_Complete_Revision`; hook ➜ "Ini Titik Sejarah, Subtopik X.Y" title card
+  with mascot ➜ content pages ➜ Kesimpulan + "Seterusnya" ➜ silent official end card (`END` in `episodes/bab3.js`).
+  Bab 3 sources: `episodes/ep301.js`–`ep311.js` (build ids 301–311). Render with `TS_CRF=26` (keeps 5-min videos ≈30 MB).
+- **END-OF-EPISODE QUIZ (user rule, 17 Nov 2026 — applies to ALL subtopic videos, this and every future chapter):**
+  every subtopic episode ends with a **3-question quiz on that subtopic only**, placed after Kesimpulan and before the silent end card.
+  Use `quizScenes([...])` from `episodes/bab3.js` (question card, options A–C, 3-2-1 countdown in a 3.4 s pause, tick + answer stamp).
+  First question opens with "Sebelum itu, jom uji kefahaman anda!"; last answer ends "Berapa markah anda? Kongsi di ruangan komen."
+  Questions must be textbook-accurate (Drive notes / KSSM), one correct option, vary the correct letter, keep options ≤ ~40 characters.
+  Applies ONLY to individual subtopic episodes (e.g. 3.1–3.9). NO subtopic quiz in the chapter Introduction or the
+  Complete Revision ("Ulang Kaji + Kuiz", which keeps its own whole-chapter quiz), nor in special/additional episodes.
+- **Pacing = Chapter 1** (user, 15 Nov 2026: EP3 short-form pace was too fast). Use `CH1` from `episodes/bab3.js`:
+  voice `style 0.3, stability 0.45, speed 1.0, tempo 1.06, maxpause 0.24`, music `key 60, bpm 104, variant 0`,
+  `lead 0.55, gap 0.4, tail 0.45`, `paper` transitions. Templates: `episodes/ep07.js`, `episodes/ep08.js`.
+- **Natural, fluent voice:** write full connected sentences (commas, not "…"), one flowing line per scene, no word-by-word
+  fragments. `maxpause` trims mid-sentence hesitations to 0.24 s (sentence ends 0.42 s) in post — 0 credits.
+  ~85 spoken words (years count as their spoken words) ≈ 50 s; split the subtopic if it needs more.
+
+## (Superseded) documentary direction → `docs/STYLE_GUIDE.md`
+- **Style:** historical documentary · **Mood:** serious + emotional + nostalgic
+- **Visual:** archival photographs + historical maps + timeline animation · **Pacing:** moderate + suspense-driven
+- Superseded by the visual style rule above; kept only for reference.
 
 ## Non-negotiables
 - **Every time a video is delivered, give the ready-to-paste caption(s) in the chat reply** (user instruction): platform caption +
@@ -104,10 +131,31 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - NEXT: **Chapter 3** — wait for the user to resume. Before scripting, get the Chapter 3 contents/subtopic list from the user
   (textbook pages are not reachable from this environment); do not guess topics.
 - Unfinished draft: `episodes/ep04d.js` (1.2 Part 2 documentary draft) — superseded; voice lines already paid and stored in `voice/`.
+- Chapter 1 and Chapter 2 released by the user.
+- **Chapter 3: COMPLETE — all 11 long-form videos rendered, QC passed (15 Nov 2026).** 17 Nov 2026: subtopic quizzes added and
+  rendered for 3.1–3.9 (QC passed): 3.1 4:21 · 3.2 5:54 · 3.3 5:13 · 3.4 4:30 · 3.5 4:08 · 3.6 5:02 · 3.7 6:27 · 3.8 4:49 · 3.9 4:46.
+  01 Intro 1:38 · 02 3.1 3:29 · 03 3.2 5:05 · 04 3.3 4:29 · 05 3.4 3:41 · 06 3.5 3:24 · 07 3.6 4:21 · 08 3.7 5:43 · 09 3.8 4:00 ·
+  10 3.9 4:01 · 11 Revision 4:24. Covers `output/covers/*Bab3*`, captions in `docs/TikTok_Publishing_Kit.md` (Bab 3 section).
+  ★ Special episode (Episod Tambahan, after 3.3, not a subtopic): `episodes/ep312.js` →
+  `output/04B_Bab3_Episod_Tambahan_Patriotisme_Rasisme_Fasisme.mp4` (5:19), cover + caption done. Teacher–student framing,
+  no hate symbols, government actions ≠ any race/religion.
+  ★ Special episode "Analisis Topik Keutamaan SPM 2026" (posted after 3.1, before 3.2): `episodes/ep313.js` →
+  `output/02B_Episod_Khas_Analisis_Topik_SPM2026_Sejarah.mp4` (5:03), cover + caption done. Source: user's PDF
+  "SPM 2026 Sejarah: Topic Priority Analysis" (Kertas 2 SPM 2022–2024 + examiner reports). Always say "bukan ramalan rasmi".
+  ★ Special episode "Anggaran Markah & Gred SPM Sejarah 2026" (between 3.6 and 3.7): `episodes/ep314.js` →
+  `output/07B_Episod_Khas_Anggaran_Markah_Gred_SPM2026_Sejarah.mp4` (4:30), cover + caption done. Uses the commonly cited scale
+  (A+ 90, A 80, A- 70 … E 40 = lulus) on 140 marks (K1 40 + K2 100): A+ ≈126, A ≈112, A- ≈98, lulus ≈56. Lembaga Peperiksaan does not
+  publish fixed cut-offs (they change yearly) → always label as ANGGARAN.
+- User has uploaded Bab 3 · 3.1 to TikTok (19 Nov 2026).
+  Optional short 3.1 teasers in `output/shorts/`.
+- **YouTube 16:9 Bab 3 (user brief 2 Dec 2026, notes in `docs/youtube/`)**: new 16:9 template from the brand (no Bab 1/2 YouTube
+  version exists); same narration (0 credits) re-laid out per scene via `widescreen()`; chapter content only; Chapter 1 pace.
+  Pilot approved → full chapter `episodes/epyt3.js` (parts `epyt301`–`epyt311`, progress card before each subtopic) →
+  `output/YT_Bab3_Konflik_Dunia_dan_Pendudukan_Jepun_FULL.mp4` (51:01, QC −14.9 LUFS / −1.1 dBTP, not in git: >100 MB, rebuild `TS_CRF=24 … build.mjs yt3`).
+  Thumbnail `node engine/ytthumb.mjs`; title/description/chapters in `docs/youtube/Bab3_YouTube_Publishing.md`.
+- NEXT: Chapter 4 (Bab 4 p.92) when the user asks — same long-form format; read the Drive notes + textbook pages first.
 - Credit protection: every ElevenLabs reply is stored in `voice/eleven/`, every finished line in `voice/lines/` — re-renders cost 0 credits;
   only new/changed narration costs credits.
-- Archival photos: Wikimedia Commons is allowed but its image server (upload.wikimedia.org) returned 429 to this cloud IP; licences for
-  EP4 candidates are recorded in `assets/archive/ep04/SOURCES.json`. User-supplied photos are the reliable route.
 
 ## YouTube 16:9 compilations
 - Bab 1 full video: `episodes/epB1.js` compiles ep01–ep06 unchanged (section dividers replace the in-between end cards), with `landscape: true`.
@@ -134,6 +182,13 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   3.5 Faktor kedatangan Jepun · 3.6 Dasar pendudukan Jepun · 3.7 Perjuangan rakyat menentang Jepun · 3.8 Nasionalisme tempatan &
   pendudukan Jepun · 3.9 Keadaan selepas kekalahan Jepun.
 - Also there: Bank Soalan SPM Sejarah (Tingkatan 4/5, Paper 1/2), Master Documents (Syllabus Coverage Matrix, Production Checklist).
+
+## Persistent memory (claude-mem)
+- Plugin `claude-mem@thedotmack` (v15.18.4, user scope) + worker on 127.0.0.1:37700; MCP tools `mcp__plugin_claude-mem_mcp-search__*`.
+- Settings: `.claude/settings.json` → `env` (telemetry OFF, auto-update OFF, mode `code--chill`, 20 injected observations, 5 sessions).
+- Persistence: Stop hook `.claude/hooks/memory-snapshot.sh` copies `~/.claude-mem/claude-mem.db` → `.claude-mem-snapshot/` (only on change);
+  environment setup script reinstalls the plugin and restores the snapshot in each new container. Commit the snapshot with your work.
+- Privacy: wrap secrets in `<private>…</private>`; never put API keys in prompts.
 
 ## Build
 - `TS_TTS=eleven node engine/build.mjs <id>` (episodes in `episodes/ep<id>.js`), covers: `node engine/covers.mjs`, QC: `python3 engine/qc.py`.

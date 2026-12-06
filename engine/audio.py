@@ -255,46 +255,93 @@ def read_wav(path):
     return x
 
 
+def dip_curve(f):
+    return 1 - 0.45 * np.exp(-((np.log2(np.maximum(f, 1) / 2000.0)) ** 2) / (2 * 0.6 ** 2))
+
+
+def speech_dip(mus):
+    """Gentle 1-4 kHz dip on the music bed. Episodes up to 20 min: one exact full-length FFT (original behaviour).
+    Longer mixes (full-chapter videos): the same curve as a 8192-tap linear-phase FIR, applied by block FFT
+    overlap-add, so memory stays small."""
+    n = len(mus)
+    if n <= 20 * 60 * SR:
+        M = np.fft.rfft(mus)
+        M *= dip_curve(np.fft.rfftfreq(n, 1 / SR))
+        return np.fft.irfft(M, n=n).astype(np.float32)
+    L = 8192
+    h = np.fft.irfft(dip_curve(np.fft.rfftfreq(L, 1 / SR)), n=L)
+    h = np.roll(h, L // 2) * np.hanning(L)          # centred, windowed -> delay L//2
+    B = 1 << 18
+    N = B + L
+    H = np.fft.rfft(h, N)
+    out = np.zeros(n + L, dtype=np.float32)
+    for a in range(0, n, B):
+        seg = mus[a:a + B].astype(np.float64)
+        y = np.fft.irfft(np.fft.rfft(seg, N) * H, N)[: len(seg) + L - 1]
+        out[a:a + len(y)] += y
+    return out[L // 2: L // 2 + n]
+
+
 def main():
+    # Memory-lean mix (float32, in-place ops, intermediates freed) so a ~1-hour chapter video fits in RAM;
+    # output is the same as the original float64 mix for short episodes (differences far below 16-bit resolution).
     job = json.load(open(sys.argv[1]))
     dur = job["duration"]
     n = int(dur * SR) + SR
-    voice = np.zeros(n)
-    speech_mask = np.zeros(n)
+    voice = np.zeros(n, dtype=np.float32)
+    speech_mask = np.zeros(n, dtype=np.float32)
     for c in job["narration"]:
         x = read_wav(c["file"])
         i = int(c["t"] * SR)
         m = min(len(x), n - i)
         voice[i:i + m] += x[:m]
         speech_mask[i:i + m] = 1
-    # ducking envelope (smoothed)
+    # ducking envelope (smoothed): moving average == np.convolve(mask, ones(k)/k, mode="same")
     k = int(0.25 * SR)
-    smooth = np.convolve(speech_mask, np.ones(k) / k, mode="same")
-    duck = 1.0 - job.get("duckDepth", 0.65) * np.clip(smooth * 1.5, 0, 1)
+    off = (k - 1) // 2
+    cs = np.zeros(n + k, dtype=np.float64)
+    np.cumsum(speech_mask, dtype=np.float64, out=cs[k - off: k - off + n])
+    cs[k - off + n:] = cs[k - off + n - 1]
+    del speech_mask
+    duck = ((cs[k:k + n] - cs[:n]) / k).astype(np.float32)
+    del cs
+    np.clip(duck * 1.5, 0, 1, out=duck)
+    duck *= -job.get("duckDepth", 0.65)
+    duck += 1.0
+
     def bed(d, cfg):
         if cfg.get("style") == "cinematic":
             m = cinematic(d, key=cfg.get("key", 57), bpm=cfg.get("bpm", 72))
         else:
             m = music(d, key=cfg.get("key", 60), bpm=cfg.get("bpm", 100), variant=cfg.get("variant", 0))
         # carve a gentle dip in the speech band (1-4 kHz) so the music never masks the narration
-        M = np.fft.rfft(m)
-        f = np.fft.rfftfreq(len(m), 1 / SR)
-        M *= 1 - 0.45 * np.exp(-((np.log2(np.maximum(f, 1) / 2000.0)) ** 2) / (2 * 0.6 ** 2))
-        m = np.fft.irfft(M, n=len(m))
-        tt = np.arange(len(m)) / SR
+        m = speech_dip(m.astype(np.float32))
+        tt = np.arange(len(m), dtype=np.float32) / SR
         return m * np.minimum(1, tt / 1.2) * np.clip((d - tt) / 2.0, 0, 1)
 
-    segs = job.get("musicSegments") or [{"t0": 0.0, "t1": dur, **{k: job[k] for k in ("style", "key", "bpm", "variant") if k in job}}]
-    mus = np.zeros(n)
-    for sg in segs:   # one music bed per section (compilations keep each episode's own bed)
-        m = bed(sg["t1"] - sg["t0"], sg)
-        i = int(sg["t0"] * SR)
-        k2 = min(len(m), n - i)
-        mus[i:i + k2] += m[:k2]
-    t = np.arange(n) / SR
+    if job.get("musicSegments"):   # compilations keep each episode's own bed, one per section
+        mus = np.zeros(n, dtype=np.float32)
+        for sg in job["musicSegments"]:
+            m = bed(sg["t1"] - sg["t0"], sg)
+            i = int(sg["t0"] * SR)
+            k2 = min(len(m), n - i)
+            mus[i:i + k2] += m[:k2]
+    else:                          # single episode: original behaviour
+        if job.get("style") == "cinematic":
+            mus = cinematic(dur, key=job.get("key", 57), bpm=job.get("bpm", 72))
+        else:
+            mus = music(dur, key=job.get("key", 60), bpm=job.get("bpm", 100), variant=job.get("variant", 0))
+        mus = np.pad(mus.astype(np.float32), (0, n - len(mus)))
+        mus = speech_dip(mus)
+    t = np.arange(n, dtype=np.float32) / SR
     fade = np.minimum(1, t / 1.2) * np.clip((dur - t) / 2.0, 0, 1)
-    mus = mus * duck * fade * job.get("musicGain", 0.22)
-    fx = np.zeros(n)
+    del t
+    mus *= duck
+    del duck
+    mus *= fade
+    del fade
+    mus *= job.get("musicGain", 0.22)
+    fx = np.zeros(n, dtype=np.float32)
     last = {}
     for ev in job["events"]:
         kind = ev["sfx"]
@@ -309,18 +356,21 @@ def main():
             continue
         m = min(len(s), n - i)
         fx[i:i + m] += s[:m]
-    L = voice + mus * 1.0 + fx * 0.9
-    R = voice + mus * 0.92 + fx * 1.0
-    st = np.stack([L, R], axis=1)
-    peak = np.abs(st).max()
+    nd = int(dur * SR)
+    st = np.empty((nd, 2), dtype=np.float32)
+    st[:, 0] = voice[:nd] + mus[:nd] + fx[:nd] * 0.9
+    st[:, 1] = voice[:nd] + mus[:nd] * 0.92 + fx[:nd]
+    del voice, mus, fx
+    peak = float(np.abs(st).max())
     if peak > 0.98:
         st *= 0.98 / peak
-    st = st[: int(dur * SR)]
     with wave.open(job["out"], "wb") as w:
         w.setnchannels(2)
         w.setsampwidth(2)
         w.setframerate(SR)
-        w.writeframes((st * 32767).astype(np.int16).tobytes())
+        step = SR * 60
+        for a in range(0, nd, step):
+            w.writeframes((st[a:a + step] * 32767).astype(np.int16).tobytes())
 
 
 if __name__ == "__main__":

@@ -19,7 +19,7 @@ export function fmt(s) {
     .replace(/\n/g, '<br>');
 }
 
-const state = { W: 1080, H: 1920, sections: null, hdrSec: -1, scenes: [], subs: [], caps: [], duration: 0, events: [], header: null, stage: null, chrome: null, land: null };
+const state = { W: 1080, H: 1920, wide: false, sections: null, hdrSec: -1, scenes: [], subs: [], caps: [], duration: 0, events: [], header: null, stage: null, chrome: null, land: null };
 
 function makeSceneAPI(sc, tl) {
   const recs = sc.recs;
@@ -37,7 +37,7 @@ function makeSceneAPI(sc, tl) {
   };
   const cueOf = (v) => (v == null ? null : typeof v === 'object' ? cue(v) : cue({ at: v }));
   const S = {
-    tl,
+    tl, wide: state.wide, W: state.W, H: state.H,
     cue: cueOf,
     bg(name) { sc.div.className = 'scene bg-' + name; },
     add(html, o = {}) {
@@ -129,7 +129,7 @@ function makeSceneAPI(sc, tl) {
     endCard(o = {}) { buildEndCard(S, o); },
     // ---- documentary helpers ----
     photo(src, o = {}) {
-      const w = o.w ?? 1080, h = o.h ?? 1920;
+      const w = o.w ?? state.W, h = o.h ?? state.H;
       const cr = o.credit && o.frame ? `<div class="cr">${o.credit}</div>` : '';
       if (o.credit && !o.frame) sc.src = o.credit;   // full-bleed photos credit in the (visible) source line
       const dur = o.dur ?? Math.max(1, sc.end - cue(o) + 0.6);
@@ -158,6 +158,7 @@ function makeSceneAPI(sc, tl) {
 }
 
 function buildEndCard(S, o) {
+  if (state.wide) return buildWideEnd(S, o);
   if (o.doc) return buildDocEnd(S, o);
   if (o.compact) return buildCompactEnd(S, o);
   S.bg('lined');
@@ -183,6 +184,17 @@ function buildDocEnd(S, o) {
     { anim: 'zoom', at: 0, d: 0.4, dur: 0.9, x: 346, y: 720, w: 388, sfx: false });
   S.add(`<div class="dtitle" style="font-size:88px;text-align:center;letter-spacing:4px">TITIK <span class="g">SEJARAH</span></div>`, { anim: 'dfade', at: 0, d: 0.8, x: 40, y: 1130, w: 1000 });
   S.add(`<div class="dquote" style="font-size:52px;text-align:center">“Kenali sejarah, fahami masa kini.”</div><div class="dlabel" style="font-size:24px;text-align:center;margin-top:14px;color:#F3EBDD">Follow untuk lebih banyak ilmu sejarah.</div>`, { anim: 'dfade', at: 0, d: 1.1, x: 40, y: 1240, w: 1000 });
+}
+
+// 16:9 brand end card: official DP (unaltered) left, name + tagline + subscribe right.
+function buildWideEnd(S, o) {
+  S.bg('lined');
+  S.add(D.burst(), { anim: 'fade', at: 'start', d: -0.3, x: -100, y: -540, w: 2100, dur: 0.8, sfx: false, cls: 'burst' });
+  S.add(`<div style="background:#fff;border:6px solid #172C63;box-shadow:12px 14px 0 #172C63;width:560px"><img src="../assets/brand/titik-sejarah-dp-square.jpg" style="display:block;width:560px;height:auto"></div>`,
+    { anim: 'zoom', at: 'start', d: -0.2, dur: 0.9, x: 220, y: 250, w: 572, sfx: false });
+  S.add(`<div class="t-title" style="font-size:108px;letter-spacing:2px;white-space:nowrap">TITIK <span class="red">SEJARAH</span></div>`, { anim: 'pop', at: 'start', d: 0.35, x: 880, y: 330, w: 1000, sfx: 'pop' });
+  S.add(`<div style="font-family:Caveat;font-weight:700;font-size:66px;color:#172C63">“Kenali sejarah, fahami masa kini.”</div>`, { anim: 'wipe', at: 'start', d: 0.75, x: 905, y: 480, w: 980, sfx: false });
+  S.add(`<span style="display:inline-block;background:#C93436;color:#FFFDF7;border:4px solid #172C63;border-radius:999px;padding:14px 34px;font-family:Marker;font-size:38px;white-space:nowrap;box-shadow:6px 7px 0 #172C63">＋ ${o.cta || 'Subscribe untuk lebih banyak ilmu sejarah.'}</span>`, { anim: 'pop', at: 'start', d: 1.15, x: 905, y: 610, w: 980, sfx: false });
 }
 
 function buildCompactEnd(S, o) {
@@ -321,7 +333,7 @@ function applyTransition(cur, prev, p, kind) {
     case 'paper':
     default:
       cur.div.style.zIndex = 2; prev.div.style.zIndex = 1;
-      cur.div.style.transform = `translateX(${((1 - e) * (state.W + 70)).toFixed(1)}px) rotate(${((1 - e) * 7).toFixed(2)}deg)`;
+      cur.div.style.transform = `translateX(${((1 - e) * (state.W + 70)).toFixed(1)}px) rotate(${((1 - e) * (state.wide ? 3 : 7)).toFixed(2)}deg)`;
       cur.div.style.boxShadow = '-18px 0 40px rgba(0,0,0,.22)';
       break;
   }
@@ -391,6 +403,7 @@ export const TS = {
     await loadLand();
     const mod = await import(tl.episodeUrl + '?v=' + Date.now());
     const ep = mod.default;
+    if (ep.format === 'wide') { state.wide = true; state.W = 1920; state.H = 1080; document.body.classList.add('wide'); state.stage.classList.add('wide'); }
     if (ep.theme === 'doc') { state.stage.classList.add('doc'); const g = document.createElement('div'); g.id = 'grain'; state.stage.appendChild(g); }
     state.theme = ep.theme || 'notebook';
     if (ep.landscape) { document.documentElement.classList.add('land'); state.W = 1920; state.H = 1080; state.sections = ep.sections || null; }
@@ -403,7 +416,7 @@ export const TS = {
       state.stage.appendChild(div);
       let inner = null;
       if (ep.landscape) { inner = document.createElement('div'); inner.className = 'inner'; div.appendChild(inner); if (def.native) { inner.style.width = '1920px'; inner.style.height = '1080px'; } }
-      const sc = { inner, native: !!def.native, div, recs: [], sec: stl.sec || 0, src: stl.src, start: stl.start, end: stl.end, tr: def.transition || ep.transition || (i === 0 ? 'none' : 'paper'), chrome: def.chrome !== false, id: def.id, cam: def.cam || ep.cam || null, trSfx: def.trSfx };
+      const sc = { header: def.header || null, inner, native: !!def.native, div, recs: [], sec: stl.sec || 0, src: stl.src, start: stl.start, end: stl.end, tr: def.transition || ep.transition || (i === 0 ? 'none' : 'paper'), chrome: def.chrome !== false, id: def.id, cam: def.cam || ep.cam || null, trSfx: def.trSfx };
       state.scenes.push(sc);
       const S = makeSceneAPI(sc, stl);
       def.draw(S, TS);
@@ -465,6 +478,8 @@ export const TS = {
     } else wipeBand.style.visibility = 'hidden';
     // chrome
     const hdrOn = cur.chrome;
+    const hd = cur.header || state.header;
+    if (state.chrome.dataset.hd !== hd.chip + '|' + hd.sub) { state.chrome.dataset.hd = hd.chip + '|' + hd.sub; state.chrome.querySelector('#hdr .chip').textContent = hd.chip; state.chrome.querySelector('#hdr .sub').textContent = hd.sub; }
     const hdr = state.chrome.querySelector('#hdr'), brand = state.chrome.querySelector('#brand'), prog = state.chrome.querySelector('#prog');
     for (const n of [hdr, brand, prog]) n.style.visibility = hdrOn ? 'visible' : 'hidden';
     const q = Math.floor(t * 2) / 2;
