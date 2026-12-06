@@ -182,6 +182,11 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   1–2 columns); the chapter overview appears only on native 16:9 divider scenes (`native: true`).
 - Compilation lines reuse their source episode's audio keys (`build/ep<id>/tts.json`); the build refuses to call ElevenLabs for new lines unless
   `--allow-new-tts` is given. All 175 Bab 1 lines are also in `voice/lines/` (re-renders are free).
+## Promo videos (digital products)
+- PROMO01 (`episodes/eppromo.js` → `output/PROMO01_Bahan_Ulang_Kaji_Sejarah_SPM.mp4`, 44.2 s) voiced by Asyraf (lines stored in `voice/`).
+  CTA = "PM di TikTok" (Payhip store not set up yet; switch to "Link di bio" when it is). Details/price check: `docs/PROMO01_Production.md`.
+- ElevenLabs key replaced 2026-11-15 (old key's account had 0 credits); the account seen by the ElevenLabs connector is Starter, 40k chars/month.
+- Product posters: `assets/promo/posters/` (cropped from the user's contact sheet); prices from `assets/promo/source/pakej-comparison-table.png`.
 
 ## KSSM textbook (Form 4) — READABLE
 - Hosts online.fliphtml5.com / static.fliphtml5.com are allowed on the `titiksejarah` environment (approved by the user).
