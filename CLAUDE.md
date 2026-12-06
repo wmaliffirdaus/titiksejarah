@@ -61,12 +61,17 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - **Style:** historical documentary · **Mood:** serious + emotional + nostalgic
 - **Visual:** archival photographs + historical maps + timeline animation · **Pacing:** moderate + suspense-driven
 - Superseded by the visual style rule above; kept only for reference.
+## Current creative direction → `docs/STYLE_GUIDE.md`
+- **Style:** historical documentary · **Mood:** serious + emotional + nostalgic
+- **Visual:** archival photographs + historical maps + timeline animation · **Pacing:** moderate + suspense-driven
+- This replaces the doodle-notebook look used for EP1–EP3 (from EP4 onward).
 
 ## Non-negotiables
 - **Every time a video is delivered, give the ready-to-paste caption(s) in the chat reply** (user instruction): platform caption +
   hashtags (YouTube: title + description with chapters + tags; TikTok/IG: short caption + hashtags). Also save it in the docs.
 - Facts must match the KSSM Sejarah textbook; follow chapter/subtopic order. If the next topic is unclear, ask the user; don't guess.
 - Length: follow the Chapter 1 series (Pengenalan ~1 min, subtopic episodes ~3–5 min, Ulang Kaji ~3 min) unless the user says otherwise.
+- 35–60 s per episode; split long subtopics.
 - Frame 1 is a complete, striking image with hook text; voice starts within ~0.2 s; hook within 3 s; no greeting or channel intro first.
 - Closing card shows the **official profile picture unaltered** (`assets/brand/titik-sejarah-dp-square.jpg`) + TITIK SEJARAH + tagline + "Follow untuk lebih banyak ilmu sejarah.", with the closing question spoken over it.
 - Voice: ElevenLabs "Asyraf" (voice id `NHFTLozDZneDWyQjRGAO`), model `eleven_multilingual_v2` (v3 drifts Indonesian). Key is a network secret for api.elevenlabs.io. Per-episode settings go in the episode's `voice` field.
@@ -127,6 +132,7 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - Voice ID override: per episode `voice: { voice: '<id>' }`, or env `TS_ELEVEN_VOICE=<id>`; global default in engine/tts.py (EL_VOICE) + build.mjs (voiceTag).
 - Bab 4 order: 4.1 BMA · 4.2 Gagasan Malayan Union · 4.3 Reaksi MU · 4.4 Penyerahan Sarawak · 4.5 Reaksi Sarawak · 4.6 Penyerahan Sabah · 4.7 Reaksi Sabah.
 ## Earlier status notes
+## Status (production PAUSED by the user to save ElevenLabs credits)
 - The user has released all Chapter 1 and Chapter 2 videos themselves.
 - NEXT: **Chapter 3** — wait for the user to resume. Before scripting, get the Chapter 3 contents/subtopic list from the user
   (textbook pages are not reachable from this environment); do not guess topics.
@@ -158,6 +164,17 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   only new/changed narration costs credits.
 
 ## YouTube 16:9 compilations
+- Credit protection: every ElevenLabs reply is stored in `voice/eleven/`, every finished line in `voice/lines/` — re-renders cost 0 credits;
+  only new/changed narration costs credits.
+- Archival photos: Wikimedia Commons is allowed but its image server (upload.wikimedia.org) returned 429 to this cloud IP; licences for
+  EP4 candidates are recorded in `assets/archive/ep04/SOURCES.json`. User-supplied photos are the reliable route.
+
+## YouTube 16:9 compilations
+- **User rule: every full-chapter YouTube video follows the Bab 1 template** (`episodes/epB1.js` / `episodes/bab2/epB2.js`):
+  episodes compiled unchanged in textbook order; navy "BAHAGIAN n / N" divider cards with the "Peta Bab N" checklist between subtopics
+  (the only place the chapter map appears); per-section music + brand sting; one brand end card at the end ("Follow untuk lebih banyak
+  ilmu sejarah."); file `BabN_<Tajuk>_PENUH_16x9` + `_chapters.txt` + SRT + 1280×720 thumbnail from the `thumb_yt` template;
+  publishing kit `YouTube_BabN_Penuh.md`; 0 new ElevenLabs credits (credit guard).
 - Bab 1 full video: `episodes/epB1.js` compiles ep01–ep06 unchanged (section dividers replace the in-between end cards), with `landscape: true`.
   Build: `TS_TTS=eleven node engine/build.mjs B1`. Output `output/Bab1_Warisan_Negara_Bangsa_PENUH_16x9.mp4` + chapters/SRT/thumbnail;
   publishing kit `docs/YouTube_Bab1_Penuh.md`.
@@ -193,3 +210,17 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 ## Build
 - `TS_TTS=eleven node engine/build.mjs <id>` (episodes in `episodes/ep<id>.js`), covers: `node engine/covers.mjs`, QC: `python3 engine/qc.py`.
 - Docs per episode: production sheet (`docs/EP0x_Production.md`), storyboard, SRT, caption in `docs/TikTok_Publishing_Kit.md`.
+## Build
+- `TS_TTS=eleven node engine/build.mjs <id>` (episodes in `episodes/ep<id>.js`), covers: `node engine/covers.mjs`, QC: `python3 engine/qc.py`.
+- Docs per episode: production sheet (`docs/EP0x_Production.md`), storyboard, SRT, caption in `docs/TikTok_Publishing_Kit.md`.
+
+## Bab 2 (this branch: `claude/titiksejarah-bab2-nasionalisme-73d48f`)
+- Episodes live in `episodes/bab2/ep01–ep12.js` (chapter mode): `TS_TTS=eleven node engine/build.mjs --bab 2 <id>`.
+- EP11/EP12 = Latihan KBAT Bahagian A (Struktur) / B (Esei). Pronunciation map `SAY` in engine/build.mjs: KBAT → "Kei-Bat" (kay+bat),
+  esei → "Ései" (/ˈe.sei/). Note PDF: `output/bab2/Nota_Latihan_KBAT_Bab2.pdf`.
+- YouTube 16:9 full chapter (same template as Bab 1): `episodes/bab2/epB2.js` compiles EP01–EP10 unchanged (section dividers
+  "BAHAGIAN n / 10" with the "Peta Bab 2" chapter map replace the in-between end cards; per-section music; brand sting per divider).
+  Build: `TS_TTS=eleven node engine/build.mjs --bab 2 B2 --workers 4` → `output/bab2/Bab2_Kebangkitan_Nasionalisme_PENUH_16x9.mp4`
+  (gitignored, >100 MB) + `_chapters.txt` + SRT; thumbnail `node engine/cover_yt.mjs <minutes>` (template `engine/thumb_yt_bab2.html`);
+  publishing kit `docs/bab2/YouTube_Bab2_Penuh.md`.
+- Credit guard: `engine/build.mjs` aborts (exit 3) if any ElevenLabs line is not cached, unless `--allow-new-tts` is passed.
