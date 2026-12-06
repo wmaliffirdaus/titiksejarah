@@ -206,6 +206,33 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - Persistence: Stop hook `.claude/hooks/memory-snapshot.sh` copies `~/.claude-mem/claude-mem.db` → `.claude-mem-snapshot/` (only on change);
   environment setup script reinstalls the plugin and restores the snapshot in each new container. Commit the snapshot with your work.
 - Privacy: wrap secrets in `<private>…</private>`; never put API keys in prompts.
+## Mobile app (`mobile/`): Titik Sejarah study app
+- Expo SDK 58, React Native 0.88, TypeScript, Expo Router (routes in `mobile/src/app/`), AsyncStorage. See `mobile/README.md`.
+- SDK 58 specifics: tabs import from `expo-router/js-tabs`; `ScrollView` refs use the `ScrollViewInstance` type; splash is set via the
+  `expo-splash-screen` plugin. docs.expo.dev and api.expo.dev are blocked here, so take versions from `expo/bundledNativeModules.json`
+  and use `EXPO_OFFLINE=1`.
+- Never put a stack route under a tab's path (e.g. `/nota/[id]` next to the `nota` tab): it caused an infinite render loop. The reader is `/baca/[id]`.
+- Content: one chapter pack per chapter in `src/data/packs/` (`t4-b1`…`t5-b10`, Markdown-dialect notes + question tuples +
+  terms/people/dates for flashcards + `focus` checklist + `rumusan`); run `node scripts/gen-packs.mjs` after adding one.
+  All 20 chapters are written from the user's Drive notes (`source: 'nota'`).
+- SPM practice comes from the user's Drive Bank Soalan (folder `1UF7iFsXmaJT5dLVaJPe8Ty0JsopNOxCn`, `source: 'bank'`):
+  Kertas 1 papers in `src/data/papers/` (40 questions, answer key checked in `tests/papers.test.ts`) and Kertas 2 sets in
+  `src/data/k2/`. Imported: ALL Kertas 1 sets (T4 1-10, Format Penuh 1-10 = 800 questions;
+  sets 1-2/T4 1,3 as .ts objects, the rest as text in `src/data/papers/sets/`, format in `papers/parse.ts`, register with
+  `node scripts/gen-k1.mjs`; a test asserts all 20) and ALL Kertas 2 sets (T4 1-10, Format Penuh 1-10; text sets in
+  `src/data/k2/sets/`, compact format in `k2/parse.ts`, register with `node scripts/gen-k2.mjs`; a test asserts all 20). The "168/171/172" Esei/Struktur PDFs in Drive belong to a third party and are not imported.
+- Features: notes, quizzes, timed Kertas 1 with resume/review, Kertas 2 self-marking with KBAT rubric, flashcards (`/kad`),
+  timeline (`/garis-masa`), glossary (`/glosari`), backup/restore code (Profil), daily reminder (expo-notifications).
+- Design (user request, v1.4): modern card UI inspired by the user's reference shots, brand palette unchanged:
+  lifted white cards, pill `Segmented`/chips, floating navy tab bar (`components/TabBar.tsx`, gold active pill),
+  `IconTile`/`ListRow icon`, `QuickTile`, `StatTile`, `TickRing`, `ArrowButton`, `WeekDays` week strip; serif headings
+  and red numerals kept; sentence-case labels. Tab screens use `<Screen tabbed>` for room under the floating bar. UI copy follows the "unslop" rules (no dashes/arrows/exclamations).
+  The user asked to keep the name "Titik Sejarah"; only the in-app greeting name was too big (now first name, wraps).
+- APK: `.github/workflows/android-apk.yml` builds on push (mobile/**) and publishes the latest GitHub release with a fixed
+  `TitikSejarah.apk` (permanent link: releases/latest/download/TitikSejarah.apk). Raise `version` + `android.versionCode`
+  in app.json for each user-facing release. The user has no laptop: deliver APKs, not Expo Go/EAS steps (EAS postponed).
+- Checks: `npm test` (node:test via tsx), `npx tsc --noEmit`, `EXPO_OFFLINE=1 npx expo export --platform android`.
+  The Metro watcher in this container can miss new or renamed files: restart `expo start --clear` before UI testing.
 
 ## Build
 - `TS_TTS=eleven node engine/build.mjs <id>` (episodes in `episodes/ep<id>.js`), covers: `node engine/covers.mjs`, QC: `python3 engine/qc.py`.
