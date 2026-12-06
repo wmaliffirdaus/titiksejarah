@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah SPM Repeat YouTube</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63;font-family:'Baloo'}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 90px,rgba(201,52,54,.4) 90px,rgba(201,52,54,.4) 93px,transparent 93px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.chip{display:inline-block;background:#172C63;color:#F5C928;font-family:'Marker';font-size:36px;padding:6px 26px 10px;border-radius:14px;box-shadow:6px 7px 0 #C93436}
+.h1{font-family:'Marker';font-size:96px;line-height:1;white-space:nowrap}
+.h2{font-family:'Marker';font-size:112px;line-height:1;white-space:nowrap;color:#C93436;text-shadow:9px 10px 0 #172C63}
+.hl{background:linear-gradient(to bottom,transparent 52%,#F5C928 52%,#F5C928 94%,transparent 94%);padding:0 14px}
+.calm{font-family:'Caveat';font-weight:700;font-size:62px;line-height:1.05;color:#172C63}
+.calm b{color:#C93436}
+.phone{left:200px;top:700px;width:680px;box-sizing:border-box;background:#172C63;border-radius:50px;padding:26px 20px 30px;box-shadow:14px 16px 0 #F5C928;transform:rotate(-2deg)}
+.phone img{display:block;width:100%;border-radius:26px}
+.phone .notch{width:150px;height:14px;border-radius:999px;background:#0E1B3E;margin:0 auto 14px}
+.play{left:800px;top:640px;width:200px}
+.sub{left:0;width:1080px;text-align:center;top:1372px;transform:rotate(-2deg)}
+.sub span{display:inline-flex;align-items:center;gap:14px;background:#C93436;color:#F3EBDD;font-family:'Marker';font-size:38px;padding:8px 28px 12px;border-radius:999px;border:5px solid #172C63;box-shadow:7px 8px 0 #172C63}
+.sub svg{width:44px;display:block}
+.what{left:70px;width:940px;top:1475px;display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.what .w{background:#FFFDF7;border:4px solid #172C63;border-radius:999px;padding:6px 20px 8px;font-weight:800;font-size:27px;white-space:nowrap}
+.what .w.r{background:#F5C928}
+.cta{left:70px;width:940px;top:1640px;box-sizing:border-box;background:#172C63;color:#F3EBDD;border-radius:24px;box-shadow:9px 10px 0 #C93436;padding:16px 24px 18px;text-align:center}
+.cta .l1{font-family:'Marker';font-size:46px;line-height:1.08;color:#F5C928}
+.cta .l2{font-weight:800;font-size:28px;margin-top:4px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(2027);
+const N = C.navy, G = C.gold, RD = C.red;
+
+// 1) Sunburst behind the phone
+add(D.burst(), 'left:-460px;top:40px;width:2000px', 'abs');
+
+// 2) Headline + encouraging line (user's exact wording)
+add('<span class="chip">PESANAN UNTUK CALON SPM</span>', 'top:120px;transform:rotate(-2deg)', 'abs ctr');
+add('<span class="hl">SPM SEJARAH</span>', 'top:215px;transform:rotate(-2deg)', 'abs ctr h1');
+add('KENA REPEAT?', 'top:325px;transform:rotate(-3deg)', 'abs ctr h2');
+add('Jangan risau, kita usaha<br><b>sekali lagi!</b>', 'top:500px', 'abs ctr calc calm');
+
+// 3) The real channel page in a phone frame
+add('<div class="notch"></div><img src="../assets/feedback/yt_channel_screen.jpg">', '', 'abs phone');
+
+// 4) Brand-red play button + learning doodles
+add(svg(220, 160, R.rect(10, 10, 200, 140, { fill: RD, stroke: N, strokeWidth: 6, roughness: .8 }) + R.poly([[85, 45], [85, 115], [145, 80]], { fill: '#F3EBDD', stroke: N, strokeWidth: 4 })), 'transform:rotate(10deg)', 'abs play');
+add(D.book('NOTA', RD, { size: 36, y: 148 }), 'left:30px;top:760px;width:160px;transform:rotate(-10deg)');
+add(D.scroll('BAB', { ts: 34 }), 'left:40px;top:1060px;width:140px;transform:rotate(6deg)');
+add(D.bulb(), 'left:920px;top:880px;width:120px;transform:rotate(10deg)');
+add(D.check(RD), 'left:935px;top:1110px;width:100px');
+add(D.star(G), 'left:110px;top:560px;width:80px;transform:rotate(-12deg)');
+add(D.heart(RD), 'left:900px;top:520px;width:76px;transform:rotate(10deg)');
+
+// 5) Subscribe button visual
+const bell = svg(60, 60, R.path('M30 8 Q12 10 12 32 L12 42 L6 48 L54 48 L48 42 L48 32 Q48 10 30 8 Z', { fill: G, stroke: '#F3EBDD', strokeWidth: 3 }) + R.circle(30, 54, 12, { fill: G, stroke: '#F3EBDD', strokeWidth: 2 }));
+add(`<span>${bell}SUBSCRIBE · @TitikSejarahMy</span>`, '', 'abs sub');
+
+// 6) What's on the channel (user's list)
+add(['Ulang kaji', 'Nota', 'Penerangan setiap bab', 'Latihan Sejarah', 'Semua tingkatan'].map((t, i) => `<span class="w${i === 4 ? ' r' : ''}">${t}</span>`).join(''), '', 'abs what');
+
+// 7) Call to action
+add('<div class="l1">SUBSCRIBE YOUTUBE TITIK SEJARAH SEKARANG!</div><div class="l2">Kita sama-sama sediakan diri untuk percubaan seterusnya.</div>', '', 'abs cta');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>

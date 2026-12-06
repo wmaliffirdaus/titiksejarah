@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah 9K Poster</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+@font-face{font-family:'Typewriter';src:url(fonts/SpecialElite.woff2) format('woff2')}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+/* Same notebook-paper base as the 1K-8K milestone posters */
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 108px,rgba(201,52,54,.4) 108px,rgba(201,52,54,.4) 111px,transparent 111px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.h1{font-family:'Marker';font-size:86px;line-height:1;white-space:nowrap}
+.h2{font-family:'Marker';font-size:120px;line-height:1}
+.hl{background:linear-gradient(to bottom,transparent 52%,#F5C928 52%,#F5C928 94%,transparent 94%);padding:0 14px}
+.pg{font-family:'Baloo';color:#172C63}
+.bab{font-family:'Marker';font-size:56px;color:#C93436;line-height:1}
+.k{font-family:'Baloo';font-weight:800;font-size:290px;line-height:1;color:#172C63;letter-spacing:-6px;text-shadow:9px 10px 0 #F5C928}
+.tt{font-family:'Marker';font-size:50px;line-height:1.05}
+.st{font-weight:700;font-size:30px;line-height:1.25}
+.st b{font-family:'Marker';font-weight:normal;color:#C93436;margin-right:8px}
+.mark{background:linear-gradient(to bottom,transparent 45%,rgba(245,201,40,.85) 45%,rgba(245,201,40,.85) 92%,transparent 92%);padding:0 4px}
+.box{border:3px dashed #172C63;border-radius:14px;padding:12px 16px;font-weight:700;font-size:26px;line-height:1.3;background:rgba(255,253,247,.6)}
+.box b{font-family:'Marker';font-weight:normal;color:#C93436;display:block;font-size:30px}
+.note{font-family:'Caveat';font-weight:700;font-size:50px;color:#C93436;line-height:1}
+.brand{left:0;width:1080px;top:1705px;display:flex;justify-content:center;align-items:center;gap:20px}
+.brand .dp{width:110px;height:110px;border:6px solid #172C63;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:7px 8px 0 #172C63;flex:none}
+.brand .t{font-family:'Marker';font-size:52px;line-height:.95}
+.brand .tg{font-family:'Caveat';font-weight:700;font-size:36px;color:#C93436;margin-top:6px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(9000);
+const N = C.navy, G = C.gold, RD = C.red, W = '#FFFDF7';
+
+// 1) Sunburst + headline
+add(D.burst(), 'left:-460px;top:-80px;width:2000px;opacity:.7', 'abs');
+add('THANK <span class="red">YOUUUU</span> FOR', 'top:150px;transform:rotate(-2deg)', 'abs ctr h1');
+
+// 2) Open textbook (two pages, cover edges, spine, bookmark ribbon)
+{
+  let s = '';
+  s += R.path('M20 80 Q260 40 490 90 L490 1060 Q260 1010 20 1050 Z', { fill: N, stroke: N, roughness: 0.6 });
+  s += R.path('M490 90 Q720 40 960 80 L960 1050 Q720 1010 490 1060 Z', { fill: N, stroke: N, roughness: 0.6 });
+  s += R.path('M40 70 Q270 30 490 80 L490 1040 Q270 990 40 1030 Z', { fill: W, strokeWidth: 5, roughness: 0.8 });
+  s += R.path('M490 80 Q710 30 940 70 L940 1030 Q710 990 490 1040 Z', { fill: W, strokeWidth: 5, roughness: 0.8 });
+  s += R.line(490, 80, 490, 1040, { strokeWidth: 4, stroke: 'rgba(23,44,99,.6)' });
+  // bookmark ribbon
+  s += R.poly([[880, 40], [915, 40], [915, 190], [897, 170], [880, 190]], { fill: RD, strokeWidth: 4 });
+  // page lines on left page bottom (faux text)
+  for (const y of [880, 915, 950, 985]) s += R.line(80, y, 450, y - 4, { stroke: 'rgba(23,44,99,.3)', strokeWidth: 6, roughness: 0.6 });
+  add(svg(980, 1100, s), 'left:50px;top:280px;width:980px');
+}
+// left page: chapter opener
+add('BAB 9', 'left:150px;top:420px;width:320px;text-align:center;transform:rotate(-2deg)', 'abs bab');
+add('9K', 'left:100px;top:480px;width:400px;text-align:center;transform:rotate(-2deg)', 'abs k');
+add('PENGIKUT<br><span class="red">TITIK SEJARAH</span>', 'left:110px;top:800px;width:380px;text-align:center;transform:rotate(-2deg)', 'abs tt');
+add('', '', 'abs');
+add(D.star(G), 'left:420px;top:410px;width:70px;transform:rotate(12deg)');
+
+// right page: subtopics + "Tahukah anda?" box
+add(`<div class="st" style="margin-bottom:22px"><b>9.1</b>Bermula dengan satu video</div>
+  <div class="st" style="margin-bottom:22px"><b>9.2</b>1K hingga 8K: <span class="mark">korang terus bersama</span></div>
+  <div class="st" style="margin-bottom:26px"><b>9.3</b>Bab seterusnya: <span class="mark">10K?</span></div>
+  <div class="box"><b>TAHUKAH ANDA?</b>Setiap pengikut ialah sebahagian daripada sejarah channel ini.</div>`, 'left:575px;top:470px;width:340px;transform:rotate(2deg)', 'abs pg');
+// pencil across the right page
+{
+  const p = R.poly([[0, 30], [40, 10], [40, 50]], { fill: '#F3EBDD', strokeWidth: 5 }) + R.poly([[0, 30], [14, 23], [14, 37]], { fill: N, stroke: N }) +
+    R.rect(40, 10, 260, 40, { fill: G, strokeWidth: 5 }) + R.rect(300, 10, 26, 40, { fill: '#9AA3B5', strokeWidth: 5 }) + R.rect(326, 10, 40, 40, { fill: RD, strokeWidth: 5 });
+  add(svg(380, 60, p), 'left:600px;top:1180px;width:330px;transform:rotate(-14deg)');
+add(D.rakyat({ pose: 'cheer' }), 'left:690px;top:950px;width:170px;transform:rotate(3deg)');
+}
+
+// 3) FOLLOWERS! + note
+add('<span class="hl">FOLLOWERS!</span>', 'top:1425px;transform:rotate(-2deg)', 'abs ctr h2');
+add('Terima kasih kerana jadi sebahagian daripada bab ini!', 'top:1580px', 'abs ctr note');
+
+// 4) Brand sign-off with the official profile picture (unaltered)
+add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>

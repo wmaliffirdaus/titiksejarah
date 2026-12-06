@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah Kini di YouTube Story</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+/* 1080x1350 (4:5) portrait post, same notebook-paper base as the Story posters */
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63;font-family:'Baloo'}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 90px,rgba(201,52,54,.4) 90px,rgba(201,52,54,.4) 93px,transparent 93px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.chip{display:inline-block;background:#172C63;color:#F5C928;font-family:'Marker';font-size:34px;padding:6px 26px 10px;border-radius:14px;box-shadow:6px 7px 0 #C93436}
+.l1{font-family:'Marker';font-size:62px;line-height:1;white-space:nowrap}
+.l2{font-family:'Marker';font-size:132px;line-height:1;white-space:nowrap;color:#C93436;text-shadow:9px 10px 0 #172C63}
+.hl{background:linear-gradient(to bottom,transparent 52%,#F5C928 52%,#F5C928 94%,transparent 94%);padding:0 14px}
+.sub{font-family:'Caveat';font-weight:700;font-size:44px;line-height:1.1;color:#172C63}
+.sub b{color:#C93436}
+/* phone doodle showing the channel page */
+.phone{left:255px;top:740px;width:570px;height:640px;box-sizing:border-box;background:#172C63;border-radius:46px;padding:22px 18px;box-shadow:12px 14px 0 #F5C928;transform:rotate(-3deg)}
+.scr{width:100%;height:100%;background:#FFFDF7;border-radius:28px;overflow:hidden;position:relative}
+.scr .bn{width:100%;display:block}
+.scr .ch{display:flex;align-items:center;gap:14px;padding:16px 18px 0}
+.scr .av{width:86px;height:86px;border-radius:50%;border:4px solid #172C63;background:#fff url(../assets/brand/mascot-figure.jpg) center 20%/120% no-repeat;flex:none}
+.scr .nm{font-weight:800;font-size:32px;line-height:1.05}
+.scr .hd{font-weight:700;font-size:21px;color:rgba(23,44,99,.7)}
+.scr .vid{position:absolute;left:18px;right:18px;top:300px;height:210px;border-radius:16px;background:#F3EBDD;border:3px solid #172C63;overflow:hidden}
+.scr .sb{position:absolute;left:18px;right:18px;bottom:22px;height:54px;border-radius:999px;background:#C93436;color:#F3EBDD;font-family:'Marker';font-size:28px;display:flex;align-items:center;justify-content:center;letter-spacing:1px}
+.play{left:760px;top:780px;width:220px}
+.cta{left:0;width:1080px;top:1500px;display:flex;justify-content:center}
+.cta span{display:inline-block;background:#C93436;color:#F3EBDD;font-family:'Marker';font-size:58px;padding:6px 40px 12px;border-radius:20px;border:5px solid #172C63;box-shadow:8px 9px 0 #172C63;transform:rotate(-2deg)}
+.foot{left:0;width:1080px;top:1640px;display:flex;justify-content:center;align-items:center;gap:22px;font-family:'Caveat';font-weight:700;font-size:42px;color:#172C63;white-space:nowrap}
+.foot .h{font-family:'Baloo';font-weight:800;font-size:32px;background:#172C63;color:#F5C928;border-radius:12px;padding:2px 16px 4px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(2026);
+const N = C.navy, G = C.gold, RD = C.red;
+
+// 1) Sunburst behind the phone
+add(D.burst(), 'left:-460px;top:-200px;width:2000px', 'abs');
+
+// 2) Headline: KINI DI YOUTUBE is the hero
+add('<span class="chip">SALURAN RASMI · BARU!</span>', 'top:150px;transform:rotate(-2deg)', 'abs ctr');
+add('TITIK <span class="red">SEJARAH</span>', 'top:240px;font-size:76px;transform:rotate(-2deg)', 'abs ctr l1');
+add('<span class="hl">KINI DI</span>', 'top:330px;transform:rotate(-2deg);font-size:110px', 'abs ctr l1');
+add('YOUTUBE!', 'top:440px;font-size:160px;transform:rotate(-3deg)', 'abs ctr l2');
+add('Belajar Sejarah untuk <b>semua tingkatan</b>,<br>kini lebih mudah!', 'top:625px', 'abs ctr sub');
+
+// 3) Phone doodle showing the channel page (real banner + mascot avatar)
+add(`<div class="scr">
+  <img class="bn" src="../assets/brand/yt_banner_safe.jpg" onerror="this.style.display='none'">
+  <div class="ch"><div class="av"></div><div><div class="nm">Titik Sejarah</div><div class="hd">@TitikSejarahMy</div></div></div>
+  <div class="vid">${svg(440, 180, R.line(30, 120, 410, 120, { strokeWidth: 4 }) + [70, 170, 270, 370].map((x, i) => R.circle(x, 120, 30, { fill: [RD, G, N, G][i], strokeWidth: 3 })).join('') +
+    `<text x="220" y="70" font-family="Marker" font-size="30" fill="${N}" text-anchor="middle">GARIS MASA SEJARAH</text>`)}</div>
+  <div class="sb">SUBSCRIBE</div>
+</div>`, '', 'abs phone');
+
+// 4) Big play button (brand-red, hand-drawn)
+add(svg(220, 160, R.rect(10, 10, 200, 140, { fill: RD, stroke: N, strokeWidth: 6, roughness: .8 }) + R.poly([[85, 45], [85, 115], [145, 80]], { fill: '#F3EBDD', stroke: N, strokeWidth: 4 })), 'transform:rotate(8deg)', 'abs play');
+
+// 5) Learning doodles around the phone
+add(D.book('NOTA', RD, { size: 36, y: 148 }), 'left:50px;top:800px;width:170px;transform:rotate(-10deg)');
+add(D.scroll('SEJARAH', { ts: 30 }), 'left:70px;top:1080px;width:150px;transform:rotate(6deg)');
+add(D.crown(), 'left:870px;top:1000px;width:150px;transform:rotate(10deg)');
+{
+  const m = R.rect(10, 10, 170, 130, { fill: '#FFFDF7', strokeWidth: 5 }) + R.path('M30 100 Q60 50 95 80 T160 40', { stroke: RD, strokeWidth: 5 }) +
+    `<path d="M30 100 Q60 50 95 80 T160 40" fill="none" stroke="${N}" stroke-width="3" stroke-dasharray="4 10"/>` + R.circle(160, 40, 18, { fill: G, strokeWidth: 3 });
+  add(svg(190, 150, m), 'left:860px;top:1190px;width:170px;transform:rotate(-6deg)');
+}
+{
+  const p = R.poly([[0, 30], [40, 10], [40, 50]], { fill: '#F3EBDD', strokeWidth: 5 }) + R.poly([[0, 30], [14, 23], [14, 37]], { fill: N, stroke: N }) +
+    R.rect(40, 10, 200, 40, { fill: G, strokeWidth: 5 }) + R.rect(240, 10, 34, 40, { fill: RD, strokeWidth: 5 });
+  add(svg(280, 60, p), 'left:110px;top:1350px;width:200px;transform:rotate(-18deg)');
+}
+add(D.star(G), 'left:930px;top:470px;width:70px;transform:rotate(12deg)');
+add(D.star(RD), 'left:90px;top:470px;width:60px;transform:rotate(-10deg)');
+
+// 6) CTA + handle
+add('<span>SUBSCRIBE &amp; SHARE!</span>', '', 'abs cta');
+add('<span class="h">@TitikSejarahMy</span>Jom sebarkan kepada kawan-kawan!', '', 'abs foot');
+add('<img src="../assets/brand/titik-sejarah-dp-square.jpg" style="width:96px;height:96px;border:5px solid #172C63;box-shadow:6px 7px 0 #172C63;display:block">', 'left:492px;top:1740px');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>
