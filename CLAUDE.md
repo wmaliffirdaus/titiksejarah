@@ -10,23 +10,96 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   (#0d0e12, #1b2a55, #14203d, #cdbb8c, #E0574F, Playfair/Source Sans/Cormorant fonts). It must NOT be used as-is. Ask the user before using or
   adapting it; any adaptation must stay within the brand palette and established look.
 
-## Current creative direction → `docs/STYLE_GUIDE.md`
-- **Style:** historical documentary · **Mood:** serious + emotional + nostalgic
-- **Visual:** archival photographs + historical maps + timeline animation · **Pacing:** moderate + suspense-driven
-- This replaces the doodle-notebook look used for EP1–EP3 (from EP4 onward).
+## Current creative direction (user instruction, 2026-11-16) — DOODLE STYLE ONLY
+- **Always follow the doodle-notebook template used for Chapters 1, 2 and 3** (Chapter 1 series `episodes/ep01.js`–`ep06.js`, default
+  `notebook` theme in engine/player.html — paper background, Marker/Hand/Caveat fonts, rough.js doodles, cards, stamps, brand captions).
+- **Do NOT use the documentary theme** (`theme: 'doc'`, archival-photo/Ken Burns look). The user rejected it for Chapter 4 EP1.
+  `docs/STYLE_GUIDE.md` sections on "historical documentary" are superseded by this rule; keep only its retention/audio rules.
+- **Chapter structure = Chapter 1 series (user instruction 2026-11-16):** every chapter gets
+  **EP01 Pengenalan Bab** (like `episodes/ep01.js`) → **one episode per subtopic in textbook order** (like `ep02.js`–`ep05.js`) →
+  **final Ulang Kaji Bab / Complete Revision** (like `ep06.js`). File names: `01_Bab4_Pengenalan`, `02_Bab4_Subtopik_4.1`, … `NN_Bab4_Ulang_Kaji`.
+- **Pace = Chapter 1 series, NOT the fast short-form clips.** The user said the EP3-style pace (`ep03s.js`/`ep02a.js`: 114 BPM, punch cuts,
+  voice speed 1.08/style 0.6) is **too fast**. Use the ep01–ep06 settings: no fast `voice` override (engine defaults: style 0.35,
+  stability 0.35, speed 1.0), music ~98–106 BPM (`{ key, bpm: 100, variant }`), default lead 0.7 / gap 0.36 / tail 0.4,
+  `transition: 'wipe'` for the title and `'paper'` between pages, brand intro/outro stings, full `S.endCard()`.
+- **Mini quiz in EVERY subtopic episode (user instruction 2026-11-26, from Chapter 5 on):** before the "kini/seterusnya" scene, add a
+  "KUIZ MINI" with 2 questions in the Ulang Kaji quiz format (tear card question, 3 options A/B/C, 3-2-1 countdown during a 3.4 s pause,
+  tick + "JAWAPAN:" stamp) — helper `quiz()` in `episodes/b4lib.js`. Questions must come straight from that subtopic's textbook facts.
+- Visual style: doodle notebook exactly as Chapter 1 (paper/lined/grid/dots backgrounds, Marker titles, cards, stamps, rough.js doodles,
+  map pins, header chip + progress bar), every element appearing on its spoken word.
+
+## Delivery rule (user instruction, 2026-11-16) — after making every video
+- **Always give the user the THUMBNAIL and the CAPTION** together with each finished video, without being asked:
+  1. Thumbnail = cover in the Chapter 1 cover style (`engine/cover.html` entry + `engine/covers.mjs` name map → `output/covers/<file>_cover.jpg`).
+  2. Caption = TikTok caption (hook line + 1–2 lines of content + "Teka/komen" prompt + hashtags incl. #TitikSejarah #SejarahSPM #SejarahTingkatan4).
+  3. Record both in `docs/TikTok_Publishing_Kit.md` AND a per-chapter ready-to-post file (e.g. `docs/Bab4_Thumbnail_Caption.md`).
+  4. Send the video + thumbnail + caption file to the user (SendUserFile), and paste the caption text in the reply.
 
 ## Non-negotiables
 - **Every time a video is delivered, give the ready-to-paste caption(s) in the chat reply** (user instruction): platform caption +
   hashtags (YouTube: title + description with chapters + tags; TikTok/IG: short caption + hashtags). Also save it in the docs.
 - Facts must match the KSSM Sejarah textbook; follow chapter/subtopic order. If the next topic is unclear, ask the user; don't guess.
-- 35–60 s per episode; split long subtopics.
+- Length: follow the Chapter 1 series (Pengenalan ~1 min, subtopic episodes ~3–5 min, Ulang Kaji ~3 min) unless the user says otherwise.
 - Frame 1 is a complete, striking image with hook text; voice starts within ~0.2 s; hook within 3 s; no greeting or channel intro first.
 - Closing card shows the **official profile picture unaltered** (`assets/brand/titik-sejarah-dp-square.jpg`) + TITIK SEJARAH + tagline + "Follow untuk lebih banyak ilmu sejarah.", with the closing question spoken over it.
 - Voice: ElevenLabs "Asyraf" (voice id `NHFTLozDZneDWyQjRGAO`), model `eleven_multilingual_v2` (v3 drifts Indonesian). Key is a network secret for api.elevenlabs.io. Per-episode settings go in the episode's `voice` field.
 - Music ~20–25 dB under the voice; final mix −14 LUFS, ≤ −1 dBTP.
 - Only use images whose licence is verified; credit them on screen.
 
-## Status (production PAUSED by the user to save ElevenLabs credits)
+## Status
+- **Chapter 4 (Form 4) started at the user's request (Chapter 3 skipped for now).** Series of 9 (user chose full length like Chapter 1):
+  01 Pengenalan · 02–08 Subtopik 4.1–4.7 (~3–5 min each) · 09 Ulang Kaji.
+  - **ALL 9 DONE (2026-11-16)** — episodes `episodes/epb4_01.js`…`epb4_09.js` (+ shared doodles `episodes/b4lib.js`), outputs
+    `output/0N_Bab4_*.mp4`, covers (`engine/cover.html` ids b4_01…b4_09), SRTs, storyboards, captions in docs/TikTok_Publishing_Kit.md.
+    Lengths: 01 1:43 · 02 3:31 · 03 5:12 · 04 4:59 · 05 3:32 · 06 5:14 · 07 2:37 · 08 2:54 · 09 3:45. QC pass.
+  - Facts checked against textbook pages p.92–118 (online 100–126). Textbook wording wins over the Drive notes (e.g. PKML = Parti Kebangsaan Melayu Labuan;
+    Majlis Eksekutif & Perundangan MU under Pesuruhjaya Tinggi British).
+  - NEXT: wait for the user (Chapter 3, or Chapter 5 onward). Same template: copy the Bab 4 files.
+  - Credits: ~28k characters planned for the series; check `account_get_usage` before each episode.
+- **Chapter 5 (Form 4) DONE (2026-11-26)** — 6 episodes `episodes/epb5_01.js`…`epb5_06.js`, each subtopic with a 2-question KUIZ MINI.
+  Lengths: 01 1:31 · 02 2:33 · 03 2:09 · 04 2:20 · 05 1:56 · 06 2:10. Scripts kept tight because ElevenLabs credits were low
+  (~2.5k left of 40k until the monthly reset). Covers b5_01…b5_06, captions in docs/Bab5_Thumbnail_Caption.md.
+  NEXT: wait for the user (Chapter 3 or Chapter 6). Check credits first — a full chapter needs ~5–8k characters.
+- **EPISOD KHAS Kertas 1 DONE (2026-11-26)** — `episodes/epkhas_k1.js` → `output/00_Episod_Khas_Kertas1_Wajib_30plus.mp4` (2:52, QC pass),
+  cover id `khas_k1`, caption in docs/Episod_Khas_Kertas1_Thumbnail_Caption.md. Standalone SPM-strategy episode, posted BEFORE Bab 5 Pengenalan.
+  Kertas 1 format used: 40 soalan objektif, 4 pilihan A–D, 40 markah, 1 jam. ElevenLabs credits nearly used up (~650 left) until reset 15 Dec 2026.
+- **EPISOD KHAS Kertas 2 DONE (2026-11-29)** — `episodes/epkhas_k2.js` → `output/00_Episod_Khas_Kertas2_Cara_Menjawab_KBAT.mp4`
+  (17:30, 41 scenes, QC pass), cover id `khas_k2`, caption in docs/Episod_Khas_Kertas2_Thumbnail_Caption.md. Posted BEFORE Bab 6 Pengenalan
+  (Bab 6 = Ancaman Komunis dan Perisytiharan Darurat). Format used: 2 jam 30 minit, 100 m; A = 4 struktur × 10 m (wajib);
+  B = 5 esei, jawab 3 × 20 m. PESAT = Politik, Ekonomi, Sosial, Agama/nilai, Teknologi. Formula = ISI + HURAIAN + CONTOH/KESAN.
+- **Chapter 6 (Form 4) – Ancaman Komunis dan Perisytiharan Darurat (2026-11-29)** — 6 episodes `episodes/epb6_01.js`…`epb6_06.js`
+  (+ Bab 6 doodles `episodes/b6lib.js`: soldier, police, gerila, icCard, kampungBaru, balai, train, dredge, radio, leaflet, wire, clock, badge).
+  Subtopics (textbook p.146–163): 6.1 Kemasukan Pengaruh Komunis · 6.2 Ancaman Komunis · 6.3 Usaha Menangani (9 langkah) · 6.4 Kesan Zaman Darurat.
+  Facts checked against textbook pages (e.g. "Ladang Ephil" textbook spelling; currency "$" not ringgit). ~15.5k ElevenLabs characters.
+  Covers b6_01…b6_06, captions in docs/Bab6_Thumbnail_Caption.md. NEXT: wait for the user (Chapter 3 or Chapter 7).
+- **Chapter 7 (Form 4) – Usaha ke Arah Kemerdekaan DONE (2026-12-01)** — 7 episodes `episodes/epb7_01.js`…`epb7_07.js`
+  (+ doodles `episodes/b7lib.js`: school, sailboat, ballot, badge). Subtopics (textbook p.172–187): 7.1 Idea Negara Merdeka · 7.2 CLC ·
+  7.3 Sistem Ahli · 7.4 Sistem Pendidikan Kebangsaan · 7.5 Penubuhan Parti Politik. Lengths: 01 1:23 · 02 2:25 · 03 2:09 · 04 1:54 ·
+  05 2:20 · 06 2:14 · 07 2:32. QC pass. ~10k ElevenLabs characters (tight scripts; second account estimated near empty now — ask the
+  user for the dashboard balance before Chapter 8). Parti Perikatan = Oktober 1954 (textbook body text). User posts one episode per day.
+  Covers b7_01…b7_07 (`node engine/covers.mjs b7_` renders only that prefix), captions in docs/Bab7_Thumbnail_Caption.md.
+  NEXT: Chapter 8 (p.194, online 202) or Chapter 3 — check credits first.
+- **Chapter 8 (Form 4) – Pilihan Raya DONE (2026-12-01)** — 6 episodes `episodes/epb8_01.js`…`epb8_06.js` (reuses b7lib).
+  Subtopics (textbook p.196–207): 8.1 Perkembangan Pilihan Raya · 8.2 Proses PRU Pertama · 8.3 Majlis Perundangan Persekutuan ·
+  8.4 Kabinet Pertama. Lengths: 01 1:27 · 02 2:24 · 03 2:22 · 04 1:57 · 05 1:38 · 06 2:18. QC pass (EP4 audio −0.3 dB for ≤ −1 dBTP).
+  ~8.1k ElevenLabs characters; the key still worked on 2026-12-01. Covers b8_01…b8_06, captions in docs/Bab8_Thumbnail_Caption.md.
+  NEXT: Chapter 9 Perlembagaan Persekutuan Tanah Melayu 1957 (p.214, online 222; Drive notes "Nota T4 – Bab 09", id 19SEZJsKdLfa7y6gc55Kg0nzQDjHoUf1M).
+- **SERI BARU: "Titik Sejarah – Episod Latihan Kertas 1" (2026-12-06)** — Set 01 = `T5_Paper1_Set01_Questions.pdf` + `..._AnswerScheme.pdf` (Drive folder
+  `1--VJy_yVHZ1MoZjtIgzPdAB4VqF7kQUC`; "Set 1" there = `T5_Paper1_Set01`; GAB_ sets start at 11). 40 soalan → 5 bahagian × 8 soalan, ~8 min each.
+  Format: per soalan 2 babak (kad soalan + masa berfikir 6 s ➜ jawapan, pangkah pilihan salah ikut penerangan, kad "Kenapa?" + "Tip SPM").
+  Code: `episodes/k1lib.js` (renderer, auto-fit fonts), data `episodes/k1set01_data1..5.js` (single source of truth), wrappers `episodes/eplk1_s01_p1..p5.js`
+  (id `lk1_s01_pN`), script doc generator `node engine/k1doc.mjs` ➜ `docs/Latihan_K1_Set01_Skrip.md`, captions `docs/Latihan_K1_Set01_Thumbnail_Caption.md`,
+  covers `lk1_p1..p5`. Questions copied from PDF via `pdftotext -layout` (the Drive text extractor scrambles tables). All 40 answers verified correct
+  (textbook pages: T4 offset +8, T5 offset +10; T5 book `https://online.fliphtml5.com/llasu/dxpb/files/large/<N>.webp`).
+  Titles/captions must say "Set Latihan Titik Sejarah" — NOT "soalan SPM sebenar/ramalan". ~28.4k ElevenLabs characters for Set 01. CREDIT LEDGER UNRELIABLE (Bab6–8 + Kertas2 + Set01 ≈ 75k chars on a '40k' account) — always ask the user for the dashboard balance before a big batch. Part 5 audio needed loudnorm+limiter post-fix for true peak; if it recurs fix the mix stage (engine/audio.py).
+  Voice never auditioned for spoken single letters ("Jawapannya B") and "Q, P, R, S" — user to listen at ~0:25 of Part 1 before posting.
+  NEXT: Set 02 (`T5_Paper1_Set02_*`) — same pipeline; check credits first.
+- **ElevenLabs key switched (2026-11-29)** to the user's second account (40k credits) via the environment network secret for
+  api.elevenlabs.io (header xi-api-key). That key lacks `user_read`, so `/v1/user/subscription` returns 401 — credit balance must be checked
+  by the user in the ElevenLabs dashboard. The ElevenLabs MCP connector is a separate (old) account; the build does NOT use it.
+- Voice ID override: per episode `voice: { voice: '<id>' }`, or env `TS_ELEVEN_VOICE=<id>`; global default in engine/tts.py (EL_VOICE) + build.mjs (voiceTag).
+- Bab 4 order: 4.1 BMA · 4.2 Gagasan Malayan Union · 4.3 Reaksi MU · 4.4 Penyerahan Sarawak · 4.5 Reaksi Sarawak · 4.6 Penyerahan Sabah · 4.7 Reaksi Sabah.
+## Earlier status notes
 - The user has released all Chapter 1 and Chapter 2 videos themselves.
 - NEXT: **Chapter 3** — wait for the user to resume. Before scripting, get the Chapter 3 contents/subtopic list from the user
   (textbook pages are not reachable from this environment); do not guess topics.

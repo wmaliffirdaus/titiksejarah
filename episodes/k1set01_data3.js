@@ -1,0 +1,142 @@
+// Kertas 1 · Set 01 · Soalan 17–24 (T4 Bab 8 – T5 Bab 2). Lihat catatan di data1.
+export default [
+  {
+    n: 17, bab: `T4 Bab 8 · 8.2 Proses Pilihan Raya Umum Pertama`, level: `Sederhana`, dd: `scroll`,
+    stem: `Dalam Pilihan Raya Majlis Perundangan Persekutuan 1955, negeri yang diperuntukkan kerusi terbanyak ialah`,
+    opts: [`Perak`, `Johor`, `Selangor`, `Kedah`], ans: 0,
+    ver: `Disahkan: kerja Bab 8 (Buku Teks T4 hlm. 200–203) — agihan 52 kerusi: Perak 10, Johor 8, Selangor 7, Kedah 6.`,
+    say: {
+      q: `Soalan tujuh belas. Dalam Pilihan Raya Majlis Perundangan Persekutuan 1955, negeri manakah diperuntukkan kerusi terbanyak? Perak, Johor, Selangor atau Kedah?`,
+      a: [
+        { t: `Jawapannya A, Perak! Daripada 52 kerusi, Perak mendapat 10 kerusi.` },
+        { t: `Johor mendapat lapan, Selangor tujuh, dan Kedah enam. Semuanya kurang daripada Perak.`, cross: [1, 2, 3] },
+        { t: `Tip: hafal tiga teratas. Perak sepuluh, Johor lapan, Selangor tujuh. Dan yang paling sedikit ialah Perlis, satu kerusi.`, tip: true },
+      ],
+    },
+    why: `<b>Perak 10</b> · Johor 8 · Selangor 7 · Kedah 6 (jumlah 52 kerusi)`,
+    tip: `Hafal: Perak 10 ➜ Johor 8 ➜ Selangor 7 · paling sedikit: <b>Perlis 1</b>`,
+  },
+  {
+    n: 18, bab: `T4 Bab 9 · 9.1 Usaha Rundingan Kemerdekaan`, level: `Sederhana`, dd: `globe`,
+    stem: `Rombongan kemerdekaan ke London pada tahun 1956 dianggotai oleh empat wakil Raja-raja Melayu dan empat wakil Parti Perikatan. Apakah yang ditunjukkan melalui komposisi rombongan tersebut?`,
+    opts: [`Raja-raja Melayu menentang usaha kemerdekaan`, `Raja-raja dan pemimpin rakyat bersatu dalam perjuangan kemerdekaan`, `Parti Perikatan tidak dipercayai oleh British`, `Rundingan kemerdekaan hanya melibatkan parti politik`], ans: 1,
+    ver: `Disahkan: Buku Teks T4 hlm. 216 (empat Menteri Besar wakil Raja-raja + Tunku, Razak, H.S. Lee, Dr. Ismail).`,
+    say: {
+      q: `Soalan lapan belas. Rombongan kemerdekaan ke London pada 1956 dianggotai empat wakil Raja-raja Melayu dan empat wakil Parti Perikatan. Apakah yang ditunjukkan melalui komposisi rombongan itu?`,
+      a: [
+        { t: `Jawapannya B! Wakil Raja-raja Melayu dan wakil Parti Perikatan pergi bersama. Itu menunjukkan Raja-raja dan pemimpin rakyat bersatu dalam perjuangan kemerdekaan.` },
+        { t: `A dan C salah. Kalau Raja-raja menentang, atau British tidak percaya, mereka tidak akan berunding bersama.`, cross: [0, 2] },
+        { t: `D juga salah. Rombongan melibatkan Raja-raja, bukan parti politik sahaja.`, cross: [3] },
+        { t: `Tip: soalan apakah yang ditunjukkan biasanya mahu nilai atau iktibar. Pilih jawapan yang positif dan menyatukan.`, tip: true },
+      ],
+    },
+    why: `4 Menteri Besar (wakil Raja-raja) + 4 wakil Perikatan = <b>bersatu</b> demi merdeka`,
+    tip: `"Apakah yang ditunjukkan?" ➜ cari nilai <b>perpaduan</b> / kerjasama`,
+  },
+  {
+    n: 19, bab: `T4 Bab 10 · 10.1 Pengertian Kemerdekaan`, level: `Sederhana`, dd: `star`,
+    stem: `Pandangan berikut berkaitan dengan maksud kemerdekaan. "Kemerdekaan bererti bebas selama-lamanya untuk berfikir dan bertindak, serta membentuk masyarakat demokratik tanpa kelas dan kasta." Siapakah tokoh yang mengemukakan pandangan tersebut?`,
+    opts: [`Mahatma Gandhi`, `Rashid Rida`, `Soekarno`, `Tun Fuad Stephens`], ans: 2,
+    ver: `Disahkan: Buku Teks T4 hlm. 234–235 (Soekarno: bebas selama-lamanya; masyarakat demokratik tanpa kelas dan kasta). Petikan soalan dipaparkan sebagai sebahagian bahan soalan.`,
+    say: {
+      q: `Soalan sembilan belas. Pandangan berikut berkaitan dengan maksud kemerdekaan. Kemerdekaan bererti bebas selama-lamanya untuk berfikir dan bertindak, serta membentuk masyarakat demokratik tanpa kelas dan kasta. Siapakah tokoh yang mengemukakan pandangan ini?`,
+      a: [
+        { t: `Jawapannya C, Soekarno! Beliau berpandangan kemerdekaan bererti bebas selama-lamanya, dan rakyat membentuk masyarakat baharu yang demokratik tanpa kelas dan kasta.` },
+        { t: `Gandhi melihat kemerdekaan merangkumi politik, ekonomi dan moral.`, cross: [0] },
+        { t: `Rashid Rida menekankan kedaulatan dan pembebasan daripada penjajah Barat. Tun Fuad Stephens pula menekankan keselamatan sosial Borneo Utara.`, cross: [1, 3] },
+        { t: `Tip: hafal satu kata kunci bagi setiap tokoh. Soekarno, tanpa kelas dan kasta. Gandhi, politik, ekonomi dan moral.`, tip: true },
+      ],
+    },
+    why: `Soekarno: bebas <b>selama-lamanya</b>, masyarakat demokratik <b>tanpa kelas &amp; kasta</b>`,
+    tip: `Satu kata kunci setiap tokoh: Gandhi = politik · ekonomi · moral`,
+  },
+  {
+    n: 20, bab: `T4 Bab 10 · 10.4 Kesan Kemerdekaan`, level: `Mudah`, dd: `globe`,
+    stem: `Komanwel yang dianggotai oleh Persekutuan Tanah Melayu selepas merdeka ialah pertubuhan`,
+    opts: [`ketenteraan negara-negara Asia Tenggara`, `ekonomi negara pengeluar getah`, `negara-negara Islam sedunia`, `sukarela negara merdeka yang pernah dijajah British`], ans: 3,
+    ver: `Skema (T4 hlm. 243) + pengetahuan am: Komanwel = pertubuhan sukarela negara merdeka yang pernah dijajah British.`,
+    say: {
+      q: `Soalan dua puluh. Komanwel yang dianggotai oleh Persekutuan Tanah Melayu selepas merdeka ialah pertubuhan apa?`,
+      a: [
+        { t: `Jawapannya D! Komanwel ialah pertubuhan sukarela negara merdeka yang pernah dijajah British. Keanggotaannya merapatkan hubungan sosioekonomi dengan negara anggota lain.` },
+        { t: `A, B dan C salah. Bukan ketenteraan, bukan khas untuk pengeluar getah, dan bukan negara Islam. Kata kunci ialah pernah dijajah British.`, cross: [0, 1, 2] },
+        { t: `Tip: Komanwel itu Commonwealth, kumpulan bekas tanah jajahan British. Ingat dua kata kunci: sukarela dan British.`, tip: true },
+      ],
+    },
+    why: `Komanwel = pertubuhan <b>sukarela</b> negara merdeka bekas jajahan <b>British</b>`,
+    tip: `Kata kunci: <b>sukarela</b> + <b>pernah dijajah British</b>`,
+  },
+  {
+    n: 21, bab: `T5 Bab 1 · 1.1 Konsep Kedaulatan`, level: `Sukar`, dd: `crown`,
+    stem: `Pilih pasangan yang betul antara bahasa dengan istilah asal yang berkaitan dengan kedaulatan.`,
+    pairHead: `Bahasa  |  Istilah`,
+    opts: [[`Yunani`, `Supernuus atau superanus`], [`Arab`, `Sovereignty`], [`Inggeris`, `Daulat`], [`Melayu`, `Daulah`]], ans: 0,
+    ver: `Disahkan: Buku Teks T5 hlm. 4 (Yunani: supernuus/superanus; Inggeris: sovereignty; Arab: daulah; Melayu: daulat). Nota guru: dalam kajian etimologi, perkataan ini berasal daripada bahasa Latin; ikut buku teks KSSM untuk SPM.`,
+    say: {
+      q: `Soalan dua puluh satu. Pilih pasangan yang betul antara bahasa dengan istilah asal yang berkaitan dengan kedaulatan. Semak satu persatu!`,
+      a: [
+        { t: `Jawapannya A! Dalam bahasa Yunani, kedaulatan datang daripada supernuus atau superanus, yang bermaksud agung atau tertinggi.` },
+        { t: `B dan C salah. Sovereignty ialah istilah bahasa Inggeris, dan daulat ialah istilah bahasa Melayu.`, cross: [1, 2] },
+        { t: `D juga salah. Daulah ialah istilah bahasa Arab, bukan bahasa Melayu. Ini soalan perangkap; pasangan bahasa sengaja ditukar-tukar!`, cross: [3] },
+        { t: `Tip: hafal empat pasangan. Daulah dengan H di hujung ialah Arab. Daulat dengan T di hujung ialah Melayu.`, tip: true },
+      ],
+    },
+    why: `Yunani = supernuus/superanus (agung) · Inggeris = sovereignty · Arab = <b>daulah</b> · Melayu = <b>daulat</b>`,
+    tip: `Daulah (H) = <b>Arab</b> · Daulat (T) = <b>Melayu</b>`,
+  },
+  {
+    n: 22, bab: `T5 Bab 1 · 1.2 Ciri Negara yang Berdaulat`, level: `Sederhana`, dd: `palace`,
+    stem: `Sesebuah negara yang berdaulat mempunyai beberapa ciri. Antara berikut, yang manakah ciri tersebut?`,
+    pre: [[`I`, `Bergantung kepada kuasa asing dalam pentadbiran`], [`II`, `Mempunyai pemerintahan`], [`III`, `Mempunyai sempadan`], [`IV`, `Mempunyai rakyat`]],
+    marks: [{ ok: false, at: 1 }, { ok: true, at: 2 }, { ok: true, at: 2 }, { ok: true, at: 2 }],
+    opts: [`I, II dan III`, `I, II dan IV`, `I, III dan IV`, `II, III dan IV`], ans: 3,
+    ver: `Skema (T5 hlm. 8): ciri berdaulat = pemerintahan, sempadan, perundangan, rakyat; bebas tanpa pergantungan kuasa asing.`,
+    say: {
+      q: `Soalan dua puluh dua. Sesebuah negara yang berdaulat mempunyai beberapa ciri. Antara empat pernyataan di skrin, yang manakah ciri tersebut?`,
+      a: [
+        { t: `Jawapannya D! Kita cari pernyataan yang jelas salah dahulu.` },
+        { t: `Pernyataan satu salah! Negara berdaulat bebas mentadbir, tanpa bergantung kepada kuasa asing. Jadi A, B dan C, yang ada pernyataan satu, terus gugur.`, cross: [0, 1, 2] },
+        { t: `Pernyataan dua, tiga dan empat betul. Negara berdaulat mempunyai pemerintahan, sempadan dan rakyat.` },
+        { t: `Tip: ciri negara berdaulat ialah pemerintahan, sempadan, perundangan dan rakyat. Kata bergantung kepada kuasa asing selalunya perangkap.`, tip: true },
+      ],
+    },
+    why: `Ciri berdaulat: <b>pemerintahan · sempadan · perundangan · rakyat</b> — tidak bergantung kuasa asing`,
+    tip: `Kata <b>"bergantung kuasa asing"</b> = perangkap`,
+  },
+  {
+    n: 23, bab: `T5 Bab 2 · 2.1 Sejarah Perlembagaan Persekutuan`, level: `Mudah`, dd: `scales`,
+    stem: `Charter of Justice I yang diperkenalkan pada tahun 1807 bertujuan`,
+    opts: [`menyatukan mahkamah di Singapura, Melaka dan Pulau Pinang`, `mewujudkan mahkamah di Pulau Pinang`, `menggubal Perlembagaan Sarawak`, `menubuhkan Majlis Raja-Raja`], ans: 1,
+    ver: `Skema (T5 hlm. 23): Charter of Justice I (1807) — mahkamah di Pulau Pinang; II (1826) — menyatukan mahkamah di Singapura, Melaka dan Pulau Pinang.`,
+    say: {
+      q: `Soalan dua puluh tiga. Charter of Justice yang pertama, diperkenalkan pada tahun 1807, bertujuan apa?`,
+      a: [
+        { t: `Jawapannya B! Charter of Justice yang pertama, pada 1807, mewujudkan mahkamah di Pulau Pinang.` },
+        { t: `A ialah pilihan perangkap. Piagam yang kedua, pada 1826, yang menyatukan mahkamah di Singapura, Melaka dan Pulau Pinang.`, cross: [0] },
+        { t: `C dan D tiada kaitan. Perlembagaan Sarawak dan Majlis Raja-Raja ialah perkara lain.`, cross: [2, 3] },
+        { t: `Tip: satukan nombor, tahun dan tempat. Piagam satu, 1807, Pulau Pinang. Piagam dua, 1826, tiga tempat.`, tip: true },
+      ],
+    },
+    why: `Charter of Justice I (<b>1807</b>) = mahkamah di <b>Pulau Pinang</b>`,
+    tip: `I = 1807 Pulau Pinang · II = 1826 (3 tempat)`,
+  },
+  {
+    n: 24, bab: `T5 Bab 2 · 2.3 Ciri Utama Perlembagaan Persekutuan`, level: `Sederhana`, dd: `crown`,
+    stem: `Perlembagaan Persekutuan mempunyai ciri tradisional dan ciri moden. Antara berikut, yang manakah ciri tradisional?`,
+    pre: [[`I`, `Pemerintahan beraja`], [`II`, `Sistem Demokrasi Berparlimen`], [`III`, `Agama Islam`], [`IV`, `Bahasa Melayu`]],
+    marks: [{ ok: true, at: 2 }, { ok: false, at: 1 }, { ok: true, at: 2 }, { ok: true, at: 2 }],
+    opts: [`I, II dan III`, `I, II dan IV`, `I, III dan IV`, `II, III dan IV`], ans: 2,
+    ver: `Skema (T5 hlm. 28): ciri tradisional = pemerintahan beraja, agama Islam, bahasa Melayu, kedudukan Melayu & bumiputera; moden = demokrasi berparlimen, Kerajaan Persekutuan, kewarganegaraan.`,
+    say: {
+      q: `Soalan dua puluh empat. Perlembagaan Persekutuan mempunyai ciri tradisional dan ciri moden. Antara empat pernyataan di skrin, yang manakah ciri tradisional?`,
+      a: [
+        { t: `Jawapannya C!` },
+        { t: `Pernyataan dua ialah perangkap! Sistem Demokrasi Berparlimen ialah ciri moden, bersama Kerajaan Persekutuan dan kewarganegaraan. Jadi A, B dan D terus gugur.`, cross: [0, 1, 3] },
+        { t: `Pernyataan satu, tiga dan empat betul. Ciri tradisional ialah pemerintahan beraja, agama Islam, bahasa Melayu, serta kedudukan orang Melayu dan bumiputera.` },
+        { t: `Tip: tradisional ialah unsur yang sudah lama wujud sejak zaman kesultanan. Moden ialah sistem yang datang kemudian, macam demokrasi berparlimen.`, tip: true },
+      ],
+    },
+    why: `Tradisional: <b>beraja · Islam · bahasa Melayu</b> · kedudukan Melayu &amp; bumiputera`,
+    tip: `Moden: demokrasi berparlimen · Kerajaan Persekutuan · kewarganegaraan`,
+  },
+];

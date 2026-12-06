@@ -133,7 +133,10 @@ function makeSceneAPI(sc, tl) {
       const cr = o.credit && o.frame ? `<div class="cr">${o.credit}</div>` : '';
       if (o.credit && !o.frame) sc.src = o.credit;   // full-bleed photos credit in the (visible) source line
       const dur = o.dur ?? Math.max(1, sc.end - cue(o) + 0.6);
-      return S.add(`<div class="photo ${o.frame ? 'frame' : ''}" style="width:${w}px;height:${h}px"><img src="${src}" onerror="this.onerror=null;this.src='placeholder.svg'" style="${o.pos ? 'object-position:' + o.pos : ''}">${cr}</div>`,
+      // dim: brand-navy/black scrim over full-bleed photos so text stays readable; opacity: fade the whole photo (style opacity is overwritten by the animation)
+      const dim = o.dim ?? (o.frame ? 0 : 0.45);
+      const scrim = dim > 0 ? `<div style="position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom,rgba(23,44,99,${(dim * 0.9).toFixed(2)}),rgba(0,0,0,${dim.toFixed(2)}))"></div>` : '';
+      return S.add(`<div class="photo ${o.frame ? 'frame' : ''}" style="width:${w}px;height:${h}px;${o.opacity != null ? 'opacity:' + o.opacity : ''}"><img src="${src}" onerror="this.onerror=null;this.src='placeholder.svg'" style="${o.pos ? 'object-position:' + o.pos : ''}">${scrim}${cr}</div>`,
         { anim: 'kb', sfx: false, kb: o.kb || { from: [1.08, 0, 0], to: [1.18, -2, -1] }, ...o, w, dur });
     },
     title(html, o = {}) { return S.add(`<div class="dtitle" style="font-size:${o.fs || 96}px;text-align:${o.align || 'center'}">${html}</div>`, { anim: 'dfade', dur: 0.7, sfx: false, ...o }); },
@@ -173,7 +176,7 @@ function buildEndCard(S, o) {
 
 // Short-form ending: the question/teaser is spoken while the official brand card is on screen.
 function buildDocEnd(S, o) {
-  S.add(`<div style="width:1080px;height:1920px;background:radial-gradient(ellipse at 50% 40%,#1b2a55 0%,#0d0e12 70%)"></div>`, { anim: 'none', at: 'start', d: -0.35, x: 0, y: 0, w: 1080 });
+  S.add(`<div style="width:1080px;height:1920px;background:radial-gradient(ellipse at 50% 40%,rgba(0,0,0,0) 0%,rgba(0,0,0,.55) 75%),#172C63"></div>`, { anim: 'none', at: 'start', d: -0.35, x: 0, y: 0, w: 1080 });
   S.add(`<div style="border-top:2px solid rgba(245,201,40,.7);border-bottom:2px solid rgba(245,201,40,.7);padding:26px 10px"><div class="dlabel" style="font-size:26px">${o.label || 'SOALAN'}</div><div class="dtitle" style="font-size:60px;margin-top:10px;text-align:center">${o.question || ''}</div></div>`,
     { anim: 'dfade', at: 0, d: -0.2, dur: 0.7, x: 70, y: 300, w: 940, sfx: false });
   S.add(`<div style="background:#fff;border:4px solid #F5C928;box-shadow:0 20px 60px rgba(0,0,0,.6);width:380px"><img src="../assets/brand/titik-sejarah-dp-square.jpg" style="display:block;width:380px;height:auto"></div>`,

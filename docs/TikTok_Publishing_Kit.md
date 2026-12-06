@@ -94,6 +94,419 @@ Rahsia #1 & #2: wilayah pengaruh & kedaulatan. Soalan: kenapa rakyat biasa dilar
 ```
 Cover: `03_Bab1_1.2A_Kampung_Nelayan_Jadi_Empayar_cover.jpg`
 
+### Bab 4 · EP 1/9 – Pengenalan · `01_Bab4_Pengenalan.mp4`
+```
+Jepun menyerah kalah… tapi siapa yang memerintah negara kita selepas itu? 🤔
+
+Bab 4 Sejarah Tingkatan 4: Era Peralihan Kuasa British di Negara Kita — BMA, Malayan Union, penyerahan Sarawak & Sabah. 7 subtopik, satu per episod. Follow supaya tak terlepas!
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #MalayanUnion #BelajarDiTikTok
+```
+Cover: `01_Bab4_Pengenalan_cover.jpg`
+
+### Bab 4 · EP 2/9 – Subtopik 4.1 BMA · `02_Bab4_Subtopik_4.1.mp4`
+```
+Sekati beras: 6 sen sebelum perang… 75 dolar selepas perang 😳 British kembali dengan BMA, tetapi kenapa rakyat hampa?
+
+Subtopik 4.1: tugas BMA, MPAJA dibubarkan, inflasi & pasar gelap. Nota ringkas untuk SPM!
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #BMA #BelajarDiTikTok
+```
+Cover: `02_Bab4_Subtopik_4.1_cover.jpg`
+
+### Bab 4 · EP 3/9 – Subtopik 4.2 Gagasan Malayan Union · `03_Bab4_Subtopik_4.2.mp4`
+```
+9 Raja-raja Melayu menandatangani perjanjian dalam masa 2 bulan… bagaimana? ✍️
+
+Subtopik 4.2: tujuan, kronologi (1943–1946), ciri-ciri Malayan Union, misi Willan & MacMichael.
+
+#TitikSejarah #MalayanUnion #SejarahSPM #SejarahTingkatan4 #SPM2026 #BelajarDiTikTok
+```
+Cover: `03_Bab4_Subtopik_4.2_cover.jpg`
+
+### Bab 4 · EP 4/9 – Subtopik 4.3 Reaksi terhadap Malayan Union · `04_Bab4_Subtopik_4.3.mp4`
+```
+Kain putih di songkok… orang Melayu berkabung untuk "Hari Kematian" 🕊️
+
+Subtopik 4.3: bantahan Raja-raja Melayu, akhbar, tokoh, Kongres Melayu, UMNO & PTM 1948.
+
+#TitikSejarah #MalayanUnion #UMNO #SejarahSPM #SejarahTingkatan4 #BelajarDiTikTok
+```
+Cover: `04_Bab4_Subtopik_4.3_cover.jpg`
+
+### Bab 4 · EP 5/9 – Subtopik 4.4 Penyerahan Sarawak · `05_Bab4_Subtopik_4.4.mp4`
+```
+Sarawak diserahkan kepada British… tanpa pengetahuan rakyat? 🤔
+
+Subtopik 4.4: BBCAU, 3 faktor penyerahan, MacBryan, Cession Bill 19–16, 1 Julai 1946.
+
+#TitikSejarah #Sarawak #SejarahSPM #SejarahTingkatan4 #SPM2026 #BelajarDiTikTok
+```
+Cover: `05_Bab4_Subtopik_4.4_cover.jpg`
+
+### Bab 4 · EP 6/9 – Subtopik 4.5 Reaksi terhadap Penyerahan Sarawak · `06_Bab4_Subtopik_4.5.mp4`
+```
+"No Cession!" 🪧 Rakyat Sarawak bangkit menentang penyerahan.
+
+Subtopik 4.5: faktor penentangan, demonstrasi, 409 letak jawatan, Rukun 13, Sungkit Berdarah & golongan penyokong.
+
+#TitikSejarah #Sarawak #RosliDhoby #SejarahSPM #SejarahTingkatan4 #BelajarDiTikTok
+```
+Cover: `06_Bab4_Subtopik_4.5_cover.jpg`
+
+### Bab 4 · EP 7/9 – Subtopik 4.6 Penyerahan Sabah · `07_Bab4_Subtopik_4.6.mp4`
+```
+Sarawak menentang… Sabah tidak. Siapa yang menyerahkan Sabah kepada British? 🗺️
+
+Subtopik 4.6: BMA di Sabah, SBUB & 3 faktor penyerahan.
+
+#TitikSejarah #Sabah #SBUB #SejarahSPM #SejarahTingkatan4 #BelajarDiTikTok
+```
+Cover: `07_Bab4_Subtopik_4.6_cover.jpg`
+
+### Bab 4 · EP 8/9 – Subtopik 4.7 Reaksi terhadap Penyerahan Sabah · `08_Bab4_Subtopik_4.7.mp4`
+```
+Kenapa tiada penentangan di Sabah? Ini sebabnya 👀
+
+Subtopik 4.7: dasar British, taktik halus terhadap persatuan, kepentingan sosioekonomi & perbandingan 3 reaksi.
+
+#TitikSejarah #Sabah #SejarahSPM #SejarahTingkatan4 #SPM2026 #BelajarDiTikTok
+```
+Cover: `08_Bab4_Subtopik_4.7_cover.jpg`
+
+### Bab 4 · EP 9/9 – Ulang Kaji Bab 4 · `09_Bab4_Ulang_Kaji.mp4`
+```
+Ujian Sejarah tak lama lagi? Ulang kaji seluruh Bab 4 dalam satu video + kuiz 3 soalan! 📚
+
+Berapa markah anda? Komen di bawah 👇
+
+#TitikSejarah #UlangKajiSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #KuizSejarah
+```
+Cover: `09_Bab4_Ulang_Kaji_cover.jpg`
+
+### EPISOD KHAS – Kertas 1: Wajib Score 30+ · `00_Episod_Khas_Kertas1_Wajib_30plus.mp4` (siarkan SEBELUM Pengenalan Bab 5)
+```
+Kertas 1 Sejarah: 40 soalan, 1 jam. Kenapa markah selalu lari? 🤔
+
+Episod khas: cara baca soalan, cari kata kunci, teknik singkir, kesilapan biasa & urus masa untuk score 30+. Cuba teknik ni masa latih kertas percubaan — komen markah anda 👇
+
+#TitikSejarah #SejarahSPM #Kertas1 #SPM2026 #TipsSPM #BelajarDiTikTok
+```
+Cover: `00_Episod_Khas_Kertas1_Wajib_30plus_cover.jpg`
+
+### Bab 5 · EP 1/6 – Pengenalan · `01_Bab5_Pengenalan.mp4`
+```
+Malayan Union ditolak! Jadi… apa penggantinya? 🤔
+
+Bab 5 Sejarah Tingkatan 4: Persekutuan Tanah Melayu 1948 — 4 subtopik, setiap episod ada kuiz mini! Follow supaya tak terlepas.
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #PTM1948 #BelajarDiTikTok
+```
+Cover: `01_Bab5_Pengenalan_cover.jpg`
+
+### Bab 5 · EP 2/6 – Subtopik 5.1 Latar Belakang · `02_Bab5_Subtopik_5.1.mp4`
+```
+Satu perjanjian dirangka… tapi siapa yang diketepikan? 🤨
+
+Subtopik 5.1: Jawatankuasa Kerja, PUTERA-AMCJA, Perlembagaan Rakyat & hartal. Cuba kuiz mini di hujung video — komen markah anda 👇
+
+#TitikSejarah #PUTERA #AMCJA #SejarahSPM #SejarahTingkatan4 #BelajarDiTikTok
+```
+Cover: `02_Bab5_Subtopik_5.1_cover.jpg`
+
+### Bab 5 · EP 3/6 – Subtopik 5.2 Faktor Penubuhan · `03_Bab5_Subtopik_5.2.mp4`
+```
+"Saya menurunkan tandatangan kerana dipaksa…" — kata Sultan Perak ✍️
+
+Subtopik 5.2: 3 faktor penubuhan PTM 1948 + dekolonisasi. Ada kuiz mini, berapa markah anda? 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #PTM1948 #BelajarDiTikTok
+```
+Cover: `03_Bab5_Subtopik_5.2_cover.jpg`
+
+### Bab 5 · EP 4/6 – Subtopik 5.3 Ciri-ciri · `04_Bab5_Subtopik_5.3.mp4`
+```
+Gabenor atau Pesuruhjaya Tinggi? Jajahan atau naungan? ⚖️
+
+Subtopik 5.3: ciri-ciri PTM 1948 & perbandingan dengan Malayan Union. Jawab kuiz mini & komen markah anda 👇
+
+#TitikSejarah #MalayanUnion #PTM1948 #SejarahSPM #SejarahTingkatan4 #BelajarDiTikTok
+```
+Cover: `04_Bab5_Subtopik_5.3_cover.jpg`
+
+### Bab 5 · EP 5/6 – Subtopik 5.4 Kesan · `05_Bab5_Subtopik_5.4.mp4`
+```
+Dari 1948 ke Merdeka 1957 ⭐ Bagaimana PTM 1948 membuka jalannya?
+
+Subtopik 5.4: Raja-raja, kedudukan istimewa, kewarganegaraan & CLC. Kuiz mini di hujung — komen markah 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #Merdeka #BelajarDiTikTok
+```
+Cover: `05_Bab5_Subtopik_5.4_cover.jpg`
+
+### Bab 5 · EP 6/6 – Ulang Kaji Bab 5 · `06_Bab5_Ulang_Kaji.mp4`
+```
+Ujian Sejarah? Ulang kaji seluruh Bab 5 dalam satu video + kuiz 3 soalan! 📚
+
+Berapa markah anda? Komen di bawah 👇
+
+#TitikSejarah #UlangKajiSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #KuizSejarah
+```
+Cover: `06_Bab5_Ulang_Kaji_cover.jpg`
+
+### EPISOD KHAS – Kertas 2: Cara Menjawab, Teknik, Penanda Wacana & KBAT · `00_Episod_Khas_Kertas2_Cara_Menjawab_KBAT.mp4` (siarkan SEBELUM Pengenalan Bab 6)
+```
+Hafal fakta sampai lunyai, tapi markah Kertas 2 tetap rendah? Masalahnya cara menjawab 📝
+
+Episod khas: struktur Kertas 2, kata tugas, cara jawab Bahagian A & B, formula KBAT "PESAT", penanda wacana & formula ISI + HURAIAN + CONTOH. Simpan video ni & tonton ikut bahagian. Soalan KBAT mana yang paling susah bagi anda? Komen 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #Kertas2 #KBAT #SPM2026 #TipsSPM
+```
+Cover: `00_Episod_Khas_Kertas2_Cara_Menjawab_KBAT_cover.jpg`
+
+
+### Bab 6 · EP 1/6 – Pengenalan · `01_Bab6_Pengenalan.mp4`
+```
+Jun 1948: tiga pengurus ladang dibunuh di Sungai Siput… dan Tanah Melayu diisytiharkan DARURAT! 🚨
+
+Bab 6 Sejarah Tingkatan 4: Ancaman Komunis dan Perisytiharan Darurat — 4 subtopik, setiap episod ada kuiz mini! Teka: berapa tahun darurat berlangsung? Komen 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #Darurat1948 #BelajarDiTikTok
+```
+Cover: `01_Bab6_Pengenalan_cover.jpg`
+
+### Bab 6 · EP 2/6 – Subtopik 6.1 Kemasukan Pengaruh Komunis · `02_Bab6_Subtopik_6.1.mp4`
+```
+Sebuah parti ditubuhkan di Kuala Pilah pada 1930… dan ia menggugat seluruh Tanah Melayu 🤨
+
+Subtopik 6.1: pengaruh komunis dari China & Indonesia, Comintern, penubuhan PKM & penyusupan kesatuan sekerja. Cuba kuiz mini — komen markah anda 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #PKM #BelajarDiTikTok
+```
+Cover: `02_Bab6_Subtopik_6.1_cover.jpg`
+
+### Bab 6 · EP 3/6 – Subtopik 6.2 Ancaman Komunis · `03_Bab6_Subtopik_6.2.mp4`
+```
+Lombong diserang, landasan dibom, balai polis dibakar 💥 Inilah ancaman yang membawa kepada darurat!
+
+Subtopik 6.2: Persidangan Calcutta, tragedi Sungai Siput, 16–18 Jun 1948 & 4 tindakan komunis (Bukit Kepong, Sir Henry Gurney). Siapa isytihar darurat? Teka dulu, jawab kuiz mini 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #BukitKepong #BelajarDiTikTok
+```
+Cover: `03_Bab6_Subtopik_6.2_cover.jpg`
+
+### Bab 6 · EP 4/6 – Subtopik 6.3 Usaha Menangani Ancaman Komunis · `04_Bab6_Subtopik_6.3.mp4`
+```
+9 langkah untuk mengalahkan komunis — dari kad pengenalan hingga perang saraf 🛡️
+
+Subtopik 6.3: Undang-Undang Darurat, pasukan keselamatan, Rancangan Briggs & Kampung Baru, pengampunan, perintah berkurung, Templer & Rundingan Baling. Langkah mana paling berkesan? Komen 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #RancanganBriggs #PerangSaraf
+```
+Cover: `04_Bab6_Subtopik_6.3_cover.jpg`
+
+### Bab 6 · EP 5/6 – Subtopik 6.4 Kesan Zaman Darurat · `05_Bab6_Subtopik_6.4.mp4`
+```
+Sehingga $300 ribu sehari selama 12 tahun 💸 Apakah harga sebenar zaman darurat?
+
+Subtopik 6.4: kesan politik (warganegara, MCA, kemerdekaan dipercepat) & sosioekonomi — darurat tamat 31 Julai 1960. Jawab kuiz mini & komen markah anda 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #MCA #BelajarDiTikTok
+```
+Cover: `05_Bab6_Subtopik_6.4_cover.jpg`
+
+### Bab 6 · EP 6/6 – Ulang Kaji Bab 6 · `06_Bab6_Ulang_Kaji.mp4`
+```
+Ujian Sejarah? Ulang kaji seluruh Bab 6 dalam satu video + kuiz 3 soalan! 📚
+
+Gent, Gurney, Briggs, Templer, Tunku — jangan keliru lagi! Berapa markah anda? Komen di bawah 👇
+
+#TitikSejarah #UlangKajiSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #KuizSejarah
+```
+Cover: `06_Bab6_Ulang_Kaji_cover.jpg`
+
+
+### Bab 7 · EP 1/7 – Pengenalan · `01_Bab7_Pengenalan.mp4`
+```
+British letak SATU syarat sebelum beri kemerdekaan… apa dia? 🤔
+
+Bab 7 Sejarah Tingkatan 4: Usaha ke Arah Kemerdekaan — 5 subtopik, setiap episod ada kuiz mini! Teka syaratnya dulu, komen 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #Kemerdekaan #BelajarDiTikTok
+```
+Cover: `01_Bab7_Pengenalan_cover.jpg`
+
+### Bab 7 · EP 2/7 – Subtopik 7.1 Idea Negara Merdeka · `02_Bab7_Subtopik_7.1.mp4`
+```
+Semua mahu merdeka… tapi dengan cara berbeza! Melayu Raya? Negara Islam? Tanah Melayu untuk Malayan? 🇲🇾
+
+Subtopik 7.1: KMM, PKMM, API, UMNO, MIC, MCA, Hizbul Muslimin, PAS & IMP. Idea mana paling menarik bagi anda? Komen 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #IdeaMerdeka #BelajarDiTikTok
+```
+Cover: `02_Bab7_Subtopik_7.1_cover.jpg`
+
+### Bab 7 · EP 3/7 – Subtopik 7.2 Jawatankuasa Hubungan Antara Kaum · `03_Bab7_Subtopik_7.2.mp4`
+```
+Pemimpin Melayu, Cina, India & kaum lain duduk semeja 🤝 Untuk apa?
+
+Subtopik 7.2: CLC (Januari 1949) — moto, anggota & 5 isu kaum yang diselesaikan, termasuk RIDA. Jawab kuiz mini & komen markah anda 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #CLC #Perpaduan
+```
+Cover: `03_Bab7_Subtopik_7.2_cover.jpg`
+
+### Bab 7 · EP 4/7 – Subtopik 7.3 Sistem Ahli · `04_Bab7_Subtopik_7.3.mp4`
+```
+Orang tempatan jadi "menteri" SEBELUM merdeka? 👀
+
+Subtopik 7.3: Sistem Ahli (April 1951 – Jun 1955) — pembentukan, ciri-ciri & kepentingannya. Teka portfolio Dato' Onn dulu, kemudian jawab kuiz mini 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #SistemAhli #BelajarDiTikTok
+```
+Cover: `04_Bab7_Subtopik_7.3_cover.jpg`
+
+### Bab 7 · EP 5/7 – Subtopik 7.4 Sistem Pendidikan Kebangsaan · `05_Bab7_Subtopik_7.4.mp4`
+```
+Sekolah Melayu, Cina, Tamil, Inggeris — macam mana nak jadi satu bangsa? 🏫
+
+Subtopik 7.4: Laporan Barnes & Fenn-Wu (1951), Ordinan Pelajaran 1952, Laporan Woodhead (1955) & Penyata Razak (1956). Kuiz mini di hujung — komen markah 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #PenyataRazak #BelajarDiTikTok
+```
+Cover: `05_Bab7_Subtopik_7.4_cover.jpg`
+
+### Bab 7 · EP 6/7 – Subtopik 7.5 Penubuhan Parti Politik · `06_Bab7_Subtopik_7.5.mp4`
+```
+UMNO, MCA & MIC bersatu di bawah satu kapal layar ⛵ Bagaimana Parti Perikatan terbentuk?
+
+Subtopik 7.5: parti politik selepas PD2, PUTERA-AMCJA, Persidangan & Konvensyen Kebangsaan, Parti Perikatan (Okt 1954). Jawab kuiz mini 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #PartiPerikatan #BelajarDiTikTok
+```
+Cover: `06_Bab7_Subtopik_7.5_cover.jpg`
+
+### Bab 7 · EP 7/7 – Ulang Kaji Bab 7 · `07_Bab7_Ulang_Kaji.mp4`
+```
+Ujian Sejarah? Ulang kaji seluruh Bab 7 dalam satu video + kuiz 3 soalan! 📚
+
+Dato' Onn, Thuraisingham, Tan Cheng Lock, Dato' Abdul Razak — jangan keliru lagi! Berapa markah anda? Komen 👇
+
+#TitikSejarah #UlangKajiSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #KuizSejarah
+```
+Cover: `07_Bab7_Ulang_Kaji_cover.jpg`
+
+
+### Bab 8 · EP 1/6 – Pengenalan · `01_Bab8_Pengenalan.mp4`
+```
+27 Julai 1955 — rakyat beratur untuk mengundi buat kali pertama di peringkat Persekutuan 🗳️
+
+Bab 8 Sejarah Tingkatan 4: Pilihan Raya — 4 subtopik, setiap episod ada kuiz mini! Teka: di manakah pilihan raya pertama negara kita? Komen 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #PilihanRaya #BelajarDiTikTok
+```
+Cover: `01_Bab8_Pengenalan_cover.jpg`
+
+### Bab 8 · EP 2/6 – Subtopik 8.1 Perkembangan Pilihan Raya · `02_Bab8_Subtopik_8.1.mp4`
+```
+Pilihan raya pertama negara kita… BUKAN di Kuala Lumpur! 🤯
+
+Subtopik 8.1: George Town 1951, Kuala Lumpur 1952 (UMNO + MCA), pilihan raya negeri 1954, Sarawak & Sabah. Jawab kuiz mini & komen markah anda 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #PilihanRaya #BelajarDiTikTok
+```
+Cover: `02_Bab8_Subtopik_8.1_cover.jpg`
+
+### Bab 8 · EP 3/6 – Subtopik 8.2 Proses PRU Pertama · `03_Bab8_Subtopik_8.2.mp4`
+```
+Seorang gadis derma gelang emasnya untuk rombongan Tunku ke London 💛 Demi pilihan raya!
+
+Subtopik 8.2: tuntutan 3/5, 52 kerusi, proses PRU 27 Julai 1955, syarat pengundi & calon, Perikatan menang 51/52. Kuiz mini di hujung 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #PRU1955 #BelajarDiTikTok
+```
+Cover: `03_Bab8_Subtopik_8.2_cover.jpg`
+
+### Bab 8 · EP 4/6 – Subtopik 8.3 Majlis Perundangan Persekutuan · `04_Bab8_Subtopik_8.3.mp4`
+```
+Dahulu semua dilantik… kini 52 ahli dipilih rakyat! 🏛️
+
+Subtopik 8.3: Tunku Ketua Menteri pertama, MPP 1948 (77 ahli) vs MPP 1955 (100 ahli) & kesannya. Siapa ahli wanita pertama MPP? Teka dulu, komen 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #MPP1955 #BelajarDiTikTok
+```
+Cover: `04_Bab8_Subtopik_8.3_cover.jpg`
+
+### Bab 8 · EP 5/6 – Subtopik 8.4 Kabinet Pertama · `05_Bab8_Subtopik_8.4.mp4`
+```
+10 menteri pelbagai kaum — sebelum negara merdeka! 🇲🇾
+
+Subtopik 8.4: kabinet pertama (4 Ogos 1955), anggotanya & peranannya ke arah kemerdekaan. Jawab kuiz mini & komen markah anda 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #KabinetPertama #BelajarDiTikTok
+```
+Cover: `05_Bab8_Subtopik_8.4_cover.jpg`
+
+### Bab 8 · EP 6/6 – Ulang Kaji Bab 8 · `06_Bab8_Ulang_Kaji.mp4`
+```
+Ujian Sejarah? Ulang kaji seluruh Bab 8 dalam satu video + kuiz 3 soalan! 📚
+
+George Town, 52 kerusi, 51/52, 4 Ogos 1955 — semua dalam satu video. Berapa markah anda? Komen 👇
+
+#TitikSejarah #UlangKajiSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #KuizSejarah
+```
+Cover: `06_Bab8_Ulang_Kaji_cover.jpg`
+
+### Latihan Kertas 1 · Set 01 · Bahagian 1/5 (Soalan 1–8) · `LK1_Set01_Bahagian1_Soalan_01-08.mp4`
+```
+Berani cuba jawab sebelum guru tunjuk jawapan? 🤔 Mari ulang kaji Kertas 1 macam duduk dalam kelas!
+
+Set Latihan Titik Sejarah · Set 01 · Soalan 1–8 (T4 Bab 1–3). Setiap soalan: fikir dulu ➜ jawapan ➜ kenapa pilihan lain salah ➜ tip SPM. Pause video bila perlu! Berapa markah anda daripada 8? Komen 👇
+
+#TitikSejarah #LatihanSejarah #SejarahSPM #SejarahTingkatan4 #SejarahTingkatan5 #Kertas1 #SPM2026
+```
+Cover: `LK1_Set01_Bahagian1_Soalan_01-08_cover.jpg`
+
+### Latihan Kertas 1 · Set 01 · Bahagian 2/5 (Soalan 9–16) · `LK1_Set01_Bahagian2_Soalan_09-16.mp4`
+```
+Kertas Putih 6274 tu pasal apa? Siapa betul-betul gugurkan pilihan salah? 🧠
+
+Set Latihan Titik Sejarah · Set 01 · Soalan 9–16 (T4 Bab 4–7). Termasuk teknik soalan pernyataan I–IV, jadual & pasangan. Markah anda berapa daripada 8? Komen 👇
+
+#TitikSejarah #LatihanSejarah #SejarahSPM #SejarahTingkatan4 #SejarahTingkatan5 #Kertas1 #SPM2026
+```
+Cover: `LK1_Set01_Bahagian2_Soalan_09-16_cover.jpg`
+
+### Latihan Kertas 1 · Set 01 · Bahagian 3/5 (Soalan 17–24) · `LK1_Set01_Bahagian3_Soalan_17-24.mp4`
+```
+Negeri mana dapat kerusi paling banyak dalam PRU 1955? Teka dulu sebelum tengok jawapan! 🗳️
+
+Set Latihan Titik Sejarah · Set 01 · Soalan 17–24 (T4 Bab 8–10 & T5 Bab 1–2). Ada tip kronologi, soalan nilai & soalan perangkap. Berapa markah anda? Komen 👇
+
+#TitikSejarah #LatihanSejarah #SejarahSPM #SejarahTingkatan4 #SejarahTingkatan5 #Kertas1 #SPM2026
+```
+Cover: `LK1_Set01_Bahagian3_Soalan_17-24_cover.jpg`
+
+### Latihan Kertas 1 · Set 01 · Bahagian 4/5 (Soalan 25–32) · `LK1_Set01_Bahagian4_Soalan_25-32.mp4`
+```
+Susun kronologi Majlis Raja-Raja — kebanyakan pelajar silap di sini! 👑
+
+Set Latihan Titik Sejarah · Set 01 · Soalan 25–32 (T5 Bab 3–6). Kronologi, jadual & pasangan yang sengaja ditukar. Markah anda? Komen 👇
+
+#TitikSejarah #LatihanSejarah #SejarahSPM #SejarahTingkatan4 #SejarahTingkatan5 #Kertas1 #SPM2026
+```
+Cover: `LK1_Set01_Bahagian4_Soalan_25-32_cover.jpg`
+
+### Latihan Kertas 1 · Set 01 · Bahagian 5/5 (Soalan 33–40) · `LK1_Set01_Bahagian5_Soalan_33-40.mp4`
+```
+Habis Set 01! 🎉 Soalan terakhir: apa iktibar penyelesaian Sipadan & Ligitan?
+
+Set Latihan Titik Sejarah · Set 01 · Soalan 33–40 (T5 Bab 6–10). Tonton bahagian 1–4 jika belum. Skor penuh 40/40? Komen markah anda 👇
+
+#TitikSejarah #LatihanSejarah #SejarahSPM #SejarahTingkatan4 #SejarahTingkatan5 #Kertas1 #SPM2026
+```
+Cover: `LK1_Set01_Bahagian5_Soalan_33-40_cover.jpg`
+
 ## Setting the cover
 - **TikTok app:** after selecting the video, tap **Edit cover**. If the app offers to add a cover from your gallery or photos, choose the matching `_cover.jpg`. If it doesn't, pick the frame with the large headline (the first 1–2 seconds).
 - **TikTok Studio (computer, tiktok.com/tiktokstudio):** upload the video, then **Edit cover** → upload the image, if that option is shown for your account.
