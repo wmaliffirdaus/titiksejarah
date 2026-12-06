@@ -1,3 +1,10 @@
+> **UPDATE 2026-11-16 (user instruction):** stick to the **doodle-notebook style of Chapters 1–3 (EP1–EP3)** for all episodes.
+> The "historical documentary" visual direction below is **superseded** — do not use archival-photo/Ken Burns/documentary theme.
+> Retention rules (§6) and audio rules (§5, voice + music levels) still apply.
+> **UPDATE (15 Nov 2026, user instruction):** all episodes follow the **Chapter 1 & 2 notebook style and theme** (EP1–EP3 look,
+> template `episodes/ep03s.js` / `episodes/ep07.js`). The documentary direction below is superseded and kept for reference only.
+> The retention rules in section 6 still apply.
+
 # TitikSejarah — Official Style Guide
 
 > **Brand rule (user instruction):** keep the original Titik Sejarah brand identity, colour palette (navy #172C63, gold #F5C928,

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah Undi Perasaan</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63;font-family:'Baloo'}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 108px,rgba(201,52,54,.4) 108px,rgba(201,52,54,.4) 111px,transparent 111px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.chip{display:inline-block;background:#172C63;color:#F5C928;font-family:'Marker';font-size:42px;padding:6px 30px 10px;border-radius:14px;box-shadow:6px 7px 0 #C93436}
+.h1{font-family:'Marker';font-size:96px;line-height:1.02;white-space:nowrap}
+.hl{background:linear-gradient(to bottom,transparent 52%,#F5C928 52%,#F5C928 94%,transparent 94%);padding:0 14px}
+.faces{left:0;width:1080px;top:585px;display:flex;justify-content:center;align-items:center;gap:40px}
+.face{width:230px;text-align:center}
+.face .l{font-family:'Marker';font-size:44px;line-height:1;margin-top:10px}
+.vs{width:120px;height:120px;border-radius:50%;background:#172C63;color:#F5C928;font-family:'Marker';font-size:52px;display:flex;align-items:center;justify-content:center;box-shadow:6px 7px 0 #C93436;transform:rotate(-6deg)}
+/* poll stage: navy panel so TikTok's white poll sticker stands out (same as the kuiz poster) */
+.stage{left:120px;top:940px;width:840px;height:560px;box-sizing:border-box;background:#172C63;border:8px solid #F5C928;border-radius:44px;box-shadow:12px 14px 0 #C93436;overflow:hidden}
+.stage::before{content:'';position:absolute;inset:16px;border:3px dashed rgba(245,201,40,.55);border-radius:30px}
+.tab{left:0;width:1080px;top:912px;text-align:center}
+.tab span{display:inline-block;background:#C93436;color:#F3EBDD;font-family:'Marker';font-size:36px;padding:2px 26px 6px;border-radius:12px;border:4px solid #F5C928}
+.note{font-family:'Caveat';font-weight:700;font-size:50px;color:#C93436;line-height:1.1}
+.foot{left:0;width:1080px;top:1745px;display:flex;justify-content:center;align-items:center;gap:18px}
+.foot .dp{width:96px;height:96px;border:5px solid #172C63;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:6px 7px 0 #172C63;flex:none}
+.foot .t{font-family:'Marker';font-size:44px;line-height:.95}
+.foot .tg{font-family:'Caveat';font-weight:700;font-size:32px;color:#C93436;margin-top:4px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(1130);
+const N = C.navy, G = C.gold, RD = C.red;
+
+// 1) Header
+add('<span class="chip">SELEPAS PAPER SEJARAH</span>', 'top:140px;transform:rotate(-2deg)', 'abs ctr');
+add('MACAM MANA', 'top:240px;transform:rotate(-2deg)', 'abs ctr h1');
+add('<span class="hl">PAPER <span class="red">SEJARAH</span> TADI?</span>', 'top:345px;transform:rotate(-2deg);font-size:78px', 'abs ctr h1');
+add('Undi perasaan korang kat bawah!', 'top:480px', 'abs ctr note');
+
+// 2) Mood faces (doodles in brand colours)
+const face = (fill, mouth, extra = '') => svg(160, 160, R.circle(80, 80, 140, { fill, strokeWidth: 6 }) +
+  `<circle cx="56" cy="68" r="8" fill="${N}"/><circle cx="104" cy="68" r="8" fill="${N}"/>` + mouth + extra);
+const happy = face(G, R.path('M48 96 Q80 132 112 96', { strokeWidth: 7 }));
+const ok = face('#FFFDF7', R.line(54, 106, 106, 106, { strokeWidth: 7 }));
+const tired = face('#F3EBDD', R.path('M52 112 q14 -12 28 0 t28 0', { strokeWidth: 6 }), R.path('M126 40 q10 14 0 24 q-10 -10 0 -24 Z', { fill: '#3F5DA8', stroke: N, strokeWidth: 3 }));
+const sad = face(RD, R.path('M50 118 Q80 88 110 118', { strokeWidth: 7, stroke: N }));
+add(`<div class="face">${happy}<div class="l">SENANG!</div></div><div class="vs">VS</div><div class="face">${sad}<div class="l" style="color:#C93436">SUSAH!</div></div>`, '', 'abs faces');
+
+// 3) Poll stage (940-1500): navy panel, centre left clear for the TikTok poll sticker
+{
+  let g = '';
+  for (let i = 0; i < 24; i += 2) { const a1 = (i * Math.PI) / 12, a2 = a1 + Math.PI / 12; g += `<polygon points="412,272 ${412 + 900 * Math.cos(a1)},${272 + 900 * Math.sin(a1)} ${412 + 900 * Math.cos(a2)},${272 + 900 * Math.sin(a2)}" fill="${G}" opacity=".045"/>`; }
+  add(`<svg viewBox="0 0 824 544" width="824" height="544" style="position:absolute;inset:0">${g}</svg>`, '', 'abs stage');
+}
+add('<span>UNDI DI SINI</span>', '', 'abs tab');
+add(D.star(G), 'left:92px;top:905px;width:78px;transform:rotate(-14deg)');
+add(D.star(RD), 'left:925px;top:925px;width:50px;transform:rotate(8deg)');
+add(D.star(G), 'left:910px;top:1455px;width:70px;transform:rotate(12deg)');
+add(D.heart(RD), 'left:100px;top:1460px;width:56px;transform:rotate(-8deg)');
+
+// 4) Closing line
+add('Apa pun perasaan korang, kami bangga dengan usaha korang!', 'top:1580px;font-size:44px', 'abs ctr note');
+
+// 5) Brand
+add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs foot');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>

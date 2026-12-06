@@ -2,5 +2,10 @@ node_modules/
 build/
 __pycache__/
 
-# full-chapter YouTube videos exceed GitHub's 100 MB file limit; rebuild with: TS_TTS=eleven node engine/build.mjs B1 (0 credits)
+# full-chapter YouTube videos exceed GitHub's 100 MB file limit; rebuild (0 credits) with the commands in kb/registry.json notes
 output/*_16x9.mp4
+output/*/*_16x9.mp4
+output/YT_*_FULL.mp4
+promo/footage/
+promo/work/
+kb/approvals-requests.log

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah 10K Poster</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+@font-face{font-family:'Typewriter';src:url(fonts/SpecialElite.woff2) format('woff2')}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+/* Grand-finale look: navy night with gold fireworks (brand palette only) */
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse 800px 700px at 50% 660px,rgba(245,201,40,.22),transparent 70%),#172C63;color:#F3EBDD}
+#c::after{content:'';position:absolute;inset:0;background:url(paper.jpg);mix-blend-mode:multiply;opacity:.16;pointer-events:none}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.h1{font-family:'Marker';font-size:86px;line-height:1;white-space:nowrap;color:#F3EBDD;text-shadow:6px 7px 0 #C93436}
+.k{font-family:'Baloo';font-weight:800;font-size:300px;line-height:1;color:#F5C928;letter-spacing:-10px;text-shadow:14px 15px 0 #C93436}
+.rib{font-family:'Marker';font-size:40px;color:#F3EBDD;letter-spacing:2px}
+.h2{font-family:'Marker';font-size:130px;line-height:1;color:#F5C928;text-shadow:9px 10px 0 #C93436}
+.tl{font-family:'Typewriter';font-size:26px;letter-spacing:4px;color:#F5C928}
+.note{font-family:'Caveat';font-weight:700;font-size:54px;color:#F3EBDD;line-height:1.1}
+.note b{color:#F5C928;font-weight:700}
+.brand{left:0;width:1080px;top:1720px;display:flex;justify-content:center;align-items:center;gap:20px}
+.brand .dp{width:110px;height:110px;border:6px solid #F5C928;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:7px 8px 0 #C93436;flex:none}
+.brand .t{font-family:'Marker';font-size:52px;line-height:.95;color:#F3EBDD}
+.brand .tg{font-family:'Caveat';font-weight:700;font-size:36px;color:#F5C928;margin-top:6px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(10000);
+const N = C.navy, G = C.gold, RD = C.red, CR = '#F3EBDD';
+
+// 1) Fireworks + small stars
+{
+  let s = '';
+  const fw = (cx, cy, r, col, n = 14) => { for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2; s += R.line(cx + Math.cos(a) * r * .3, cy + Math.sin(a) * r * .3, cx + Math.cos(a) * r, cy + Math.sin(a) * r, { stroke: col, strokeWidth: 6, roughness: .7 }); s += `<circle cx="${cx + Math.cos(a) * (r + 14)}" cy="${cy + Math.sin(a) * (r + 14)}" r="5" fill="${col}"/>`; } };
+  fw(150, 330, 90, G); fw(930, 300, 80, RD, 12); fw(120, 1060, 60, CR, 10); fw(960, 1040, 70, G, 12);
+  let k = 11; const r = () => ((k = (k * 16807) % 2147483647) / 2147483647);
+  for (let i = 0; i < 45; i++) { const x = r() * 1080, y = r() * 1700; s += `<circle cx="${x}" cy="${y}" r="${2 + r() * 3}" fill="${CR}" opacity="${.3 + r() * .5}"/>`; }
+  add(svg(1080, 1920, s), 'left:0;top:0;width:1080px');
+}
+
+// 2) Headline
+add('THANK <span style="color:#F5C928">YOUUUU</span> FOR', 'top:150px;transform:rotate(-2deg)', 'abs ctr h1');
+
+// 3) Laurel wreath around 10K + ribbon
+{
+  let s = '';
+  const cx = 400, cy = 350, rr = 310;
+  const P = (deg, r = rr) => [cx + r * Math.cos(deg * Math.PI / 180), cy + r * Math.sin(deg * Math.PI / 180)];
+  for (const side of [-1, 1]) {
+    const a0 = 90 + side * 12, a1 = 90 + side * 150;          // from near the bottom, up each side
+    const [x0, y0] = P(a0), [x1, y1] = P(a1);
+    s += `<path d="M${x0} ${y0} A ${rr} ${rr} 0 0 ${side > 0 ? 1 : 0} ${x1} ${y1}" fill="none" stroke="${G}" stroke-width="7" stroke-linecap="round"/>`;
+    for (let i = 0; i < 12; i++) {
+      const deg = a0 + (a1 - a0) * (i / 11), [x, y] = P(deg), tan = deg + side * 90;
+      for (const off of [-40, 40]) {
+        s += `<g transform="translate(${x} ${y}) rotate(${tan + side * off})">${R.ellipse(0, -30 + 0 * off, 30, 66, { fill: G, stroke: N, strokeWidth: 3, roughness: .4 })}</g>`;
+      }
+    }
+  }
+  // ribbon at the bottom of the wreath
+  s += R.poly([[50, 645], [150, 645], [150, 725], [50, 725], [88, 685]], { fill: RD, stroke: N, strokeWidth: 4 });
+  s += R.poly([[130, 712], [150, 712], [150, 732]], { fill: N, stroke: N, strokeWidth: 2 });
+  s += R.poly([[750, 645], [650, 645], [650, 725], [750, 725], [712, 685]], { fill: RD, stroke: N, strokeWidth: 4 });
+  s += R.poly([[670, 712], [650, 712], [650, 732]], { fill: N, stroke: N, strokeWidth: 2 });
+  s += R.path('M130 618 Q400 586 670 618 L670 712 Q400 680 130 712 Z', { fill: RD, stroke: N, strokeWidth: 5, roughness: 0.6 });
+  s += `<defs><path id="ribtxt" d="M140 678 Q400 646 660 678"/></defs>`;
+  s += `<text font-family="Marker" font-size="37" letter-spacing="2" fill="${CR}" text-anchor="middle"><textPath href="#ribtxt" startOffset="50%">PENCAPAIAN TERBESAR</textPath></text>`;
+  add(svg(800, 800, s), 'left:140px;top:300px;width:800px');
+}
+add('10K', 'top:500px;transform:rotate(-3deg)', 'abs ctr k');
+
+// 4) FOLLOWERS!
+add('FOLLOWERS!', 'top:1115px;transform:rotate(-2deg)', 'abs ctr h2');
+
+// 5) Timeline recap 1K -> 10K
+add('GARIS MASA TITIK SEJARAH', 'top:1290px', 'abs ctr tl');
+{
+  let s = R.line(40, 70, 1000, 70, { stroke: CR, strokeWidth: 5, roughness: .8 });
+  const xs = [...Array(9)].map((_, i) => 60 + i * 100);
+  xs.forEach((x, i) => {
+    s += R.circle(x, 70, 70, { fill: CR, stroke: G, strokeWidth: 4 });
+    s += `<text x="${x}" y="80" font-family="Baloo" font-weight="800" font-size="28" fill="${N}" text-anchor="middle">${i + 1}K</text>`;
+  });
+  s += R.circle(990, 70, 110, { fill: G, stroke: RD, strokeWidth: 6 });
+  s += `<text x="990" y="82" font-family="Baloo" font-weight="800" font-size="36" fill="${RD}" text-anchor="middle">10K</text>`;
+  add(svg(1060, 140, s), 'left:10px;top:1330px;width:1060px');
+}
+
+// 6) Note
+add('Dari <b>0</b> ke <b>10,000</b>. Terima kasih kerana<br>belajar sejarah bersama kami!', 'top:1500px', 'abs ctr note');
+
+// 7) Brand
+add('<div class="dp"></div><div><div class="t">TITIK <span style="color:#C93436">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>

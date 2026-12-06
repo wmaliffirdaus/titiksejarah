@@ -5,6 +5,7 @@
 //   node engine/build.mjs 01 03               build selected episodes
 //   node engine/build.mjs 02 --stills 5,20    only render PNG stills at given seconds (design check)
 //   options: --workers 3  --fps 30  --docs (only regenerate SRT/storyboards, needs prior TTS cache)
+//            --check-tts (count cached vs new voice lines and estimated credits, then stop: no API call, no render)
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -25,6 +26,13 @@ const FPS = Number(opt('fps', 30));
 const WORKERS = Number(opt('workers', 3));
 const ENGINE = process.env.TS_TTS || (fs.existsSync('/usr/share/mbrola/ma1/ma1') ? 'mbrola' : 'espeak');
 const ALL = ['01', '02', '03', '04', '05', '06'];
+const SILENT = ENGINE === 'silent';
+// Rough spoken length of a Malay line: ~6.3 syllables/s (calibrated on the stored Asyraf lines of EP3 short-form, 1.1x tempo) plus short punctuation pauses.
+const estSpeech = (say) => {
+  const p = say.replace(/\*\*|~~/g, '').toLowerCase();
+  const syl = (p.match(/[aeiou]/g) || []).length - (p.match(/(ai|au|oi)\b/g) || []).length;
+  return Math.max(0.6, syl / 6.3 + 0.22 * (p.match(/[,.!?…]/g) || []).length);
+};
 let eps = args.filter((a, i) => !a.startsWith('--') && !(i > 0 && args[i - 1].startsWith('--')));
 if (!eps.length || eps.includes('all')) eps = ALL;
 
@@ -126,7 +134,9 @@ function srcItems(id) {
     // durable copy in voice/keys/ (build/ is not committed), else the last local build of that episode
     let f = path.join(ROOT, 'voice', 'keys', `ep${id}.json`);
     if (!fs.existsSync(f)) f = path.join(BUILD, 'ep' + id, 'tts.json');
-    srcCache[id] = new Map(fs.existsSync(f) ? JSON.parse(fs.readFileSync(f)).items.map((it) => [it.id, it]) : []);
+    const j = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f)) : null;
+    // ignore a local build made with another voice engine (e.g. a TS_TTS=silent layout check): its keys are not ElevenLabs keys
+    srcCache[id] = new Map(j && (!j.engine || j.engine === ENGINE) ? j.items.map((it) => [it.id, it]) : []);
   }
   return srcCache[id];
 }
@@ -160,22 +170,33 @@ async function buildEpisode(id, srv, browser) {
     }
     items.push({ key: l.key, text: l.say, id: l.id });
   }));
-  // credit guard: never call a paid voice API for a compilation unless explicitly allowed
-  if (ENGINE === 'eleven' && ep.sections) {
+  // credit guard (approval gate G1): never call the paid voice API unless Alep approved the spend and --allow-new-tts is given.
+  // Every episode, not only compilations. eleven_multilingual_v2 costs about 1 credit per character.
+  if (ENGINE === 'eleven') {
     const missing = items.filter((it) => !fs.existsSync(path.join(BUILD, 'tts-cache', `eleven_${it.key}.wav`)) && !fs.existsSync(path.join(ROOT, 'voice', 'lines', `eleven_${it.key}.flac`)));
-    console.log(`  ${items.length} lines, ${items.length - missing.length} reused from cache, ${missing.length} new`);
-    if (missing.length && !flag('allow-new-tts')) throw new Error(`${missing.length} lines would need new ElevenLabs audio (${missing.reduce((a, m) => a + m.text.length, 0)} chars); rerun with --allow-new-tts`);
+    const chars = missing.reduce((a, m) => a + m.text.length, 0);
+    console.log(`  ${items.length} lines, ${items.length - missing.length} reused from cache, ${missing.length} new (~${chars} ElevenLabs credits)`);
+    if (missing.length && !flag('allow-new-tts')) {
+      console.error(`CREDIT GUARD: ep${id} needs ${missing.length} new lines, ~${chars} credits. Ask Alep (gate G1), then rerun with --allow-new-tts.`);
+      for (const m of missing) console.error(`  new: ${m.id}  ${m.text}`);
+      process.exit(3);
+    }
   }
+  if (flag('check-tts')) { console.log(`ep${id}: check-tts only (no voice calls, no render)`); return { id, duration: 0 }; }
   // neighbouring lines as context (keeps intonation flowing across separately generated lines)
   items.forEach((it, i) => { it.prev = i ? items[i - 1].text : ''; it.next = i + 1 < items.length ? items[i + 1].text : ''; });
   const jobF = path.join(dir, 'tts.json');
   fs.writeFileSync(jobF, JSON.stringify({ engine: ENGINE, outdir: path.join(BUILD, 'tts-cache'), recordings: path.join(ROOT, 'recordings'), items }));
-  const tts = JSON.parse(run('python3', [path.join(ROOT, 'engine/tts.py'), jobF]));
+  // TS_TTS=silent: no voice yet (e.g. ElevenLabs credits paused). Each line gets an estimated spoken length so the
+  // animation keeps the pacing of the future voiceover; no narration audio, no captions. Re-run with TS_TTS=eleven later.
+  const tts = SILENT ? Object.fromEntries(items.map((it) => [it.key, { dur: estSpeech(it.text), words: null, file: null }]))
+    : JSON.parse(run('python3', [path.join(ROOT, 'engine/tts.py'), jobF]));
   for (const [k, v] of Object.entries(savedEnv)) { if (v === undefined) delete process.env[k]; else process.env[k] = v; }
   // ---- timeline
   let t = 0;
   const tl = { episodeUrl: `/episodes/ep${id}.js`, header: ep.header, scenes: [], subs: [], caps: [] };
-  const VW = ep.landscape ? 1920 : 1080, VH = ep.landscape ? 1080 : 1920;
+  const WIDE = ep.landscape || ep.format === 'wide';   // landscape: B1-style compilation; format 'wide': Bab 3 style
+  const VW = WIDE ? 1920 : 1080, VH = WIDE ? 1080 : 1920;
   const narration = [];
   scenes.forEach((s, i) => {
     const start = t;
@@ -184,9 +205,11 @@ async function buildEpisode(id, srv, browser) {
     for (const l of s.L) {
       const d = tts[l.key].dur;
       lineStarts.push(tt); lineEnds.push(tt + d);
-      narration.push({ t: tt, file: tts[l.key].file });
-      tl.subs.push(...splitSubs(l.text, tt, tt + d));
-      tl.caps.push(...captionChunks(l.text, l.say, tts[l.key].words, tt, tt + d));
+      if (!SILENT) {
+        narration.push({ t: tt, file: tts[l.key].file });
+        tl.subs.push(...splitSubs(l.text, tt, tt + d));
+        if (ep.captions !== false) tl.caps.push(...captionChunks(l.text, l.say, tts[l.key].words, tt, tt + d));
+      }
       tt += d + (l.pause ?? s.gap ?? ep.gap ?? 0.36);
     }
     if (!s.L.length) { lineStarts.push(tt); lineEnds.push(tt); }
@@ -261,7 +284,7 @@ async function buildEpisode(id, srv, browser) {
     const seg = path.join(dir, `seg${w}.mp4`);
     segs[w] = seg;
     const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-      '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', String(FPS), '-threads', '1', seg], { stdio: ['pipe', 'inherit', 'inherit'] });
+      '-c:v', 'libx264', '-preset', 'veryfast', '-crf', String(process.env.TS_CRF || 20), '-pix_fmt', 'yuv420p', '-r', String(FPS), '-threads', '1', seg], { stdio: ['pipe', 'inherit', 'inherit'] });
     const done = new Promise((r, j) => ff.on('close', (c) => (c === 0 ? r() : j(new Error('ffmpeg ' + c)))));
     let last = null, buf = null, shots = 0;
     for (let f = f0; f < f1; f++) {
@@ -311,8 +334,13 @@ function writeChapters(ep, tl) {
 function writeDocs(id, ep, scenes, tl, events, VW = 1080, VH = 1920) {
   fs.mkdirSync(path.join(OUT, 'subtitles'), { recursive: true });
   fs.mkdirSync(path.join(ROOT, 'docs', 'storyboard'), { recursive: true });
+  if (!tl.subs.length) return writeBoard(id, ep, scenes, tl, events, VW, VH);
   const srt = tl.subs.map((s, i) => `${i + 1}\n${srtTime(s.start)} --> ${srtTime(s.end)}\n${plain(s.text)}\n`).join('\n');
   fs.writeFileSync(path.join(OUT, 'subtitles', ep.file + '.srt'), srt);
+  writeBoard(id, ep, scenes, tl, events, VW, VH);
+}
+
+function writeBoard(id, ep, scenes, tl, events, VW = 1080, VH = 1920) {
   let md = `# Storyboard – Episod ${id}: ${ep.title}\n\n`;
   md += `> Fail: \`output/${ep.file}.mp4\` · Tempoh sebenar: **${mmss(tl.duration)}** (${tl.duration.toFixed(1)} s) · ${VW}×${VH}, ${VW > VH ? '16:9' : '9:16'}, ${FPS} fps\n\n`;
   md += `**Muzik latar (keseluruhan episod):** ${ep.musicNote || 'Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.'}\n\n`;

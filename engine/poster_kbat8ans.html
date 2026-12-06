@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah Jawapan KBAT 8 Markah</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+@font-face{font-family:'Typewriter';src:url(fonts/SpecialElite.woff2) format('woff2')}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+/* Companion to poster_kbat8.html (same base, palette and doodles) */
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63;font-family:'Baloo'}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 90px,rgba(201,52,54,.4) 90px,rgba(201,52,54,.4) 93px,transparent 93px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.h1{font-family:'Marker';font-size:80px;line-height:1;white-space:nowrap}
+.mk{display:inline-block;background:#C93436;color:#F3EBDD;font-family:'Marker';font-size:40px;padding:4px 26px 8px;border-radius:14px;border:4px solid #172C63;box-shadow:6px 7px 0 #172C63;transform:rotate(-2deg)}
+.qb{left:80px;width:920px;top:385px;box-sizing:border-box;background:#172C63;color:#F3EBDD;border-radius:22px;box-shadow:8px 9px 0 #F5C928;padding:16px 28px 18px;font-weight:700;font-size:30px;line-height:1.3}
+.qb b{font-family:'Marker';font-weight:normal;color:#F5C928;margin-right:8px}
+.cj{left:80px;top:540px;font-family:'Marker';font-size:38px;color:#C93436}
+.cj span{background:linear-gradient(to bottom,transparent 52%,#F5C928 52%,#F5C928 94%,transparent 94%);padding:0 8px;color:#172C63}
+.list{left:80px;width:920px;top:600px;display:flex;flex-direction:column;gap:18px}
+.it{position:relative;display:flex;align-items:center;gap:16px;background:#FFFDF7;border:5px solid #172C63;border-radius:24px;box-shadow:8px 9px 0 #172C63;padding:14px 18px 16px 16px;min-height:170px;box-sizing:border-box}
+.it .n{width:64px;height:64px;border-radius:50%;background:#172C63;color:#F5C928;font-family:'Marker';font-size:36px;display:flex;align-items:center;justify-content:center;flex:none;align-self:flex-start;margin-top:4px}
+.it:nth-child(odd) .n{background:#C93436;color:#F3EBDD}
+.it .tx{flex:1}
+.it .isi{font-family:'Marker';font-size:34px;line-height:1.08;color:#172C63}
+.it .isi .tg{display:inline-block;font-family:'Baloo';font-weight:800;font-size:18px;letter-spacing:2px;color:#F3EBDD;background:#C93436;border-radius:6px;padding:0 8px;margin-right:8px;vertical-align:6px}
+.it .hur{font-weight:600;font-size:24px;line-height:1.28;color:rgba(23,44,99,.9);margin-top:8px}
+.it .hur .tg{display:inline-block;font-weight:800;font-size:18px;letter-spacing:2px;color:#172C63;background:#F5C928;border-radius:6px;padding:0 8px;margin-right:6px;vertical-align:2px}
+.it .ic{width:120px;flex:none}
+.ks{left:80px;width:920px;top:1475px;box-sizing:border-box;background:#F5C928;border:5px solid #172C63;border-radius:22px;padding:12px 24px 14px;font-weight:700;font-size:26px;line-height:1.3}
+.ks b{font-family:'Marker';font-weight:normal;font-size:30px;color:#C93436;margin-right:8px}
+.fm{left:0;width:1080px;top:1625px;text-align:center}
+.fm .a{font-family:'Marker';font-size:34px;color:#172C63;line-height:1}
+.fm .b{display:inline-block;margin-top:8px;font-family:'Marker';font-size:52px;line-height:1;color:#F3EBDD;background:#C93436;border:5px solid #172C63;border-radius:16px;padding:6px 28px 12px;box-shadow:7px 8px 0 #172C63;transform:rotate(-2deg)}
+.brand{left:0;width:1080px;top:1800px;display:flex;justify-content:center;align-items:center;gap:12px}
+.brand .dp{width:56px;height:56px;border:4px solid #172C63;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:4px 5px 0 #172C63}
+.brand .t{font-family:'Marker';font-size:34px;line-height:1}
+.brand .tg{font-family:'Caveat';font-weight:700;font-size:28px;color:#C93436}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(2028);
+const N = C.navy, G = C.gold, RD = C.red, CR = '#F3EBDD', W = '#FFFDF7';
+
+// ---- doodles (brand palette) ----
+const flame = svg(80, 100, R.path('M40 96 Q8 92 10 60 Q12 36 30 18 Q30 40 42 44 Q38 20 54 4 Q58 30 70 44 Q80 60 72 78 Q64 96 40 96 Z', { fill: G, strokeWidth: 4, stroke: N }) +
+  R.path('M40 92 Q24 88 26 70 Q28 58 38 50 Q40 64 48 66 Q58 74 54 84 Q50 92 40 92 Z', { fill: RD, strokeWidth: 3, stroke: N }));
+// Jalur Gemilang (simplified doodle)
+let fl = R.line(12, 10, 12, 250, { strokeWidth: 7 });
+for (let i = 0; i < 7; i++) fl += R.rect(14, 14 + i * 20, 190, 20, { fill: i % 2 ? W : RD, stroke: RD, strokeWidth: 1, roughness: .4 });
+fl += R.rect(14, 14, 190, 140, { fill: 'none', strokeWidth: 4 }) + R.rect(14, 14, 92, 80, { fill: N, stroke: N, roughness: .4 });
+fl += `<circle cx="50" cy="54" r="24" fill="${G}"/><circle cx="58" cy="54" r="20" fill="${N}"/>`;
+fl += `<polygon points="80,40 84,50 95,50 86,57 90,68 80,61 70,68 74,57 65,50 76,50" fill="${G}"/>`;
+const flag = svg(220, 260, fl);
+// justice scale
+const scale = svg(200, 190, R.line(100, 20, 100, 170, { strokeWidth: 7 }) + R.line(30, 50, 170, 50, { strokeWidth: 7 }) + R.ellipse(100, 176, 110, 22, { fill: N, stroke: N }) +
+  R.line(30, 50, 10, 110, { strokeWidth: 3 }) + R.line(30, 50, 50, 110, { strokeWidth: 3 }) + R.line(170, 50, 150, 110, { strokeWidth: 3 }) + R.line(170, 50, 190, 110, { strokeWidth: 3 }) +
+  R.path('M4 110 Q30 140 56 110 Z', { fill: G, strokeWidth: 4 }) + R.path('M144 110 Q170 140 196 110 Z', { fill: G, strokeWidth: 4 }) + R.circle(100, 20, 22, { fill: RD, strokeWidth: 3 }));
+// handcuffs
+const cuffs = svg(220, 120, R.circle(50, 60, 84, { fill: 'none', stroke: '#9AA3B5', strokeWidth: 14 }) + R.circle(170, 60, 84, { fill: 'none', stroke: '#9AA3B5', strokeWidth: 14 }) +
+  R.circle(50, 60, 84, { fill: 'none', strokeWidth: 3 }) + R.circle(170, 60, 84, { fill: 'none', strokeWidth: 3 }) + R.rect(36, 4, 28, 22, { fill: '#9AA3B5', strokeWidth: 3 }) + R.rect(156, 4, 28, 22, { fill: '#9AA3B5', strokeWidth: 3 }) + [0, 1, 2].map((i) => R.ellipse(98 + i * 12, 22, 16, 10, { fill: 'none', strokeWidth: 4 })).join('') + R.line(64, 18, 90, 22, { strokeWidth: 4 }) + R.line(130, 22, 156, 18, { strokeWidth: 4 }));
+// government building (dome)
+let gb = R.path('M70 80 Q110 20 150 80 Z', { fill: G, strokeWidth: 4 }) + R.line(110, 26, 110, 4, { strokeWidth: 4 }) + R.poly([[110, 4], [132, 10], [110, 16]], { fill: RD, strokeWidth: 2 });
+gb += R.rect(40, 80, 140, 18, { fill: N, stroke: N }) + R.rect(30, 150, 160, 20, { fill: N, stroke: N });
+for (const x of [52, 82, 112, 142, 168]) gb += R.rect(x - 7, 98, 14, 52, { fill: W, strokeWidth: 3 });
+const gov = svg(220, 180, gb);
+// classified documents
+const docs = svg(200, 200, `<g transform="rotate(-8 100 100)">${R.rect(30, 30, 140, 160, { fill: '#FAE6A2', strokeWidth: 4 })}</g>` + R.rect(30, 20, 140, 160, { fill: W, strokeWidth: 4 }) +
+  [60, 80, 100, 120].map((y) => R.line(48, y, 150, y, { stroke: 'rgba(23,44,99,.4)', strokeWidth: 4 })).join('') +
+  `<g transform="rotate(-14 100 130)">${R.rect(40, 112, 120, 40, { fill: 'none', stroke: RD, strokeWidth: 5 })}<text x="100" y="142" font-family="Marker" font-size="30" fill="${RD}" text-anchor="middle">SULIT</text></g>`);
+// security shield
+const shield = svg(160, 190, R.path('M80 8 L150 34 Q150 130 80 182 Q10 130 10 34 Z', { fill: N, strokeWidth: 5 }) + R.path('M80 26 L134 46 Q132 120 80 162 Q28 120 26 46 Z', { fill: 'none', stroke: G, strokeWidth: 4 }) +
+  R.path('M52 96 L74 120 L112 70', { stroke: G, strokeWidth: 10, roughness: .5 }));
+
+
+// extra doodles: gavel, magnifier
+const gavel = svg(200, 190, `<g transform="rotate(-35 100 80)">${R.rect(40, 40, 120, 56, { fill: RD, strokeWidth: 5 })}${R.rect(30, 34, 18, 68, { fill: G, strokeWidth: 4 })}${R.rect(152, 34, 18, 68, { fill: G, strokeWidth: 4 })}${R.rect(92, 96, 16, 90, { fill: '#9AA3B5', strokeWidth: 4 })}</g>` + R.rect(110, 160, 80, 22, { fill: N, stroke: N }));
+const mag = svg(200, 200, R.circle(80, 80, 120, { fill: '#DCE3EE', strokeWidth: 8 }) + R.path('M50 70 Q60 46 84 42', { stroke: W, strokeWidth: 8 }) + R.line(124, 124, 186, 186, { strokeWidth: 18 }) + R.line(124, 124, 186, 186, { stroke: G, strokeWidth: 8 }));
+const pair = (a, b) => `<div style="position:relative;width:120px;height:120px"><div style="position:absolute;left:0;top:0;width:86px">${a}</div><div style="position:absolute;right:0;bottom:0;width:70px">${b}</div></div>`;
+
+// 1) Heading (same treatment as the question poster)
+add('JOM SEMAK <span class="red">JAWAPAN!</span>', 'top:165px;transform:rotate(-2deg)', 'abs ctr h1');
+add('<span class="mk">SOALAN KBAT · 8 MARKAH</span>', 'top:275px', 'abs ctr');
+add(flame, 'left:205px;top:268px;width:56px;transform:rotate(-12deg)');
+add(flame, 'left:820px;top:268px;width:56px;transform:rotate(12deg)');
+add(flag, 'left:40px;top:60px;width:96px;transform:rotate(-8deg)');
+add(shield, 'left:950px;top:70px;width:80px;transform:rotate(8deg)');
+
+// 2) Short question
+add('<b>SOALAN:</b>Apakah tindakan yang wajar diambil terhadap individu yang mengkhianati negara?', '', 'abs qb');
+
+// 3) Four answers: isi (bold) + huraian (smaller)
+add('<span>CADANGAN JAWAPAN</span>', '', 'abs cj');
+const A = [
+  ['Mengenakan hukuman yang tegas', 'Individu yang mengkhianati negara perlu dikenakan hukuman berat mengikut undang-undang supaya menjadi pengajaran kepada orang lain.', pair(scale, gavel)],
+  ['Menjalankan siasatan secara menyeluruh', 'Pihak berkuasa perlu menyiasat setiap kes dengan telus dan membawa pesalah ke muka pengadilan tanpa mengira pangkat atau kedudukan.', mag],
+  ['Melucutkan jawatan dan kuasa', 'Individu yang menyalahgunakan kuasa dan pecah amanah perlu dilucutkan jawatan bagi mengelakkan mereka terus mengancam keselamatan negara.', gov],
+  ['Memperketat kawalan keselamatan negara', 'Kerajaan perlu meningkatkan kawalan terhadap maklumat sulit bagi mengelakkan kebocoran maklumat yang boleh mengancam kedaulatan negara.', pair(shield, docs)],
+];
+add(A.map(([isi, hur, ic], i) => `<div class="it"><div class="n">${i + 1}</div><div class="tx"><div class="isi">${isi}</div><div class="hur"><span class="tg">HURAIAN</span>${hur}</div></div><div class="ic">${ic}</div></div>`).join(''), '', 'abs list');
+
+// 4) Kesimpulan
+add('<b>KESIMPULAN:</b>Kita mestilah mengamalkan nilai integriti, amanah dan patriotisme demi mempertahankan kedaulatan negara.', '', 'abs ks');
+
+// 5) Formula
+add('<div class="a">INGAT FORMULA KBAT:</div><div class="b">ISI + HURAIAN = MARKAH</div>', '', 'abs fm');
+
+// 6) Brand
+add('<div class="dp"></div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">· Kenali sejarah, fahami masa kini.</div>', '', 'abs brand');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>

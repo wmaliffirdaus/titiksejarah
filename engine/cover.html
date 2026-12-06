@@ -43,6 +43,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
 <div id="c"></div>
 <script type="module">
 import { D, C, setSeed } from './doodles.js';
+import * as B3 from '../episodes/bab3.js';
 const c = document.getElementById('c');
 const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
 const topo = await (await fetch('../node_modules/world-atlas/land-50m.json')).json();
@@ -50,14 +51,321 @@ const land = window.topojson.feature(topo, topo.objects.land);
 await document.fonts.ready;
 setSeed(7);
 const ep = new URLSearchParams(location.search).get('ep');
-const common = (n, sub, tot = '6') => {
+const common = (n, sub, tot = '6', bab = 1, pre = 'EP') => {
+  // bab: chapter number (8), 'BAB 3' style label, or a full chip text such as 'TIPS SPM · SEJARAH'
+  const chip = typeof bab === 'number' ? 'SEJARAH TING. 4 · BAB ' + bab : /^BAB /.test(bab) ? 'SEJARAH TING. 4 · ' + bab : bab;
   add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
-  add('<div class="chip">SEJARAH TING. 4 · BAB 1</div>', '', 'abs top');
-  add(`<span style="font-size:30px">EP</span><b>${n}</b>${tot ? `<span style="font-size:26px">/ ${tot}</span>` : ''}`, '', 'abs ep');
+  add(`<div class="chip">${chip}</div>`, '', 'abs top');
+  add(`<span style="font-size:30px">${pre}</span><b>${n}</b>${tot ? `<span style="font-size:26px">/ ${tot}</span>` : ''}`, '', 'abs ep');
   add(sub, 'top:1320px', 'abs sub');
   add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
 };
 const S = {
+  'lk1_p1': () => {
+    add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
+    add('<div class="chip">LATIHAN KERTAS 1 · SET 01</div>', '', 'abs top');
+    add('<span style="font-size:30px">BHG</span><b>1</b><span style="font-size:26px">/ 5</span>', '', 'abs ep');
+    add('KUIZ SEJARAH<br><span class="red">SOALAN 1–8</span><br><span class="hl">JAWAB DULU!</span>', 'top:420px;font-size:112px', 'abs head');
+    add(D.crown(), 'left:150px;top:900px;width:230px');
+    add('<div class="stamp">40 SOALAN · SET 01</div>', 'left:460px;top:960px');
+    add('Warisan · Nasionalisme · Jepun', 'top:1320px', 'abs sub');
+    add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+  },
+  'lk1_p2': () => {
+    add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
+    add('<div class="chip">LATIHAN KERTAS 1 · SET 01</div>', '', 'abs top');
+    add('<span style="font-size:30px">BHG</span><b>2</b><span style="font-size:26px">/ 5</span>', '', 'abs ep');
+    add('MALAYAN UNION<br><span class="red">➜ PERIKATAN</span><br><span class="hl">SOALAN 9–16</span>', 'top:420px;font-size:112px', 'abs head');
+    add(D.scroll('',{}), 'left:150px;top:900px;width:230px');
+    add('<div class="stamp">40 SOALAN · SET 01</div>', 'left:460px;top:960px');
+    add('Malayan Union · Darurat · Kemerdekaan', 'top:1320px', 'abs sub');
+    add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+  },
+  'lk1_p3': () => {
+    add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
+    add('<div class="chip">LATIHAN KERTAS 1 · SET 01</div>', '', 'abs top');
+    add('<span style="font-size:30px">BHG</span><b>3</b><span style="font-size:26px">/ 5</span>', '', 'abs ep');
+    add('PRU 1955 ➜<br><span class="red">KEDAULATAN</span><br><span class="hl">SOALAN 17–24</span>', 'top:420px;font-size:112px', 'abs head');
+    add(D.star(), 'left:150px;top:900px;width:230px');
+    add('<div class="stamp">40 SOALAN · SET 01</div>', 'left:460px;top:960px');
+    add('Pilihan Raya · Kemerdekaan · Perlembagaan', 'top:1320px', 'abs sub');
+    add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+  },
+  'lk1_p4': () => {
+    add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
+    add('<div class="chip">LATIHAN KERTAS 1 · SET 01</div>', '', 'abs top');
+    add('<span style="font-size:30px">BHG</span><b>4</b><span style="font-size:26px">/ 5</span>', '', 'abs ep');
+    add('RAJA &amp; PERSEKUTUAN<br><span class="red">SOALAN 25–32</span><br><span class="hl">BETUL KE?</span>', 'top:420px;font-size:112px', 'abs head');
+    add(D.palace(), 'left:150px;top:900px;width:230px');
+    add('<div class="stamp">40 SOALAN · SET 01</div>', 'left:460px;top:960px');
+    add('Majlis Raja-Raja · Sistem Persekutuan · Malaysia', 'top:1320px', 'abs sub');
+    add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+  },
+  'lk1_p5': () => {
+    add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
+    add('<div class="chip">LATIHAN KERTAS 1 · SET 01</div>', '', 'abs top');
+    add('<span style="font-size:30px">BHG</span><b>5</b><span style="font-size:26px">/ 5</span>', '', 'abs ep');
+    add('SINGAPURA ➜<br><span class="red">ICJ 2002</span><br><span class="hl">SOALAN 33–40</span>', 'top:420px;font-size:112px', 'abs head');
+    add(D.globe(), 'left:150px;top:900px;width:230px');
+    add('<div class="stamp">40 SOALAN · SET 01</div>', 'left:460px;top:960px');
+    add('Singapura · DEB · Dasar Luar', 'top:1320px', 'abs sub');
+    add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+  },
+  'khas_k2': () => {
+    add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
+    add('<div class="chip">SEJARAH SPM · KERTAS 2 (1249/2)</div>', '', 'abs top');
+    add('<span style="font-size:30px">EPISOD</span><b style="font-size:54px">KHAS</b>', '', 'abs ep');
+    add('KERTAS 2:<br><span class="red">CARA MENJAWAB</span><br><span class="hl">+ KBAT</span>', 'top:420px;font-size:118px', 'abs head');
+    add('<div class="stamp">PESAT</div>', 'left:110px;top:960px');
+    add('<div class="stamp" style="transform:rotate(4deg)">ISI + HURAIAN</div>', 'left:470px;top:1060px');
+    add('Teknik · Penanda Wacana · Strategi KBAT', 'top:1320px', 'abs sub');
+    add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+  },
+  'khas_k1': () => {
+    add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
+    add('<div class="chip">SEJARAH SPM · KERTAS 1 (1249/1)</div>', '', 'abs top');
+    add('<span style="font-size:30px">EPISOD</span><b style="font-size:54px">KHAS</b>', '', 'abs ep');
+    add('KERTAS 1:<br>WAJIB SCORE<br><span class="hl"><span class="red">30+</span></span>', 'top:420px;font-size:128px', 'abs head');
+    add('<div class="stamp">40 SOALAN · 1 JAM</div>', 'left:90px;top:960px');
+    add(D.check(), 'left:840px;top:900px;width:150px');
+    add('Cara menjawab dengan betul', 'top:1320px', 'abs sub');
+    add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+  },
+  'b8_01': () => {
+    common(1, 'Bab 8: Pilihan Raya · Pengenalan', '6', 8);
+    add('27 JULAI 1955:<br><span class="red">HARI</span><br><span class="hl">MENGUNDI!</span>', 'top:420px;font-size:116px', 'abs head');
+    add(D.check(), 'left:190px;top:920px;width:170px');
+    add('<div class="stamp">PILIHAN RAYA</div>', 'left:470px;top:960px');
+  },
+  'b8_02': () => {
+    common(2, 'Subtopik 8.1 · Perkembangan Pilihan Raya + Kuiz Mini', '6', 8);
+    add('PILIHAN RAYA<br><span class="red">PERTAMA</span><br><span class="hl">DI MANA?</span>', 'top:430px;font-size:118px', 'abs head');
+    add(D.question(), 'left:190px;top:900px;width:150px;transform:rotate(-8deg)');
+    add('<div class="stamp">BUKAN KL!</div>', 'left:500px;top:960px');
+  },
+  'b8_03': () => {
+    common(3, 'Subtopik 8.2 · Proses PRU Pertama + Kuiz Mini', '6', 8);
+    add('GELANG EMAS<br><span class="red">➜ LONDON</span><br><span class="hl">DEMI UNDI</span>', 'top:430px;font-size:116px', 'abs head');
+    add(`<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="68" fill="none" stroke="#172C63" stroke-width="36"/><circle cx="100" cy="100" r="68" fill="none" stroke="#F5C928" stroke-width="22"/><path d="M60 62 Q80 44 104 42" stroke="#FFFDF7" stroke-width="7" fill="none" stroke-linecap="round"/></svg>`, 'left:180px;top:910px;width:180px');
+    add('<div class="stamp">51/52 KERUSI</div>', 'left:470px;top:960px');
+  },
+  'b8_04': () => {
+    common(4, 'Subtopik 8.3 · Majlis Perundangan Persekutuan + Kuiz Mini', '6', 8);
+    add('DILANTIK<br><span class="red">➜ DIPILIH</span><br><span class="hl">RAKYAT!</span>', 'top:430px;font-size:126px', 'abs head');
+    add(D.palace(), 'left:120px;top:930px;width:330px');
+    add('<div class="stamp">MPP 1955</div>', 'left:540px;top:960px');
+  },
+  'b8_05': () => {
+    common(5, 'Subtopik 8.4 · Kabinet Pertama + Kuiz Mini', '6', 8);
+    add('<span class="red">10 MENTERI</span><br>SEBELUM<br><span class="hl">MERDEKA</span>', 'top:430px;font-size:126px', 'abs head');
+    add(D.star(), 'left:190px;top:920px;width:170px');
+    add('<div class="stamp">KABINET 1955</div>', 'left:470px;top:960px');
+  },
+  'b8_06': () => {
+    common(6, 'Ulang Kaji Bab 8 + Kuiz 3 Soalan', '6', 8);
+    add('ULANG KAJI<br><span class="red">BAB 8</span> DALAM<br><span class="hl">SATU VIDEO</span>', 'top:420px;font-size:128px', 'abs head');
+    add(D.book('BAB 8', '#C93436', { size: 40, y: 145 }), 'left:150px;top:880px;width:300px');
+    add('<div class="stamp">+ KUIZ!</div>', 'left:560px;top:930px');
+    add(D.star(), 'left:800px;top:1080px;width:130px');
+  },
+  'b7_01': () => {
+    common(1, 'Bab 7: Usaha ke Arah Kemerdekaan · Pengenalan', '7', 7);
+    add('SYARAT<br><span class="red">MERDEKA</span><br><span class="hl">DARI BRITISH?</span>', 'top:420px;font-size:122px', 'abs head');
+    add(D.question(), 'left:190px;top:910px;width:150px;transform:rotate(-8deg)');
+    add('<div class="stamp">PERPADUAN!</div>', 'left:480px;top:960px');
+  },
+  'b7_02': () => {
+    common(2, 'Subtopik 7.1 · Idea Negara Merdeka + Kuiz Mini', '7', 7);
+    add('MERDEKA…<br><span class="red">TAPI</span><br><span class="hl">BAGAIMANA?</span>', 'top:430px;font-size:126px', 'abs head');
+    add(D.bulb(), 'left:170px;top:900px;width:190px');
+    add('<div class="stamp">MELAYU RAYA?</div>', 'left:470px;top:960px');
+  },
+  'b7_03': () => {
+    common(3, 'Subtopik 7.2 · Jawatankuasa Hubungan Antara Kaum + Kuiz Mini', '7', 7);
+    add('PEMIMPIN<br><span class="red">3 KAUM</span><br><span class="hl">DUDUK SEMEJA</span>', 'top:430px;font-size:118px', 'abs head');
+    add(D.heart(), 'left:170px;top:930px;width:190px');
+    add('<div class="stamp">CLC 1949</div>', 'left:520px;top:960px');
+  },
+  'b7_04': () => {
+    common(4, 'Subtopik 7.3 · Sistem Ahli + Kuiz Mini', '7', 7);
+    add('<span class="red">"MENTERI"</span><br>SEBELUM<br><span class="hl">MERDEKA?</span>', 'top:430px;font-size:124px', 'abs head');
+    add(D.rakyat({ pose: 'present', prop: 'scroll' }), 'left:170px;top:880px;width:210px');
+    add('<div class="stamp">SISTEM AHLI</div>', 'left:480px;top:960px');
+  },
+  'b7_05': () => {
+    common(5, 'Subtopik 7.4 · Sistem Pendidikan Kebangsaan + Kuiz Mini', '7', 7);
+    add('4 JENIS<br><span class="red">SEKOLAH</span><br><span class="hl">JADI SATU?</span>', 'top:430px;font-size:124px', 'abs head');
+    add(D.book('RAZAK', '#C93436', { size: 34, y: 145 }), 'left:170px;top:890px;width:230px');
+    add('<div class="stamp">PENYATA 1956</div>', 'left:470px;top:960px');
+  },
+  'b7_06': () => {
+    common(6, 'Subtopik 7.5 · Penubuhan Parti Politik + Kuiz Mini', '7', 7);
+    add('SATU KAPAL<br><span class="red">3 PARTI</span><br><span class="hl">PERIKATAN</span>', 'top:430px;font-size:124px', 'abs head');
+    add(D.star(), 'left:190px;top:920px;width:170px');
+    add('<div class="stamp">OKT 1954</div>', 'left:520px;top:960px');
+  },
+  'b7_07': () => {
+    common(7, 'Ulang Kaji Bab 7 + Kuiz 3 Soalan', '7', 7);
+    add('ULANG KAJI<br><span class="red">BAB 7</span> DALAM<br><span class="hl">SATU VIDEO</span>', 'top:420px;font-size:128px', 'abs head');
+    add(D.book('BAB 7', '#C93436', { size: 40, y: 145 }), 'left:150px;top:880px;width:300px');
+    add('<div class="stamp">+ KUIZ!</div>', 'left:560px;top:930px');
+    add(D.star(), 'left:800px;top:1080px;width:130px');
+  },
+  'b6_01': () => {
+    common(1, 'Bab 6: Ancaman Komunis dan Perisytiharan Darurat · Pengenalan', '6', 6);
+    add('JUN 1948:<br><span class="red">DARURAT</span><br><span class="hl">DIISYTIHARKAN!</span>', 'top:420px;font-size:118px', 'abs head');
+    add(D.swords(), 'left:150px;top:900px;width:240px');
+    add('<div class="stamp">12 TAHUN</div>', 'left:520px;top:960px');
+  },
+  'b6_02': () => {
+    common(2, 'Subtopik 6.1 · Kemasukan Pengaruh Komunis + Kuiz Mini', '6', 6);
+    add('DARI MANA<br><span class="red">KOMUNIS</span><br><span class="hl">DATANG?</span>', 'top:430px;font-size:124px', 'abs head');
+    add(D.globe(), 'left:150px;top:900px;width:240px');
+    add('<div class="stamp">PKM 1930</div>', 'left:540px;top:960px');
+  },
+  'b6_03': () => {
+    common(3, 'Subtopik 6.2 · Ancaman Komunis + Kuiz Mini', '6', 6);
+    add('<span class="red">TRAGEDI</span><br>SUNGAI SIPUT<br><span class="hl">16 JUN 1948</span>', 'top:430px;font-size:112px', 'abs head');
+    add(D.cross(), 'left:170px;top:910px;width:200px');
+    add('<div class="stamp">4 ANCAMAN</div>', 'left:520px;top:960px');
+  },
+  'b6_04': () => {
+    common(4, 'Subtopik 6.3 · Usaha Menangani Ancaman Komunis + Kuiz Mini', '6', 6);
+    add('<span class="red">9 LANGKAH</span><br>KALAHKAN<br><span class="hl">KOMUNIS</span>', 'top:430px;font-size:124px', 'abs head');
+    add(D.shield('#172C63'), 'left:150px;top:900px;width:220px');
+    add('<div class="stamp">PERANG SARAF</div>', 'left:470px;top:960px');
+  },
+  'b6_05': () => {
+    common(5, 'Subtopik 6.4 · Kesan Zaman Darurat + Kuiz Mini', '6', 6);
+    add('<span class="red">$300 RIBU</span><br>SEHARI!<br><span class="hl">HARGA DARURAT</span>', 'top:430px;font-size:112px', 'abs head');
+    add(D.coins(), 'left:140px;top:930px;width:280px');
+    add('<div class="stamp">TAMAT 1960</div>', 'left:540px;top:960px');
+  },
+  'b6_06': () => {
+    common(6, 'Ulang Kaji Bab 6 + Kuiz 3 Soalan', '6', 6);
+    add('ULANG KAJI<br><span class="red">BAB 6</span> DALAM<br><span class="hl">SATU VIDEO</span>', 'top:420px;font-size:128px', 'abs head');
+    add(D.book('BAB 6', '#C93436', { size: 40, y: 145 }), 'left:150px;top:880px;width:300px');
+    add('<div class="stamp">+ KUIZ!</div>', 'left:560px;top:930px');
+    add(D.star(), 'left:800px;top:1080px;width:130px');
+  },
+  'b5_01': () => {
+    common(1, 'Bab 5: Persekutuan Tanah Melayu 1948 · Pengenalan', '6', 5);
+    add('MALAYAN UNION<br><span class="red">DITOLAK!</span><br><span class="hl">APA PENGGANTINYA?</span>', 'top:420px;font-size:112px', 'abs head');
+    add(D.treaty('1948'), 'left:150px;top:900px;width:270px;transform:rotate(-4deg)');
+    add(D.question(), 'left:680px;top:920px;width:150px;transform:rotate(10deg)');
+  },
+  'b5_02': () => {
+    common(2, 'Subtopik 5.1 · Latar Belakang + Kuiz Mini', '6', 5);
+    add('PUTERA-AMCJA<br><span class="red">VS</span><br><span class="hl">JAWATANKUASA KERJA</span>', 'top:430px;font-size:104px', 'abs head');
+    add('<div class="stamp">HARTAL!</div>', 'left:120px;top:960px');
+    add(D.market(), 'left:620px;top:930px;width:360px');
+  },
+  'b5_03': () => {
+    common(3, 'Subtopik 5.2 · Faktor Penubuhan + Kuiz Mini', '6', 5);
+    add('"SAYA <span class="red">DIPAKSA</span>…"<br>KATA<br><span class="hl">SULTAN PERAK</span>', 'top:430px;font-size:114px', 'abs head');
+    add(D.sultan({ pose: 'present', prop: 'scroll', mood: 'sad' }), 'left:150px;top:880px;width:230px');
+    add('<div class="stamp">3 FAKTOR</div>', 'left:560px;top:960px');
+  },
+  'b5_04': () => {
+    common(4, 'Subtopik 5.3 · Ciri-ciri PTM 1948 + Kuiz Mini', '6', 5);
+    add('MALAYAN UNION <span class="red">VS</span><br><span class="hl">PTM 1948</span>', 'top:440px;font-size:108px', 'abs head');
+    add(D.crown(), 'left:150px;top:930px;width:240px');
+    add(D.vs(), 'left:470px;top:950px;width:150px');
+    add(D.treaty('1948'), 'left:700px;top:880px;width:220px;transform:rotate(4deg)');
+  },
+  'b5_05': () => {
+    common(5, 'Subtopik 5.4 · Kesan Penubuhan + Kuiz Mini', '6', 5);
+    add('1948 <span class="red">➜</span> 1957<br><span class="hl">JALAN KE</span><br><span class="red">MERDEKA!</span>', 'top:430px;font-size:122px', 'abs head');
+    add(D.star(), 'left:180px;top:930px;width:180px');
+    add(D.crown(), 'left:620px;top:960px;width:230px');
+  },
+  'b5_06': () => {
+    common(6, 'Ulang Kaji Bab 5 + Kuiz 3 Soalan', '6', 5);
+    add('ULANG KAJI<br><span class="red">BAB 5</span> DALAM<br><span class="hl">SATU VIDEO</span>', 'top:420px;font-size:128px', 'abs head');
+    add(D.book('BAB 5', '#C93436', { size: 40, y: 145 }), 'left:150px;top:880px;width:300px');
+    add('<div class="stamp">+ KUIZ!</div>', 'left:560px;top:930px');
+    add(D.star(), 'left:800px;top:1080px;width:130px');
+  },
+  'b4_02': () => {
+    common(2, 'Subtopik 4.1 · British Military Administration', '9', 4);
+    add('BERAS 6 SEN<br>JADI <span class="hl"><span class="red">$75!</span></span>', 'top:430px;font-size:132px', 'abs head');
+    add('<div class="stamp">BMA GAGAL?</div>', 'left:110px;top:930px');
+    add(D.ship({ hull: '#172C63', sail: '#F3EBDD' }), 'left:640px;top:900px;width:340px');
+  },
+  'b4_03': () => {
+    common(3, 'Subtopik 4.2 · Gagasan Malayan Union', '9', 4);
+    add('<span class="red">9 SULTAN</span><br>TANDATANGAN<br><span class="hl">DALAM 2 BULAN?</span>', 'top:420px;font-size:112px', 'abs head');
+    add(D.treaty('MU'), 'left:140px;top:900px;width:260px;transform:rotate(-4deg)');
+    [0, 1, 2].forEach((i) => add(D.crown(), `left:${520 + i * 150}px;top:${950 + (i % 2) * 40}px;width:130px`));
+  },
+  'b4_04': () => {
+    common(4, 'Subtopik 4.3 · Reaksi terhadap Malayan Union', '9', 4);
+    add('KENAPA ORANG<br>MELAYU <span class="red">BERKABUNG</span>?', 'top:430px;font-size:116px', 'abs head');
+    add('<div class="stamp">HARI KEMATIAN</div>', 'left:90px;top:930px');
+    add(D.rakyat({ mood: 'sad' }), 'left:760px;top:880px;width:220px');
+  },
+  'b4_05': () => {
+    common(5, 'Subtopik 4.4 · Penyerahan Sarawak', '9', 4);
+    add('NEGERI<br>DISERAHKAN<br><span class="hl"><span class="red">TANPA</span> PENGETAHUAN</span><br>RAKYAT?', 'top:400px;font-size:100px', 'abs head');
+    const m = D.map({ bounds: [[109.4, 0.7], [119.6, 7.4]], w: 520, land });
+    add(m.svg, 'left:280px;top:1000px;width:520px;transform:rotate(-2deg)');
+  },
+  'b4_06': () => {
+    common(6, 'Subtopik 4.5 · Reaksi terhadap Penyerahan Sarawak', '9', 4);
+    add('"<span class="red">NO CESSION!</span>"<br>RAKYAT SARAWAK<br><span class="hl">BANGKIT!</span>', 'top:430px;font-size:112px', 'abs head');
+    add('<div class="stamp">RUKUN 13</div>', 'left:110px;top:950px');
+    add(D.rakyat({ pose: 'cheer' }), 'left:740px;top:880px;width:220px');
+  },
+  'b4_07': () => {
+    common(7, 'Subtopik 4.6 · Penyerahan Sabah', '9', 4);
+    add('SIAPA SERAH<br><span class="red">SABAH</span> KEPADA<br><span class="hl">BRITISH?</span>', 'top:430px;font-size:124px', 'abs head');
+    const m = D.map({ bounds: [[115.0, 3.9], [119.5, 7.5]], w: 420, land });
+    add(m.svg, 'left:120px;top:900px;width:420px;transform:rotate(-3deg)');
+    add(D.question(), 'left:700px;top:930px;width:150px;transform:rotate(10deg)');
+  },
+  'b4_08': () => {
+    common(8, 'Subtopik 4.7 · Reaksi terhadap Penyerahan Sabah', '9', 4);
+    add('SABAH TIDAK<br><span class="red">MENENTANG</span>?<br><span class="hl">INI SEBABNYA</span>', 'top:430px;font-size:118px', 'abs head');
+    add(D.question(), 'left:160px;top:920px;width:140px;transform:rotate(-8deg)');
+    add(D.market(), 'left:520px;top:930px;width:400px');
+  },
+  'b4_09': () => {
+    common(9, 'Ulang Kaji Bab 4 + Kuiz 3 Soalan', '9', 4);
+    add('ULANG KAJI<br><span class="red">BAB 4</span> DALAM<br><span class="hl">SATU VIDEO</span>', 'top:420px;font-size:128px', 'abs head');
+    add(D.book('BAB 4', '#C93436', { size: 40, y: 145 }), 'left:150px;top:880px;width:300px');
+    add('<div class="stamp">+ KUIZ!</div>', 'left:560px;top:930px');
+    add(D.star(), 'left:800px;top:1080px;width:130px');
+  },
+  'b4_01': () => {
+    common(1, 'Bab 4: Era Peralihan Kuasa British · Pengenalan', '9', 4);
+    add('JEPUN KALAH…<br><span class="hl">SIAPA</span><br><span class="red">MEMERINTAH?</span>', 'top:420px;font-size:118px', 'abs head');
+    const m = D.map({ bounds: [[99.2, 0.6], [119.6, 7.6]], w: 560, land });
+    add(m.svg, 'left:70px;top:900px;width:560px;transform:rotate(-2deg)');
+    add(D.ship({ hull: '#172C63', sail: '#F3EBDD' }), 'left:670px;top:930px;width:330px');
+    add(D.question(), 'left:850px;top:780px;width:110px;transform:rotate(10deg)');
+  },
+  promo: () => {
+    const PO = '../assets/promo/posters/';
+    const poster = (n, w, css) => add(`<div style="width:${w}px;height:${w}px;border:6px solid #172C63;box-shadow:10px 12px 0 #172C63;background:#fff;overflow:hidden"><img src="${PO}${n}.jpg" style="display:block;width:100%;height:100%"></div>`, css);
+    add(D.burst(), 'left:-460px;top:-200px;width:2000px', 'abs burst');
+    add('<div class="chip">SEJARAH SPM · T4 + T5</div>', '', 'abs top');
+    add('<b>120</b><span style="font-size:24px">FAIL PDF</span>', '', 'abs ep');
+    add('PAKEJ ULANG KAJI', 'top:410px;font-size:86px', 'abs head');
+    add('<span class="hl"><span class="red">SEJARAH SPM</span></span>', 'top:510px;font-size:132px', 'abs head');
+    poster('nota-t4', 330, 'left:60px;top:790px;transform:rotate(-9deg)');
+    poster('peta-t5', 330, 'left:690px;top:790px;transform:rotate(9deg)');
+    poster('b7-lengkap', 500, 'left:290px;top:705px;transform:rotate(-2deg)');
+    add('<div class="stamp" style="font-size:96px;transform:rotate(-7deg);background:#FFFDF7">RM49.90</div>', 'left:470px;top:1120px');
+    add('Nota · Bank Soalan · Peta Minda', 'top:1335px', 'abs sub');
+    add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+  },
+  'tips01': () => {
+    common(1, 'Active Recall · Blurting · Feynman · Spaced Repetition', '', 'TIPS SPM · SEJARAH', 'TIPS');
+    add('BELAJAR<br><span class="red">SEJARAH</span><br><span class="hl">MASA SINGKAT?</span>', 'top:420px;font-size:112px', 'abs head');
+    add(D.book('SEJARAH', '#172C63', { size: 26, y: 142 }), 'left:110px;top:930px;width:260px;transform:rotate(-6deg)');
+    add('<div class="stamp">4 TEKNIK</div>', 'left:430px;top:930px');
+    add('<div class="bubble">Bukan sekadar<br>hafal!</div>', 'left:560px;top:1090px;transform:rotate(3deg)');
+  },
   '03s': () => {
     common(3, 'Subtopik 1.2 · Wilayah Pengaruh & Kedaulatan', '');
     add('KAMPUNG<br>NELAYAN JADI<br><span class="hl"><span class="red">EMPAYAR?</span></span>', 'top:420px;font-size:122px', 'abs head');
@@ -124,6 +432,94 @@ const S = {
     add('<div class="stamp">+ KUIZ!</div>', 'left:560px;top:930px');
     add(D.check(), 'left:640px;top:1090px;width:120px');
     add(D.star(), 'left:800px;top:1080px;width:130px');
+  },
+  // ---- Bab 3 (long-form series, 11 videos) ----
+  'b3-01': () => {
+    common(1, 'Bab 3: Konflik Dunia & Pendudukan Jepun · Pengenalan', '11', 'BAB 3');
+    add('8 DIS <span class="red">1941</span><br><span class="hl">JEPUN DATANG!</span>', 'top:440px;font-size:130px', 'abs head');
+    add(B3.plane(D), 'left:560px;top:880px;width:440px;transform:rotate(-8deg)');
+    add(B3.flagJP(D), 'left:120px;top:900px;width:330px;transform:rotate(-4deg)');
+  },
+  'b3-02': () => {
+    common(2, 'Subtopik 3.1 · Nasionalisme Sebelum Perang Dunia', '11', 'BAB 3');
+    add('BURUNG DALAM<br><span class="hl"><span class="red">SANGKAR EMAS</span></span>', 'top:450px;font-size:118px', 'abs head');
+    add(B3.cage(D), 'left:340px;top:820px;width:400px');
+    add('<div class="stamp">1920</div>', 'left:720px;top:1120px');
+  },
+  'b3-03': () => {
+    common(3, 'Subtopik 3.2 · Latar Belakang Perang Dunia', '11', 'BAB 3');
+    add('PUTERA MAHKOTA<br>DIBUNUH ➜<br><span class="hl"><span class="red">PERANG DUNIA!</span></span>', 'top:430px;font-size:106px', 'abs head');
+    add(D.crown(), 'left:130px;top:960px;width:240px;transform:rotate(-14deg)');
+    add(B3.tank(D), 'left:460px;top:960px;width:480px');
+  },
+  'b3-04': () => {
+    common(4, 'Subtopik 3.3 · Perang Dunia Kedua', '11', 'BAB 3');
+    add('<span class="red">1939</span><br>DUNIA<br><span class="hl">PERANG LAGI!</span>', 'top:430px;font-size:120px', 'abs head');
+    add(B3.plane(D), 'left:560px;top:950px;width:420px;transform:rotate(-10deg)');
+    add(B3.tank(D), 'left:90px;top:1000px;width:420px');
+  },
+  'b3-05': () => {
+    common(5, 'Subtopik 3.4 · PD2 di Asia Pasifik', '11', 'BAB 3');
+    add('BERMULA DI<br><span class="hl"><span class="red">KOTA BHARU</span></span>,<br>BUKAN PEARL HARBOUR?', 'top:430px;font-size:100px', 'abs head');
+    add('<div class="stamp">2.15 PAGI</div>', 'left:110px;top:1000px');
+    add('<div class="stamp" style="color:#172C63;border-color:#172C63">3.25 PAGI</div>', 'left:580px;top:1060px;transform:rotate(5deg)');
+  },
+  'b3-06': () => {
+    common(6, 'Subtopik 3.5 · Faktor Kedatangan Jepun', '11', 'BAB 3');
+    add('KENAPA<br><span class="hl"><span class="red">JEPUN</span> DATANG?</span>', 'top:450px;font-size:130px', 'abs head');
+    add(B3.flagJP(D), 'left:130px;top:920px;width:320px');
+    add('<div class="stamp" style="font-size:52px">TIMAH + GETAH</div>', 'left:480px;top:1000px');
+  },
+  'b3-07': () => {
+    common(7, 'Subtopik 3.6 · Dasar Pendudukan Jepun', '11', 'BAB 3');
+    add('<span class="hl">WANG POKOK</span><br><span class="hl">PISANG</span><br><span class="red">&amp; KEMPEITAI</span>', 'top:430px;font-size:118px', 'abs head');
+    add(B3.banknote(D, '10', { tree: true, label: 'ILUSTRASI' }), 'left:110px;top:980px;width:420px;transform:rotate(-8deg)');
+    add('<div class="stamp">INFLASI!</div>', 'left:600px;top:1020px');
+  },
+  'b3-08': () => {
+    common(8, 'Subtopik 3.7 · Perjuangan Menentang Jepun', '11', 'BAB 3');
+    add('SEMUA KAUM<br><span class="hl"><span class="red">BANGKIT!</span></span>', 'top:460px;font-size:134px', 'abs head');
+    add(B3.soldier(D, '#3F5DA8', { helmet: '#172C63' }), 'left:110px;top:860px;width:230px');
+    add(D.person({ hat: 'hair', shirt: '#3A8A4A', pants: '#172C63', prop: 'spear', pose: 'hold' }), 'left:400px;top:870px;width:220px');
+    add(D.person({ hat: 'tanjak', hatColor: '#C93436', shirt: '#F5C928', pants: '#172C63', prop: 'spear', pose: 'up' }), 'left:690px;top:860px;width:230px');
+  },
+  'b3-09': () => {
+    common(9, 'Subtopik 3.8 · Nasionalisme Tempatan', '11', 'BAB 3');
+    add('KMM ➜ KRIS<br><span class="hl"><span class="red">MERDEKA?</span></span>', 'top:450px;font-size:132px', 'abs head');
+    add('<div class="stamp">JUN 1945</div>', 'left:120px;top:960px');
+    add(D.question(), 'left:760px;top:900px;width:150px;transform:rotate(10deg)');
+  },
+  'b3-10': () => {
+    common(10, 'Subtopik 3.9 · Selepas Kekalahan Jepun', '11', 'BAB 3');
+    add('JEPUN KALAH…<br><span class="hl"><span class="red">14 HARI</span></span><br>BINTANG TIGA', 'top:430px;font-size:118px', 'abs head');
+    [0, 1, 2].forEach((i) => add(D.star('#C93436'), `left:${260 + i * 200}px;top:${1000 + (i % 2) * 40}px;width:150px`));
+  },
+  'b3-04b': () => {
+    common('★', 'Bab 3 · Episod Tambahan (selepas Subtopik 3.3)', '', 'BAB 3');
+    add('BILA <span class="hl">PATRIOTISME</span><br>JADI <span class="red">RASISME</span><br>&amp; <span class="red">FASISME</span>?', 'top:420px;font-size:108px', 'abs head');
+    add(D.rakyat({ pose: 'up', mood: 'talk' }), 'left:120px;top:900px;width:240px');
+    add('<div class="bubble" style="font-size:40px">“Cikgu, bila sayang<br>negara jadi <b class="red">bahaya</b>?”</div>', 'left:380px;top:930px;transform:rotate(2deg)');
+    add(D.question(), 'left:860px;top:1100px;width:100px;transform:rotate(10deg)');
+  },
+  'spm26': () => {
+    common('★', 'Episod Khas · Analisis Topik SPM 2026 (Tingkatan 4 &amp; 5)', '', 'SPM 2026');
+    add('BAB MANA<br><span class="hl"><span class="red">KERAP KELUAR</span></span><br>SPM 2026?', 'top:420px;font-size:118px', 'abs head');
+    add('<div class="stamp">TOP 6 BAB</div>', 'left:110px;top:940px');
+    add(D.book('SPM', '#C93436', { size: 44, y: 145 }), 'left:640px;top:880px;width:280px;transform:rotate(5deg)');
+    add(D.star(), 'left:560px;top:1120px;width:110px');
+  },
+  'gred26': () => {
+    common('★', 'Episod Khas · Anggaran Markah &amp; Gred SPM Sejarah 2026', '', 'SPM 2026');
+    add('BERAPA MARKAH<br>UNTUK <span class="hl"><span class="red">A+</span></span>?', 'top:430px;font-size:118px', 'abs head');
+    add('<div style="background:#FFFDF7;border:6px solid #172C63;border-radius:22px;box-shadow:9px 10px 0 #172C63;padding:14px 26px;font-family:Marker;font-size:54px;line-height:1.35;color:#172C63"><span style="color:#C93436">A+</span> 126 · <span style="color:#C93436">A</span> 112<br><span style="color:#C93436">A-</span> 98 · <span style="color:#3A8A4A">LULUS</span> 56<br><span style="font-size:36px">daripada 140 markah</span></div>', 'left:110px;top:860px;transform:rotate(-2deg)');
+    add('<div class="stamp" style="font-size:44px">ANGGARAN</div>', 'left:690px;top:1130px');
+  },
+  'b3-11': () => {
+    common(11, 'Ulang Kaji Bab 3 + Kuiz 3 Soalan', '11', 'BAB 3');
+    add('ULANG KAJI<br><span class="red">BAB 3</span> DALAM<br><span class="hl">&lt; 4 MINIT</span>', 'top:420px;font-size:128px', 'abs head');
+    add(D.book('BAB 3', '#C93436', { size: 40, y: 145 }), 'left:150px;top:880px;width:300px');
+    add('<div class="stamp">+ KUIZ!</div>', 'left:560px;top:930px');
+    add(D.check(), 'left:640px;top:1090px;width:120px');
   },
 };
 S[ep]();

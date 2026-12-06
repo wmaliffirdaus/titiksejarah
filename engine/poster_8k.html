@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah 8K Poster</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+@font-face{font-family:'Typewriter';src:url(fonts/SpecialElite.woff2) format('woff2')}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+/* Same notebook-paper base as the 1K-7K milestone posters */
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 108px,rgba(201,52,54,.4) 108px,rgba(201,52,54,.4) 111px,transparent 111px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.h1{font-family:'Marker';font-size:86px;line-height:1;white-space:nowrap}
+.h2{font-family:'Marker';font-size:120px;line-height:1}
+.hl{background:linear-gradient(to bottom,transparent 52%,#F5C928 52%,#F5C928 94%,transparent 94%);padding:0 14px}
+.tw{font-family:'Typewriter';color:#172C63}
+/* engraved look: light highlight below, dark inset above */
+.k{font-family:'Baloo';font-weight:800;font-size:330px;line-height:1;color:#172C63;letter-spacing:-6px;text-shadow:-5px -5px 0 rgba(23,44,99,.35),6px 7px 0 #FFFDF7,12px 14px 0 #C93436}
+.note{font-family:'Caveat';font-weight:700;font-size:50px;color:#C93436;line-height:1}
+.brand{left:0;width:1080px;top:1710px;display:flex;justify-content:center;align-items:center;gap:20px}
+.brand .dp{width:110px;height:110px;border:6px solid #172C63;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:7px 8px 0 #172C63;flex:none}
+.brand .t{font-family:'Marker';font-size:52px;line-height:.95}
+.brand .tg{font-family:'Caveat';font-weight:700;font-size:36px;color:#C93436;margin-top:6px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(8000);
+const N = C.navy, G = C.gold, RD = C.red, W = '#FFFDF7';
+
+// 1) Soft sunburst + headline
+add(D.burst(), 'left:-460px;top:-120px;width:2000px;opacity:.75', 'abs');
+add('THANK <span class="red">YOUUUU</span> FOR', 'top:160px;transform:rotate(-2deg)', 'abs ctr h1');
+
+// 2) The inscribed stone (Batu Bersurat): arched slab with cracks, chips and carved lines
+{
+  let s = '';
+  const slab = 'M40 1070 L70 760 L45 520 L95 260 L180 120 L300 60 L430 70 L560 150 L640 300 L620 520 L675 780 L690 1070 Z';
+  s += R.path(slab.replace(/(\d+) (\d+)/g, (m, x, y) => `${+x + 16} ${+y + 18}`), { fill: N, stroke: N, roughness: 0.8 });
+  s += R.path(slab, { fill: '#F3EBDD', strokeWidth: 8, roughness: 1.2 });
+  s += `<path d="${slab}" fill="${G}" opacity=".18"/>`;
+  // cracks + chips
+  s += R.path('M600 210 L585 260 L620 300', { strokeWidth: 4 });
+  s += R.path('M70 640 L110 670 L95 720', { strokeWidth: 4 });
+  s += R.path('M630 860 L600 900 L640 940', { strokeWidth: 3 });
+  // carved lines (faux inscription)
+  for (const [y, w] of [[800, 470], [840, 520], [880, 500], [920, 420]]) s += R.line(360 - w / 2, y, 360 + w / 2, y, { strokeWidth: 5, stroke: 'rgba(23,44,99,.45)', roughness: 1.5 });
+  // ground
+  s += R.line(-40, 1080, 760, 1080, { strokeWidth: 8 });
+  for (const x of [-10, 120, 600, 700]) s += R.path(`M${x} 1080 q10 -26 20 0 q10 -20 20 0`, { stroke: N, strokeWidth: 4 });
+  add(svg(720, 1100, s), 'left:180px;top:270px;width:720px');
+}
+add('BATU BERSURAT', 'top:420px;font-size:36px;letter-spacing:5px', 'abs ctr tw');
+add('TITIK SEJARAH', 'top:470px;font-size:28px;letter-spacing:7px;color:#C93436', 'abs ctr tw');
+add('8K', 'top:560px', 'abs ctr k');
+add('PENGIKUT SETIA', 'top:920px;font-size:46px;letter-spacing:5px', 'abs ctr tw');
+add('Tercatat dalam sejarah · 2026', 'top:1230px;font-size:26px;letter-spacing:2px', 'abs ctr tw');
+
+// 3) Carving tools + sparkle
+{
+  let t = '';
+  t += `<g transform="rotate(-30 80 120)">${R.rect(20, 110, 130, 22, { fill: '#9AA3B5', strokeWidth: 4 })}${R.poly([[150, 110], [180, 121], [150, 132]], { fill: '#9AA3B5', strokeWidth: 4 })}${R.rect(-30, 106, 54, 30, { fill: RD, strokeWidth: 4 })}</g>`;
+  t += `<g transform="rotate(25 120 60)">${R.rect(100, 30, 26, 150, { fill: G, strokeWidth: 4 })}${R.rect(60, 10, 106, 46, { fill: N, stroke: N })}</g>`;
+  add(svg(220, 240, t), 'left:870px;top:1040px;width:190px');
+}
+add(D.star(G), 'left:70px;top:420px;width:90px;transform:rotate(-12deg)');
+add(D.star(RD), 'left:920px;top:470px;width:70px;transform:rotate(10deg)');
+add(D.star(N), 'left:80px;top:1100px;width:60px;transform:rotate(8deg)');
+
+// 4) FOLLOWERS! + note
+add('<span class="hl">FOLLOWERS!</span>', 'top:1430px;transform:rotate(-2deg)', 'abs ctr h2');
+add('Kali ini, korang yang tercatat dalam sejarah!', 'top:1585px', 'abs ctr note');
+
+// 5) Brand sign-off with the official profile picture (unaltered)
+add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>
