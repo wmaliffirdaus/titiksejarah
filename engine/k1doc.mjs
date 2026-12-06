@@ -37,6 +37,8 @@ ${parts.flat().map((q) => `${q.n}${LET[q.ans]}`).join(' · ')}
   - **Q21:** buku teks T5 hlm. 4 meletakkan *supernuus/superanus* di bawah "bahasa Yunani"; dalam kajian etimologi, asal perkataan ini ialah bahasa Latin. Video mengikut **buku teks KSSM** (jawapan A), kerana itulah yang diuji dalam SPM.
   - **Q8:** buku teks T4 hlm. 79 menyatakan Albert Kwok "menyerah diri" (Dis 1943); sesetengah sumber sejarah menyatakan beliau ditangkap. Video mengikut buku teks.
   - **Q31:** "dua pertiga penduduk menyokong" mengikut ungkapan buku teks T5 hlm. 100.
+  - **Dua ayat naratif melangkaui sumber (tidak salah, dicatat untuk jejak):** Q33 "Singapura tidak ingin menyertai Indonesia"; Q2 "Hukum Kanun Melaka ada empat bahagian besar" (buku teks menyenaraikan empat bidang sebagai contoh).
+  - **Kualiti semakan:** ~26 jawapan disemak terhadap halaman buku teks; ~14 (Q3, 4, 10, 20, 22–25, 27, 30, 32, 35, 40) disahkan dengan skema + fakta sejarah am.
   - Q13 pernyataan III & IV serta Q14 pernyataan III ialah penyataan **distraktor** yang direka; jawapan disokong oleh fakta buku teks (Selempang Merah/Wataniah = zaman Jepun; penduduk dipindahkan dari pinggir hutan).
 
 `;

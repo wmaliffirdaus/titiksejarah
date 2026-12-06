@@ -457,6 +457,56 @@ George Town, 52 kerusi, 51/52, 4 Ogos 1955 — semua dalam satu video. Berapa ma
 ```
 Cover: `06_Bab8_Ulang_Kaji_cover.jpg`
 
+### Latihan Kertas 1 · Set 01 · Bahagian 1/5 (Soalan 1–8) · `LK1_Set01_Bahagian1_Soalan_01-08.mp4`
+```
+Berani cuba jawab sebelum guru tunjuk jawapan? 🤔 Mari ulang kaji Kertas 1 macam duduk dalam kelas!
+
+Set Latihan Titik Sejarah · Set 01 · Soalan 1–8 (T4 Bab 1–3). Setiap soalan: fikir dulu ➜ jawapan ➜ kenapa pilihan lain salah ➜ tip SPM. Pause video bila perlu! Berapa markah anda daripada 8? Komen 👇
+
+#TitikSejarah #LatihanSejarah #SejarahSPM #SejarahTingkatan4 #SejarahTingkatan5 #Kertas1 #SPM2026
+```
+Cover: `LK1_Set01_Bahagian1_Soalan_01-08_cover.jpg`
+
+### Latihan Kertas 1 · Set 01 · Bahagian 2/5 (Soalan 9–16) · `LK1_Set01_Bahagian2_Soalan_09-16.mp4`
+```
+Kertas Putih 6274 tu pasal apa? Siapa betul-betul gugurkan pilihan salah? 🧠
+
+Set Latihan Titik Sejarah · Set 01 · Soalan 9–16 (T4 Bab 4–7). Termasuk teknik soalan pernyataan I–IV, jadual & pasangan. Markah anda berapa daripada 8? Komen 👇
+
+#TitikSejarah #LatihanSejarah #SejarahSPM #SejarahTingkatan4 #SejarahTingkatan5 #Kertas1 #SPM2026
+```
+Cover: `LK1_Set01_Bahagian2_Soalan_09-16_cover.jpg`
+
+### Latihan Kertas 1 · Set 01 · Bahagian 3/5 (Soalan 17–24) · `LK1_Set01_Bahagian3_Soalan_17-24.mp4`
+```
+Negeri mana dapat kerusi paling banyak dalam PRU 1955? Teka dulu sebelum tengok jawapan! 🗳️
+
+Set Latihan Titik Sejarah · Set 01 · Soalan 17–24 (T4 Bab 8–10 & T5 Bab 1–2). Ada tip kronologi, soalan nilai & soalan perangkap. Berapa markah anda? Komen 👇
+
+#TitikSejarah #LatihanSejarah #SejarahSPM #SejarahTingkatan4 #SejarahTingkatan5 #Kertas1 #SPM2026
+```
+Cover: `LK1_Set01_Bahagian3_Soalan_17-24_cover.jpg`
+
+### Latihan Kertas 1 · Set 01 · Bahagian 4/5 (Soalan 25–32) · `LK1_Set01_Bahagian4_Soalan_25-32.mp4`
+```
+Susun kronologi Majlis Raja-Raja — kebanyakan pelajar silap di sini! 👑
+
+Set Latihan Titik Sejarah · Set 01 · Soalan 25–32 (T5 Bab 3–6). Kronologi, jadual & pasangan yang sengaja ditukar. Markah anda? Komen 👇
+
+#TitikSejarah #LatihanSejarah #SejarahSPM #SejarahTingkatan4 #SejarahTingkatan5 #Kertas1 #SPM2026
+```
+Cover: `LK1_Set01_Bahagian4_Soalan_25-32_cover.jpg`
+
+### Latihan Kertas 1 · Set 01 · Bahagian 5/5 (Soalan 33–40) · `LK1_Set01_Bahagian5_Soalan_33-40.mp4`
+```
+Habis Set 01! 🎉 Soalan terakhir: apa iktibar penyelesaian Sipadan & Ligitan?
+
+Set Latihan Titik Sejarah · Set 01 · Soalan 33–40 (T5 Bab 6–10). Tonton bahagian 1–4 jika belum. Skor penuh 40/40? Komen markah anda 👇
+
+#TitikSejarah #LatihanSejarah #SejarahSPM #SejarahTingkatan4 #SejarahTingkatan5 #Kertas1 #SPM2026
+```
+Cover: `LK1_Set01_Bahagian5_Soalan_33-40_cover.jpg`
+
 ## Setting the cover
 - **TikTok app:** after selecting the video, tap **Edit cover**. If the app offers to add a cover from your gallery or photos, choose the matching `_cover.jpg`. If it doesn't, pick the frame with the large headline (the first 1–2 seconds).
 - **TikTok Studio (computer, tiktok.com/tiktokstudio):** upload the video, then **Edit cover** → upload the image, if that option is shown for your account.
@@ -470,54 +520,3 @@ Cover: `06_Bab8_Ulang_Kaji_cover.jpg`
 5. **First comment (pin it):** `📌 Siri penuh Bab 1: EP1 Intro ➜ EP2 (1.1) ➜ EP3 (1.2) ➜ EP4 (1.3) ➜ EP5 (1.4) ➜ EP6 Ulang kaji + kuiz`
 6. **Reply with video:** use students' answers or questions in the comments (especially on EP6) as ideas for short follow-up videos.
 7. **Upload the `.srt` file** (`output/subtitles/`) as captions if TikTok asks; the on-screen captions are already burned in.
-
-
-### Latihan Kertas 1 · Set 01 · Bahagian 1/5 (Soalan 1–8) · `LK1_Set01_Bahagian1_Soalan_01-08.mp4`
-```
-Berani cuba jawab sebelum guru tunjuk jawapan? 🤔 Mari ulang kaji Kertas 1 macam duduk dalam kelas!
-
-Set Latihan Titik Sejarah · Set 01 · Soalan 1–8 (T4 Bab 1–3). Setiap soalan: fikir dulu ➜ jawapan ➜ kenapa pilihan lain salah ➜ tip SPM. Pause video bila perlu! Berapa markah anda daripada 8? Komen 👇
-
-#TitikSejarah #LatihanSejarah #SejarahSPM #Kertas1 #SPM2026 #BelajarDiTikTok
-```
-Cover: `LK1_Set01_Bahagian1_Soalan_01-08_cover.jpg`
-
-### Latihan Kertas 1 · Set 01 · Bahagian 2/5 (Soalan 9–16) · `LK1_Set01_Bahagian2_Soalan_09-16.mp4`
-```
-Kertas Putih 6274 tu pasal apa? Siapa betul-betul gugurkan pilihan salah? 🧠
-
-Set Latihan Titik Sejarah · Set 01 · Soalan 9–16 (T4 Bab 4–7). Termasuk teknik soalan pernyataan I–IV, jadual & pasangan. Markah anda berapa daripada 8? Komen 👇
-
-#TitikSejarah #LatihanSejarah #SejarahSPM #Kertas1 #SPM2026 #BelajarDiTikTok
-```
-Cover: `LK1_Set01_Bahagian2_Soalan_09-16_cover.jpg`
-
-### Latihan Kertas 1 · Set 01 · Bahagian 3/5 (Soalan 17–24) · `LK1_Set01_Bahagian3_Soalan_17-24.mp4`
-```
-Negeri mana dapat kerusi paling banyak dalam PRU 1955? Teka dulu sebelum tengok jawapan! 🗳️
-
-Set Latihan Titik Sejarah · Set 01 · Soalan 17–24 (T4 Bab 8–10 & T5 Bab 1–2). Ada tip kronologi, soalan nilai & soalan perangkap. Berapa markah anda? Komen 👇
-
-#TitikSejarah #LatihanSejarah #SejarahSPM #Kertas1 #SPM2026 #BelajarDiTikTok
-```
-Cover: `LK1_Set01_Bahagian3_Soalan_17-24_cover.jpg`
-
-### Latihan Kertas 1 · Set 01 · Bahagian 4/5 (Soalan 25–32) · `LK1_Set01_Bahagian4_Soalan_25-32.mp4`
-```
-Susun kronologi Majlis Raja-Raja — kebanyakan pelajar silap di sini! 👑
-
-Set Latihan Titik Sejarah · Set 01 · Soalan 25–32 (T5 Bab 3–6). Kronologi, jadual & pasangan yang sengaja ditukar. Markah anda? Komen 👇
-
-#TitikSejarah #LatihanSejarah #SejarahSPM #Kertas1 #SPM2026 #BelajarDiTikTok
-```
-Cover: `LK1_Set01_Bahagian4_Soalan_25-32_cover.jpg`
-
-### Latihan Kertas 1 · Set 01 · Bahagian 5/5 (Soalan 33–40) · `LK1_Set01_Bahagian5_Soalan_33-40.mp4`
-```
-Habis Set 01! 🎉 Soalan terakhir: apa iktibar penyelesaian Sipadan & Ligitan?
-
-Set Latihan Titik Sejarah · Set 01 · Soalan 33–40 (T5 Bab 6–10). Tonton bahagian 1–4 jika belum. Skor penuh 40/40? Komen markah anda 👇
-
-#TitikSejarah #LatihanSejarah #SejarahSPM #Kertas1 #SPM2026 #BelajarDiTikTok
-```
-Cover: `LK1_Set01_Bahagian5_Soalan_33-40_cover.jpg`

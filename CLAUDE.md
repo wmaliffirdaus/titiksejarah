@@ -89,7 +89,8 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   (id `lk1_s01_pN`), script doc generator `node engine/k1doc.mjs` ➜ `docs/Latihan_K1_Set01_Skrip.md`, captions `docs/Latihan_K1_Set01_Thumbnail_Caption.md`,
   covers `lk1_p1..p5`. Questions copied from PDF via `pdftotext -layout` (the Drive text extractor scrambles tables). All 40 answers verified correct
   (textbook pages: T4 offset +8, T5 offset +10; T5 book `https://online.fliphtml5.com/llasu/dxpb/files/large/<N>.webp`).
-  Titles/captions must say "Set Latihan Titik Sejarah" — NOT "soalan SPM sebenar/ramalan". ~28k ElevenLabs characters for Set 01.
+  Titles/captions must say "Set Latihan Titik Sejarah" — NOT "soalan SPM sebenar/ramalan". ~28.4k ElevenLabs characters for Set 01. CREDIT LEDGER UNRELIABLE (Bab6–8 + Kertas2 + Set01 ≈ 75k chars on a '40k' account) — always ask the user for the dashboard balance before a big batch. Part 5 audio needed loudnorm+limiter post-fix for true peak; if it recurs fix the mix stage (engine/audio.py).
+  Voice never auditioned for spoken single letters ("Jawapannya B") and "Q, P, R, S" — user to listen at ~0:25 of Part 1 before posting.
   NEXT: Set 02 (`T5_Paper1_Set02_*`) — same pipeline; check credits first.
 - **ElevenLabs key switched (2026-11-29)** to the user's second account (40k credits) via the environment network secret for
   api.elevenlabs.io (header xi-api-key). That key lacks `user_read`, so `/v1/user/subscription` returns 401 — credit balance must be checked
