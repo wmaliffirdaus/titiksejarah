@@ -258,7 +258,7 @@ def eleven_request(text, prev_text="", next_text=""):
     return base64.b64decode(d["audio_base64"]), d.get("alignment") or d.get("normalized_alignment")
 
 
-def synth_eleven(text, out_raw, prev_text="", next_text=""):
+def synth_eleven(text, out_raw, prev_text="", next_text="", tempo=0):
     import time, urllib.error
     spoken, offs = eleven_text(text)
     tag = (EL_TAG + " ") if (EL_MODEL == "eleven_v3" and EL_TAG) else ""
@@ -297,11 +297,12 @@ def synth_eleven(text, out_raw, prev_text="", next_text=""):
     open(out_raw, "wb").write(audio)
     starts = al["character_start_times_seconds"]
     times = [float(starts[min(o, len(starts) - 1)]) for o in offs]
-    if abs(EL_TEMPO - 1.0) > 1e-3:      # faster delivery, same pitch; timings scale with it
+    EL_T = tempo or EL_TEMPO              # per-line tempo override (local time-stretch only: no extra credits)
+    if abs(EL_T - 1.0) > 1e-3:      # faster delivery, same pitch; timings scale with it
         tmp = out_raw + ".t.wav"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out_raw, "-af", f"atempo={EL_TEMPO}", tmp], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out_raw, "-af", f"atempo={EL_T}", tmp], check=True)
         os.replace(tmp, out_raw)
-        times = [t / EL_TEMPO for t in times]
+        times = [t / EL_T for t in times]
     return times
 
 
@@ -384,7 +385,7 @@ def main():
         if eng == "human" or not (os.path.exists(out) and os.path.exists(meta)):
             raw = out + (".mp3" if engine in ("edge", "eleven") else ".raw.wav")
             if eng == "eleven":
-                times = synth_eleven(it["text"], raw, it.get("prev", ""), it.get("next", ""))
+                times = synth_eleven(it["text"], raw, it.get("prev", ""), it.get("next", ""), it.get("tempo", 0))
             elif eng == "human":
                 times = prepare_human(rec, raw, it["text"])
             elif eng == "azure":

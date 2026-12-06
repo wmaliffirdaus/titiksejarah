@@ -27,6 +27,19 @@ let md = `# Titik Sejarah – Episod Latihan Kertas 1 · Set 01 (Skrip penuh)
 |---|---|---|
 ${[1, 2, 3, 4, 5].map((i) => `| ${i}/5 | ${parts[i - 1][0].n}–${parts[i - 1][parts[i - 1].length - 1].n} | \`LK1_Set01_Bahagian${i}_Soalan_${String(parts[i - 1][0].n).padStart(2, '0')}-${String(parts[i - 1][parts[i - 1].length - 1].n).padStart(2, '0')}.mp4\` |`).join('\n')}
 
+
+## 2b. Intro & promo outro (dipakai semula pada SETIAP episod Latihan Kertas 1)
+Kod: \`episodes/k1promo.js\` (hanya nombor set/episod berubah). Suara tenaga: tempo 1.28 (hanya regangan tempatan; tiada kos kredit tambahan).
+**INTRO (sebelum Soalan 1; bingkai pertama = teks hook penuh)**
+1. *"SPM Sejarah Kertas 1 kena repeat? Jangan risau, jom kita ulang kaji sama-sama!"* — teks besar "SPM SEJARAH KERTAS 1 KENA REPEAT?" + doodle skrol/mahkota/kapal/keris + cop "JOM KITA ULANG KAJI!".
+2. *"Dalam episod kali ni, kita akan jawab soalan latihan Kertas 1, lengkap dengan penerangan kenapa jawapan tu betul. Bukan sekadar hafal jawapan, kita faham sejarah di sebalik setiap soalan."* — tajuk siri "EPISOD LATIHAN KERTAS 1", lencana "SET 1 | EPISOD n", kad "BUKAN HAFAL ✗" / "FAHAM SEJARAH ✓".
+3. *"Dah bersedia? Jom mula!"* — lencana besar SET | EPISOD + julat soalan + maskot + cop "JOM MULA!" ➜ terus ke Soalan pertama.
+**PROMO OUTRO (selepas semua soalan, penerangan & kunci jawapan — tidak pernah mengganggu bahagian pengajaran)**
+1. *"Mahu lebih banyak latihan Kertas 1 untuk persediaan SPM? Boleh dapatkan Pakej Kertas 1 daripada Titik Sejarah, dengan harga promosi hanya RM7.95!"* — produk doodle "B2 · PAKEJ KERTAS 1" + lencana merah "RM7.95 · HARGA PROMOSI" (pop + berdenyut).
+2. *"Mengandungi 40 fail latihan Kertas 1 untuk Tingkatan 4 dan Tingkatan 5. Sesuai untuk korang yang nak tambah latihan, uji kefahaman dan tingkatkan persediaan sebelum SPM."* — cop "40 FAIL LATIHAN", "TINGKATAN 4 + TINGKATAN 5 (format penuh)", tiga manfaat bertanda semak.
+3. *"Berminat? PM kami di TikTok untuk dapatkan bahan latihan!"* — kad "NAK BELI? PM DI TIKTOK", anak panah, maskot, produk kecil + "RM7.95" ➜ kad penutup jenama.
+Nota: poster rujukan yang dimaksudkan tidak diterima dalam mesej; reka bentuk mengikut huraian bertulis dan palet jenama — boleh diselaraskan apabila poster dihantar.
+
 ## 3. Kunci jawapan (disahkan)
 ${parts.flat().map((q) => `${q.n}${LET[q.ans]}`).join(' · ')}
 

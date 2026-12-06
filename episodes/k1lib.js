@@ -2,12 +2,13 @@
 // One question = two scenes: (Q) question card + think time, (A) reveal + elimination + exam tip.
 // Question data lives in episodes/k1set01_data*.js. Brand palette only; doodle-notebook look as Chapter 1.
 import { NAVY, GOLD, RED, PAPER, NOW, END } from './b4lib.js';
+import { introScenes, promoScenes } from './k1promo.js';
 
 const LET = 'ABCD';
 const CWH = 0.5, CWM = 0.64;                       // avg glyph width / font-size: 'Hand' body, 'Marker' headings
 const plain = (s) => String(s).replace(/<[^>]*>/g, '').replace(/&[a-z]+;/g, 'x');
 const nlines = (s, fs, w, cw = CWH) => Math.max(1, Math.ceil(plain(s).length * fs * cw / w));
-const BOTTOM = 1450;
+const BOTTOM = 1345;                               // subtitles occupy y 1372–1502
 const X = 50, W = 980;
 
 const letterBadge = (l, c = NAVY, col = GOLD, sz = 58) => `<div style="flex:none;width:${sz}px;height:${sz}px;border-radius:50%;background:${c};border:4px solid ${NAVY};display:flex;align-items:center;justify-content:center;font-family:Marker;font-size:${Math.round(sz * 0.55)}px;color:${col}">${l}</div>`;
@@ -68,7 +69,7 @@ function layoutQ(q, cap) {
 function qScene(q, ctx) {
   const first = ctx.first;
   let g = null;
-  for (const cap of [1.4, 1.3, 1.2, 1.1, 1.0, 0.92, 0.85, 0.78]) { g = layoutQ(q, cap); if (g.end <= BOTTOM) break; }
+  for (const cap of [1.4, 1.3, 1.2, 1.1, 1.0, 0.92, 0.85, 0.78, 0.72, 0.66]) { g = layoutQ(q, cap); if (g.end <= BOTTOM) break; }
   const lines = [{ text: q.say.q, pause: ctx.think }];
   const st = first ? { anim: 'none', at: 'start', d: -0.35 } : null;
   return {
@@ -107,7 +108,7 @@ function aScene(q, ctx) {
   const lns = q.say.a;
   const tipLine = Math.max(0, lns.findIndex((l) => l.tip));
   let g = null;
-  for (const cap of [1.35, 1.25, 1.15, 1.05, 1.0, 0.92, 0.85, 0.78]) { g = layoutA(q, cap, tipLine); if (g.end <= BOTTOM) break; }
+  for (const cap of [1.35, 1.25, 1.15, 1.05, 1.0, 0.92, 0.85, 0.78, 0.72, 0.66]) { g = layoutA(q, cap, tipLine); if (g.end <= BOTTOM) break; }
   return {
     id: `a${q.n}`, bg: ctx.n % 2 ? 'dots' : 'grid', transition: 'flip', chrome: true,
     lines: lns.map((l) => l.t),
@@ -152,10 +153,12 @@ function aScene(q, ctx) {
 export function makeEpisode(meta, qs) {
   const a = qs[0].n, b = qs[qs.length - 1].n;
   const scenes = [];
+  const withIntro = meta.set != null;
+  if (withIntro) scenes.push(...introScenes({ set: meta.set, ep: meta.ep, a, b }));
   qs.forEach((q, i) => {
-    const ctx = { first: i === 0, n: q.n, think: 6.2 };
+    const ctx = { first: i === 0 && !withIntro, n: q.n, think: 6.2 };
     const s1 = qScene(q, ctx);
-    if (i === 0) s1.transition = undefined;
+    if (i === 0 && withIntro) s1.transition = 'wipe';
     scenes.push(s1, aScene(q, ctx));
   });
   const keyRow = qs.map((q) => `<span class="tw" style="font-size:34px">${q.n}</span> <b class="red" style="font-size:40px">${LET[q.ans]}</b>`);
@@ -180,6 +183,7 @@ export function makeEpisode(meta, qs) {
       S.card(`<div class="t-label red">${meta.next.label || 'Seterusnya · Set 01'}</div><div class="t-h3">${meta.next.card}</div>`, { x: 500, y: 920, w: 500, at: 0, d: 0.9 });
     },
   });
+  if (withIntro) scenes.push(...promoScenes());
   scenes.push(END);
   return {
     id: meta.id, file: meta.file, title: meta.title,
@@ -189,3 +193,5 @@ export function makeEpisode(meta, qs) {
     scenes,
   };
 }
+
+export const _layout = { layoutQ, layoutA, BOTTOM };

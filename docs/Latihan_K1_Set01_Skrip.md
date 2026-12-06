@@ -21,6 +21,19 @@
 | 4/5 | 25–32 | `LK1_Set01_Bahagian4_Soalan_25-32.mp4` |
 | 5/5 | 33–40 | `LK1_Set01_Bahagian5_Soalan_33-40.mp4` |
 
+
+## 2b. Intro & promo outro (dipakai semula pada SETIAP episod Latihan Kertas 1)
+Kod: `episodes/k1promo.js` (hanya nombor set/episod berubah). Suara tenaga: tempo 1.28 (hanya regangan tempatan; tiada kos kredit tambahan).
+**INTRO (sebelum Soalan 1; bingkai pertama = teks hook penuh)**
+1. *"SPM Sejarah Kertas 1 kena repeat? Jangan risau, jom kita ulang kaji sama-sama!"* — teks besar "SPM SEJARAH KERTAS 1 KENA REPEAT?" + doodle skrol/mahkota/kapal/keris + cop "JOM KITA ULANG KAJI!".
+2. *"Dalam episod kali ni, kita akan jawab soalan latihan Kertas 1, lengkap dengan penerangan kenapa jawapan tu betul. Bukan sekadar hafal jawapan, kita faham sejarah di sebalik setiap soalan."* — tajuk siri "EPISOD LATIHAN KERTAS 1", lencana "SET 1 | EPISOD n", kad "BUKAN HAFAL ✗" / "FAHAM SEJARAH ✓".
+3. *"Dah bersedia? Jom mula!"* — lencana besar SET | EPISOD + julat soalan + maskot + cop "JOM MULA!" ➜ terus ke Soalan pertama.
+**PROMO OUTRO (selepas semua soalan, penerangan & kunci jawapan — tidak pernah mengganggu bahagian pengajaran)**
+1. *"Mahu lebih banyak latihan Kertas 1 untuk persediaan SPM? Boleh dapatkan Pakej Kertas 1 daripada Titik Sejarah, dengan harga promosi hanya RM7.95!"* — produk doodle "B2 · PAKEJ KERTAS 1" + lencana merah "RM7.95 · HARGA PROMOSI" (pop + berdenyut).
+2. *"Mengandungi 40 fail latihan Kertas 1 untuk Tingkatan 4 dan Tingkatan 5. Sesuai untuk korang yang nak tambah latihan, uji kefahaman dan tingkatkan persediaan sebelum SPM."* — cop "40 FAIL LATIHAN", "TINGKATAN 4 + TINGKATAN 5 (format penuh)", tiga manfaat bertanda semak.
+3. *"Berminat? PM kami di TikTok untuk dapatkan bahan latihan!"* — kad "NAK BELI? PM DI TIKTOK", anak panah, maskot, produk kecil + "RM7.95" ➜ kad penutup jenama.
+Nota: poster rujukan yang dimaksudkan tidak diterima dalam mesej; reka bentuk mengikut huraian bertulis dan palet jenama — boleh diselaraskan apabila poster dihantar.
+
 ## 3. Kunci jawapan (disahkan)
 1B · 2C · 3A · 4D · 5A · 6B · 7D · 8C · 9A · 10B · 11D · 12C · 13B · 14A · 15C · 16D · 17A · 18B · 19C · 20D · 21A · 22D · 23B · 24C · 25A · 26D · 27B · 28C · 29A · 30B · 31D · 32C · 33B · 34A · 35D · 36C · 37B · 38D · 39A · 40C
 

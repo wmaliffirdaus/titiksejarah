@@ -91,6 +91,11 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   (textbook pages: T4 offset +8, T5 offset +10; T5 book `https://online.fliphtml5.com/llasu/dxpb/files/large/<N>.webp`).
   Titles/captions must say "Set Latihan Titik Sejarah" — NOT "soalan SPM sebenar/ramalan". ~28.4k ElevenLabs characters for Set 01. CREDIT LEDGER UNRELIABLE (Bab6–8 + Kertas2 + Set01 ≈ 75k chars on a '40k' account) — always ask the user for the dashboard balance before a big batch. Part 5 audio needed loudnorm+limiter post-fix for true peak; if it recurs fix the mix stage (engine/audio.py).
   Voice never auditioned for spoken single letters ("Jawapannya B") and "Q, P, R, S" — user to listen at ~0:25 of Part 1 before posting.
+  **INTRO + PROMO (user instruction 2026-12-06) — mandatory in EVERY Latihan Kertas 1 episode** (`episodes/k1promo.js`, wired in `makeEpisode` via `meta.set`/`meta.ep`):
+  intro (hook "SPM SEJARAH KERTAS 1 KENA REPEAT?" ➜ "JOM KITA ULANG KAJI!" ➜ "EPISOD LATIHAN KERTAS 1" ➜ "SET n | EPISOD n" ➜ Soalan 1) and, ONLY after all questions/answers/recap,
+  a promo outro: B2 – Pakej Kertas 1 · harga promosi RM7.95 · 40 fail latihan Kertas 1 · Tingkatan 4 + 5 (format penuh) · "NAK BELI? PM DI TIKTOK" ➜ brand end card.
+  Narration is the user's exact script (energetic tempo 1.28 via per-line `tempo`, local time-stretch). Subtitles live at y 1372–1502 → lesson content must stay above y 1345 (`BOTTOM`).
+  The promotional poster mentioned by the user was NOT received — ask for it / adjust visuals when it arrives.
   NEXT: Set 02 (`T5_Paper1_Set02_*`) — same pipeline; check credits first.
 - **ElevenLabs key switched (2026-11-29)** to the user's second account (40k credits) via the environment network secret for
   api.elevenlabs.io (header xi-api-key). That key lacks `user_read`, so `/v1/user/subscription` returns 401 — credit balance must be checked
