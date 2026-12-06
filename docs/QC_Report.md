@@ -48,11 +48,11 @@ Generated automatically by `python3 engine/qc.py` (ffprobe + ffmpeg ebur128 + fu
 | `07_Bab7_Ulang_Kaji.mp4` | 2:32 | 30 | 17.6 MB | -15.0 LUFS | -1.1 dBTP | ✅ LULUS |
 | `08_Bab4_Subtopik_4.7.mp4` | 2:54 | 30 | 19.8 MB | -14.4 LUFS | -1.1 dBTP | ✅ LULUS |
 | `09_Bab4_Ulang_Kaji.mp4` | 3:45 | 30 | 25.2 MB | -14.6 LUFS | -1.2 dBTP | ✅ LULUS |
-| `LK1_Set01_Bahagian1_Soalan_01-08.mp4` | 8:36 | 30 | 57.1 MB | -14.6 LUFS | -1.2 dBTP | ✅ LULUS |
-| `LK1_Set01_Bahagian2_Soalan_09-16.mp4` | 9:07 | 30 | 59.3 MB | -14.7 LUFS | -1.2 dBTP | ✅ LULUS |
-| `LK1_Set01_Bahagian3_Soalan_17-24.mp4` | 8:03 | 30 | 54.3 MB | -14.7 LUFS | -1.1 dBTP | ✅ LULUS |
-| `LK1_Set01_Bahagian4_Soalan_25-32.mp4` | 9:04 | 30 | 58.4 MB | -14.7 LUFS | -1.2 dBTP | ✅ LULUS |
-| `LK1_Set01_Bahagian5_Soalan_33-40.mp4` | 9:25 | 30 | 60.7 MB | -14.5 LUFS | -1.1 dBTP | ✅ LULUS |
+| `LK1_Set01_Bahagian1_Soalan_01-08.mp4` | 8:51 | 30 | 58.7 MB | -14.6 LUFS | -1.1 dBTP | ✅ LULUS |
+| `LK1_Set01_Bahagian2_Soalan_09-16.mp4` | 9:22 | 30 | 60.7 MB | -14.7 LUFS | -1.2 dBTP | ✅ LULUS |
+| `LK1_Set01_Bahagian3_Soalan_17-24.mp4` | 8:19 | 30 | 55.5 MB | -14.7 LUFS | -1.2 dBTP | ✅ LULUS |
+| `LK1_Set01_Bahagian4_Soalan_25-32.mp4` | 9:20 | 30 | 59.5 MB | -14.7 LUFS | -1.3 dBTP | ✅ LULUS |
+| `LK1_Set01_Bahagian5_Soalan_33-40.mp4` | 9:40 | 30 | 61.2 MB | -14.5 LUFS | -1.2 dBTP | ✅ LULUS |
 
 **Semakan setiap fail:** 1080×1920 · 9:16 · H.264/yuv420p · AAC stereo · Loudness −14±1.5 LUFS · True peak ≤ −1 dBTP · Full decode OK · SRT present
 
