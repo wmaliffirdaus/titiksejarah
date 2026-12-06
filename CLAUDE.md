@@ -94,7 +94,7 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   **INTRO + PROMO (user instruction 2026-12-06) — mandatory in EVERY Latihan Kertas 1 episode** (`episodes/k1promo.js`, wired in `makeEpisode` via `meta.set`/`meta.ep`):
   intro (hook "SPM SEJARAH KERTAS 1 KENA REPEAT?" ➜ "JOM KITA ULANG KAJI!" ➜ "EPISOD LATIHAN KERTAS 1" ➜ "SET n | EPISOD n" ➜ Soalan 1) and, ONLY after all questions/answers/recap,
   a promo outro: B2 – Pakej Kertas 1 · harga promosi RM7.95 · 40 fail latihan Kertas 1 · Tingkatan 4 + 5 (format penuh) · "NAK BELI? PM DI TIKTOK" ➜ brand end card.
-  Narration is the user's exact script (energetic tempo 1.28 via per-line `tempo`, local time-stretch). Subtitles live at y 1372–1502 → lesson content must stay above y 1345 (`BOTTOM`).
+  Narration is the user's exact script. Intro at natural pace (tempo 1.0, normal gaps) and promo tempo 1.1 — the user rejected the fast 1.28 as 'rushing'. Intro ≈25 s, promo ≈33 s (longer than the 8–12 / 10–15 s the user asked; offered a trimmed script). Prices must be spoken via a `say` override: "RM7.95" → "tujuh ringgit sembilan puluh lima sen" (raw 'RM7.95' was mispronounced). Subtitles live at y 1372–1502 → lesson content must stay above y 1345 (`BOTTOM`).
   The promotional poster mentioned by the user was NOT received — ask for it / adjust visuals when it arrives.
   NEXT: Set 02 (`T5_Paper1_Set02_*`) — same pipeline; check credits first.
 - **ElevenLabs key switched (2026-11-29)** to the user's second account (40k credits) via the environment network secret for

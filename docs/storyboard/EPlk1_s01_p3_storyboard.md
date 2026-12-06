@@ -1,6 +1,6 @@
 # Storyboard – Episod lk1_s01_p3: Latihan Kertas 1 · Set 01 · Soalan 17–24
 
-> Fail: `output/LK1_Set01_Bahagian3_Soalan_17-24.mp4` · Tempoh sebenar: **8:03** (483.7 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/LK1_Set01_Bahagian3_Soalan_17-24.mp4` · Tempoh sebenar: **8:19** (499.2 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
@@ -8,7 +8,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:00 – 0:05 (5.2 s) |
+| Masa | 0:00 – 0:07 (7.5 s) |
 | Narasi | SPM Sejarah Kertas 1 kena repeat? Jangan risau, jom kita ulang kaji sama-sama! |
 | Visual | Frame pertama lengkap: teks besar "SPM SEJARAH KERTAS 1 KENA REPEAT?" dengan doodle skrol, mahkota, kapal, keris dan tanda soal; kemudian cop "JOM KITA ULANG KAJI!". |
 | Ilustrasi doodle | Skrol, mahkota, kapal, keris, tanda soal, cop. |
@@ -22,7 +22,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:05 – 0:15 (10.6 s) |
+| Masa | 0:07 – 0:22 (14.8 s) |
 | Narasi | Dalam episod kali ni, kita akan jawab soalan latihan Kertas 1, lengkap dengan penerangan kenapa jawapan tu betul. Bukan sekadar hafal jawapan, kita faham sejarah di sebalik setiap soalan. |
 | Visual | Kad tajuk "EPISOD LATIHAN KERTAS 1" dengan garis bawah; lencana "SET 1 | EPISOD n"; kemudian dua kad: "BUKAN HAFAL" (pangkah) dan "FAHAM SEJARAH" (tanda semak + mentol). |
 | Ilustrasi doodle | Garis bawah, lencana, pangkah, semak, mentol. |
@@ -36,7 +36,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:15 – 0:17 (1.8 s) |
+| Masa | 0:22 – 0:24 (2.6 s) |
 | Narasi | Dah bersedia? Jom mula! |
 | Visual | Lencana besar "SET n | EPISOD n"; "SOALAN a–b"; maskot rasmi menunjuk; cop "JOM MULA!". |
 | Ilustrasi doodle | Lencana, maskot, cop. |
@@ -50,7 +50,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:17 – 0:37 (19.7 s) |
+| Masa | 0:24 – 0:44 (19.7 s) |
 | Narasi | Soalan tujuh belas. Dalam Pilihan Raya Majlis Perundangan Persekutuan 1955, negeri manakah diperuntukkan kerusi terbanyak? Perak, Johor, Selangor atau Kedah? |
 | Visual | Kad soalan 17/40 (T4 Bab 8 · 8.2 Proses Pilihan Raya Umum Pertama); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -64,7 +64,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:37 – 0:59 (22.2 s) |
+| Masa | 0:44 – 1:06 (22.2 s) |
 | Narasi | Jawapannya A, Perak! Daripada 52 kerusi, Perak mendapat 10 kerusi. Johor mendapat lapan, Selangor tujuh, dan Kedah enam. Semuanya kurang daripada Perak. Tip: hafal tiga teratas. Perak sepuluh, Johor lapan, Selangor tujuh. Dan yang paling sedikit ialah Perlis, satu kerusi. |
 | Visual | Pilihan A diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T4 Bab 8 · 8.2 Proses Pilihan Raya Umum Pertama. |
 | Ilustrasi doodle | Doodle: scroll. |
@@ -78,7 +78,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:59 – 1:22 (22.5 s) |
+| Masa | 1:06 – 1:29 (22.5 s) |
 | Narasi | Soalan lapan belas. Rombongan kemerdekaan ke London pada 1956 dianggotai empat wakil Raja-raja Melayu dan empat wakil Parti Perikatan. Apakah yang ditunjukkan melalui komposisi rombongan itu? |
 | Visual | Kad soalan 18/40 (T4 Bab 9 · 9.1 Usaha Rundingan Kemerdekaan); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -92,7 +92,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:22 – 1:55 (34.0 s) |
+| Masa | 1:29 – 2:03 (34.0 s) |
 | Narasi | Jawapannya B! Wakil Raja-raja Melayu dan wakil Parti Perikatan pergi bersama. Itu menunjukkan Raja-raja dan pemimpin rakyat bersatu dalam perjuangan kemerdekaan. A dan C salah. Kalau Raja-raja menentang, atau British tidak percaya, mereka tidak akan berunding bersama. D juga salah. Rombongan melibatkan Raja-raja, bukan parti politik sahaja. Tip: soalan apakah yang ditunjukkan biasanya mahu nilai atau iktibar. Pilih jawapan yang positif dan menyatukan. |
 | Visual | Pilihan B diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T4 Bab 9 · 9.1 Usaha Rundingan Kemerdekaan. |
 | Ilustrasi doodle | Doodle: globe. |
@@ -106,7 +106,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:55 – 2:20 (24.3 s) |
+| Masa | 2:03 – 2:27 (24.3 s) |
 | Narasi | Soalan sembilan belas. Pandangan berikut berkaitan dengan maksud kemerdekaan. Kemerdekaan bererti bebas selama-lamanya untuk berfikir dan bertindak, serta membentuk masyarakat demokratik tanpa kelas dan kasta. Siapakah tokoh yang mengemukakan pandangan ini? |
 | Visual | Kad soalan 19/40 (T4 Bab 10 · 10.1 Pengertian Kemerdekaan); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -120,7 +120,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:20 – 2:57 (37.0 s) |
+| Masa | 2:27 – 3:04 (37.0 s) |
 | Narasi | Jawapannya C, Soekarno! Beliau berpandangan kemerdekaan bererti bebas selama-lamanya, dan rakyat membentuk masyarakat baharu yang demokratik tanpa kelas dan kasta. Gandhi melihat kemerdekaan merangkumi politik, ekonomi dan moral. Rashid Rida menekankan kedaulatan dan pembebasan daripada penjajah Barat. Tun Fuad Stephens pula menekankan keselamatan sosial Borneo Utara. Tip: hafal satu kata kunci bagi setiap tokoh. Soekarno, tanpa kelas dan kasta. Gandhi, politik, ekonomi dan moral. |
 | Visual | Pilihan C diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T4 Bab 10 · 10.1 Pengertian Kemerdekaan. |
 | Ilustrasi doodle | Doodle: star. |
@@ -134,7 +134,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:57 – 3:11 (13.8 s) |
+| Masa | 3:04 – 3:18 (13.8 s) |
 | Narasi | Soalan dua puluh. Komanwel yang dianggotai oleh Persekutuan Tanah Melayu selepas merdeka ialah pertubuhan apa? |
 | Visual | Kad soalan 20/40 (T4 Bab 10 · 10.4 Kesan Kemerdekaan); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -148,7 +148,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:11 – 3:43 (32.6 s) |
+| Masa | 3:18 – 3:50 (32.6 s) |
 | Narasi | Jawapannya D! Komanwel ialah pertubuhan sukarela negara merdeka yang pernah dijajah British. Keanggotaannya merapatkan hubungan sosioekonomi dengan negara anggota lain. A, B dan C salah. Bukan ketenteraan, bukan khas untuk pengeluar getah, dan bukan negara Islam. Kata kunci ialah pernah dijajah British. Tip: Komanwel itu Commonwealth, kumpulan bekas tanah jajahan British. Ingat dua kata kunci: sukarela dan British. |
 | Visual | Pilihan D diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T4 Bab 10 · 10.4 Kesan Kemerdekaan. |
 | Ilustrasi doodle | Doodle: globe. |
@@ -162,7 +162,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:43 – 4:00 (16.5 s) |
+| Masa | 3:50 – 4:07 (16.5 s) |
 | Narasi | Soalan dua puluh satu. Pilih pasangan yang betul antara bahasa dengan istilah asal yang berkaitan dengan kedaulatan. Semak satu persatu! |
 | Visual | Kad soalan 21/40 (T5 Bab 1 · 1.1 Konsep Kedaulatan); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -176,7 +176,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:00 – 4:36 (36.2 s) |
+| Masa | 4:07 – 4:43 (36.2 s) |
 | Narasi | Jawapannya A! Dalam bahasa Yunani, kedaulatan datang daripada supernuus atau superanus, yang bermaksud agung atau tertinggi. B dan C salah. Sovereignty ialah istilah bahasa Inggeris, dan daulat ialah istilah bahasa Melayu. D juga salah. Daulah ialah istilah bahasa Arab, bukan bahasa Melayu. Ini soalan perangkap; pasangan bahasa sengaja ditukar-tukar! Tip: hafal empat pasangan. Daulah dengan H di hujung ialah Arab. Daulat dengan T di hujung ialah Melayu. |
 | Visual | Pilihan A diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 1 · 1.1 Konsep Kedaulatan. |
 | Ilustrasi doodle | Doodle: crown. |
@@ -190,7 +190,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:36 – 4:52 (16.3 s) |
+| Masa | 4:43 – 4:59 (16.3 s) |
 | Narasi | Soalan dua puluh dua. Sesebuah negara yang berdaulat mempunyai beberapa ciri. Antara empat pernyataan di skrin, yang manakah ciri tersebut? |
 | Visual | Kad soalan 22/40 (T5 Bab 1 · 1.2 Ciri Negara yang Berdaulat); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -204,7 +204,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:52 – 5:27 (34.7 s) |
+| Masa | 4:59 – 5:34 (34.7 s) |
 | Narasi | Jawapannya D! Kita cari pernyataan yang jelas salah dahulu. Pernyataan satu salah! Negara berdaulat bebas mentadbir, tanpa bergantung kepada kuasa asing. Jadi A, B dan C, yang ada pernyataan satu, terus gugur. Pernyataan dua, tiga dan empat betul. Negara berdaulat mempunyai pemerintahan, sempadan dan rakyat. Tip: ciri negara berdaulat ialah pemerintahan, sempadan, perundangan dan rakyat. Kata bergantung kepada kuasa asing selalunya perangkap. |
 | Visual | Pilihan D diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 1 · 1.2 Ciri Negara yang Berdaulat. |
 | Ilustrasi doodle | Doodle: palace. |
@@ -218,7 +218,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:27 – 5:43 (16.5 s) |
+| Masa | 5:34 – 5:51 (16.5 s) |
 | Narasi | Soalan dua puluh tiga. Charter of Justice yang pertama, diperkenalkan pada tahun 1807, bertujuan apa? |
 | Visual | Kad soalan 23/40 (T5 Bab 2 · 2.1 Sejarah Perlembagaan Persekutuan); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -232,7 +232,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:43 – 6:22 (38.4 s) |
+| Masa | 5:51 – 6:29 (38.4 s) |
 | Narasi | Jawapannya B! Charter of Justice yang pertama, pada 1807, mewujudkan mahkamah di Pulau Pinang. A ialah pilihan perangkap. Piagam yang kedua, pada 1826, yang menyatukan mahkamah di Singapura, Melaka dan Pulau Pinang. C dan D tiada kaitan. Perlembagaan Sarawak dan Majlis Raja-Raja ialah perkara lain. Tip: satukan nombor, tahun dan tempat. Piagam satu, 1807, Pulau Pinang. Piagam dua, 1826, tiga tempat. |
 | Visual | Pilihan B diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 2 · 2.1 Sejarah Perlembagaan Persekutuan. |
 | Ilustrasi doodle | Doodle: scales. |
@@ -246,7 +246,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:22 – 6:40 (18.7 s) |
+| Masa | 6:29 – 6:48 (18.7 s) |
 | Narasi | Soalan dua puluh empat. Perlembagaan Persekutuan mempunyai ciri tradisional dan ciri moden. Antara empat pernyataan di skrin, yang manakah ciri tradisional? |
 | Visual | Kad soalan 24/40 (T5 Bab 2 · 2.3 Ciri Utama Perlembagaan Persekutuan); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -260,7 +260,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:40 – 7:18 (38.2 s) |
+| Masa | 6:48 – 7:26 (38.2 s) |
 | Narasi | Jawapannya C! Pernyataan dua ialah perangkap! Sistem Demokrasi Berparlimen ialah ciri moden, bersama Kerajaan Persekutuan dan kewarganegaraan. Jadi A, B dan D terus gugur. Pernyataan satu, tiga dan empat betul. Ciri tradisional ialah pemerintahan beraja, agama Islam, bahasa Melayu, serta kedudukan orang Melayu dan bumiputera. Tip: tradisional ialah unsur yang sudah lama wujud sejak zaman kesultanan. Moden ialah sistem yang datang kemudian, macam demokrasi berparlimen. |
 | Visual | Pilihan C diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 2 · 2.3 Ciri Utama Perlembagaan Persekutuan. |
 | Ilustrasi doodle | Doodle: crown. |
@@ -274,7 +274,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:18 – 7:27 (8.4 s) |
+| Masa | 7:26 – 7:34 (8.4 s) |
 | Narasi | Itu dia soalan 17 hingga 24! Semak kunci jawapan anda, dan komen markah anda! |
 | Visual | Grid kad nombor soalan + huruf jawapan; cop "BERAPA MARKAH?". |
 | Ilustrasi doodle | Kad, cop. |
@@ -288,7 +288,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:27 – 7:34 (6.8 s) |
+| Masa | 7:34 – 7:41 (6.8 s) |
 | Narasi | Bahagian seterusnya: soalan dua puluh lima hingga tiga puluh dua. Jumpa lagi! |
 | Visual | Maskot rasmi dan kad bahagian seterusnya. |
 | Ilustrasi doodle | Pelekat maskot, anak panah. |
@@ -302,7 +302,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:34 – 7:44 (10.5 s) |
+| Masa | 7:41 – 7:54 (12.6 s) |
 | Narasi | Mahu lebih banyak latihan Kertas 1 untuk persediaan SPM? Boleh dapatkan Pakej Kertas 1 daripada Titik Sejarah, dengan harga promosi hanya RM7.95! |
 | Visual | Soalan besar "Mahu lebih banyak latihan Kertas 1?"; produk doodle "B2 · PAKEJ KERTAS 1" (timbunan kertas, tanda semak); lencana merah "RM7.95 · HARGA PROMOSI" berdenyut. |
 | Ilustrasi doodle | Timbunan kertas, lencana harga. |
@@ -316,7 +316,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:44 – 7:55 (10.4 s) |
+| Masa | 7:54 – 8:09 (15.1 s) |
 | Narasi | Mengandungi 40 fail latihan Kertas 1 untuk Tingkatan 4 dan Tingkatan 5. Sesuai untuk korang yang nak tambah latihan, uji kefahaman dan tingkatkan persediaan sebelum SPM. |
 | Visual | Cop "40 FAIL LATIHAN"; kad "TINGKATAN 4 + TINGKATAN 5 (FORMAT PENUH)"; tiga baris manfaat bertanda semak. |
 | Ilustrasi doodle | Cop, kad, tanda semak. |
@@ -330,7 +330,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:55 – 7:59 (4.0 s) |
+| Masa | 8:09 – 8:14 (5.4 s) |
 | Narasi | Berminat? PM kami di TikTok untuk dapatkan bahan latihan! |
 | Visual | Kad besar "NAK BELI? PM DI TIKTOK" dengan anak panah; maskot; produk kecil + "RM7.95". |
 | Ilustrasi doodle | Anak panah, maskot, produk kecil. |
@@ -344,7 +344,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:59 – 8:03 (4.6 s) |
+| Masa | 8:14 – 8:19 (4.6 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin, latar sinar kuning. |
 | Ilustrasi doodle | — |

@@ -1,6 +1,6 @@
 # Storyboard – Episod lk1_s01_p1: Latihan Kertas 1 · Set 01 · Soalan 1–8
 
-> Fail: `output/LK1_Set01_Bahagian1_Soalan_01-08.mp4` · Tempoh sebenar: **8:36** (516.3 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/LK1_Set01_Bahagian1_Soalan_01-08.mp4` · Tempoh sebenar: **8:51** (531.8 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
@@ -8,7 +8,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:00 – 0:05 (5.2 s) |
+| Masa | 0:00 – 0:07 (7.5 s) |
 | Narasi | SPM Sejarah Kertas 1 kena repeat? Jangan risau, jom kita ulang kaji sama-sama! |
 | Visual | Frame pertama lengkap: teks besar "SPM SEJARAH KERTAS 1 KENA REPEAT?" dengan doodle skrol, mahkota, kapal, keris dan tanda soal; kemudian cop "JOM KITA ULANG KAJI!". |
 | Ilustrasi doodle | Skrol, mahkota, kapal, keris, tanda soal, cop. |
@@ -22,7 +22,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:05 – 0:15 (10.6 s) |
+| Masa | 0:07 – 0:22 (14.8 s) |
 | Narasi | Dalam episod kali ni, kita akan jawab soalan latihan Kertas 1, lengkap dengan penerangan kenapa jawapan tu betul. Bukan sekadar hafal jawapan, kita faham sejarah di sebalik setiap soalan. |
 | Visual | Kad tajuk "EPISOD LATIHAN KERTAS 1" dengan garis bawah; lencana "SET 1 | EPISOD n"; kemudian dua kad: "BUKAN HAFAL" (pangkah) dan "FAHAM SEJARAH" (tanda semak + mentol). |
 | Ilustrasi doodle | Garis bawah, lencana, pangkah, semak, mentol. |
@@ -36,7 +36,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:15 – 0:17 (1.8 s) |
+| Masa | 0:22 – 0:24 (2.6 s) |
 | Narasi | Dah bersedia? Jom mula! |
 | Visual | Lencana besar "SET n | EPISOD n"; "SOALAN a–b"; maskot rasmi menunjuk; cop "JOM MULA!". |
 | Ilustrasi doodle | Lencana, maskot, cop. |
@@ -50,7 +50,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:17 – 0:41 (24.0 s) |
+| Masa | 0:24 – 0:48 (24.0 s) |
 | Narasi | Soalan satu. Wilayah naungan Kesultanan Melayu Melaka ialah wilayah yang… diperoleh melalui peperangan? Menerima ketuanan Melaka melalui perkahwinan atau persahabatan? Dihadiahkan oleh Dinasti Ming? Atau ditadbir terus oleh Laksamana? |
 | Visual | Kad soalan 1/40 (T4 Bab 1 · 1.2 Ciri Negara Bangsa Melaka); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -64,7 +64,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:41 – 1:14 (32.7 s) |
+| Masa | 0:48 – 1:21 (32.7 s) |
 | Narasi | Jawapannya B! Wilayah naungan menerima ketuanan Melaka melalui perkahwinan atau persahabatan, contohnya Lingga, Patani dan Kedah. A salah. Wilayah yang diperoleh melalui peperangan dipanggil wilayah taklukan, bukan naungan. C dan D juga salah. Wilayah naungan tidak dihadiahkan oleh Dinasti Ming, dan tidak ditadbir terus oleh Laksamana. Tip: naungan itu hubungan baik, melalui kahwin atau kawan. Taklukan pula melalui perang. |
 | Visual | Pilihan B diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T4 Bab 1 · 1.2 Ciri Negara Bangsa Melaka. |
 | Ilustrasi doodle | Doodle: crown. |
@@ -78,7 +78,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:14 – 1:38 (24.4 s) |
+| Masa | 1:21 – 1:46 (24.4 s) |
 | Narasi | Soalan dua. Fasal dua puluh enam Hukum Kanun Melaka menyatakan pernikahan memerlukan empat orang saksi; jika tidak cukup, memadai dua orang. Fasal ini berkaitan dengan aspek apa? Ekonomi, jenayah, kekeluargaan, atau pelayaran? |
 | Visual | Kad soalan 2/40 (T4 Bab 1 · 1.3 Sistem Pentadbiran & Undang-undang); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -92,7 +92,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:38 – 2:03 (25.0 s) |
+| Masa | 1:46 – 2:11 (25.0 s) |
 | Narasi | Jawapannya C, kekeluargaan! Perkara pernikahan dan saksi ialah undang-undang keluarga. Kata kunci dalam soalan ialah pernikahan. Itu bukan ekonomi atau jenayah. Pelayaran pula ialah bidang Undang-Undang Laut Melaka. Tip: Hukum Kanun Melaka ada empat bahagian besar. Kata kunci pernikahan terus menunjuk kepada kekeluargaan. |
 | Visual | Pilihan C diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T4 Bab 1 · 1.3 Sistem Pentadbiran & Undang-undang. |
 | Ilustrasi doodle | Doodle: scroll. |
@@ -106,7 +106,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:03 – 2:21 (17.4 s) |
+| Masa | 2:11 – 2:28 (17.4 s) |
 | Narasi | Soalan tiga. Pilih pasangan yang betul antara tokoh dengan peranannya dalam nasionalisme di India dan Pakistan. Semak pasangan di skrin, satu persatu! |
 | Visual | Kad soalan 3/40 (T4 Bab 2 · 2.3 Nasionalisme di Asia); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -120,7 +120,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:21 – 2:53 (32.6 s) |
+| Masa | 2:28 – 3:01 (32.6 s) |
 | Narasi | Jawapannya A! Bal Gangadhar Tilak menggerakkan penentangan militan terhadap British. B salah. Jinnah ialah Gabenor Jeneral Pakistan, bukan Perdana Menteri India. C pun salah. Nehru ialah Perdana Menteri pertama India. Dua pasangan ini sengaja ditukar! D salah. Gandhi bukan penubuh Liga Muslim; beliau terkenal dengan perjuangan tanpa kekerasan. Tip pasangan: semak satu demi satu. Kalau satu pasangan songsang, terus gugur. |
 | Visual | Pilihan A diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T4 Bab 2 · 2.3 Nasionalisme di Asia. |
 | Ilustrasi doodle | Doodle: star. |
@@ -134,7 +134,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:53 – 3:14 (20.9 s) |
+| Masa | 3:01 – 3:21 (20.9 s) |
 | Narasi | Soalan empat. Gerakan nasionalisme di Indonesia menjadi semakin radikal dengan apa? Surat-surat Kartini, Muhammadiyah, sekolah vernakular Belanda, atau penubuhan parti politik yang memperjuangkan kemerdekaan? |
 | Visual | Kad soalan 4/40 (T4 Bab 2 · 2.4 Nasionalisme di Asia Tenggara); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -148,7 +148,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:14 – 3:48 (33.9 s) |
+| Masa | 3:21 – 3:55 (33.9 s) |
 | Narasi | Jawapannya D! Nasionalisme Indonesia menjadi radikal apabila parti politik ditubuhkan, contohnya Sarekat Islam, Parti Komunis Indonesia, dan Parti Nasionalis Indonesia pimpinan Soekarno. A dan B berkaitan pendidikan. Itu peringkat awal, yang masih lembut. C salah. Sekolah vernakular dibuka oleh Belanda, bukan gerakan perjuangan rakyat. Tip: perkataan radikal biasanya menunjuk kepada parti politik dan tuntutan merdeka, bukan pendidikan. |
 | Visual | Pilihan D diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T4 Bab 2 · 2.4 Nasionalisme di Asia Tenggara. |
 | Ilustrasi doodle | Doodle: star. |
@@ -162,7 +162,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:48 – 4:06 (17.4 s) |
+| Masa | 3:55 – 4:13 (17.4 s) |
 | Narasi | Soalan lima. Masyarakat bukan Melayu turut menubuhkan persatuan sebelum Perang Dunia Kedua. Antara empat pernyataan di skrin, yang manakah benar? |
 | Visual | Kad soalan 5/40 (T4 Bab 2 · Persatuan Masyarakat Cina & India); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -176,7 +176,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:06 – 4:55 (49.9 s) |
+| Masa | 4:13 – 5:03 (49.9 s) |
 | Narasi | Jawapannya A! Jom semak pernyataan satu persatu. Pernyataan satu betul. Tan Cheng Lock menghidupkan cawangan SCBA di Melaka, pada tahun 1915. Pernyataan dua betul. CIAM ditubuhkan pada Oktober 1936, di bawah Dr. A. M. Soosay. Pernyataan tiga betul. Persidangan India Se-Malaya diadakan pada 1927. Pernyataan empat salah! Kesatuan Melayu Muda dipimpin oleh Ibrahim Haji Yaakob. Itu persatuan orang Melayu. Jadi pilihan B, C dan D, yang ada pernyataan empat, terus gugur. Teknik penting: cari satu pernyataan yang pasti salah. Semua pilihan yang mengandunginya terus gugur! |
 | Visual | Pilihan A diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T4 Bab 2 · Persatuan Masyarakat Cina & India. |
 | Ilustrasi doodle | Doodle: book. |
@@ -190,7 +190,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:55 – 5:18 (22.3 s) |
+| Masa | 5:03 – 5:25 (22.3 s) |
 | Narasi | Soalan enam. Susun empat peristiwa Perang Dunia Pertama mengikut kronologi. Rusia membantu Serbia. Jerman mengisytiharkan perang terhadap Rusia. Jerman menceroboh Belgium. Dan Empayar Uthmaniyah memihak kepada Kuasa Tengah. |
 | Visual | Kad soalan 6/40 (T4 Bab 3 · 3.2 Latar Belakang Perang Dunia); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -204,7 +204,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:18 – 6:06 (48.1 s) |
+| Masa | 5:25 – 6:13 (48.1 s) |
 | Narasi | Jawapannya B! Susunan yang betul ialah Q, P, R, S. Pertama, Rusia membantu Serbia pada 30 Julai 1914. Kemudian Jerman mengisytiharkan perang terhadap Rusia pada 1 Ogos. Selepas itu, Jerman menceroboh Belgium pada 3 Ogos untuk menyerang Perancis. Akhir sekali, Empayar Uthmaniyah memihak kepada Kuasa Tengah pada Oktober 1914. Pilihan A, C dan D salah kerana susunan Q, P dan R tidak tepat. Tip kronologi: cari peristiwa paling awal dahulu. Q paling awal, jadi A dan D terus gugur. Tinggal B dan C; bandingkan P dengan R. |
 | Visual | Pilihan B diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T4 Bab 3 · 3.2 Latar Belakang Perang Dunia. |
 | Ilustrasi doodle | Doodle: globe. |
@@ -218,7 +218,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:06 – 6:29 (22.9 s) |
+| Masa | 6:13 – 6:36 (22.9 s) |
 | Narasi | Soalan tujuh. Landasan Kereta Api Maut, sepanjang 415 kilometer dari Thailand ke Burma, dibina oleh 200 ribu buruh paksa dan 60 ribu tawanan perang. Ramai yang terkorban. Peristiwa ini menggambarkan apa? |
 | Visual | Kad soalan 7/40 (T4 Bab 3 · 3.6 Dasar Pendudukan Jepun); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -232,7 +232,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:29 – 6:58 (29.5 s) |
+| Masa | 6:36 – 7:06 (29.5 s) |
 | Narasi | Jawapannya D! Buruh paksa, dan ramai yang terkorban. Itu jelas menunjukkan kekejaman dasar buruh paksa Jepun. B salah. Mereka dipaksa, bukan sukarela. A dan C juga salah. Soalan menekankan terkorban dan paksa, bukan kemajuan atau kejayaan. Tip: perhatikan kata kunci paksa dan terkorban. Pilihan yang terlalu positif, macam kemajuan dan kejayaan, patut dicurigai. |
 | Visual | Pilihan D diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T4 Bab 3 · 3.6 Dasar Pendudukan Jepun. |
 | Ilustrasi doodle | Doodle: jail. |
@@ -246,7 +246,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:58 – 7:14 (16.1 s) |
+| Masa | 7:06 – 7:22 (16.1 s) |
 | Narasi | Soalan lapan. Selepas Pemberontakan Jesselton, atau Double Tenth, gagal, apakah yang berlaku kepada pemimpinnya, Albert Kwok? |
 | Visual | Kad soalan 8/40 (T4 Bab 3 · 3.7 Penentangan Rakyat terhadap Jepun); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -260,7 +260,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:14 – 7:53 (38.7 s) |
+| Masa | 7:22 – 8:00 (38.7 s) |
 | Narasi | Jawapannya C! Albert Kwok menyerah diri pada Disember 1943, dengan harapan dapat menamatkan serangan balas Jepun terhadap orang awam. Beliau dihukum bunuh di Petagas bersama 175 orang lain. A dan B salah. Albert Kwok tidak lari; beliau memilih menyerah diri. D juga salah. Jepun tidak melantik beliau; Jepun menghukum bunuh beliau. Tip: ingat Petagas. Itulah tempat tragedi Albert Kwok dan 175 orang lain. Jesselton pula nama lama Kota Kinabalu di Sabah. |
 | Visual | Pilihan C diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T4 Bab 3 · 3.7 Penentangan Rakyat terhadap Jepun. |
 | Ilustrasi doodle | Doodle: jail. |
@@ -274,7 +274,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:53 – 8:00 (6.9 s) |
+| Masa | 8:00 – 8:07 (6.9 s) |
 | Narasi | Itu dia soalan 1 hingga 8! Semak kunci jawapan anda, dan komen markah anda! |
 | Visual | Grid kad nombor soalan + huruf jawapan; cop "BERAPA MARKAH?". |
 | Ilustrasi doodle | Kad, cop. |
@@ -288,7 +288,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 8:00 – 8:06 (6.3 s) |
+| Masa | 8:07 – 8:14 (6.3 s) |
 | Narasi | Bahagian seterusnya: soalan sembilan hingga enam belas. Jumpa lagi! |
 | Visual | Maskot rasmi dan kad bahagian seterusnya. |
 | Ilustrasi doodle | Pelekat maskot, anak panah. |
@@ -302,7 +302,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 8:06 – 8:17 (10.5 s) |
+| Masa | 8:14 – 8:26 (12.6 s) |
 | Narasi | Mahu lebih banyak latihan Kertas 1 untuk persediaan SPM? Boleh dapatkan Pakej Kertas 1 daripada Titik Sejarah, dengan harga promosi hanya RM7.95! |
 | Visual | Soalan besar "Mahu lebih banyak latihan Kertas 1?"; produk doodle "B2 · PAKEJ KERTAS 1" (timbunan kertas, tanda semak); lencana merah "RM7.95 · HARGA PROMOSI" berdenyut. |
 | Ilustrasi doodle | Timbunan kertas, lencana harga. |
@@ -316,7 +316,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 8:17 – 8:27 (10.4 s) |
+| Masa | 8:26 – 8:41 (15.1 s) |
 | Narasi | Mengandungi 40 fail latihan Kertas 1 untuk Tingkatan 4 dan Tingkatan 5. Sesuai untuk korang yang nak tambah latihan, uji kefahaman dan tingkatkan persediaan sebelum SPM. |
 | Visual | Cop "40 FAIL LATIHAN"; kad "TINGKATAN 4 + TINGKATAN 5 (FORMAT PENUH)"; tiga baris manfaat bertanda semak. |
 | Ilustrasi doodle | Cop, kad, tanda semak. |
@@ -330,7 +330,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 8:27 – 8:31 (4.0 s) |
+| Masa | 8:41 – 8:47 (5.4 s) |
 | Narasi | Berminat? PM kami di TikTok untuk dapatkan bahan latihan! |
 | Visual | Kad besar "NAK BELI? PM DI TIKTOK" dengan anak panah; maskot; produk kecil + "RM7.95". |
 | Ilustrasi doodle | Anak panah, maskot, produk kecil. |
@@ -344,7 +344,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 8:31 – 8:36 (4.6 s) |
+| Masa | 8:47 – 8:51 (4.6 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin, latar sinar kuning. |
 | Ilustrasi doodle | — |

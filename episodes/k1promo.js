@@ -3,9 +3,10 @@
 // Promo (always AFTER all questions/answers/recap): B2 – Pakej Kertas 1 · RM7.95 · 40 fail · T4 + T5 · PM di TikTok.
 import { NAVY, GOLD, RED, PAPER, NOW } from './b4lib.js';
 
-const T = 1.28;                                    // energetic delivery (local time-stretch only: no extra credits)
-const L = (text) => ({ text, tempo: T });
-const tight = { lead: 0.15, gap: 0.12, tail: 0.1 };
+const T_INTRO = 1.0, T_PROMO = 1.1;                // natural teacher pace (local time-stretch only: no extra credits)
+const Li = (text, say) => ({ text, tempo: T_INTRO, ...(say ? { say } : {}) });
+const L = (text, say) => ({ text, tempo: T_PROMO, ...(say ? { say } : {}) });      // `say` = spoken form (screen/subtitle keep `text`)
+const tight = { gap: 0.4, tail: 0.4 };
 
 const productSvg = (D) => `<svg viewBox="0 0 620 520">
 ${D.R.rect(60, 70, 420, 400, { fill: '#DCE3EE', strokeWidth: 4 })}
@@ -21,8 +22,8 @@ ${D.R.rect(20, 360, 170, 110, { fill: RED, strokeWidth: 5 })}
 export function introScenes({ set, ep, a, b }) {
   return [
     {
-      id: 'intro-hook', bg: 'dots', chrome: false, ...tight,
-      lines: [L('SPM Sejarah Kertas 1 kena repeat?'), L('Jangan risau, jom kita ulang kaji sama-sama!')],
+      id: 'intro-hook', bg: 'dots', chrome: false, ...tight, lead: 0.25,
+      lines: [Li('SPM Sejarah Kertas 1 kena repeat?'), Li('Jangan risau, jom kita ulang kaji sama-sama!')],
       board: { name: 'Intro 1 – hook', visual: 'Frame pertama lengkap: teks besar "SPM SEJARAH KERTAS 1 KENA REPEAT?" dengan doodle skrol, mahkota, kapal, keris dan tanda soal; kemudian cop "JOM KITA ULANG KAJI!".', doodle: 'Skrol, mahkota, kapal, keris, tanda soal, cop.', text: 'SPM SEJARAH KERTAS 1 KENA REPEAT? · JOM KITA ULANG KAJI!', anim: 'Semua kelihatan pada 0:00, ikon berdenyut; cop dihentak pada ayat kedua.', music: 'Sting jenama pembuka.' },
       draw(S, { D }) {
         S.text('SPM SEJARAH<br><span class="red">KERTAS 1</span><br><span class="hl">KENA REPEAT?</span>', { size: 'title', x: 30, y: 300, w: 1020, align: 'center', ...NOW, style: 'font-size:112px;line-height:1.12' });
@@ -36,7 +37,7 @@ export function introScenes({ set, ep, a, b }) {
     },
     {
       id: 'intro-siri', bg: 'grid', transition: 'wipe', chrome: false, ...tight,
-      lines: [L('Dalam episod kali ni, kita akan jawab soalan latihan Kertas 1, lengkap dengan penerangan kenapa jawapan tu betul.'), L('Bukan sekadar hafal jawapan, kita faham sejarah di sebalik setiap soalan.')],
+      lines: [Li('Dalam episod kali ni, kita akan jawab soalan latihan Kertas 1, lengkap dengan penerangan kenapa jawapan tu betul.'), Li('Bukan sekadar hafal jawapan, kita faham sejarah di sebalik setiap soalan.')],
       board: { name: 'Intro 2 – tajuk siri', visual: 'Kad tajuk "EPISOD LATIHAN KERTAS 1" dengan garis bawah; lencana "SET 1 | EPISOD n"; kemudian dua kad: "BUKAN HAFAL" (pangkah) dan "FAHAM SEJARAH" (tanda semak + mentol).', doodle: 'Garis bawah, lencana, pangkah, semak, mentol.', text: `EPISOD LATIHAN KERTAS 1 · SET ${set} | EPISOD ${ep} · BUKAN HAFAL ✗ · FAHAM SEJARAH ✓`, anim: 'Tajuk ditulis; lencana pop; dua kad meluncur.' },
       draw(S, { D }) {
         S.add('<div style="text-align:center"><span class="pill">TITIK SEJARAH</span></div>', { anim: 'pop', x: 40, y: 300, w: 1000, at: 0, d: -0.1 });
@@ -50,8 +51,8 @@ export function introScenes({ set, ep, a, b }) {
       },
     },
     {
-      id: 'intro-mula', bg: 'dots', transition: 'zoom', chrome: false, lead: 0.1, gap: 0.1, tail: 0.25,
-      lines: [L('Dah bersedia? Jom mula!')],
+      id: 'intro-mula', bg: 'dots', transition: 'zoom', chrome: false, lead: 0.3, gap: 0.3, tail: 0.3,
+      lines: [Li('Dah bersedia? Jom mula!')],
       board: { name: 'Intro 3 – jom mula', visual: 'Lencana besar "SET n | EPISOD n"; "SOALAN a–b"; maskot rasmi menunjuk; cop "JOM MULA!".', doodle: 'Lencana, maskot, cop.', text: `SET ${set} | EPISOD ${ep} · SOALAN ${a}–${b} · JOM MULA!`, anim: 'Lencana pop; maskot pop; cop dihentak; terus ke Soalan.' },
       draw(S) {
         S.card(`<div class="t-big" style="font-size:104px;text-align:center;line-height:1.1">SET ${set} <span class="red">|</span> EPISOD ${ep}</div><div class="t-label" style="font-size:52px;text-align:center">Soalan ${a}–${b}</div>`, { color: 'gold', anim: 'pop', x: 80, y: 360, w: 920, at: 0, d: -0.1 });
@@ -66,7 +67,7 @@ export function promoScenes() {
   return [
     {
       id: 'promo-1', bg: 'dots', transition: 'wipe', chrome: false, ...tight,
-      lines: [L('Mahu lebih banyak latihan Kertas 1 untuk persediaan SPM?'), L('Boleh dapatkan Pakej Kertas 1 daripada Titik Sejarah, dengan harga promosi hanya RM7.95!')],
+      lines: [L('Mahu lebih banyak latihan Kertas 1 untuk persediaan SPM?'), L('Boleh dapatkan Pakej Kertas 1 daripada Titik Sejarah, dengan harga promosi hanya RM7.95!', 'Boleh dapatkan Pakej Kertas 1 daripada Titik Sejarah, dengan harga promosi hanya tujuh ringgit sembilan puluh lima sen!')],
       board: { name: 'Promo 1 – produk & harga', visual: 'Soalan besar "Mahu lebih banyak latihan Kertas 1?"; produk doodle "B2 · PAKEJ KERTAS 1" (timbunan kertas, tanda semak); lencana merah "RM7.95 · HARGA PROMOSI" berdenyut.', doodle: 'Timbunan kertas, lencana harga.', text: 'MAHU LEBIH BANYAK LATIHAN KERTAS 1? · B2 – PAKEJ KERTAS 1 · HARGA PROMOSI RM7.95', anim: 'Soalan ditulis; produk pop; harga pop & berdenyut pada "RM7.95".', music: 'Muzik lebih bertenaga.' },
       draw(S, { D }) {
         S.text('Mahu lebih banyak<br>latihan <span class="red">KERTAS 1</span><br><span class="hl">untuk SPM?</span>', { size: 'title', x: 30, y: 300, w: 1020, align: 'center', at: 0, d: -0.1, dur: 0.9, style: 'font-size:92px;line-height:1.12' });

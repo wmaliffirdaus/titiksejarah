@@ -53,7 +53,6 @@ Generated automatically by `python3 engine/qc.py` (ffprobe + ffmpeg ebur128 + fu
 | `LK1_Set01_Bahagian3_Soalan_17-24.mp4` | 8:03 | 30 | 54.3 MB | -14.7 LUFS | -1.1 dBTP | ✅ LULUS |
 | `LK1_Set01_Bahagian4_Soalan_25-32.mp4` | 9:04 | 30 | 58.4 MB | -14.7 LUFS | -1.2 dBTP | ✅ LULUS |
 | `LK1_Set01_Bahagian5_Soalan_33-40.mp4` | 9:25 | 30 | 60.7 MB | -14.5 LUFS | -1.1 dBTP | ✅ LULUS |
-| `LK1_test.mp4` | 0:56 | 30 | 8.6 MB | -14.2 LUFS | -1.5 dBTP | ✅ LULUS |
 
 **Semakan setiap fail:** 1080×1920 · 9:16 · H.264/yuv420p · AAC stereo · Loudness −14±1.5 LUFS · True peak ≤ −1 dBTP · Full decode OK · SRT present
 

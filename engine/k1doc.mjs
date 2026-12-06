@@ -29,7 +29,7 @@ ${[1, 2, 3, 4, 5].map((i) => `| ${i}/5 | ${parts[i - 1][0].n}–${parts[i - 1][p
 
 
 ## 2b. Intro & promo outro (dipakai semula pada SETIAP episod Latihan Kertas 1)
-Kod: \`episodes/k1promo.js\` (hanya nombor set/episod berubah). Suara tenaga: tempo 1.28 (hanya regangan tempatan; tiada kos kredit tambahan).
+Kod: \`episodes/k1promo.js\` (hanya nombor set/episod berubah). Kadar suara semula jadi (intro tempo 1.0; promo 1.1). Harga disebut \"tujuh ringgit sembilan puluh lima sen\" (paparan skrin kekal RM7.95).
 **INTRO (sebelum Soalan 1; bingkai pertama = teks hook penuh)**
 1. *"SPM Sejarah Kertas 1 kena repeat? Jangan risau, jom kita ulang kaji sama-sama!"* — teks besar "SPM SEJARAH KERTAS 1 KENA REPEAT?" + doodle skrol/mahkota/kapal/keris + cop "JOM KITA ULANG KAJI!".
 2. *"Dalam episod kali ni, kita akan jawab soalan latihan Kertas 1, lengkap dengan penerangan kenapa jawapan tu betul. Bukan sekadar hafal jawapan, kita faham sejarah di sebalik setiap soalan."* — tajuk siri "EPISOD LATIHAN KERTAS 1", lencana "SET 1 | EPISOD n", kad "BUKAN HAFAL ✗" / "FAHAM SEJARAH ✓".
