@@ -1,6 +1,6 @@
 # Storyboard – Episod lk1_s01_p4: Latihan Kertas 1 · Set 01 · Soalan 25–32
 
-> Fail: `output/LK1_Set01_Bahagian4_Soalan_25-32.mp4` · Tempoh sebenar: **9:20** (560.3 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/LK1_Set01_Bahagian4_Soalan_25-32.mp4` · Tempoh sebenar: **9:31** (571.7 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
@@ -22,7 +22,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:07 – 0:22 (14.8 s) |
+| Masa | 0:07 – 0:21 (14.4 s) |
 | Narasi | Dalam episod kali ni, kita akan jawab soalan latihan Kertas 1, lengkap dengan penerangan kenapa jawapan tu betul. Bukan sekadar hafal jawapan, kita faham sejarah di sebalik setiap soalan. |
 | Visual | Kad tajuk "EPISOD LATIHAN KERTAS 1" dengan garis bawah; lencana "SET 1 | EPISOD n"; kemudian dua kad: "BUKAN HAFAL" (pangkah) dan "FAHAM SEJARAH" (tanda semak + mentol). |
 | Ilustrasi doodle | Garis bawah, lencana, pangkah, semak, mentol. |
@@ -36,7 +36,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:22 – 0:24 (2.6 s) |
+| Masa | 0:21 – 0:24 (2.6 s) |
 | Narasi | Dah bersedia? Jom mula! |
 | Visual | Lencana besar "SET n | EPISOD n"; "SOALAN a–b"; maskot rasmi menunjuk; cop "JOM MULA!". |
 | Ilustrasi doodle | Lencana, maskot, cop. |
@@ -46,11 +46,25 @@
 | Kesan bunyi | whoosh, pop lembut, cop/stamp |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 4 – Soalan 25 – kad soalan
+## Adegan 4 – Promo ringkas – Pakej Kertas 1
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:24 – 0:47 (22.8 s) |
+| Masa | 0:24 – 0:45 (21.0 s) |
+| Narasi | Sebelum soalan pertama, ada Pakej Kertas 1 daripada Titik Sejarah! Enam puluh fail PDF, merangkumi Tingkatan 4, Tingkatan 5, dan Gabungan Tingkatan 4 dan 5. Harga promosi hanya RM7.95! Okay, jom terus ke soalan pertama! |
+| Visual | Produk doodle "B2 · PAKEJ KERTAS 1"; cop "60 FAIL PDF"; tiga kad "TINGKATAN 4", "TINGKATAN 5", "GABUNGAN T4 + T5"; lencana merah "RM7.95"; cop "JOM LATIHAN!". |
+| Ilustrasi doodle | Timbunan kertas, kad, lencana harga, cop. |
+| Teks & kata kunci di skrin | PAKEJ KERTAS 1 · 60 FAIL PDF · TINGKATAN 4 · TINGKATAN 5 · GABUNGAN T4 + T5 · RM7.95 |
+| Animasi | Produk pop; cop 60 dihentak; tiga kad meluncur mengikut sebutan; harga pop & berdenyut; cop "JOM LATIHAN!" menutup. |
+| Transisi masuk | Helaian kertas baharu meluncur masuk dari kanan (paper slide). |
+| Kesan bunyi | kertas, pop lembut, cop/stamp, swish ringan, ding penekanan |
+| Muzik latar | Sedikit lebih bertenaga. |
+
+## Adegan 5 – Soalan 25 – kad soalan
+
+| Perkara | Butiran |
+|---|---|
+| Masa | 0:45 – 1:08 (22.8 s) |
 | Narasi | Soalan dua puluh lima. Undang-Undang Tubuh Kerajaan Johor 1895, dan Undang-Undang Bagi Diri Kerajaan Terengganu 1911, diperkenalkan sebelum Perang Dunia Kedua. Apakah kepentingan undang-undang tersebut? |
 | Visual | Kad soalan 25/40 (T5 Bab 3 · 3.1 Pemerintahan Beraja & Demokrasi Berparlimen); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -60,11 +74,11 @@
 | Kesan bunyi | whoosh, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 5 – Soalan 25 – jawapan & penjelasan
+## Adegan 6 – Soalan 25 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:47 – 1:35 (47.6 s) |
+| Masa | 1:08 – 1:55 (46.8 s) |
 | Narasi | Jawapannya A! Dua undang-undang itu menyerlahkan ciri Raja Berperlembagaan dan bertujuan menghalang pengaruh British. Raja kekal sebagai pemerintah berdaulat. B salah. Kuasa raja tidak diserahkan kepada Residen British; sebaliknya undang-undang ini menghalang pengaruh British. C dan D salah. Majlis Raja-Raja ditubuhkan pada 1948, dan Johor tidak disatukan dengan Terengganu. Tip: dua undang-undang tubuh negeri ini ialah bukti awal Raja Berperlembagaan di negeri Melayu. Johor 1895, Terengganu 1911. |
 | Visual | Pilihan A diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 3 · 3.1 Pemerintahan Beraja & Demokrasi Berparlimen. |
 | Ilustrasi doodle | Doodle: palace. |
@@ -74,11 +88,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 6 – Soalan 26 – kad soalan
+## Adegan 7 – Soalan 26 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:35 – 2:00 (25.6 s) |
+| Masa | 1:55 – 2:20 (25.4 s) |
 | Narasi | Soalan dua puluh enam. Susun empat peristiwa perkembangan Majlis Raja-Raja mengikut kronologi. Majlis Raja-Raja ditubuhkan secara rasmi. Durbar pertama di Kuala Kangsar. Majlis Sultan-Sultan dalam Perlembagaan Malayan Union. Dan Sarawak serta Sabah menjadi ahli. |
 | Visual | Kad soalan 26/40 (T5 Bab 3 · 3.2 Sejarah Majlis Raja-Raja); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -88,11 +102,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 7 – Soalan 26 – jawapan & penjelasan
+## Adegan 8 – Soalan 26 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:00 – 2:55 (55.0 s) |
+| Masa | 2:20 – 3:15 (54.7 s) |
 | Narasi | Jawapannya D! Susunan yang betul ialah Q, R, P, S. Durbar pertama diadakan di Kuala Kangsar pada 1897. Kemudian Majlis Sultan-Sultan diperuntukkan dalam Perlembagaan Malayan Union pada 1946, tetapi ia tidak pernah diwujudkan. Majlis Raja-Raja ditubuhkan secara rasmi pada 1948, dan Yang di-Pertua Negeri Sarawak dan Sabah menjadi ahli pada 1963. A, B dan C salah kerana susunan Durbar, Majlis Sultan-Sultan dan Majlis Raja-Raja tidak tepat. Tip: cari yang paling awal. Durbar 1897, iaitu Q. Pilihan A dan C terus gugur. Tinggal B dan D; bandingkan R dengan P. |
 | Visual | Pilihan D diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 3 · 3.2 Sejarah Majlis Raja-Raja. |
 | Ilustrasi doodle | Doodle: crown. |
@@ -102,11 +116,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 8 – Soalan 27 – kad soalan
+## Adegan 9 – Soalan 27 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:55 – 3:06 (11.0 s) |
+| Masa | 3:15 – 3:26 (11.0 s) |
 | Narasi | Soalan dua puluh tujuh. Siapakah Yang di-Pertuan Agong yang pertama? |
 | Visual | Kad soalan 27/40 (T5 Bab 3 · 3.3 Yang di-Pertuan Agong); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -116,11 +130,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 9 – Soalan 27 – jawapan & penjelasan
+## Adegan 10 – Soalan 27 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:06 – 3:47 (40.4 s) |
+| Masa | 3:26 – 4:04 (38.4 s) |
 | Narasi | Jawapannya B! Yang di-Pertuan Agong yang pertama ialah Tuanku Abdul Rahman ibni Almarhum Tuanku Muhammad, dari Negeri Sembilan, bagi tempoh 1957 hingga 1960. A, C dan D bukan yang pertama. Tuanku Abdul Halim Mu'adzam Shah dari Kedah ialah yang kelima dan ke-14, manakala Al-Sultan Abdullah dari Pahang ialah yang ke-16. Tip: hafal tiga nombor. Pertama, Negeri Sembilan. Kelima dan ke-14, Kedah. Ke-16, Pahang. |
 | Visual | Pilihan B diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 3 · 3.3 Yang di-Pertuan Agong. |
 | Ilustrasi doodle | Doodle: crown. |
@@ -130,11 +144,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 10 – Soalan 28 – kad soalan
+## Adegan 11 – Soalan 28 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:47 – 4:06 (19.2 s) |
+| Masa | 4:04 – 4:23 (18.8 s) |
 | Narasi | Soalan dua puluh lapan. Jadual menunjukkan perkembangan sistem persekutuan di negara kita. Apakah ciri bagi Persekutuan 1896? Itulah X. |
 | Visual | Kad soalan 28/40 (T5 Bab 4 · 4.1 Latar Belakang Sistem Persekutuan); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -144,11 +158,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 11 – Soalan 28 – jawapan & penjelasan
+## Adegan 12 – Soalan 28 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:06 – 5:01 (55.3 s) |
+| Masa | 4:23 – 5:18 (55.1 s) |
 | Narasi | Jawapannya C! Persekutuan 1896 menggabungkan empat negeri Melayu, iaitu Perak, Selangor, Negeri Sembilan dan Pahang. Keputusan dibuat oleh Residen Jeneral di Kuala Lumpur. A salah. Tiga luak yang bergabung ialah Tampin, Rembau dan Seri Menanti, membentuk Konfederasi Seri Menanti. B ialah ciri Persekutuan Tanah Melayu 1948, dan D berlaku pada 1963. Tip: tahun dalam jadual ialah petunjuk. 1896, empat negeri dan Residen Jeneral. 1946, kesatuan. 1948, kuasa ditetapkan. 1963, Sarawak dan Sabah menyertai. |
 | Visual | Pilihan C diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 4 · 4.1 Latar Belakang Sistem Persekutuan. |
 | Ilustrasi doodle | Doodle: scroll. |
@@ -158,11 +172,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 12 – Soalan 29 – kad soalan
+## Adegan 13 – Soalan 29 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:01 – 5:17 (15.2 s) |
+| Masa | 5:18 – 5:33 (15.2 s) |
 | Narasi | Soalan dua puluh sembilan. Pilih pasangan yang betul antara kawasan keselamatan khas dengan faktanya. Semak satu persatu! |
 | Visual | Kad soalan 29/40 (T5 Bab 4 · 4.3 Kerjasama Persekutuan & Negeri); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -172,11 +186,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 13 – Soalan 29 – jawapan & penjelasan
+## Adegan 14 – Soalan 29 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:17 – 6:05 (48.7 s) |
+| Masa | 5:33 – 6:22 (48.6 s) |
 | Narasi | Jawapannya A! RASCOM diisytiharkan oleh Tun Abdul Razak pada 26 Mac 1972, untuk menangani ancaman komunis di Bahagian Ketiga Sarawak. B, C dan D menukar fakta antara dua kawasan. ESSCOM ditubuhkan pada 1 April 2013, selepas pencerobohan di Lahad Datu. RASCOM pula dibubarkan pada 1995. Tip: ini soalan fakta bertukar. RASCOM: Sarawak, 1972, komunis, bubar 1995. ESSCOM: Sabah, 2013, Lahad Datu. |
 | Visual | Pilihan A diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 4 · 4.3 Kerjasama Persekutuan & Negeri. |
 | Ilustrasi doodle | Doodle: shield. |
@@ -186,11 +200,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 14 – Soalan 30 – kad soalan
+## Adegan 15 – Soalan 30 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:05 – 6:20 (15.0 s) |
+| Masa | 6:22 – 6:37 (15.0 s) |
 | Narasi | Soalan tiga puluh. Presiden Filipina, Diosdado Macapagal, menentang pembentukan Malaysia. Apakah sebab penentangan tersebut? |
 | Visual | Kad soalan 30/40 (T5 Bab 5 · 5.3 Reaksi terhadap Pembentukan Malaysia); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -200,11 +214,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 15 – Soalan 30 – jawapan & penjelasan
+## Adegan 16 – Soalan 30 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:20 – 6:39 (19.2 s) |
+| Masa | 6:37 – 6:56 (19.2 s) |
 | Narasi | Jawapannya B! Presiden Macapagal menentang kerana Filipina menuntut wilayah Sabah. A, C dan D bukan alasan penentangan Filipina. Alasannya jelas: tuntutan ke atas Sabah. Tip: satu negara jiran, satu alasan. Filipina, tuntutan wilayah Sabah. |
 | Visual | Pilihan B diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 5 · 5.3 Reaksi terhadap Pembentukan Malaysia. |
 | Ilustrasi doodle | Doodle: globe. |
@@ -214,11 +228,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 16 – Soalan 31 – kad soalan
+## Adegan 17 – Soalan 31 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:39 – 6:58 (18.6 s) |
+| Masa | 6:56 – 7:14 (18.4 s) |
 | Narasi | Soalan tiga puluh satu. Jadual menunjukkan sebahagian dapatan Laporan Suruhanjaya Cobbold. Apakah dapatan tentang sokongan penduduk Sarawak dan Sabah? Itulah X. |
 | Visual | Kad soalan 31/40 (T5 Bab 5 · 5.4 Langkah Pembentukan Malaysia); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -228,11 +242,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 17 – Soalan 31 – jawapan & penjelasan
+## Adegan 18 – Soalan 31 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:58 – 7:29 (31.4 s) |
+| Masa | 7:14 – 7:45 (31.2 s) |
 | Narasi | Jawapannya D! Suruhanjaya Cobbold mendapati dua pertiga penduduk menyokong pembentukan Malaysia. Perhatikan dapatan lain dalam jadual: perlembagaan baharu dan jaminan khas. Itu tanda majoriti menyokong, jadi A, B dan C tidak sesuai. Tip: Suruhanjaya Cobbold, dipengerusikan Lord Cobbold, melawat 35 pusat. Dapatan utamanya: dua pertiga menyokong. Gunakan konteks jadual untuk buang pilihan yang tidak logik. |
 | Visual | Pilihan D diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 5 · 5.4 Langkah Pembentukan Malaysia. |
 | Ilustrasi doodle | Doodle: scales. |
@@ -242,11 +256,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 18 – Soalan 32 – kad soalan
+## Adegan 19 – Soalan 32 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:29 – 7:49 (19.6 s) |
+| Masa | 7:45 – 8:05 (19.6 s) |
 | Narasi | Soalan tiga puluh dua. Krisis perlembagaan di Sarawak pada 1966 berlaku apabila dua puluh satu ahli Council Negri tidak berpuas hati dengan Ketua Menteri yang mana? |
 | Visual | Kad soalan 32/40 (T5 Bab 6 · 6.1 Cabaran Dalaman Malaysia); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -256,11 +270,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 19 – Soalan 32 – jawapan & penjelasan
+## Adegan 20 – Soalan 32 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:49 – 8:28 (39.2 s) |
+| Masa | 8:05 – 8:43 (38.5 s) |
 | Narasi | Jawapannya C, Stephen Kalong Ningkan! Beliau dipecat oleh Gabenor, menang di Mahkamah Tinggi dan kembali menjadi Ketua Menteri. Darurat diisytiharkan di Sarawak pada September 1966. Tawi Sli ialah orang yang menggantikan Ningkan, jadi beliau bukan yang tidak dipuaskan hati. B dan D juga bukan Ketua Menteri yang ditentang dalam krisis ini. Tip: Ningkan dipecat, Tawi Sli menggantikan. Kaitkan krisis perlembagaan 1966 dengan Ningkan. |
 | Visual | Pilihan C diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 6 · 6.1 Cabaran Dalaman Malaysia. |
 | Ilustrasi doodle | Doodle: scales. |
@@ -270,11 +284,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 20 – Kunci jawapan bahagian ini
+## Adegan 21 – Kunci jawapan bahagian ini
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 8:28 – 8:36 (7.7 s) |
+| Masa | 8:43 – 8:51 (7.7 s) |
 | Narasi | Itu dia soalan 25 hingga 32! Semak kunci jawapan anda, dan komen markah anda! |
 | Visual | Grid kad nombor soalan + huruf jawapan; cop "BERAPA MARKAH?". |
 | Ilustrasi doodle | Kad, cop. |
@@ -284,11 +298,11 @@
 | Kesan bunyi | kertas, tulisan tangan, pop lembut, cop/stamp |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 21 – Bahagian seterusnya
+## Adegan 22 – Bahagian seterusnya
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 8:36 – 8:42 (6.2 s) |
+| Masa | 8:51 – 8:57 (6.2 s) |
 | Narasi | Bahagian seterusnya: soalan tiga puluh tiga hingga empat puluh. Jumpa lagi! |
 | Visual | Maskot rasmi dan kad bahagian seterusnya. |
 | Ilustrasi doodle | Pelekat maskot, anak panah. |
@@ -298,41 +312,27 @@
 | Kesan bunyi | whoosh, tulisan tangan, pop lembut |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 22 – Promo 1 – produk & harga
+## Adegan 23 – Promo 1 – kandungan pakej
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 8:42 – 8:55 (12.6 s) |
-| Narasi | Mahu lebih banyak latihan Kertas 1 untuk persediaan SPM? Boleh dapatkan Pakej Kertas 1 daripada Titik Sejarah, dengan harga promosi hanya RM7.95! |
-| Visual | Soalan besar "Mahu lebih banyak latihan Kertas 1?"; produk doodle "B2 · PAKEJ KERTAS 1" (timbunan kertas, tanda semak); lencana merah "RM7.95 · HARGA PROMOSI" berdenyut. |
-| Ilustrasi doodle | Timbunan kertas, lencana harga. |
-| Teks & kata kunci di skrin | MAHU LEBIH BANYAK LATIHAN KERTAS 1? · B2 – PAKEJ KERTAS 1 · HARGA PROMOSI RM7.95 |
-| Animasi | Soalan ditulis; produk pop; harga pop & berdenyut pada "RM7.95". |
-| Transisi masuk | Sapuan pen penanda kuning dari kiri ke kanan (marker wipe). |
-| Kesan bunyi | whoosh, tulisan tangan, pop lembut, swish ringan, ding penekanan |
-| Muzik latar | Muzik lebih bertenaga. |
-
-## Adegan 23 – Promo 2 – kandungan & manfaat
-
-| Perkara | Butiran |
-|---|---|
-| Masa | 8:55 – 9:10 (15.1 s) |
-| Narasi | Mengandungi 40 fail latihan Kertas 1 untuk Tingkatan 4 dan Tingkatan 5. Sesuai untuk korang yang nak tambah latihan, uji kefahaman dan tingkatkan persediaan sebelum SPM. |
-| Visual | Cop "40 FAIL LATIHAN"; kad "TINGKATAN 4 + TINGKATAN 5 (FORMAT PENUH)"; tiga baris manfaat bertanda semak. |
+| Masa | 8:57 – 9:18 (21.0 s) |
+| Narasi | Mahu lebih banyak latihan Kertas 1 untuk persediaan SPM? Pakej Kertas 1 mengandungi enam puluh fail PDF untuk Tingkatan 4, Tingkatan 5, dan Gabungan Tingkatan 4 dan 5. Sesuai untuk tambah latihan, uji kefahaman dan tingkatkan persediaan sebelum SPM. |
+| Visual | Soalan "Mahu lebih banyak latihan?"; cop "60 FAIL PDF"; tiga kad T4 / T5 / Gabungan; tiga manfaat bertanda semak. |
 | Ilustrasi doodle | Cop, kad, tanda semak. |
-| Teks & kata kunci di skrin | 40 FAIL LATIHAN · TINGKATAN 4 + TINGKATAN 5 (FORMAT PENUH) · TAMBAH LATIHAN · UJI KEFAHAMAN · TINGKAT PERSEDIAAN SPM |
-| Animasi | Cop dihentak; kad pop; manfaat muncul satu demi satu. |
-| Transisi masuk | Helaian kertas baharu meluncur masuk dari kanan (paper slide). |
-| Kesan bunyi | kertas, cop/stamp, pop lembut, swish ringan |
+| Teks & kata kunci di skrin | 60 FAIL PDF · TINGKATAN 4 · TINGKATAN 5 · GABUNGAN T4 + T5 · TAMBAH LATIHAN · UJI KEFAHAMAN · TINGKAT PERSEDIAAN SPM |
+| Animasi | Soalan ditulis; cop dihentak; kad meluncur; manfaat muncul. |
+| Transisi masuk | Sapuan pen penanda kuning dari kiri ke kanan (marker wipe). |
+| Kesan bunyi | whoosh, tulisan tangan, cop/stamp, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 24 – Promo 3 – ajakan beli
+## Adegan 24 – Promo 2 – ajakan beli
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 9:10 – 9:15 (5.4 s) |
-| Narasi | Berminat? PM kami di TikTok untuk dapatkan bahan latihan! |
-| Visual | Kad besar "NAK BELI? PM DI TIKTOK" dengan anak panah; maskot; produk kecil + "RM7.95". |
+| Masa | 9:18 – 9:27 (8.2 s) |
+| Narasi | Berminat? PM kami di TikTok untuk dapatkan Pakej Kertas 1, hanya RM7.95! |
+| Visual | Kad besar "NAK BELI? PM DI TIKTOK"; anak panah; maskot; produk kecil + "RM7.95". |
 | Ilustrasi doodle | Anak panah, maskot, produk kecil. |
 | Teks & kata kunci di skrin | NAK BELI? PM DI TIKTOK · B2 PAKEJ KERTAS 1 · RM7.95 |
 | Animasi | Kad naik; anak panah dilukis; maskot pop; harga berdenyut. |
@@ -344,7 +344,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 9:15 – 9:20 (4.6 s) |
+| Masa | 9:27 – 9:31 (4.6 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin, latar sinar kuning. |
 | Ilustrasi doodle | — |

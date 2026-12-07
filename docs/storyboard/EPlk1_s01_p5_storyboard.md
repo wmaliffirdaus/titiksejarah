@@ -1,6 +1,6 @@
 # Storyboard – Episod lk1_s01_p5: Latihan Kertas 1 · Set 01 · Soalan 33–40
 
-> Fail: `output/LK1_Set01_Bahagian5_Soalan_33-40.mp4` · Tempoh sebenar: **9:40** (580.8 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/LK1_Set01_Bahagian5_Soalan_33-40.mp4` · Tempoh sebenar: **9:52** (592.5 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
@@ -22,7 +22,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:07 – 0:22 (14.8 s) |
+| Masa | 0:07 – 0:21 (14.4 s) |
 | Narasi | Dalam episod kali ni, kita akan jawab soalan latihan Kertas 1, lengkap dengan penerangan kenapa jawapan tu betul. Bukan sekadar hafal jawapan, kita faham sejarah di sebalik setiap soalan. |
 | Visual | Kad tajuk "EPISOD LATIHAN KERTAS 1" dengan garis bawah; lencana "SET 1 | EPISOD n"; kemudian dua kad: "BUKAN HAFAL" (pangkah) dan "FAHAM SEJARAH" (tanda semak + mentol). |
 | Ilustrasi doodle | Garis bawah, lencana, pangkah, semak, mentol. |
@@ -36,7 +36,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:22 – 0:24 (2.6 s) |
+| Masa | 0:21 – 0:24 (2.6 s) |
 | Narasi | Dah bersedia? Jom mula! |
 | Visual | Lencana besar "SET n | EPISOD n"; "SOALAN a–b"; maskot rasmi menunjuk; cop "JOM MULA!". |
 | Ilustrasi doodle | Lencana, maskot, cop. |
@@ -46,11 +46,25 @@
 | Kesan bunyi | whoosh, pop lembut, cop/stamp |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 4 – Soalan 33 – kad soalan
+## Adegan 4 – Promo ringkas – Pakej Kertas 1
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:24 – 0:45 (20.4 s) |
+| Masa | 0:24 – 0:45 (21.0 s) |
+| Narasi | Sebelum soalan pertama, ada Pakej Kertas 1 daripada Titik Sejarah! Enam puluh fail PDF, merangkumi Tingkatan 4, Tingkatan 5, dan Gabungan Tingkatan 4 dan 5. Harga promosi hanya RM7.95! Okay, jom terus ke soalan pertama! |
+| Visual | Produk doodle "B2 · PAKEJ KERTAS 1"; cop "60 FAIL PDF"; tiga kad "TINGKATAN 4", "TINGKATAN 5", "GABUNGAN T4 + T5"; lencana merah "RM7.95"; cop "JOM LATIHAN!". |
+| Ilustrasi doodle | Timbunan kertas, kad, lencana harga, cop. |
+| Teks & kata kunci di skrin | PAKEJ KERTAS 1 · 60 FAIL PDF · TINGKATAN 4 · TINGKATAN 5 · GABUNGAN T4 + T5 · RM7.95 |
+| Animasi | Produk pop; cop 60 dihentak; tiga kad meluncur mengikut sebutan; harga pop & berdenyut; cop "JOM LATIHAN!" menutup. |
+| Transisi masuk | Helaian kertas baharu meluncur masuk dari kanan (paper slide). |
+| Kesan bunyi | kertas, pop lembut, cop/stamp, swish ringan, ding penekanan |
+| Muzik latar | Sedikit lebih bertenaga. |
+
+## Adegan 5 – Soalan 33 – kad soalan
+
+| Perkara | Butiran |
+|---|---|
+| Masa | 0:45 – 1:05 (20.1 s) |
 | Narasi | Soalan tiga puluh tiga. Singapura dipisahkan daripada Malaysia pada 9 Ogos 1965. Antara empat pernyataan di skrin, yang manakah faktor pemisahan tersebut? |
 | Visual | Kad soalan 33/40 (T5 Bab 6 · 6.2 Pemisahan Singapura); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -60,11 +74,11 @@
 | Kesan bunyi | whoosh, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 5 – Soalan 33 – jawapan & penjelasan
+## Adegan 6 – Soalan 33 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:45 – 1:34 (48.9 s) |
+| Masa | 1:05 – 1:54 (48.5 s) |
 | Narasi | Jawapannya B! Mari semak. Pernyataan satu betul. Kempen Malaysian Malaysia, oleh Lee Kuan Yew, menuntut hak sama rata untuk semua kaum, lalu menimbulkan keresahan. Pernyataan tiga betul. Singapura tidak berpuas hati dengan cadangan tambahan cukai kepada Kerajaan Persekutuan. Pernyataan dua dan empat salah. Konfrontasi ialah oleh Indonesia, bukan Filipina terhadap Singapura, dan Singapura tidak ingin menyertai Indonesia. Pilihan A, C dan D terus gugur. Tip: faktor pemisahan ada tiga aspek: politik, ekonomi dan perkauman. Malaysian Malaysia dan cukai ialah dua daripadanya. Rusuhan kaum 21 Julai 1964 pula aspek perkauman. |
 | Visual | Pilihan B diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 6 · 6.2 Pemisahan Singapura. |
 | Ilustrasi doodle | Doodle: scales. |
@@ -74,11 +88,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 6 – Soalan 34 – kad soalan
+## Adegan 7 – Soalan 34 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:34 – 1:57 (23.7 s) |
+| Masa | 1:54 – 2:17 (23.3 s) |
 | Narasi | Soalan tiga puluh empat. Perkhidmatan Feri Malaysia, atau Cruise Muhibah, diperkenalkan pada 31 Ogos 1986 untuk menghubungkan Semenanjung dengan Sarawak dan Sabah. Apakah matlamat utama perkhidmatan itu? |
 | Visual | Kad soalan 34/40 (T5 Bab 7 · 7.1 Perpaduan & Integrasi Nasional); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -88,11 +102,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 7 – Soalan 34 – jawapan & penjelasan
+## Adegan 8 – Soalan 34 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:57 – 2:25 (27.2 s) |
+| Masa | 2:17 – 2:44 (27.2 s) |
 | Narasi | Jawapannya A! Perkhidmatan Feri Malaysia bertujuan mengintegrasikan penduduk Semenanjung dengan penduduk Sarawak dan Sabah. B dan C salah kerana kata sahaja dan memindahkan terlalu sempit dan pelik. D pun salah, kerana feri bukan untuk menggantikan penerbangan. Tip: matlamat utama biasanya luas dan positif, macam integrasi nasional. Waspada pilihan yang ada kata sahaja. |
 | Visual | Pilihan A diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 7 · 7.1 Perpaduan & Integrasi Nasional. |
 | Ilustrasi doodle | Doodle: ship. |
@@ -102,11 +116,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 8 – Soalan 35 – kad soalan
+## Adegan 9 – Soalan 35 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:25 – 2:45 (20.1 s) |
+| Masa | 2:44 – 3:04 (20.1 s) |
 | Narasi | Soalan tiga puluh lima. Laporan Rahman Talib, 1960, yang menyemak semula Penyata Razak 1956, menjadi asas kepada apa? |
 | Visual | Kad soalan 35/40 (T5 Bab 7 · 7.2 Dasar Pendidikan Kebangsaan); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -116,11 +130,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 9 – Soalan 35 – jawapan & penjelasan
+## Adegan 10 – Soalan 35 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:45 – 3:36 (51.1 s) |
+| Masa | 3:04 – 3:54 (50.3 s) |
 | Narasi | Jawapannya D! Laporan Rahman Talib, 1960, menjadi asas Akta Pelajaran 1961. Ia menetapkan bahasa Melayu sebagai bahasa pengantar pada semua peringkat. A salah kerana Ordinan 1952 terlalu awal, sebelum laporan 1960. B dan C pula datang selepas itu, pada 1979 dan 1996. Tip: ingat urutan pendidikan. Razak 1956, Rahman Talib 1960, Akta Pelajaran 1961. Satu laporan, satu undang-undang selepasnya. |
 | Visual | Pilihan D diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 7 · 7.2 Dasar Pendidikan Kebangsaan. |
 | Ilustrasi doodle | Doodle: book. |
@@ -130,11 +144,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 10 – Soalan 36 – kad soalan
+## Adegan 11 – Soalan 36 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:36 – 3:56 (19.8 s) |
+| Masa | 3:54 – 4:14 (19.3 s) |
 | Narasi | Soalan tiga puluh enam. Dasar Ekonomi Baru dilancarkan pada 1970. Antara empat pernyataan di skrin, yang manakah isu sosioekonomi ketika itu? |
 | Visual | Kad soalan 36/40 (T5 Bab 8 · 8.1 Pembentukan Dasar Ekonomi Baru); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -144,11 +158,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 11 – Soalan 36 – jawapan & penjelasan
+## Adegan 12 – Soalan 36 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:56 – 4:34 (38.0 s) |
+| Masa | 4:14 – 4:52 (37.8 s) |
 | Narasi | Jawapannya C! Kali ini, semua pernyataan betul. Pernyataan satu dan dua betul. Jurang antara bumiputera dengan bukan bumiputera, dan antara pantai timur dengan pantai barat. Pernyataan tiga dan empat pun betul. Jurang antara desa dengan bandar, serta antara negeri-negeri. Perhatikan kata sahaja di pilihan A, B dan D. Kalau semua pernyataan betul, pilihan yang menyebut sahaja pasti salah. Tip: kadang-kadang semua pernyataan betul. Jangan terlalu mencari yang salah. DEB bertujuan membasmi kemiskinan dan menyusun semula masyarakat. |
 | Visual | Pilihan C diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 8 · 8.1 Pembentukan Dasar Ekonomi Baru. |
 | Ilustrasi doodle | Doodle: coins. |
@@ -158,11 +172,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 12 – Soalan 37 – kad soalan
+## Adegan 13 – Soalan 37 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:34 – 4:58 (24.0 s) |
+| Masa | 4:52 – 5:16 (24.0 s) |
 | Narasi | Soalan tiga puluh tujuh. Maklumat berikut berkaitan dengan sebuah rancangan pembangunan. Dilancarkan oleh Tun Abdul Razak pada 20 Disember 1974, untuk menambah pendapatan rakyat dan pengeluaran makanan. Apakah rancangan tersebut? |
 | Visual | Kad soalan 37/40 (T5 Bab 8 · 8.2 Pelaksanaan Dasar Ekonomi Baru); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -172,11 +186,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 13 – Soalan 37 – jawapan & penjelasan
+## Adegan 14 – Soalan 37 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:58 – 5:47 (49.3 s) |
+| Masa | 5:16 – 6:04 (48.8 s) |
 | Narasi | Jawapannya B, Rancangan Buku Hijau! Ia dilancarkan oleh Tun Abdul Razak pada 20 Disember 1974, dengan tanaman jangka pendek, perkebunan berkelompok dan penternakan. Rancangan Briggs ialah rancangan zaman darurat, jadi tidak sesuai dengan tahun 1974. Buku Merah, pada 1961, menumpukan kemudahan asas luar bandar. Rancangan Malaysia Pertama pula ialah pelan pembangunan lima tahun, bukan rancangan tanaman dan penternakan. Tip: Buku Hijau, hijau macam tanaman, jadi tanaman dan makanan. Buku Merah, luar bandar, 1961. |
 | Visual | Pilihan B diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 8 · 8.2 Pelaksanaan Dasar Ekonomi Baru. |
 | Ilustrasi doodle | Doodle: padi. |
@@ -186,11 +200,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 14 – Soalan 38 – kad soalan
+## Adegan 15 – Soalan 38 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:47 – 6:09 (21.9 s) |
+| Masa | 6:04 – 6:27 (22.2 s) |
 | Narasi | Soalan tiga puluh lapan. Susun empat peristiwa hubungan luar kerajaan di Alam Melayu mengikut kronologi. Langkasuka, Chih-t'u dan P'an-p'an menghantar utusan ke China, dan Melaka menjalin hubungan diplomatik dengan Ryukyu. |
 | Visual | Kad soalan 38/40 (T5 Bab 9 · 9.1 Latar Belakang Dasar Luar); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -200,11 +214,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 15 – Soalan 38 – jawapan & penjelasan
+## Adegan 16 – Soalan 38 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:09 – 6:54 (45.5 s) |
+| Masa | 6:27 – 7:11 (44.2 s) |
 | Narasi | Jawapannya D! Susunan yang betul ialah R, P, Q, S. P'an-p'an menghantar utusan ke China pada 424 Masihi. Langkasuka pada 523 Masihi, dan Chih-t'u pada 608 Masihi. Akhir sekali, Kesultanan Melayu Melaka, pada abad ke-15 hingga ke-16, menjalin hubungan diplomatik dengan Ryukyu dan lain-lain. A, B dan C salah kerana susunan tiga kerajaan awal itu tidak tepat. Tip: kerajaan awal dahulu, Melaka kemudian. Hafal tiga angka: 424, 523, dan 608. |
 | Visual | Pilihan D diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 9 · 9.1 Latar Belakang Dasar Luar. |
 | Ilustrasi doodle | Doodle: ship. |
@@ -214,11 +228,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 16 – Soalan 39 – kad soalan
+## Adegan 17 – Soalan 39 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:54 – 7:13 (18.8 s) |
+| Masa | 7:11 – 7:29 (18.5 s) |
 | Narasi | Soalan tiga puluh sembilan. Malaysia mengambil bahagian dalam misi pengaman Pertubuhan Bangsa-Bangsa Bersatu. Antara empat negara di skrin, yang manakah terlibat dalam misi itu? |
 | Visual | Kad soalan 39/40 (T5 Bab 9 · 9.3 Malaysia dalam PBB); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -228,11 +242,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 17 – Soalan 39 – jawapan & penjelasan
+## Adegan 18 – Soalan 39 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:13 – 7:43 (29.6 s) |
+| Masa | 7:29 – 7:59 (29.3 s) |
 | Narasi | Jawapannya A! Pernyataan dua dan empat betul. Malaysia menyertai misi pengaman di Somalia, dan di Bosnia dan Herzegovina. Pernyataan satu dan tiga salah. Vietnam dan Afghanistan tidak disenaraikan dalam misi pengaman Malaysia. Jadi pilihan B, C dan D terus gugur. Tip: hafal senarai misi. Congo, Namibia, Bosnia, Kemboja, Somalia, Timor Leste, Ethiopia-Eritrea, dan Lubnan. |
 | Visual | Pilihan A diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 9 · 9.3 Malaysia dalam PBB. |
 | Ilustrasi doodle | Doodle: globe. |
@@ -242,11 +256,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 18 – Soalan 40 – kad soalan
+## Adegan 19 – Soalan 40 – kad soalan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:43 – 8:05 (22.1 s) |
+| Masa | 7:59 – 8:20 (21.8 s) |
 | Narasi | Soalan empat puluh. Pertikaian tuntutan bertindih ke atas Pulau Sipadan dan Pulau Ligitan, antara Malaysia dengan Indonesia, diputuskan oleh Mahkamah Antarabangsa pada 2002. Apakah iktibar daripada penyelesaian tersebut? |
 | Visual | Kad soalan 40/40 (T5 Bab 10 · 10.1 Malaysia dalam Isu Global); empat pilihan A–D; jam undur 5-4-3-2-1; isyarat "pause & cuba jawab". |
 | Ilustrasi doodle | Kad kertas koyak, bulatan huruf. |
@@ -256,11 +270,11 @@
 | Kesan bunyi | kertas, pop lembut, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 19 – Soalan 40 – jawapan & penjelasan
+## Adegan 20 – Soalan 40 – jawapan & penjelasan
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 8:05 – 8:47 (41.8 s) |
+| Masa | 8:20 – 9:02 (41.8 s) |
 | Narasi | Jawapannya C! Mahkamah Antarabangsa memutuskan Sipadan dan Ligitan milik Malaysia pada 2002, dan Malaysia menerimanya. Itu membuktikan pertikaian wajar diselesaikan secara aman melalui undang-undang. A dan D salah. Keputusan dibuat oleh mahkamah, bukan oleh kekuatan tentera atau saiz negara. B pun salah. Pertikaian tidak dibiarkan; ia diselesaikan. Tip iktibar: pilih jawapan yang aman, adil dan mengikut undang-undang. Ingat juga Pulau Batu Putih, yang diputuskan milik Singapura pada 2008, dan diterima oleh Malaysia. |
 | Visual | Pilihan C diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: T5 Bab 10 · 10.1 Malaysia dalam Isu Global. |
 | Ilustrasi doodle | Doodle: scales. |
@@ -270,11 +284,11 @@
 | Kesan bunyi | selak halaman, pop lembut, ding penekanan, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 20 – Kunci jawapan bahagian ini
+## Adegan 21 – Kunci jawapan bahagian ini
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 8:47 – 8:55 (8.0 s) |
+| Masa | 9:02 – 9:10 (8.0 s) |
 | Narasi | Itu dia soalan 33 hingga 40! Semak kunci jawapan anda, dan komen markah anda! |
 | Visual | Grid kad nombor soalan + huruf jawapan; cop "BERAPA MARKAH?". |
 | Ilustrasi doodle | Kad, cop. |
@@ -284,11 +298,11 @@
 | Kesan bunyi | kertas, tulisan tangan, pop lembut, cop/stamp |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 21 – Bahagian seterusnya
+## Adegan 22 – Bahagian seterusnya
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 8:55 – 9:03 (8.0 s) |
+| Masa | 9:10 – 9:18 (8.0 s) |
 | Narasi | Itu dia, Set 01 selesai! Tonton semula bahagian satu hingga empat, dan nantikan Set 02. Jumpa lagi! |
 | Visual | Maskot rasmi dan kad bahagian seterusnya. |
 | Ilustrasi doodle | Pelekat maskot, anak panah. |
@@ -298,41 +312,27 @@
 | Kesan bunyi | whoosh, tulisan tangan, pop lembut |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 22 – Promo 1 – produk & harga
+## Adegan 23 – Promo 1 – kandungan pakej
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 9:03 – 9:15 (12.6 s) |
-| Narasi | Mahu lebih banyak latihan Kertas 1 untuk persediaan SPM? Boleh dapatkan Pakej Kertas 1 daripada Titik Sejarah, dengan harga promosi hanya RM7.95! |
-| Visual | Soalan besar "Mahu lebih banyak latihan Kertas 1?"; produk doodle "B2 · PAKEJ KERTAS 1" (timbunan kertas, tanda semak); lencana merah "RM7.95 · HARGA PROMOSI" berdenyut. |
-| Ilustrasi doodle | Timbunan kertas, lencana harga. |
-| Teks & kata kunci di skrin | MAHU LEBIH BANYAK LATIHAN KERTAS 1? · B2 – PAKEJ KERTAS 1 · HARGA PROMOSI RM7.95 |
-| Animasi | Soalan ditulis; produk pop; harga pop & berdenyut pada "RM7.95". |
-| Transisi masuk | Sapuan pen penanda kuning dari kiri ke kanan (marker wipe). |
-| Kesan bunyi | whoosh, tulisan tangan, pop lembut, swish ringan, ding penekanan |
-| Muzik latar | Muzik lebih bertenaga. |
-
-## Adegan 23 – Promo 2 – kandungan & manfaat
-
-| Perkara | Butiran |
-|---|---|
-| Masa | 9:15 – 9:30 (15.1 s) |
-| Narasi | Mengandungi 40 fail latihan Kertas 1 untuk Tingkatan 4 dan Tingkatan 5. Sesuai untuk korang yang nak tambah latihan, uji kefahaman dan tingkatkan persediaan sebelum SPM. |
-| Visual | Cop "40 FAIL LATIHAN"; kad "TINGKATAN 4 + TINGKATAN 5 (FORMAT PENUH)"; tiga baris manfaat bertanda semak. |
+| Masa | 9:18 – 9:39 (21.0 s) |
+| Narasi | Mahu lebih banyak latihan Kertas 1 untuk persediaan SPM? Pakej Kertas 1 mengandungi enam puluh fail PDF untuk Tingkatan 4, Tingkatan 5, dan Gabungan Tingkatan 4 dan 5. Sesuai untuk tambah latihan, uji kefahaman dan tingkatkan persediaan sebelum SPM. |
+| Visual | Soalan "Mahu lebih banyak latihan?"; cop "60 FAIL PDF"; tiga kad T4 / T5 / Gabungan; tiga manfaat bertanda semak. |
 | Ilustrasi doodle | Cop, kad, tanda semak. |
-| Teks & kata kunci di skrin | 40 FAIL LATIHAN · TINGKATAN 4 + TINGKATAN 5 (FORMAT PENUH) · TAMBAH LATIHAN · UJI KEFAHAMAN · TINGKAT PERSEDIAAN SPM |
-| Animasi | Cop dihentak; kad pop; manfaat muncul satu demi satu. |
-| Transisi masuk | Helaian kertas baharu meluncur masuk dari kanan (paper slide). |
-| Kesan bunyi | kertas, cop/stamp, pop lembut, swish ringan |
+| Teks & kata kunci di skrin | 60 FAIL PDF · TINGKATAN 4 · TINGKATAN 5 · GABUNGAN T4 + T5 · TAMBAH LATIHAN · UJI KEFAHAMAN · TINGKAT PERSEDIAAN SPM |
+| Animasi | Soalan ditulis; cop dihentak; kad meluncur; manfaat muncul. |
+| Transisi masuk | Sapuan pen penanda kuning dari kiri ke kanan (marker wipe). |
+| Kesan bunyi | whoosh, tulisan tangan, cop/stamp, swish ringan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
-## Adegan 24 – Promo 3 – ajakan beli
+## Adegan 24 – Promo 2 – ajakan beli
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 9:30 – 9:36 (5.4 s) |
-| Narasi | Berminat? PM kami di TikTok untuk dapatkan bahan latihan! |
-| Visual | Kad besar "NAK BELI? PM DI TIKTOK" dengan anak panah; maskot; produk kecil + "RM7.95". |
+| Masa | 9:39 – 9:47 (8.2 s) |
+| Narasi | Berminat? PM kami di TikTok untuk dapatkan Pakej Kertas 1, hanya RM7.95! |
+| Visual | Kad besar "NAK BELI? PM DI TIKTOK"; anak panah; maskot; produk kecil + "RM7.95". |
 | Ilustrasi doodle | Anak panah, maskot, produk kecil. |
 | Teks & kata kunci di skrin | NAK BELI? PM DI TIKTOK · B2 PAKEJ KERTAS 1 · RM7.95 |
 | Animasi | Kad naik; anak panah dilukis; maskot pop; harga berdenyut. |
@@ -344,7 +344,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 9:36 – 9:40 (4.6 s) |
+| Masa | 9:47 – 9:52 (4.6 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin, latar sinar kuning. |
 | Ilustrasi doodle | — |
