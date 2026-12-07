@@ -23,10 +23,10 @@ ${D.R.rect(20, 360, 170, 110, { fill: RED, strokeWidth: 5 })}
 const midPromo = () => ({
   id: 'promo-mid', bg: 'grid', transition: 'paper', chrome: false, ...tight,
   lines: [
-    Li('Sebelum kita mula, ada Pakej Kertas 1 daripada Titik Sejarah!'),
+    Li('Sebelum soalan pertama, ada Pakej Kertas 1 daripada Titik Sejarah!'),
     Li('Enam puluh fail PDF, merangkumi Tingkatan 4, Tingkatan 5, dan Gabungan Tingkatan 4 dan 5.', 'Enam puluh fail pi di ef, merangkumi Tingkatan 4, Tingkatan 5, dan Gabungan Tingkatan 4 dan 5.'),
     Li('Harga promosi hanya RM7.95!', 'Harga promosi hanya tujuh ringgit sembilan puluh lima sen!'),
-    Li('Okay, sekarang kita kembali ke latihan!'),
+    Li('Okay, jom terus ke soalan pertama!'),
   ],
   board: { name: 'Promo ringkas – Pakej Kertas 1', visual: 'Produk doodle "B2 · PAKEJ KERTAS 1"; cop "60 FAIL PDF"; tiga kad "TINGKATAN 4", "TINGKATAN 5", "GABUNGAN T4 + T5"; lencana merah "RM7.95"; cop "JOM LATIHAN!".', doodle: 'Timbunan kertas, kad, lencana harga, cop.', text: 'PAKEJ KERTAS 1 · 60 FAIL PDF · TINGKATAN 4 · TINGKATAN 5 · GABUNGAN T4 + T5 · RM7.95', anim: 'Produk pop; cop 60 dihentak; tiga kad meluncur mengikut sebutan; harga pop & berdenyut; cop "JOM LATIHAN!" menutup.', music: 'Sedikit lebih bertenaga.' },
   draw(S, { D }) {
@@ -37,7 +37,7 @@ const midPromo = () => ({
       S.card(`<div style="display:flex;align-items:center;gap:16px"><div style="width:60px;flex:none">${D.check()}</div><div class="t-h3" style="font-size:${i === 2 ? 46 : 52}px;white-space:nowrap">${t}</div></div>`, { notape: true, color: i === 2 ? 'gold' : '', anim: 'slideL', x: 50, y: 850 + i * 115, w: 650, at: 1, d: 1.2 + d, pad: '8px 20px' });
     });
     S.add(`<div style="width:100%;height:100%;border-radius:50%;background:${RED};border:10px solid ${NAVY};display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);box-shadow:8px 9px 0 ${NAVY}"><div style="font-family:Marker;font-size:30px;color:#F3EBDD">HARGA PROMOSI</div><div style="font-family:Marker;font-size:76px;color:${GOLD};line-height:1.05">RM7.95</div></div>`, { anim: 'pop', x: 730, y: 880, w: 310, h: 310, at: 2, d: 1.9, pulse: [{ at: 2, d: 2.8 }], sfx: 'ding' });
-    S.stamp('JOM LATIHAN!', { x: 160, y: 1235, w: 760, at: 3, d: 0.5, fs: 66, style: 'text-align:center;white-space:nowrap' });
+    S.stamp('JOM SOALAN 1!', { x: 160, y: 1235, w: 760, at: 3, d: 0.5, fs: 66, style: 'text-align:center;white-space:nowrap' });
   },
 });
 
@@ -83,7 +83,7 @@ export function introScenes({ set, ep, a, b, pack }) {
       },
     },
   ];
-  if (pack) sc.splice(2, 0, midPromo());
+  if (pack) sc.push(midPromo());   // original intro (hook ➜ series ➜ jom mula) stays intact; promo follows, then Soalan 1
   return sc;
 }
 
