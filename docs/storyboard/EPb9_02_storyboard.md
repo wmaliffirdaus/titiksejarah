@@ -1,6 +1,6 @@
 # Storyboard – Episod b9_02: Usaha Rundingan Kemerdekaan
 
-> Fail: `output/02_Bab9_Subtopik_9.1.mp4` · Tempoh sebenar: **3:19** (199.3 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/02_Bab9_Subtopik_9.1.mp4` · Tempoh sebenar: **3:24** (204.9 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
@@ -8,7 +8,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:00 – 0:08 (8.4 s) |
+| Masa | 0:00 – 0:07 (7.0 s) |
 | Narasi | Tunku mahu ke London. Tetapi beliau pilih kapal laut, bukan kapal terbang! Kenapa? Jom teka! |
 | Visual | Frame pertama lengkap: tajuk "KAPAL LAUT?"; kapal besar; kapal terbang dipangkah; tanda soal. |
 | Ilustrasi doodle | Kapal, kapal terbang, pangkah, tanda soal. |
@@ -22,7 +22,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:08 – 0:14 (5.7 s) |
+| Masa | 0:07 – 0:12 (5.7 s) |
 | Narasi | Subtopik 9.1: Usaha rundingan kemerdekaan. |
 | Visual | Pil "SUBTOPIK 9.1"; tajuk; kapal. |
 | Ilustrasi doodle | Kapal. |
@@ -36,7 +36,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:14 – 0:33 (19.8 s) |
+| Masa | 0:12 – 0:34 (22.0 s) |
 | Narasi | Apa yang mendorong rundingan? Pertama, selepas Perang Dunia Kedua, Mesir, India, Burma dan Filipina mencapai kemerdekaan. Kedua, British berjanji membantu kita berkerajaan sendiri. Ketiga, PRU 1955 menjadi asas perlembagaan. |
 | Visual | Tiga kad bernombor. |
 | Ilustrasi doodle | Kad bernombor. |
@@ -50,7 +50,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:33 – 0:52 (19.0 s) |
+| Masa | 0:34 – 0:54 (19.7 s) |
 | Narasi | Rombongan ke London ada dua pihak. Wakil Raja-raja Melayu: Menteri Besar Perak, Selangor, Johor dan Kelantan. Wakil Perikatan: Tunku, Razak, H.S. Lee dan Dr. Ismail. Semua kaum menyokong, termasuk Parti Rakyat dan Parti Negara! |
 | Visual | Dua lajur: Raja-raja Melayu (4 Menteri Besar) dan Perikatan (4 tokoh); cop "SEMUA KAUM SOKONG". |
 | Ilustrasi doodle | Kad, cop. |
@@ -64,7 +64,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:52 – 1:12 (19.4 s) |
+| Masa | 0:54 – 1:14 (20.5 s) |
 | Narasi | 1 Januari 1956, kapal M.V. Asia berlepas dari Tanjung Pagar, Singapura. Kira-kira 10 ribu orang menghantar! Rombongan singgah di Karachi, kemudian naik kapal terbang, dan tiba di London pada 14 Januari. |
 | Visual | Laluan bertitik tiga hentian: Singapura 1 Jan, Karachi, London 14 Jan; kapal dan kapal terbang. |
 | Ilustrasi doodle | Laluan, kapal, kapal terbang, pil tarikh. |
@@ -78,7 +78,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:12 – 1:22 (9.9 s) |
+| Masa | 1:14 – 1:25 (10.4 s) |
 | Narasi | Kenapa kapal laut? Supaya masa pelayaran digunakan untuk berbincang dengan wakil Raja-raja, dan menyusun strategi bersama! |
 | Visual | Kad besar "KAPAL LAUT = RUANG BERBINCANG"; mentol; kapal. |
 | Ilustrasi doodle | Mentol, kapal. |
@@ -92,7 +92,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:22 – 1:48 (26.7 s) |
+| Masa | 1:25 – 1:53 (28.2 s) |
 | Narasi | Rundingan di Lancaster House, London, dari 18 Januari hingga 6 Februari 1956. Tunku mahu kerajaan sendiri serta-merta, dan merdeka tahun hadapan. British mahu Perjanjian Pertahanan dan ganti rugi pegawai. Tanah Melayu mahu menteri tempatan, dan merdeka tidak lewat 31 Ogos 1957. |
 | Visual | Pil tarikh; dua kad British vs Tanah Melayu; cop "DISEPAKATI". |
 | Ilustrasi doodle | Pil, kad, cop. |
@@ -106,7 +106,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:48 – 2:03 (14.4 s) |
+| Masa | 1:53 – 2:07 (13.6 s) |
 | Narasi | Hasilnya, 8 Februari 1956, Perjanjian Kemerdekaan Tanah Melayu! British bersetuju memberi kemerdekaan, dan sama-sama membentuk Suruhanjaya Perlembagaan. |
 | Visual | Skrol "PERJANJIAN KEMERDEKAAN 8 FEB 1956"; lencana tarikh; cop. |
 | Ilustrasi doodle | Skrol, lencana. |
@@ -120,7 +120,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:03 – 2:25 (21.8 s) |
+| Masa | 2:07 – 2:29 (22.4 s) |
 | Narasi | Pada 20 Februari 1956, rombongan tiba di Batu Berendam, Melaka. Lebih kurang 100 ribu orang berhimpun di Padang Banda Hilir! Tunku umumkan merdeka pada 31 Ogos 1957. Rakyat melaungkan "Merdeka!" bergemuruh. |
 | Visual | Pil tarikh; kad "100 RIBU"; cop "MERDEKA!"; memorial. |
 | Ilustrasi doodle | Pil, kaunter, cop, istana kecil. |
@@ -134,7 +134,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:25 – 2:39 (14.2 s) |
+| Masa | 2:29 – 2:45 (15.4 s) |
 | Narasi | Tahukah anda? Tarikh 31 Ogos 1957 ditentukan selepas Tunku meminta pandangan ulama besar, Sheikh Abdullah Fahim, dari Kepala Batas, Pulau Pinang. |
 | Visual | Kad "TAHUKAH ANDA?" dengan bulan sabit/mentol; tarikh 31 Ogos 1957. |
 | Ilustrasi doodle | Mentol, lencana. |
@@ -148,7 +148,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:39 – 2:51 (12.6 s) |
+| Masa | 2:45 – 2:57 (12.6 s) |
 | Narasi | Kuiz mini! Soalan satu: Di manakah rundingan kemerdekaan diadakan di London? Jawapannya: Lancaster House! |
 | Visual | Kad soalan kertas koyak; tiga pilihan A/B/C; jam undur 3-2-1; tanda semak pada jawapan betul; cop JAWAPAN. |
 | Ilustrasi doodle | Undur masa, tanda semak, cop. |
@@ -162,7 +162,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:51 – 3:07 (15.8 s) |
+| Masa | 2:57 – 3:14 (16.6 s) |
 | Narasi | Soalan dua: Bilakah Perjanjian Kemerdekaan Tanah Melayu ditandatangani? Jawapannya: 8 Februari 1956! Berapa markah anda? |
 | Visual | Kad soalan kertas koyak; tiga pilihan A/B/C; jam undur 3-2-1; tanda semak pada jawapan betul; cop JAWAPAN. |
 | Ilustrasi doodle | Undur masa, tanda semak, cop. |
@@ -176,7 +176,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:07 – 3:14 (6.9 s) |
+| Masa | 3:14 – 3:20 (6.0 s) |
 | Narasi | Seterusnya: siapa yang menulis perlembagaan? Kenali Suruhanjaya Reid! |
 | Visual | Maskot dan kad episod seterusnya. |
 | Ilustrasi doodle | Pelekat maskot. |
@@ -190,7 +190,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:14 – 3:19 (4.6 s) |
+| Masa | 3:20 – 3:24 (4.6 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin, latar sinar kuning. |
 | Ilustrasi doodle | — |

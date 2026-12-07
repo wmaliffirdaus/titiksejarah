@@ -1,6 +1,6 @@
 # Storyboard – Episod b9_06: Perlembagaan 1957 – Apa Yang Kita Perlu Ingat?
 
-> Fail: `output/06_Bab9_Ulang_Kaji.mp4` · Tempoh sebenar: **2:21** (141.3 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/06_Bab9_Ulang_Kaji.mp4` · Tempoh sebenar: **2:21** (141.7 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
@@ -8,7 +8,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:00 – 0:06 (6.3 s) |
+| Masa | 0:00 – 0:05 (5.6 s) |
 | Narasi | Ada ujian Sejarah? Jom ulang kaji seluruh Bab 9 dalam satu video! |
 | Visual | Frame pertama lengkap: tajuk "Ujian Sejarah?", skrol & buku "BAB 9"; cop "ULANG KAJI BAB 9". |
 | Ilustrasi doodle | Skrol, buku, cop. |
@@ -22,7 +22,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:06 – 0:23 (17.0 s) |
+| Masa | 0:05 – 0:23 (18.3 s) |
 | Narasi | Sembilan titik satu: rombongan Tunku belayar dari Singapura, 1 Januari 1956. Rundingan di Lancaster House, dan Perjanjian Kemerdekaan pada 8 Februari 1956. |
 | Visual | Pil 9.1; dua kad. |
 | Ilustrasi doodle | Kad. |
@@ -36,7 +36,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:23 – 0:35 (12.4 s) |
+| Masa | 0:23 – 0:36 (12.9 s) |
 | Narasi | Sembilan titik dua: Suruhanjaya Reid, lima anggota dari Britain, Australia, India dan Pakistan. Tujuh terma rujukan, dan 118 perjumpaan. |
 | Visual | Pil 9.2; dua kad. |
 | Ilustrasi doodle | Kad. |
@@ -50,7 +50,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:35 – 0:53 (18.2 s) |
+| Masa | 0:36 – 0:57 (20.8 s) |
 | Narasi | Sembilan titik tiga: 131 memorandum. Draf ada jus soli. Rombongan kedua ke London 9 Mei 1957, dan perlembagaan berkuat kuasa 31 Ogos 1957. |
 | Visual | Pil 9.3; dua kad. |
 | Ilustrasi doodle | Kad. |
@@ -64,7 +64,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:53 – 1:09 (15.9 s) |
+| Masa | 0:57 – 1:12 (15.3 s) |
 | Narasi | Sembilan titik empat: Perjanjian Persekutuan, 5 Ogos 1957, di King's House. Lima inti pati: raja, kewarganegaraan, kedudukan istimewa, Islam dan bahasa Melayu. |
 | Visual | Pil 9.4; dua kad. |
 | Ilustrasi doodle | Kad. |
@@ -78,7 +78,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:09 – 1:27 (17.5 s) |
+| Masa | 1:12 – 1:29 (16.2 s) |
 | Narasi | Perkara wajib ingat! Perkara 3: agama Islam. Perkara 152: bahasa kebangsaan. Perkara 153: kedudukan istimewa orang Melayu. Dan Perkara 32: Yang di-Pertuan Agong! |
 | Visual | Empat kad perkara dengan makna. |
 | Ilustrasi doodle | Kad. |
@@ -92,7 +92,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:27 – 1:38 (11.1 s) |
+| Masa | 1:29 – 1:40 (11.4 s) |
 | Narasi | Kuiz! Soalan satu: Siapakah pengerusi Suruhanjaya Reid? Jawapannya: Lord Reid! |
 | Visual | Format kuiz. |
 | Ilustrasi doodle | Undur masa, tanda semak. |
@@ -106,7 +106,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:38 – 1:52 (13.8 s) |
+| Masa | 1:40 – 1:53 (13.3 s) |
 | Narasi | Soalan dua: Bilakah Perjanjian Persekutuan Tanah Melayu ditandatangani? Jawapannya: 5 Ogos 1957! |
 | Visual | Format kuiz. |
 | Ilustrasi doodle | Undur masa, tanda semak. |
@@ -120,7 +120,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:52 – 2:06 (14.7 s) |
+| Masa | 1:53 – 2:08 (14.5 s) |
 | Narasi | Soalan tiga: Perkara berapakah yang menjaga kedudukan istimewa orang Melayu? Jawapannya: Perkara 153! Berapa markah anda? |
 | Visual | Format kuiz. |
 | Ilustrasi doodle | Undur masa, tanda semak. |
@@ -134,7 +134,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:06 – 2:16 (9.9 s) |
+| Masa | 2:08 – 2:17 (8.9 s) |
 | Narasi | Tonton semula Episod 1 hingga 5 untuk faham lebih mendalam. Terima kasih kerana belajar bersama Titik Sejarah! |
 | Visual | Maskot rasmi besar; lima kad episod; "Terima kasih!". |
 | Ilustrasi doodle | Pelekat maskot, pil episod, bintang. |
@@ -148,7 +148,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:16 – 2:21 (4.6 s) |
+| Masa | 2:17 – 2:21 (4.6 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin, latar sinar kuning. |
 | Ilustrasi doodle | — |

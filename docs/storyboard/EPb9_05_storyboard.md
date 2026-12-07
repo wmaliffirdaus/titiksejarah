@@ -8,7 +8,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:00 – 0:06 (6.2 s) |
+| Masa | 0:00 – 0:05 (5.4 s) |
 | Narasi | Lima perkara penting dalam satu perjanjian! Boleh anda sebut semuanya? |
 | Visual | Frame pertama lengkap: angka besar "5"; lima ikon (mahkota, kad, bintang, buku, bulan sabit/mentol); tanda soal. |
 | Ilustrasi doodle | Mahkota, bintang, buku, mentol, tanda soal. |
@@ -22,7 +22,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:06 – 0:12 (6.2 s) |
+| Masa | 0:05 – 0:11 (6.3 s) |
 | Narasi | Subtopik 9.4: Perjanjian Persekutuan Tanah Melayu. |
 | Visual | Pil "SUBTOPIK 9.4"; tajuk; skrol. |
 | Ilustrasi doodle | Skrol. |
@@ -36,7 +36,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:12 – 0:31 (19.6 s) |
+| Masa | 0:11 – 0:30 (18.8 s) |
 | Narasi | Perjanjian ditandatangani pada 5 Ogos 1957, di King's House, Kuala Lumpur. Antara Raja-raja Melayu dengan Sir Donald MacGillivray, bagi pihak Queen Elizabeth II. Ia menjadi asas perlembagaan 1957! |
 | Visual | Lencana 5 OGOS 1957; kad tempat; dua pihak bersalaman (kad); cop "ASAS PERLEMBAGAAN". |
 | Ilustrasi doodle | Lencana, kad, cop. |
@@ -50,7 +50,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:31 – 0:56 (24.7 s) |
+| Masa | 0:30 – 0:57 (26.4 s) |
 | Narasi | Inti pati satu: Raja Berperlembagaan dan Demokrasi Berparlimen. Seorang raja dipilih sebagai Yang di-Pertuan Agong setiap lima tahun, di bawah Perkara 32. Inti pati dua: kewarganegaraan. Yang lahir pada atau selepas Hari Merdeka menjadi warganegara, melalui tiga cara: Perkara 14, 15 dan 19. |
 | Visual | Dua kad besar bernombor; mahkota; tiga lencana (14, 15, 19). |
 | Ilustrasi doodle | Kad, mahkota, lencana. |
@@ -64,7 +64,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:56 – 1:21 (24.7 s) |
+| Masa | 0:57 – 1:23 (26.1 s) |
 | Narasi | Tiga: kedudukan istimewa orang Melayu dan kepentingan sah kaum lain, Perkara 153. Empat: Islam agama Persekutuan, tetapi agama lain boleh diamalkan dengan aman, Perkara 3. Lima: bahasa Melayu ialah bahasa kebangsaan, Perkara 152. Bahasa lain tidak dilarang untuk diajar atau dipelajari. |
 | Visual | Tiga kad bernombor dengan Perkara; cop "PERKARA 3 · 152 · 153". |
 | Ilustrasi doodle | Kad, cop. |
@@ -78,7 +78,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:21 – 1:32 (11.4 s) |
+| Masa | 1:23 – 1:33 (10.3 s) |
 | Narasi | Ingat! Perjanjian ini mencerminkan permuafakatan dan tolak ansur pelbagai pihak. Sebagai warganegara, kita junjung keluhuran perlembagaan! |
 | Visual | Kad "INGAT!" dengan dua nilai; bintang. |
 | Ilustrasi doodle | Kad, bintang. |
@@ -92,7 +92,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:32 – 1:47 (14.4 s) |
+| Masa | 1:33 – 1:47 (13.8 s) |
 | Narasi | Kuiz mini! Soalan satu: Perkara berapakah yang menyatakan bahasa Melayu bahasa kebangsaan? Jawapannya: Perkara 152! |
 | Visual | Kad soalan kertas koyak; tiga pilihan A/B/C; jam undur 3-2-1; tanda semak pada jawapan betul; cop JAWAPAN. |
 | Ilustrasi doodle | Undur masa, tanda semak, cop. |
@@ -106,7 +106,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:47 – 2:00 (13.0 s) |
+| Masa | 1:47 – 2:00 (13.1 s) |
 | Narasi | Soalan dua: Berapa tahun tempoh seorang Yang di-Pertuan Agong dipilih? Jawapannya: Lima tahun! Berapa markah anda? |
 | Visual | Kad soalan kertas koyak; tiga pilihan A/B/C; jam undur 3-2-1; tanda semak pada jawapan betul; cop JAWAPAN. |
 | Ilustrasi doodle | Undur masa, tanda semak, cop. |
@@ -120,7 +120,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:00 – 2:06 (6.4 s) |
+| Masa | 2:00 – 2:06 (6.3 s) |
 | Narasi | Seterusnya: Ulang kaji seluruh Bab 9. Jangan terlepas! |
 | Visual | Maskot dan kad episod seterusnya. |
 | Ilustrasi doodle | Pelekat maskot. |

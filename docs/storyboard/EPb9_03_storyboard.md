@@ -1,6 +1,6 @@
 # Storyboard – Episod b9_03: Peranan Suruhanjaya Perlembagaan (Suruhanjaya Reid)
 
-> Fail: `output/03_Bab9_Subtopik_9.2.mp4` · Tempoh sebenar: **2:36** (156.5 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/03_Bab9_Subtopik_9.2.mp4` · Tempoh sebenar: **2:39** (159.6 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
@@ -8,7 +8,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:00 – 0:07 (7.2 s) |
+| Masa | 0:00 – 0:07 (7.5 s) |
 | Narasi | Perlembagaan negara kita ditulis oleh lima orang asing! Betul ke? Jom kenali mereka! |
 | Visual | Frame pertama lengkap: tajuk "5 ORANG ASING?"; lima siluet berbaris; skrol; tanda soal. |
 | Ilustrasi doodle | Lima watak, skrol, tanda soal. |
@@ -22,7 +22,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:07 – 0:14 (7.4 s) |
+| Masa | 0:07 – 0:14 (6.6 s) |
 | Narasi | Subtopik 9.2: Peranan Suruhanjaya Perlembagaan Persekutuan Tanah Melayu. |
 | Visual | Pil "SUBTOPIK 9.2"; tajuk; skrol. |
 | Ilustrasi doodle | Skrol. |
@@ -36,7 +36,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:14 – 0:35 (20.7 s) |
+| Masa | 0:14 – 0:38 (24.1 s) |
 | Narasi | Selepas rundingan di London, pada 8 Mac 1956, British mengumumkan Suruhanjaya Reid, dengan persetujuan Raja-raja Melayu. Suruhanjaya ini mula bertugas pada akhir Jun 1956, untuk merangka perlembagaan Persekutuan yang merdeka. |
 | Visual | Dua lencana tarikh (8 Mac 1956, Jun 1956) dengan kad penerangan. |
 | Ilustrasi doodle | Lencana, kad, skrol. |
@@ -50,7 +50,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:35 – 0:56 (20.8 s) |
+| Masa | 0:38 – 0:58 (20.2 s) |
 | Narasi | Ada lima anggota. Lord Reid dari Britain ialah pengerusi. Bersamanya, Sir William Ivor Jennings dari Britain, dan Sir William McKell dari Australia. Dua lagi: Hakim B. Malik dari India, dan Hakim Abdul Hamid dari Pakistan. Mereka pakar undang-undang dan sistem Komanwel. |
 | Visual | Lima kad nama dengan negara; pengerusi diserlahkan (emas); cop "KOMANWEL". |
 | Ilustrasi doodle | Kad, cop. |
@@ -64,7 +64,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:56 – 1:20 (23.9 s) |
+| Masa | 0:58 – 1:23 (25.0 s) |
 | Narasi | Terma rujukan ada tujuh. Satu: Mencadangkan perlembagaan bagi negara bebas, berkerajaan sendiri dalam Komanwel, dengan Demokrasi Berparlimen dua dewan. Dua: memeriksa kedudukan Ratu England dan Raja-raja Melayu. Tiga: kerajaan pusat yang kuat, negeri ada autonomi. Empat: melindungi Raja Berperlembagaan. |
 | Visual | Empat kad bernombor. |
 | Ilustrasi doodle | Kad bernombor. |
@@ -78,7 +78,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:20 – 1:37 (17.5 s) |
+| Masa | 1:23 – 1:41 (17.9 s) |
 | Narasi | Lima: mencadangkan jawatan ketua negara, Yang di-Pertuan Besar, kemudian dikenali sebagai Yang di-Pertuan Agong. Enam: satu bentuk kewarganegaraan. Tujuh: menjaga kedudukan istimewa orang Melayu dan kepentingan sah kaum lain. |
 | Visual | Tiga kad bernombor; mahkota. |
 | Ilustrasi doodle | Kad bernombor, mahkota. |
@@ -92,7 +92,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:37 – 1:59 (21.8 s) |
+| Masa | 1:41 – 2:03 (22.3 s) |
 | Narasi | Bagaimana mereka bekerja? Satu: minta cadangan penduduk, secara bertulis atau lisan, dan teliti memorandum. Dua: melawat negeri, bertemu Raja-raja, Menteri Besar dan Penasihat British. Tiga: 118 perjumpaan, Jun hingga Oktober 1956! |
 | Visual | Tiga kad bernombor; kaunter 118; mentol. |
 | Ilustrasi doodle | Kad, kaunter. |
@@ -106,7 +106,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:59 – 2:11 (12.3 s) |
+| Masa | 2:03 – 2:15 (11.6 s) |
 | Narasi | Kuiz mini! Soalan satu: Siapakah pengerusi Suruhanjaya Reid? Jawapannya: Lord Reid, dari Britain! |
 | Visual | Kad soalan kertas koyak; tiga pilihan A/B/C; jam undur 3-2-1; tanda semak pada jawapan betul; cop JAWAPAN. |
 | Ilustrasi doodle | Undur masa, tanda semak, cop. |
@@ -120,7 +120,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:11 – 2:24 (12.5 s) |
+| Masa | 2:15 – 2:27 (12.0 s) |
 | Narasi | Soalan dua: Berapakah bilangan terma rujukan Suruhanjaya Reid? Jawapannya: Tujuh! Berapa markah anda? |
 | Visual | Kad soalan kertas koyak; tiga pilihan A/B/C; jam undur 3-2-1; tanda semak pada jawapan betul; cop JAWAPAN. |
 | Ilustrasi doodle | Undur masa, tanda semak, cop. |
@@ -134,7 +134,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:24 – 2:31 (7.9 s) |
+| Masa | 2:27 – 2:34 (7.7 s) |
 | Narasi | Seterusnya: 131 memorandum, dan langkah-langkah menggubal perlembagaan! |
 | Visual | Maskot dan kad episod seterusnya. |
 | Ilustrasi doodle | Pelekat maskot. |
@@ -148,7 +148,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:31 – 2:36 (4.6 s) |
+| Masa | 2:34 – 2:39 (4.6 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin, latar sinar kuning. |
 | Ilustrasi doodle | — |

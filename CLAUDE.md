@@ -82,6 +82,11 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   8.4 Kabinet Pertama. Lengths: 01 1:27 · 02 2:24 · 03 2:22 · 04 1:57 · 05 1:38 · 06 2:18. QC pass (EP4 audio −0.3 dB for ≤ −1 dBTP).
   ~8.1k ElevenLabs characters; the key still worked on 2026-12-01. Covers b8_01…b8_06, captions in docs/Bab8_Thumbnail_Caption.md.
   NEXT: Chapter 9 Perlembagaan Persekutuan Tanah Melayu 1957 (p.214, online 222; Drive notes "Nota T4 – Bab 09", id 19SEZJsKdLfa7y6gc55Kg0nzQDjHoUf1M).
+- **Chapter 9 (Form 4) – Perlembagaan Persekutuan Tanah Melayu 1957 DONE (2026-12-07)** — 6 episodes `episodes/epb9_01.js`…`epb9_06.js`
+  (+ `episodes/b9lib.js` plane doodle). Subtopics (textbook p.216–225, online 224–233): 9.1 Usaha Rundingan Kemerdekaan · 9.2 Peranan Suruhanjaya
+  Perlembagaan · 9.3 Langkah Penggubalan · 9.4 Perjanjian Persekutuan Tanah Melayu (5 inti pati). Lengths: 01 1:31 · 02 3:24 · 03 2:39 · 04 2:42 ·
+  05 2:11 · 06 2:21. QC: −14.4…−14.6 LUFS, peak ≤ −1.1 dBFS. Textbook wording used (118 perjumpaan Jun–Okt 1956; 131 memorandum; Perkara 3/14/15/19/32/152/153).
+  Covers b9_01…b9_06, captions docs/Bab9_Thumbnail_Caption.md. NEXT: Chapter 10 (p.232, online 240) or Chapter 3 — ask user for ElevenLabs balance first.
 - **SERI BARU: "Titik Sejarah – Episod Latihan Kertas 1" (2026-12-06)** — Set 01 = `T5_Paper1_Set01_Questions.pdf` + `..._AnswerScheme.pdf` (Drive folder
   `1--VJy_yVHZ1MoZjtIgzPdAB4VqF7kQUC`; "Set 1" there = `T5_Paper1_Set01`; GAB_ sets start at 11). 40 soalan → 5 bahagian × 8 soalan, ~8 min each.
   Format: per soalan 2 babak (kad soalan + masa berfikir 6 s ➜ jawapan, pangkah pilihan salah ikut penerangan, kad "Kenapa?" + "Tip SPM").
