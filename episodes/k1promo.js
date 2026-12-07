@@ -34,10 +34,10 @@ const midPromo = () => ({
     S.svg(productSvg(D), { anim: 'pop', x: 40, y: 400, w: 470, at: 0, d: 0.5 });
     S.stamp('60 FAIL PDF', { x: 520, y: 500, w: 520, at: 1, d: 0.1, fs: 74, style: 'text-align:center;white-space:nowrap' });
     [['TINGKATAN 4', 0.2], ['TINGKATAN 5', 1.9], ['GABUNGAN T4 + T5', 3.9]].forEach(([t, d], i) => {
-      S.card(`<div style="display:flex;align-items:center;gap:16px"><div style="width:60px;flex:none">${D.check()}</div><div class="t-h3" style="font-size:${i === 2 ? 46 : 52}px;white-space:nowrap">${t}</div></div>`, { notape: true, color: i === 2 ? 'gold' : '', anim: 'slideL', x: 50, y: 960 + i * 130, w: 700, at: 1, d: 1.2 + d, pad: '8px 20px' });
+      S.card(`<div style="display:flex;align-items:center;gap:16px"><div style="width:60px;flex:none">${D.check()}</div><div class="t-h3" style="font-size:${i === 2 ? 46 : 52}px;white-space:nowrap">${t}</div></div>`, { notape: true, color: i === 2 ? 'gold' : '', anim: 'slideL', x: 50, y: 850 + i * 115, w: 650, at: 1, d: 1.2 + d, pad: '8px 20px' });
     });
-    S.add(`<div style="width:100%;height:100%;border-radius:50%;background:${RED};border:10px solid ${NAVY};display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);box-shadow:8px 9px 0 ${NAVY}"><div style="font-family:Marker;font-size:30px;color:#F3EBDD">HARGA PROMOSI</div><div style="font-family:Marker;font-size:76px;color:${GOLD};line-height:1.05">RM7.95</div></div>`, { anim: 'pop', x: 730, y: 930, w: 310, h: 310, at: 2, d: 1.9, pulse: [{ at: 2, d: 2.8 }], sfx: 'ding' });
-    S.stamp('JOM LATIHAN!', { x: 160, y: 1290 - 20, w: 760, at: 3, d: 0.5, fs: 66, style: 'text-align:center;white-space:nowrap' });
+    S.add(`<div style="width:100%;height:100%;border-radius:50%;background:${RED};border:10px solid ${NAVY};display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);box-shadow:8px 9px 0 ${NAVY}"><div style="font-family:Marker;font-size:30px;color:#F3EBDD">HARGA PROMOSI</div><div style="font-family:Marker;font-size:76px;color:${GOLD};line-height:1.05">RM7.95</div></div>`, { anim: 'pop', x: 730, y: 880, w: 310, h: 310, at: 2, d: 1.9, pulse: [{ at: 2, d: 2.8 }], sfx: 'ding' });
+    S.stamp('JOM LATIHAN!', { x: 160, y: 1235, w: 760, at: 3, d: 0.5, fs: 66, style: 'text-align:center;white-space:nowrap' });
   },
 });
 
