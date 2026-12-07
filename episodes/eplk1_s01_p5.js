@@ -2,7 +2,7 @@
 import { makeEpisode } from './k1lib.js';
 import qs from './k1set01_data5.js';
 export default makeEpisode({
-  set: 1, ep: 5,
+  set: 1, ep: 5, pack: true,
   id: 'lk1_s01_p5', file: 'LK1_Set01_Bahagian5_Soalan_33-40',
   title: 'Latihan Kertas 1 · Set 01 · Soalan 33–40',
   music: { key: 60, bpm: 100, variant: 1 },

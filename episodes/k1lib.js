@@ -70,7 +70,7 @@ function qScene(q, ctx) {
   const first = ctx.first;
   let g = null;
   for (const cap of [1.4, 1.3, 1.2, 1.1, 1.0, 0.92, 0.85, 0.78, 0.72, 0.66]) { g = layoutQ(q, cap); if (g.end <= BOTTOM) break; }
-  const lines = [{ text: q.say.q, pause: ctx.think }];
+  const lines = [{ ...(typeof spk(q.say.q) === 'string' ? { text: q.say.q } : spk(q.say.q)), pause: ctx.think }];
   const st = first ? { anim: 'none', at: 'start', d: -0.35 } : null;
   return {
     id: `q${q.n}`, bg: ctx.n % 2 ? 'grid' : 'dots', transition: first ? undefined : 'paper', chrome: true,
@@ -104,6 +104,9 @@ function layoutA(q, cap, tipLine) {
   g.end = y;
   return g;
 }
+// spoken forms for names with apostrophes (screen/subtitles keep the textbook spelling; same word count -> word-synced captions)
+const PHON = [[/P'an-p'an/g, 'Pan-pan'], [/Chih-t'u/g, 'Chi-tu'], [/Mu'adzam/g, 'Muadzam']];
+const spk = (t) => { let o = t; for (const [re, r] of PHON) o = o.replace(re, r); return o === t ? t : { text: t, say: o }; };
 function aScene(q, ctx) {
   const lns = q.say.a;
   const tipLine = Math.max(0, lns.findIndex((l) => l.tip));
@@ -111,7 +114,7 @@ function aScene(q, ctx) {
   for (const cap of [1.35, 1.25, 1.15, 1.05, 1.0, 0.92, 0.85, 0.78, 0.72, 0.66]) { g = layoutA(q, cap, tipLine); if (g.end <= BOTTOM) break; }
   return {
     id: `a${q.n}`, bg: ctx.n % 2 ? 'dots' : 'grid', transition: 'flip', chrome: true,
-    lines: lns.map((l) => l.t),
+    lines: lns.map((l) => spk(l.t)),
     board: { name: `Soalan ${q.n} – jawapan & penjelasan`, visual: `Pilihan ${LET[q.ans]} diserlahkan (emas + tanda semak); pilihan salah dipudarkan + pangkah mengikut penerangan; kad "kenapa" dan kad "tip SPM"; sukatan: ${q.bab}.`, doodle: q.dd ? `Doodle: ${q.dd}.` : 'Tanda semak, pangkah, mentol tip.', text: `JAWAPAN: ${LET[q.ans]} · ${plain(q.why)} · TIP: ${plain(q.tip)} · ${q.bab}`, anim: 'Jawapan diserlah pada ayat pertama; pangkah muncul serentak dengan penerangan setiap pilihan salah; kad tip di hujung.' },
     draw(S, { D }) {
       S.add(`<span class="pill" style="font-size:38px;background:#F5C928">JAWAPAN ${q.n}: <span style="color:#C93436">${LET[q.ans]}</span></span>`, { anim: 'pop', x: 50, y: g.top, w: 470, at: 0, d: 0.1 });
@@ -154,7 +157,7 @@ export function makeEpisode(meta, qs) {
   const a = qs[0].n, b = qs[qs.length - 1].n;
   const scenes = [];
   const withIntro = meta.set != null;
-  if (withIntro) scenes.push(...introScenes({ set: meta.set, ep: meta.ep, a, b }));
+  if (withIntro) scenes.push(...introScenes({ set: meta.set, ep: meta.ep, a, b, pack: !!meta.pack }));
   qs.forEach((q, i) => {
     const ctx = { first: i === 0 && !withIntro, n: q.n, think: 6.2 };
     const s1 = qScene(q, ctx);
@@ -183,7 +186,7 @@ export function makeEpisode(meta, qs) {
       S.card(`<div class="t-label red">${meta.next.label || 'Seterusnya · Set 01'}</div><div class="t-h3">${meta.next.card}</div>`, { x: 500, y: 920, w: 500, at: 0, d: 0.9 });
     },
   });
-  if (withIntro) scenes.push(...promoScenes());
+  if (withIntro) scenes.push(...promoScenes({ v2: !!meta.pack }));
   scenes.push(END);
   return {
     id: meta.id, file: meta.file, title: meta.title,

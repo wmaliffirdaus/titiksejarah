@@ -200,6 +200,41 @@ def finish(raw, out):
     return len(x) / SR, a / SR
 
 
+def tighten_line(wav, meta, max_pause=0.55, keep=0.40, thr=0.012):
+    """Shorten over-long internal pauses (> max_pause s) to `keep` s; shift word times + dur. Local DSP, 0 credits. Returns seconds removed."""
+    with wave.open(wav, "rb") as w:
+        sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).copy()
+    m = json.load(open(meta))
+    hop = int(0.01 * sr); n = len(x) // hop
+    env = np.array([np.abs(x[i * hop:(i + 1) * hop]).max() / 32768.0 for i in range(n)])
+    quiet = env < thr
+    cuts = []
+    i = 0
+    while i < n:
+        if quiet[i]:
+            j = i
+            while j < n and quiet[j]: j += 1
+            if i > 30 and j < n - 30 and (j - i) * hop / sr > max_pause:
+                excess = int(((j - i) * hop / sr - keep) * sr)
+                mid = (i + j) // 2 * hop
+                cuts.append((mid - excess // 2, mid - excess // 2 + excess))
+            i = j
+        else:
+            i += 1
+    if not cuts: return 0.0
+    keepmask = np.ones(len(x), bool)
+    for a, b in cuts: keepmask[a:b] = False
+    y = x[keepmask]
+    def shift(t):
+        return t - sum(min(max(t * sr - a, 0), b - a) for a, b in cuts) / sr
+    m["words"] = [None if t is None else round(max(0.0, shift(t)), 3) for t in m["words"]]
+    m["dur"] = len(y) / sr
+    with wave.open(wav, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(y.tobytes())
+    json.dump(m, open(meta, "w"))
+    return (len(x) - len(y)) / sr
+
+
 EL_VOICE = os.environ.get("TS_ELEVEN_VOICE", "NHFTLozDZneDWyQjRGAO")   # "Asyraf"
 EL_MODEL = os.environ.get("TS_ELEVEN_MODEL", "eleven_multilingual_v2")  # keeps Asyraf's Malaysian accent (v3 drifts Indonesian)
 EL_TAG = os.environ.get("TS_ELEVEN_TAG", "[friendly]")              # v3 audio tag ("mesra" delivery)
@@ -401,6 +436,8 @@ def main():
             os.remove(raw)
             words = [None if t is None else round(max(0.0, min(dur, t - off)), 3) for t in times]
             json.dump({"dur": dur, "words": words}, open(meta, "w"))
+            if eng == "eleven":
+                tighten_line(out, meta)                      # trim over-long mid-sentence pauses (local DSP)
             if eng in ("eleven", "azure"):
                 store_line(eng, it["key"], out, meta)
         m = json.load(open(meta))
