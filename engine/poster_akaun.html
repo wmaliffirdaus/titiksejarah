@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah Follow Akaun Rakan</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63;font-family:'Baloo'}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 90px,rgba(201,52,54,.4) 90px,rgba(201,52,54,.4) 93px,transparent 93px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.chip{display:inline-block;background:#172C63;color:#F5C928;font-family:'Marker';font-size:38px;padding:6px 28px 10px;border-radius:14px;box-shadow:6px 7px 0 #C93436}
+.h1{font-family:'Marker';font-size:96px;line-height:1;white-space:nowrap}
+.hl{background:linear-gradient(to bottom,transparent 52%,#F5C928 52%,#F5C928 94%,transparent 94%);padding:0 14px}
+.sub{font-family:'Caveat';font-weight:700;font-size:54px;line-height:1.1;color:#172C63}
+.card{left:90px;width:900px;box-sizing:border-box;background:#1c1c1e;border:6px solid #172C63;border-radius:30px;overflow:hidden}
+.card img{display:block;width:100%}
+.card.big{box-shadow:12px 14px 0 #F5C928}
+.card.me{box-shadow:10px 12px 0 #C93436;opacity:.97}
+.tag{position:absolute;font-family:'Marker';font-size:40px;line-height:1;padding:6px 22px 10px;border-radius:12px;border:4px solid #172C63;color:#F3EBDD;background:#C93436;white-space:nowrap}
+.fol{display:inline-flex;align-items:center;gap:14px;background:#C93436;color:#F3EBDD;font-family:'Marker';font-size:56px;padding:8px 44px 14px;border-radius:999px;border:5px solid #172C63;box-shadow:8px 9px 0 #172C63;transform:rotate(-2deg)}
+.foot{left:0;width:1080px;top:1775px;display:flex;justify-content:center;align-items:center;gap:16px}
+.foot .dp{width:84px;height:84px;border:5px solid #172C63;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:6px 7px 0 #172C63}
+.foot .t{font-family:'Marker';font-size:40px;line-height:.95}
+.foot .tg{font-family:'Caveat';font-weight:700;font-size:30px;color:#C93436;margin-top:4px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(3030);
+
+add(D.burst(), 'left:-460px;top:100px;width:2000px;opacity:.7', 'abs');
+add('<span class="chip">SATU KELUARGA, TIGA AKAUN</span>', 'top:140px;transform:rotate(-2deg)', 'abs ctr');
+add('JOM <span class="red">FOLLOW</span>', 'top:235px;transform:rotate(-2deg)', 'abs ctr h1');
+add('<span class="hl">AKAUN RAKAN KAMI!</span>', 'top:345px;transform:rotate(-2deg);font-size:76px', 'abs ctr h1');
+add('Selain Sejarah, ada lagi tempat untuk belajar.', 'top:470px', 'abs ctr sub');
+
+// the two promoted accounts (real screenshot rows)
+add('<img src="../assets/brand/acct_rm.jpg">', 'top:610px;transform:rotate(-1.5deg)', 'abs card big');
+add('RUANG MENGIRA', 'left:620px;top:575px;transform:rotate(4deg)', 'abs tag');
+add('<img src="../assets/brand/acct_sb.jpg">', 'top:945px;transform:rotate(1.5deg)', 'abs card big');
+add('SAINS BEYOND', 'left:640px;top:912px;transform:rotate(-4deg)', 'abs tag');
+
+// our own account, smaller, as the family anchor
+add('Akaun kami:', 'left:100px;top:1238px;font-family:Caveat;font-weight:700;font-size:44px;color:#C93436', 'abs');
+add('<img src="../assets/brand/acct_ts.jpg">', 'top:1285px;width:700px;left:90px;transform:rotate(-1deg)', 'abs card me');
+add(D.heart(C.red), 'left:850px;top:1330px;width:100px;transform:rotate(10deg)');
+add(D.star(C.gold), 'left:900px;top:1170px;width:80px;transform:rotate(-12deg)');
+add(D.star(C.red), 'left:30px;top:760px;width:60px;transform:rotate(10deg)');
+
+add('<span class="fol">FOLLOW SEKARANG!</span>', 'top:1545px', 'abs ctr');
+add('Sama-sama kita belajar, sama-sama kita berjaya.', 'top:1665px;font-size:44px', 'abs ctr sub');
+add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs foot');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>
