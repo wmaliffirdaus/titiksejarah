@@ -65,3 +65,12 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 ## Build
 - `TS_TTS=eleven node engine/build.mjs <id>` (episodes in `episodes/ep<id>.js`), covers: `node engine/covers.mjs`, QC: `python3 engine/qc.py`.
 - Docs per episode: production sheet (`docs/EP0x_Production.md`), storyboard, SRT, caption in `docs/TikTok_Publishing_Kit.md`.
+
+## Publishing pipeline: Drive + Zernio (owner instruction 2026-12-08, applies to every finished video)
+- After a video is finished, follow `tools/edu_publish/PROCEDURE.md` (same tool in all three brand repos;
+  shared copy, ledger and ACTIVITY_LOG in the Claude project files under `publish-system/`).
+- Drive tree: `EDUCATIONAL CONTENT/<BRAND>/TINGKATAN n/BAB nn - <KSSM chapter title>` (folder ids in `registry.json`).
+  Unsure of subject/Tingkatan/Bab => `EDUCATIONAL CONTENT/REVIEW REQUIRED` and tell the owner.
+- Names: `<TS|RM|SB>_T<n>_BAB<nn>_EP<nn>_<TOPIC>_VIDEO.mp4`, `_THUMBNAIL.png`, `_METADATA.md`; never overwrite (_V2...).
+- Zernio: create a DRAFT on the brand's own TikTok account only (status READY FOR APPROVAL). Never schedule or publish
+  without the owner's approval; never write PUBLISHED until Zernio returns the TikTok URL. No API keys in code or Drive.
