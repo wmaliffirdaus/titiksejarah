@@ -1,0 +1,31 @@
+1
+00:00:00,400 --> 00:00:03,297
+Jumpa perkataan ini dalam pilihan jawapan? Hati-hati!
+
+2
+00:00:03,657 --> 00:00:04,118
+Semua.
+
+3
+00:00:04,478 --> 00:00:05,097
+Sentiasa.
+
+4
+00:00:05,457 --> 00:00:05,968
+Hanya.
+
+5
+00:00:06,328 --> 00:00:06,887
+Tidak pernah.
+
+6
+00:00:07,247 --> 00:00:09,767
+Perkataan mutlak selalunya perangkap.
+
+7
+00:00:09,767 --> 00:00:12,356
+Tetapi tetap semak fakta di buku teks!
+
+8
+00:00:13,816 --> 00:00:19,335
+Save tip ini sebelum latihan! Dan ikuti untuk tip Kertas 1 setiap hari.
