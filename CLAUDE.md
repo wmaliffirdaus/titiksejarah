@@ -138,3 +138,9 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 ## Build
 - `TS_TTS=eleven node engine/build.mjs <id>` (episodes in `episodes/ep<id>.js`), covers: `node engine/covers.mjs`, QC: `python3 engine/qc.py`.
 - Docs per episode: production sheet (`docs/EP0x_Production.md`), storyboard, SRT, caption in `docs/TikTok_Publishing_Kit.md`.
+
+- **MINGGU ULANG KAJI KERTAS 1 (2026-12-09)** — SPM 2026 calon mengulang Sejarah Kertas 1 (Jan 2027; tarikh tepat belum disahkan). Plan 7 hari (11–17 Dis): 1 video utama + 1 bonus pendek sehari.
+  Kit: `episodes/wk1lib.js` (hook/steps/rows/mcq/cta), episod `episodes/epwk1_d{1,2,3,4,5,7}.js` (utama), `epwk1_d{1,2,3,4,5,6,7}b.js` (bonus), Hari 6 utama = `eplk1_s02_p1.js`
+  (Latihan Set 02 Bahagian 1, data `k1set02_data1.js`, Q6/7/8 disemak dengan buku teks T4 hlm. 67/101/116). Covers `wk1_*`, `lk1_s02_p1`; captions `docs/Minggu_Ulang_Kaji_Kertas1_Thumbnail_Caption.md`.
+  Key ElevenLabs akaun baharu (2026-12-09) berfungsi dengan Asyraf; baki kredit tidak boleh dilihat (tiada user_read) — minta pengguna semak dashboard.
+  Bonus lebih pendek (22–42 s) daripada sasaran 30–45 s. Set 02 Bahagian 2–5 (Soalan 9–40) belum dibina. Selepas seminggu: analisis semula akaun.
