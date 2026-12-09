@@ -57,7 +57,43 @@ const common = (n, sub, tot = '6', bab = 1) => {
   add(sub, 'top:1320px', 'abs sub');
   add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
 };
+
+// Minggu Ulang Kaji Kertas 1 (resit Jan 2027): khas-style cover; main = EPISOD n, bonus = BONUS n
+const wk = (chip, top, big, head, headSize, stampTxt, stampPos, dd, ddPos, sub) => () => {
+  add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
+  add(`<div class="chip">${chip}</div>`, '', 'abs top');
+  add(`<span style="font-size:30px">${top}</span><b style="font-size:54px">${big}</b>`, '', 'abs ep');
+  add(head, `top:420px;font-size:${headSize}px`, 'abs head');
+  if (dd) add(dd, ddPos);
+  add(`<div class="stamp">${stampTxt}</div>`, stampPos);
+  add(sub, 'top:1320px', 'abs sub');
+  add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+};
 const S = {
+
+  'wk1_d1': wk('SEJARAH SPM · ULANG KERTAS 1', 'HARI', '1', 'KERTAS 1<br><span class="red">DIULANG!</span><br><span class="hl">PELAN 30 HARI</span>', 118, '≈ 30 HARI', 'left:130px;top:980px', D.book('KERTAS 1', '#C93436', { size: 40, y: 145 }), 'left:620px;top:880px;width:300px', 'Pelan ulang kaji paling mudah'),
+  'wk1_d1b': wk('SEJARAH SPM · ULANG KERTAS 1', 'BONUS', '1', '<span class="red">30</span> HARI<br>LAGI!<br><span class="hl">BAB 1 DULU</span>', 128, 'HARI 1 / 30', 'left:150px;top:980px', D.check(), 'left:760px;top:900px;width:160px', 'Tanda hari pertama'),
+  'wk1_d2': wk('SEJARAH SPM · ULANG KERTAS 1', 'HARI', '2', '5 SOALAN<br><span class="red">PERANGKAP</span><br><span class="hl">KERTAS 1</span>', 118, 'KENALI SEMUA', 'left:130px;top:980px', D.magnifier(), 'left:700px;top:880px;width:230px', 'Kronologi · I–IV · Kecuali · Perkara'),
+  'wk1_d2b': wk('SEJARAH SPM · ULANG KERTAS 1', 'BONUS', '2', 'SOALAN<br><span class="red">PERANGKAP</span><br><span class="hl">KRONOLOGI</span>', 118, 'TULIS TAHUN DAHULU', 'left:70px;top:980px', D.question(), 'left:470px;top:1110px;width:110px', 'Susun ikut turutan'),
+  'wk1_d3': wk('SEJARAH SPM · ULANG KERTAS 1', 'HARI', '3', 'KUIZ<br><span class="red">5 SOALAN</span><br><span class="hl">3 SAAT!</span>', 128, 'BERAPA MARKAH?', 'left:120px;top:980px', D.star(), 'left:760px;top:890px;width:170px', 'Berani cuba?'),
+  'wk1_d3b': wk('SEJARAH SPM · ULANG KERTAS 1', 'BONUS', '3', '1 SOALAN<br><span class="red">3 SAAT</span><br><span class="hl">JAWAB!</span>', 128, 'PERKARA 152', 'left:170px;top:980px', D.question(), 'left:780px;top:880px;width:140px', 'Kuiz pantas Bab 9'),
+  'wk1_d4': wk('SEJARAH SPM · ULANG KERTAS 1', 'HARI', '4', 'TAK TAHU<br><span class="red">JAWAPAN?</span><br><span class="hl">GUNA INI!</span>', 118, '5 TEKNIK PANTAS', 'left:100px;top:980px', D.cross(), 'left:780px;top:890px;width:170px', 'Buang jawapan salah'),
+  'wk1_d4b': wk('SEJARAH SPM · ULANG KERTAS 1', 'BONUS', '4', 'PERKATAAN<br><span class="red">BAHAYA</span><br><span class="hl">DALAM PILIHAN</span>', 112, 'SEMUA · SENTIASA', 'left:90px;top:980px', D.cross(), 'left:780px;top:890px;width:170px', 'Hati-hati perkataan mutlak'),
+  'wk1_d5': wk('SEJARAH SPM · ULANG KERTAS 1', 'HARI', '5', 'TARIKH<br><span class="red">PALING</span><br><span class="hl">KELIRU?</span>', 128, '1946 ≠ 1948', 'left:150px;top:980px', D.scroll('1957', { ts: 60 }), 'left:650px;top:880px;width:300px', '4 pasangan tarikh penting'),
+  'wk1_d5b': wk('SEJARAH SPM · ULANG KERTAS 1', 'BONUS', '5', '<span class="red">BETUL</span><br>ATAU<br><span class="hl">SALAH?</span>', 138, '5 OGOS vs 31 OGOS', 'left:70px;top:980px', D.check(), 'left:780px;top:890px;width:160px', 'Tarikh Perlembagaan 1957'),
+  'wk1_d7': wk('SEJARAH SPM · ULANG KERTAS 1', 'HARI', '7', 'SOALAN<br><span class="red">NILAI</span><br><span class="hl">ADA FORMULA!</span>', 124, 'TINDAKAN ➜ NILAI', 'left:100px;top:980px', D.bulb(), 'left:780px;top:890px;width:170px', 'Senang kalau tahu caranya'),
+  'wk1_d7b': wk('SEJARAH SPM · ULANG KERTAS 1', 'BONUS', '7', 'PADANKAN<br><span class="red">NILAI</span><br><span class="hl">MURNI</span>', 128, 'PERIKATAN = ?', 'left:130px;top:980px', D.heart(), 'left:780px;top:890px;width:180px', 'Satu soalan nilai'),
+  'wk1_d6b': wk('LATIHAN KERTAS 1 · SET 02', 'BONUS', '6', 'SOALAN 1<br><span class="red">SET 02</span><br><span class="hl">BERANI CUBA?</span>', 118, 'JAWAPAN DI VIDEO PENUH', 'left:30px;top:980px;font-size:44px', D.question(), 'left:480px;top:1110px;width:110px', 'Teaser Set Latihan 02'),
+  'lk1_s02_p1': () => {
+    add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
+    add('<div class="chip">LATIHAN KERTAS 1 · SET 02</div>', '', 'abs top');
+    add('<span style="font-size:30px">BHG</span><b>1</b><span style="font-size:26px">/ 5</span>', '', 'abs ep');
+    add('KUIZ SEJARAH<br><span class="red">SOALAN 1–8</span><br><span class="hl">JAWAB DULU!</span>', 'top:420px;font-size:112px', 'abs head');
+    add(D.ship(), 'left:120px;top:900px;width:300px');
+    add('<div class="stamp">40 SOALAN · SET 02</div>', 'left:460px;top:960px');
+    add('Melaka · Revolusi · Jepun · Malayan Union', 'top:1320px', 'abs sub');
+    add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+  },
   'lk1_p1': () => {
     add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
     add('<div class="chip">LATIHAN KERTAS 1 · SET 01</div>', '', 'abs top');

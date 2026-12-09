@@ -190,7 +190,7 @@ export function makeEpisode(meta, qs) {
   scenes.push(END);
   return {
     id: meta.id, file: meta.file, title: meta.title,
-    header: { chip: `LATIHAN K1 • SET 01`, sub: `Soalan ${a}–${b}` },
+    header: { chip: `LATIHAN K1 • SET 0${meta.set || 1}`, sub: `Soalan ${a}–${b}` },
     src: 'Sumber: Set Latihan Titik Sejarah · Buku Teks KSSM',
     music: meta.music || { key: 60, bpm: 100, variant: 0 },
     scenes,
