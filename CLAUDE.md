@@ -144,3 +144,8 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   (Latihan Set 02 Bahagian 1, data `k1set02_data1.js`, Q6/7/8 disemak dengan buku teks T4 hlm. 67/101/116). Covers `wk1_*`, `lk1_s02_p1`; captions `docs/Minggu_Ulang_Kaji_Kertas1_Thumbnail_Caption.md`.
   Key ElevenLabs akaun baharu (2026-12-09) berfungsi dengan Asyraf; baki kredit tidak boleh dilihat (tiada user_read) — minta pengguna semak dashboard.
   Bonus lebih pendek (22–42 s) daripada sasaran 30–45 s. Set 02 Bahagian 2–5 (Soalan 9–40) belum dibina. Selepas seminggu: analisis semula akaun.
+- **Chapter 10 (Form 4) – Pemasyhuran Kemerdekaan DONE (2026-12-10)** — 7 episodes `episodes/epb10_01.js`…`epb10_07.js` (+ factories `episodes/b10lib.js`).
+  Subtopics (textbook p.232–247, online 240–255): 10.1 Pengertian · 10.2 Persediaan menyambut · 10.3 Detik pemasyhuran · 10.4 Kesan (politik/antarabangsa/ekonomi/sosial) · 10.5 Prinsip kedaulatan (5 aspek).
+  Lengths: 01 1:08 · 02 1:21 · 03 1:23 · 04 1:43 · 05 2:15 · 06 1:42 · 07 1:28 (Ulang Kaji has 2 soalan, not 3, to save credits). QC: −14.5…−14.8 LUFS, peak ≤ −1.2 dBFS.
+  Used ~6.1k ElevenLabs characters of the first account's ~6.5k remaining; user will switch to another account with balance for Set 02 B2–B5. Covers b10_01…b10_07, captions docs/Bab10_Thumbnail_Caption.md.
+  Plan for 18–31 Dec: docs/Pelan_Kandungan_18-31_Dis_2026.md. NEXT: Set 02 Bahagian 2 (Q9–16) for 20 Dec, then new formats (needs new ElevenLabs account).

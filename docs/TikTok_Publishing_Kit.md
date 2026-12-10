@@ -582,3 +582,6 @@ Rundingan London, Suruhanjaya Reid, 131 memorandum, 31 Ogos 1957 & lima inti pat
 
 #TitikSejarah #SejarahSPM #SejarahTingkatan4 #SPM2026 #UlangKajiSejarah #KuizSejarah #BelajarDiTikTok
 ```
+
+## Bab 10 – Pemasyhuran Kemerdekaan (7 episod, 2026-12-10)
+Thumbnail + kapsyen siap pos: lihat `docs/Bab10_Thumbnail_Caption.md`. Videos `output/0N_Bab10_*.mp4`, cover `output/covers/0N_Bab10_*_cover.jpg`.
