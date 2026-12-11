@@ -1,0 +1,147 @@
+// Kertas 1 · Set 02 · Soalan 9–16. Soalan & pilihan: ejaan asal daripada T5_Paper1_Set02_Questions.pdf (pdftotext -layout; versi 14 Nov — Q1 = Undang-Undang Laut Melaka).
+// Jawapan: T5_Paper1_Set02_AnswerScheme.pdf (9 B · 10 A · 11 C · 12 D · 13 B · 14 A · 15 D · 16 C). Soalan 12 disemak dengan Buku Teks T4 hlm. 154; soalan 14 dengan hlm. 180; lain-lain dengan skema.
+export default [
+  {
+    n: 9, bab: `T4 Bab 5 · 5.1 Latar Belakang Persekutuan Tanah Melayu 1948`, level: `Mudah`, dd: `heart`,
+    stem: `Angkatan Wanita Sedar (AWAS) yang menyertai PUTERA dipimpin oleh`,
+    opts: [`Ahmad Boestamam`, `Shamsiah Fakeh`, `Musa Ahmad`, `Abu Bakar al-Baqir`], ans: 1,
+    ver: `Skema (T4 hlm. 128): AWAS – Shamsiah Fakeh; API – Boestamam; BATAS – Musa Ahmad; Hizbul Muslimin – Abu Bakar al-Baqir.`,
+    say: {
+      q: `Soalan sembilan. Angkatan Wanita Sedar, atau AWAS, yang menyertai PUTERA, dipimpin oleh siapa? Ahmad Boestamam? Shamsiah Fakeh? Musa Ahmad? Atau Abu Bakar al-Baqir?`,
+      a: [
+        { t: `Jawapannya B, Shamsiah Fakeh! AWAS ialah sayap wanita dalam PUTERA.` },
+        { t: `A, C dan D memimpin pertubuhan lain dalam PUTERA. Boestamam memimpin API, Musa Ahmad memimpin BATAS, dan Abu Bakar al-Baqir memimpin Hizbul Muslimin.`, cross: [0, 2, 3] },
+        { t: `Tip: AWAS ialah wanita, jadi ingat nama pemimpin wanita, Shamsiah Fakeh.`, tip: true },
+      ],
+    },
+    why: `AWAS (wanita) ➜ <b>Shamsiah Fakeh</b> · API ➜ Boestamam · BATAS ➜ Musa Ahmad`,
+    tip: `AWAS = sayap <b>wanita</b> ➜ pemimpin wanita: <b>Shamsiah Fakeh</b>`,
+  },
+  {
+    n: 10, bab: `T4 Bab 5 · 5.3 Ciri-ciri Persekutuan Tanah Melayu 1948`, level: `Sederhana`, dd: `scales`,
+    stem: `Jadual berikut menunjukkan perbandingan Malayan Union dengan Persekutuan Tanah Melayu 1948. Apakah X?`,
+    table: { head: [`Aspek`, `Malayan Union`, `Persekutuan 1948`], rows: [[`Taraf`, `Tanah jajahan`, `X`], [`Ketua`, `Gabenor British`, `Pesuruhjaya Tinggi British`], [`Bentuk`, `Kesatuan`, `Persekutuan`]] },
+    opts: [`Negeri naungan`, `Tanah jajahan mahkota`, `Negara merdeka`, `Negeri-negeri Selat`], ans: 0,
+    ver: `Skema (T4 hlm. 132): negeri Melayu kembali bertaraf negeri naungan; kedaulatan Raja-raja dikembalikan.`,
+    say: {
+      q: `Soalan sepuluh. Jadual membandingkan Malayan Union dengan Persekutuan Tanah Melayu 1948. Taraf Malayan Union ialah tanah jajahan. Apakah taraf di bawah Persekutuan, iaitu X?`,
+      a: [
+        { t: `Jawapannya A, negeri naungan! Di bawah Persekutuan 1948, negeri Melayu kembali bertaraf negeri naungan, dan kedaulatan Raja-raja Melayu dikembalikan.` },
+        { t: `B salah. Tanah jajahan ialah taraf Malayan Union. C salah kerana negara belum merdeka. D pula ialah Negeri-negeri Selat, bukan taraf.`, cross: [1, 2, 3] },
+        { t: `Tip jadual: Malayan Union, tanah jajahan. Persekutuan 1948, negeri naungan.`, tip: true },
+      ],
+    },
+    why: `Malayan Union = <b>tanah jajahan</b> · Persekutuan 1948 = <b>negeri naungan</b> (kedaulatan Raja dikembalikan)`,
+    tip: `Jadual: MU ➜ <b>jajahan</b> · Persekutuan 1948 ➜ <b>naungan</b>`,
+  },
+  {
+    n: 11, bab: `T4 Bab 6 · 6.2 Ancaman Komunis di Negara Kita`, level: `Mudah`, dd: `shield`,
+    stem: `Pada 16 Jun 1948, tiga orang pengurus ladang Eropah dibunuh oleh komunis di Sungai Siput, Perak. Apakah tindakan kerajaan British selepas peristiwa tersebut?`,
+    opts: [`Mengadakan Rundingan Baling`, `Melancarkan Rancangan Briggs`, `Mengisytiharkan darurat`, `Menubuhkan Senoi Praaq`], ans: 2,
+    ver: `Skema (T4 hlm. 148): Sir Edward Gent mengisytiharkan darurat; seluruh Tanah Melayu 18 Jun 1948.`,
+    say: {
+      q: `Soalan sebelas. Pada enam belas Jun 1948, tiga orang pengurus ladang Eropah dibunuh oleh komunis di Sungai Siput, Perak. Apakah tindakan kerajaan British selepas itu?`,
+      a: [
+        { t: `Jawapannya C! British mengisytiharkan darurat. Bermula di kawasan tertentu di Perak dan Johor, dan diperluas ke seluruh Tanah Melayu pada lapan belas Jun 1948.` },
+        { t: `A salah. Rundingan Baling berlaku pada 1955. B salah. Rancangan Briggs bermula 1950. D juga salah. Senoi Praaq ditubuhkan pada 1956.`, cross: [0, 1, 3] },
+        { t: `Tip: pembunuhan Sungai Siput, terus fikir darurat. Pilihan lain berlaku selepas itu.`, tip: true },
+      ],
+    },
+    why: `Sungai Siput (16 Jun 1948) ➜ <b>Darurat</b> diisytihar · Baling 1955 · Briggs 1950 · Senoi Praaq 1956`,
+    tip: `Sebab ➜ akibat: bunuh pengurus ladang ➜ <b>darurat</b>`,
+  },
+  {
+    n: 12, bab: `T4 Bab 6 · 6.3 Usaha Menangani Ancaman Komunis`, level: `Sederhana`, dd: `jail`,
+    stem: `Senoi Praaq ialah salah satu pasukan keselamatan semasa Darurat. Antara berikut, yang manakah benar tentang pasukan tersebut?`,
+    pre: [[`I`, `Ditubuhkan pada tahun 1956`], [`II`, `Dikenali sebagai "The Silent Killers"`], [`III`, `Dianggotai orang Iban sebagai penjejak`], [`IV`, `Dianggotai Orang Asli suku Senoi, Semai dan Temuan`]],
+    marks: [{ ok: true, at: 1 }, { ok: true, at: 2 }, { ok: false, at: 3 }, { ok: true, at: 4 }],
+    opts: [`I, II dan III`, `I, III dan IV`, `II, III dan IV`, `I, II dan IV`], ans: 3,
+    ver: `Disahkan: Buku Teks T4 hlm. 154 (Senoi Praaq 1956; Urang Perang; Senoi, Semai, Temuan; "The Silent Killers"). Iban penjejak = Sarawak Rangers.`,
+    say: {
+      q: `Soalan dua belas. Senoi Praaq ialah salah satu pasukan keselamatan semasa Darurat. Antara empat pernyataan di skrin, yang manakah benar tentang pasukan itu?`,
+      a: [
+        { t: `Jawapannya D! Jom semak pernyataan satu persatu.` },
+        { t: `Pernyataan satu betul. Senoi Praaq ditubuhkan pada tahun 1956.` },
+        { t: `Pernyataan dua betul. Mereka dikenali sebagai The Silent Killers.` },
+        { t: `Pernyataan tiga salah! Orang Iban penjejak menganggotai Sarawak Rangers. Jadi pilihan A, B dan C, yang ada pernyataan tiga, terus gugur.`, cross: [0, 1, 2] },
+        { t: `Pernyataan empat betul. Anggotanya Orang Asli suku Senoi, Semai dan Temuan.` },
+        { t: `Tip: Senoi Praaq ialah Orang Asli. Iban penjejak ialah Sarawak Rangers, jangan keliru!`, tip: true },
+      ],
+    },
+    why: `Senoi Praaq = <b>1956</b> · "The Silent Killers" · <b>Orang Asli</b> (Senoi, Semai, Temuan) · Iban = Sarawak Rangers`,
+    tip: `Satu pernyataan salah (III) = semua pilihan yang ada <b>III</b> gugur`,
+  },
+  {
+    n: 13, bab: `T4 Bab 7 · 7.3 Sistem Ahli`, level: `Sederhana`, dd: `scroll`,
+    stem: `Sistem Ahli dilaksanakan dari April 1951 hingga Jun 1955. Antara berikut, yang manakah ciri sistem tersebut?`,
+    pre: [[`I`, `Ahli dipilih melalui pilihan raya umum`], [`II`, `Ahli bertaraf "Menteri" yang menjaga portfolio`], [`III`, `Ahli dilantik oleh Pesuruhjaya Tinggi dengan persetujuan Majlis Raja-Raja`], [`IV`, `Ahli mencadangkan undang-undang berkaitan jabatannya untuk dibentangkan dalam MPP`]],
+    marks: [{ ok: false, at: 1 }, { ok: true, at: 2 }, { ok: true, at: 3 }, { ok: true, at: 4 }],
+    opts: [`I, II dan III`, `II, III dan IV`, `I, III dan IV`, `I, II dan IV`], ans: 1,
+    ver: `Skema (T4 hlm. 179): ahli dilantik, bukan dipilih; pilihan raya MPP hanya Julai 1955.`,
+    say: {
+      q: `Soalan tiga belas. Sistem Ahli dilaksanakan dari April 1951 hingga Jun 1955. Antara empat pernyataan di skrin, yang manakah ciri sistem tersebut?`,
+      a: [
+        { t: `Jawapannya B! Jom semak pernyataan satu persatu.` },
+        { t: `Pernyataan satu salah! Ahli dilantik, bukan dipilih melalui pilihan raya. Jadi pilihan A, C dan D, yang ada pernyataan satu, terus gugur.`, cross: [0, 2, 3] },
+        { t: `Pernyataan dua betul. Ahli bertaraf menteri yang menjaga portfolio.` },
+        { t: `Pernyataan tiga betul. Ahli dilantik oleh Pesuruhjaya Tinggi dengan persetujuan Majlis Raja-Raja.` },
+        { t: `Pernyataan empat betul. Ahli mencadangkan undang-undang jabatannya untuk dibentangkan dalam MPP.` },
+        { t: `Tip: Sistem Ahli, ahli dilantik. Pilihan raya MPP hanya diadakan pada Julai 1955!`, tip: true },
+      ],
+    },
+    why: `Sistem Ahli (1951–55): ahli <b>dilantik</b> (bukan dipilih) · bertaraf menteri · cadang undang-undang`,
+    tip: `Sistem Ahli ➜ <b>dilantik</b>; pilihan raya MPP baru <b>Julai 1955</b>`,
+  },
+  {
+    n: 14, bab: `T4 Bab 7 · 7.4 Sistem Pendidikan Kebangsaan`, level: `Sukar`, dd: `magnifier`,
+    stem: `Pilih pasangan yang betul antara laporan pendidikan dengan cadangannya.`,
+    pairHead: `Laporan  |  Cadangan`,
+    opts: [[`Laporan Barnes`, `Sekolah rendah berbahasa pengantar Melayu atau Inggeris`], [`Laporan Fenn-Wu`, `Bahasa Inggeris sebagai bahasa pengantar di Sarawak dan Sabah`], [`Laporan Woodhead`, `Sekolah Cina diteruskan secara berasingan`], [`Penyata Razak`, `Bahasa Cina dan Tamil diajar jika terdapat 15 orang murid`]], ans: 0,
+    ver: `Disahkan: Buku Teks T4 hlm. 180 (Barnes 1951: sekolah rendah bahasa Melayu atau Inggeris; Fenn-Wu 1951: sekolah Cina diteruskan secara berasingan). Syarat 15 murid = Ordinan Pelajaran 1952 (skema hlm. 180–181).`,
+    say: {
+      q: `Soalan empat belas. Pilih pasangan yang betul antara laporan pendidikan dengan cadangannya. Semak pasangan di skrin, satu persatu!`,
+      a: [
+        { t: `Jawapannya A! Laporan Barnes 1951 mencadangkan sekolah rendah berbahasa pengantar Melayu atau Inggeris.` },
+        { t: `B salah. Laporan Fenn-Wu mencadangkan sekolah Cina diteruskan secara berasingan, bukan bahasa Inggeris di Sarawak dan Sabah.`, cross: [1] },
+        { t: `C salah. Cadangan sekolah Cina berasingan ialah milik Fenn-Wu, bukan Woodhead. Pasangan sengaja ditukar!`, cross: [2] },
+        { t: `D juga salah. Syarat lima belas orang murid terdapat dalam Ordinan Pelajaran 1952, bukan Penyata Razak.`, cross: [3] },
+        { t: `Tip pasangan: Barnes sama dengan sekolah rendah Melayu atau Inggeris. Fenn-Wu sama dengan sekolah Cina.`, tip: true },
+      ],
+    },
+    why: `<b>Barnes</b> 1951 = sekolah rendah Melayu/Inggeris · <b>Fenn-Wu</b> 1951 = sekolah Cina berasingan`,
+    tip: `Soalan pasangan: <b>Barnes</b> = Melayu/Inggeris · <b>Fenn-Wu</b> = sekolah Cina`,
+  },
+  {
+    n: 15, bab: `T4 Bab 8 · 8.1 Perkembangan Pilihan Raya`, level: `Sederhana`, dd: `treaty`,
+    stem: `Jadual berikut menunjukkan keputusan Pilihan Raya Majlis Perbandaran Kuala Lumpur pada Februari 1952. Apakah kepentingan keputusan tersebut?`,
+    table: { head: [`Parti / calon`, `Kerusi dimenangi`], rows: [[`UMNO Kuala Lumpur – MCA Selangor`, `9`], [`IMP`, `2`], [`Bebas`, `1`]] },
+    opts: [`IMP menjadi parti yang dominan di Kuala Lumpur`, `Pilihan raya pertama diadakan di Tanah Melayu`, `Orang bukan Melayu tidak dibenarkan bertanding`, `Kerjasama UMNO-MCA yang menjadi asas Perikatan diterima rakyat`], ans: 3,
+    ver: `Skema (T4 hlm. 196): UMNO KL–MCA Selangor menang 9 daripada 12 kerusi; asas Perikatan. Pilihan raya majlis perbandaran pertama = George Town 1951.`,
+    say: {
+      q: `Soalan lima belas. Jadual menunjukkan keputusan Pilihan Raya Majlis Perbandaran Kuala Lumpur, Februari 1952. UMNO dan MCA menang sembilan kerusi. IMP menang dua. Bebas satu. Apakah kepentingan keputusan ini?`,
+      a: [
+        { t: `Jawapannya D! Kerjasama UMNO dan MCA, yang menjadi asas Perikatan, diterima rakyat, kerana menang sembilan daripada dua belas kerusi.` },
+        { t: `A salah. IMP hanya menang dua kerusi, jadi tidak dominan. B salah. Pilihan raya majlis perbandaran pertama diadakan di George Town pada 1951. C juga salah, kerana orang bukan Melayu boleh bertanding.`, cross: [0, 1, 2] },
+        { t: `Tip jadual: lihat siapa menang paling banyak. UMNO dan MCA, jadi kerjasama itu diterima rakyat.`, tip: true },
+      ],
+    },
+    why: `UMNO KL + MCA Selangor menang <b>9/12</b> kerusi ➜ asas <b>Perikatan</b> diterima rakyat`,
+    tip: `Jadual: siapa <b>menang paling banyak</b>? UMNO–MCA ➜ asas Perikatan`,
+  },
+  {
+    n: 16, bab: `T4 Bab 8 · 8.2 Proses Pilihan Raya Umum Pertama`, level: `Mudah`, dd: `coins`,
+    stem: `Siti Rahmah Kassim menghulurkan gelang emasnya untuk membiayai rombongan Tunku Abdul Rahman ke London pada tahun 1954. Apakah nilai yang boleh dicontohi daripada tindakan tersebut?`,
+    opts: [`Mementingkan kemewahan diri`, `Bergantung kepada bantuan asing`, `Semangat sanggup berkorban demi negara`, `Mengutamakan keuntungan perniagaan`], ans: 2,
+    ver: `Skema (T4 hlm. 199): Siti Rahmah Kassim (23 tahun) menghulurkan gelang emas; semangat sanggup berkorban.`,
+    say: {
+      q: `Soalan enam belas. Siti Rahmah Kassim menghulurkan gelang emasnya untuk membiayai rombongan Tunku Abdul Rahman ke London pada tahun 1954. Apakah nilai yang boleh dicontohi?`,
+      a: [
+        { t: `Jawapannya C, semangat sanggup berkorban demi negara! Beliau menyerahkan barang kemas peribadi untuk perjuangan kemerdekaan.` },
+        { t: `A, B dan D bercanggah dengan tindakan beliau. Beliau tidak mementingkan kemewahan, tidak bergantung kepada orang asing, dan tidak mencari keuntungan.`, cross: [0, 1, 3] },
+        { t: `Tip nilai: lihat tindakan tokoh. Menderma barang berharga untuk negara, bermakna sanggup berkorban.`, tip: true },
+      ],
+    },
+    why: `Derma gelang emas untuk rombongan London ➜ <b>sanggup berkorban</b> demi negara`,
+    tip: `Soalan nilai: tindakan <b>derma/beri</b> untuk negara ➜ <b>berkorban</b>`,
+  },
+];

@@ -69,3 +69,9 @@ Soalan NILAI dalam Kertas 1 sebenarnya senang kalau tahu formula! 💡 Langkah 1
 ### Bonus — `W1D7b_Padankan_Nilai.mp4` (0:26)
 Kapsyen:
 Padankan nilai! UMNO, MCA dan MIC bergabung dalam Parti Perikatan — apakah nilai yang paling sesuai? 🤝 Cari tindakannya dahulu! Komen A/B/C/D 👇 Share dengan rakan sekelas! #TitikSejarah #SejarahSPM #SejarahKertas1 #SPM2026 #SejarahTingkatan4
+
+---
+## Latihan Set 02 · Bahagian 2
+
+### `LK1_Set02_Bahagian2_Soalan_09-16.mp4` (8:52) · cover `output/covers/LK1_Set02_Bahagian2_Soalan_09-16_cover.jpg`
+Boleh jawab 8 soalan ni tanpa tengok jawapan? 🤔 Set Latihan Titik Sejarah · Set 02 · Soalan 9–16 (T4 Bab 4–7: Malayan Union, Darurat, Perlembagaan & kemerdekaan). Fikir dulu ➜ jawapan ➜ kenapa pilihan lain salah ➜ tip SPM. Berapa markah anda daripada 8? Komen 👇 #TitikSejarah #LatihanSejarah #SejarahSPM #SejarahKertas1 #SejarahTingkatan4 #SejarahTingkatan5
