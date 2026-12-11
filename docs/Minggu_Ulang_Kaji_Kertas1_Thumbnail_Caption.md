@@ -75,3 +75,21 @@ Padankan nilai! UMNO, MCA dan MIC bergabung dalam Parti Perikatan — apakah nil
 
 ### `LK1_Set02_Bahagian2_Soalan_09-16.mp4` (8:52) · cover `output/covers/LK1_Set02_Bahagian2_Soalan_09-16_cover.jpg`
 Boleh jawab 8 soalan ni tanpa tengok jawapan? 🤔 Set Latihan Titik Sejarah · Set 02 · Soalan 9–16 (T4 Bab 4–7: Malayan Union, Darurat, Perlembagaan & kemerdekaan). Fikir dulu ➜ jawapan ➜ kenapa pilihan lain salah ➜ tip SPM. Berapa markah anda daripada 8? Komen 👇 #TitikSejarah #LatihanSejarah #SejarahSPM #SejarahKertas1 #SejarahTingkatan4 #SejarahTingkatan5
+
+### Bahagian 3 · `LK1_Set02_Bahagian3_Soalan_17-24.mp4` (9:23) · cover `LK1_Set02_Bahagian3_Soalan_17-24_cover.jpg`
+Set 02 Soalan 17–24 — tahu kenapa Tunku naik kapal ke Karachi? 🚢 Kronologi Perlembagaan 1957, bunga raya, Union Jack turun, kewarganegaraan 1948 & Mahkamah Atasan. Fikir dulu ➜ jawapan ➜ tip SPM. Berapa markah daripada 8? Komen 👇 #TitikSejarah #LatihanSejarah #SejarahSPM #SejarahKertas1 #SejarahTingkatan4 #SejarahTingkatan5
+
+### Bahagian 4 · `LK1_Set02_Bahagian4_Soalan_25-32.mp4` (8:56) · cover `LK1_Set02_Bahagian4_Soalan_25-32_cover.jpg`
+Set 02 Soalan 25–32 — Barisan Nasional bermula tahun bila? 🗳️ Senarai Negeri, koridor wilayah NCER, idea Malaysia 1887–1958, Hotel Adelphi, Hat Yai 1989 & Laporan 1979. Pause & cuba dulu! Berapa markah daripada 8? Komen 👇 #TitikSejarah #LatihanSejarah #SejarahSPM #SejarahKertas1 #SejarahTingkatan5 #SejarahTingkatan4
+
+### Bahagian 5 · `LK1_Set02_Bahagian5_Soalan_33-40.mp4` (8:38) · cover `LK1_Set02_Bahagian5_Soalan_33-40_cover.jpg`
+Set 02 Soalan 33–40 — penutup set! 🎯 DBP asalnya Balai Pustaka, DPN 1991, dasar luar probarat, Warisan Dunia UNESCO, Komanwel & MERCY Malaysia. Berapa markah anda daripada 40 keseluruhan? Komen 👇 #TitikSejarah #LatihanSejarah #SejarahSPM #SejarahKertas1 #SejarahTingkatan5 #SPM2026
+
+### Klip 19 Dis · `SET02_Klip_Jadual_MU_vs_PTM1948.mp4` (0:34) · cover: guna bingkai pertama
+Malayan Union = tanah jajahan. Persekutuan 1948 = ? 🤔 Jawapan dalam 5 saat! Komen jawapan anda 👇 Soalan penuh Set 02 ada di profil. #TitikSejarah #SejarahSPM #SejarahKertas1 #KuizSejarah #SejarahTingkatan4
+
+### Klip 21 Dis · `SET02_Klip_3_Soalan_Mengelirukan.mp4` (1:11)
+3 soalan paling mengelirukan dalam Set 02! 😵 1948 atau 1957? Mahkamah Atasan? Union Jack turun = ? Komen markah anda (x/3) 👇 #TitikSejarah #SejarahSPM #SejarahKertas1 #KuizSejarah #SejarahTingkatan5
+
+### Kunci 24 Dis · `SET02_Kunci_Jawapan_40_Soalan.mp4` (0:58)
+Kunci jawapan Set 02 · 40 soalan ✅ Semak jawapan anda & komen markah (x/40) 👇 Belum cuba? Tonton Bahagian 1–5 di profil. #TitikSejarah #SejarahSPM #SejarahKertas1 #LatihanSejarah #SejarahTingkatan5

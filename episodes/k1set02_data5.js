@@ -1,0 +1,146 @@
+// Kertas 1 · Set 02 · Soalan 33–40. Soalan & pilihan: T5_Paper1_Set02_Questions.pdf (versi 14 Nov).
+// Jawapan: T5_Paper1_Set02_AnswerScheme.pdf (33 A · 34 B · 35 D · 36 C · 37 A · 38 D · 39 B · 40 C). Penerangan & rujukan buku teks mengikut skema.
+export default [
+  {
+    n: 33, bab: `T5 Bab 7 · 7.3 Bahasa Melayu sebagai Bahasa Ilmu`, level: `Mudah`, dd: `book`,
+    stem: `Dewan Bahasa dan Pustaka yang ditubuhkan pada 22 Jun 1956 di Johor Bahru pada asalnya dikenali sebagai`,
+    opts: [`Balai Pustaka`, `Pejabat Karang Mengarang`, `Institut Bahasa`, `Majlis Bahasa`], ans: 0,
+    ver: `Skema (T5 hlm. 149): DBP 22 Jun 1956, Bukit Timbalan, Johor Bahru; resolusi Kongres Bahasa dan Persuratan Melayu Ketiga; nama asal Balai Pustaka; pengarah pertama Ungku Abdul Aziz.`,
+    say: {
+      q: `Soalan tiga puluh tiga. Dewan Bahasa dan Pustaka yang ditubuhkan pada dua puluh dua Jun 1956 di Johor Bahru pada asalnya dikenali sebagai apa?`,
+      a: [
+        { t: `Jawapannya A, Balai Pustaka! DBP ditubuhkan di Bukit Timbalan, Johor Bahru, hasil resolusi Kongres Bahasa dan Persuratan Melayu Ketiga.` },
+        { t: `Pengarah pertamanya ialah Ungku Abdul Aziz.` },
+        { t: `B, C dan D ialah nama yang tidak tepat.`, cross: [1, 2, 3] },
+        { t: `Tip: nama asal DBP ialah Balai Pustaka. Ingat dua perkataan pertama, Balai dan Pustaka.`, tip: true },
+      ],
+    },
+    why: `DBP (<b>22 Jun 1956</b>, Johor Bahru) ➜ nama asal <b>Balai Pustaka</b> · pengarah pertama Ungku Abdul Aziz`,
+    tip: `DBP dahulu = <b>Balai Pustaka</b>`,
+  },
+  {
+    n: 34, bab: `T5 Bab 8 · 8.3 Dasar Pembangunan Nasional (DPN)`, level: `Mudah`, dd: `scroll`,
+    stem: `Maklumat berikut berkaitan dengan sebuah dasar negara. Dilancarkan oleh Tun Dr. Mahathir Mohamad pada 17 Jun 1991 · Kesinambungan DEB bagi tempoh 1991–2000 · Dilaksanakan melalui RMK-6 dan RMK-7. Apakah dasar tersebut?`,
+    opts: [`Dasar Ekonomi Baru`, `Dasar Pembangunan Nasional`, `Dasar Penswastaan`, `Dasar Pandang ke Timur`], ans: 1,
+    ver: `Skema (T5 hlm. 174): DPN dilancarkan 17 Jun 1991, kesinambungan DEB; matlamat perpaduan negara melalui pembangunan seimbang.`,
+    say: {
+      q: `Soalan tiga puluh empat. Maklumat tentang sebuah dasar negara. Dilancarkan oleh Tun Dr. Mahathir Mohamad pada tujuh belas Jun 1991. Kesinambungan DEB bagi tempoh 1991 hingga 2000. Dan dilaksanakan melalui RMK-6 dan RMK-7. Apakah dasar tersebut?`,
+      a: [
+        { t: `Jawapannya B, Dasar Pembangunan Nasional atau DPN! DPN ialah kesinambungan DEB selama sepuluh tahun.` },
+        { t: `Matlamatnya ialah mencapai perpaduan negara melalui pembangunan yang seimbang.` },
+        { t: `A salah, DEB ialah dasar sebelum ini, 1971 hingga 1990. C dan D ialah dasar lain pada era Mahathir, bukan kesinambungan DEB.`, cross: [0, 2, 3] },
+        { t: `Tip: kata kunci kesinambungan DEB dan 1991, terus fikir DPN.`, tip: true },
+      ],
+    },
+    why: `<b>17 Jun 1991</b> · kesinambungan DEB · 1991–2000 ➜ <b>DPN</b> (perpaduan melalui pembangunan seimbang)`,
+    tip: `"Kesinambungan DEB" + <b>1991</b> = <b>DPN</b>`,
+  },
+  {
+    n: 35, bab: `T5 Bab 8 · 8.4 Pelaksanaan DPN`, level: `Sederhana`, dd: `coins`,
+    stem: `Di bawah DPN, belia diberikan latihan di Giatmara dan Institut Latihan Perindustrian (ILP). Apakah manfaat latihan tersebut kepada belia pada hari ini?`,
+    opts: [`Mengurangkan keperluan belajar di sekolah`, `Menjamin jawatan dalam sektor awam`, `Menggalakkan belia berhijrah ke luar negara`, `Meningkatkan kemahiran untuk memperoleh pekerjaan dan keluar daripada kemiskinan`], ans: 3,
+    ver: `Skema (T5 hlm. 176): latihan Giatmara & ILP = sebahagian usaha pembasmian kemiskinan DPN; kemahiran membuka peluang kerja & perniagaan, taraf hidup meningkat.`,
+    say: {
+      q: `Soalan tiga puluh lima. Di bawah DPN, belia diberikan latihan di Giatmara dan Institut Latihan Perindustrian. Apakah manfaat latihan itu kepada belia pada hari ini?`,
+      a: [
+        { t: `Jawapannya D! Meningkatkan kemahiran untuk memperoleh pekerjaan dan keluar daripada kemiskinan.` },
+        { t: `Kemahiran yang diperoleh membuka peluang pekerjaan dan perniagaan, sekali gus meningkatkan taraf hidup.` },
+        { t: `A, B dan C tidak menggambarkan manfaat latihan kemahiran.`, cross: [0, 1, 2] },
+        { t: `Tip: latihan kemahiran, jawapan biasanya kemahiran, pekerjaan dan taraf hidup.`, tip: true },
+      ],
+    },
+    why: `Giatmara & ILP ➜ <b>kemahiran</b> ➜ pekerjaan/perniagaan ➜ <b>keluar daripada kemiskinan</b>`,
+    tip: `Latihan kemahiran ➜ <b>kemahiran → kerja → taraf hidup</b>`,
+  },
+  {
+    n: 36, bab: `T5 Bab 9 · 9.2 Asas Penggubalan Dasar Luar`, level: `Sederhana`, dd: `globe`,
+    stem: `Dasar luar negara kita bersifat probarat pada peringkat awal kerana dipengaruhi oleh`,
+    opts: [`kemelesetan ekonomi 1997`, `penubuhan ASEAN`, `era Perang Dingin`, `Sukan Komanwel`], ans: 2,
+    ver: `Skema (T5 hlm. 197): era Perang Dingin ➜ dasar luar probarat; perubahan 1970-an ➜ tidak berpihak.`,
+    say: {
+      q: `Soalan tiga puluh enam. Dasar luar negara kita bersifat probarat pada peringkat awal kerana dipengaruhi oleh apa?`,
+      a: [
+        { t: `Jawapannya C, era Perang Dingin! Persekitaran luar mempengaruhi dasar luar.` },
+        { t: `Pada era Perang Dingin dasar luar bersifat probarat, tetapi perubahan pada tahun 1970-an menjadikannya tidak berpihak.` },
+        { t: `A, kemelesetan 1997, berlaku jauh kemudian. B, ASEAN, ditubuhkan 1967. D, Sukan Komanwel, tiada kaitan.`, cross: [0, 1, 3] },
+        { t: `Tip: probarat, Perang Dingin. Selepas 1970-an, tidak berpihak.`, tip: true },
+      ],
+    },
+    why: `Awal ➜ <b>probarat</b> (Perang Dingin) · 1970-an ➜ <b>tidak berpihak</b>`,
+    tip: `Probarat = <b>Perang Dingin</b> · kemudian tidak berpihak`,
+  },
+  {
+    n: 37, bab: `T5 Bab 9 · 9.3 Malaysia dalam PBB`, level: `Sederhana`, dd: `star`,
+    stem: `Malaysia bekerjasama dengan UNESCO, iaitu salah satu agensi PBB. Antara berikut, yang manakah Tapak Warisan Dunia UNESCO di Malaysia?`,
+    pre: [[`I`, `Gunung Mulu`], [`II`, `Bandar Melaka dan George Town`], [`III`, `Lembah Lenggong`], [`IV`, `Gunung Ledang`]],
+    marks: [{ ok: true, at: 1 }, { ok: true, at: 2 }, { ok: true, at: 3 }, { ok: false, at: 4 }],
+    opts: [`I, II dan III`, `I, II dan IV`, `I, III dan IV`, `II, III dan IV`], ans: 0,
+    ver: `Skema (T5 hlm. 199): Gunung Mulu & Taman Kinabalu (2000), Melaka & George Town (2008), Lembah Lenggong (2012).`,
+    say: {
+      q: `Soalan tiga puluh tujuh. Malaysia bekerjasama dengan UNESCO, iaitu salah satu agensi PBB. Antara empat tempat di skrin, yang manakah Tapak Warisan Dunia UNESCO di Malaysia?`,
+      a: [
+        { t: `Jawapannya A! Jom semak satu persatu.` },
+        { t: `Gunung Mulu. Betul, diiktiraf pada tahun 2000.` },
+        { t: `Bandar Melaka dan George Town. Betul, diiktiraf pada 2008.` },
+        { t: `Lembah Lenggong. Betul, diiktiraf pada 2012.` },
+        { t: `Gunung Ledang. Salah! Bukan Tapak Warisan Dunia. Jadi pilihan B, C dan D yang ada pernyataan empat terus gugur.`, cross: [1, 2, 3] },
+        { t: `Tip: Mulu 2000, Melaka dan George Town 2008, Lenggong 2012.`, tip: true },
+      ],
+    },
+    why: `Mulu & Kinabalu <b>2000</b> · Melaka & George Town <b>2008</b> · Lenggong <b>2012</b> · Ledang ❌`,
+    tip: `<b>2000 · 2008 · 2012</b> = Mulu · Melaka/George Town · Lenggong`,
+  },
+  {
+    n: 38, bab: `T5 Bab 9 · 9.4 Malaysia dalam Komanwel`, level: `Mudah`, dd: `shield`,
+    stem: `Maklumat berikut berkaitan dengan Rancangan Colombo yang disertai Malaysia sejak tahun 1951. Rancangan pembangunan ekonomi dan sosial untuk menangani kemiskinan · Khidmat nasihat pendidikan, pertanian, teknikal dan kesihatan. Malaysia menyertai rancangan tersebut melalui keanggotaannya dalam`,
+    opts: [`ASEAN`, `OIC`, `PBB`, `Komanwel`], ans: 3,
+    ver: `Skema (T5 hlm. 206): Rancangan Colombo = penyertaan Malaysia dalam Komanwel; CHOGM 1989, Sukan Komanwel 1998.`,
+    say: {
+      q: `Soalan tiga puluh lapan. Rancangan Colombo, yang disertai Malaysia sejak tahun 1951, ialah rancangan pembangunan ekonomi dan sosial untuk menangani kemiskinan, serta khidmat nasihat pendidikan, pertanian, teknikal dan kesihatan. Malaysia menyertai rancangan itu melalui keanggotaannya dalam apa?`,
+      a: [
+        { t: `Jawapannya D, Komanwel! Rancangan Colombo ialah penyertaan Malaysia dalam Komanwel.` },
+        { t: `Melalui Komanwel, Malaysia juga terlibat dalam kerjasama pertahanan dan ekonomi, menentang Dasar Aparteid, dan menjadi tuan rumah CHOGM pada 1989 serta Sukan Komanwel pada 1998.` },
+        { t: `A, B dan C ialah pertubuhan lain, bukan penaung Rancangan Colombo.`, cross: [0, 1, 2] },
+        { t: `Tip: Colombo, Komanwel. Dua perkataan ini sentiasa berpasangan.`, tip: true },
+      ],
+    },
+    why: `Rancangan Colombo (1951) = penyertaan dalam <b>Komanwel</b> · CHOGM 1989 · Sukan Komanwel 1998`,
+    tip: `<b>Colombo = Komanwel</b>`,
+  },
+  {
+    n: 39, bab: `T5 Bab 10 · 10.2 Hubungan Ekonomi Antarabangsa`, level: `Sukar`, dd: `treaty`,
+    stem: `Pilih pasangan yang betul antara kerjasama pembangunan ekonomi dengan negara atau wilayah yang terlibat.`,
+    pairHead: `Kerjasama  |  Negara / wilayah terlibat`,
+    opts: [[`SIJORI-GT`, `Sarawak, Johor dan Riau`], [`IMT-GT`, `Indonesia, Malaysia dan Thailand`], [`BIMP-EAGA`, `Brunei, India, Malaysia dan Pakistan`], [`AFTA`, `Negara-negara Komanwel`]], ans: 1,
+    ver: `Skema (T5 hlm. 231): IMT-GT = Indonesia, Malaysia, Thailand; SIJORI-GT = Singapura, Johor, Riau; BIMP-EAGA = Brunei, Indonesia, Malaysia, Filipina; AFTA 1992 = kawasan perdagangan bebas ASEAN.`,
+    say: {
+      q: `Soalan tiga puluh sembilan. Pilih pasangan yang betul antara kerjasama pembangunan ekonomi dengan negara atau wilayah yang terlibat. Semak pasangan di skrin, satu persatu!`,
+      a: [
+        { t: `Jawapannya B! IMT-GT melibatkan Indonesia, Malaysia dan Thailand.` },
+        { t: `A salah. SIJORI-GT melibatkan Singapura, Johor dan Riau, bukan Sarawak.`, cross: [0] },
+        { t: `C salah. BIMP-EAGA melibatkan Brunei, Indonesia, Malaysia dan Filipina, bukan India dan Pakistan.`, cross: [2] },
+        { t: `D salah. AFTA, tahun 1992, ialah kawasan perdagangan bebas ASEAN, bukan Komanwel.`, cross: [3] },
+        { t: `Tip: huruf dalam singkatan menunjukkan negara. I untuk Indonesia, M untuk Malaysia, T untuk Thailand.`, tip: true },
+      ],
+    },
+    why: `<b>IMT-GT</b> = Indonesia · Malaysia · Thailand · SIJORI = Singapura · Johor · Riau · BIMP-EAGA = Brunei · Indonesia · Malaysia · Filipina`,
+    tip: `Baca <b>huruf singkatan</b>: <b>I-M-T</b> = Indonesia, Malaysia, Thailand`,
+  },
+  {
+    n: 40, bab: `T5 Bab 10 · 10.3 Pelibatan Rakyat dalam Isu Kemanusiaan`, level: `Sederhana`, dd: `heart`,
+    stem: `MERCY Malaysia memberikan bantuan perubatan dan membina semula pusat kesihatan di Aceh selepas tsunami pada tahun 2004. Bagaimanakah anda boleh mencontohi usaha tersebut?`,
+    opts: [`Menunggu bantuan kerajaan semata-mata`, `Menyebarkan berita bencana tanpa usul periksa`, `Menyertai aktiviti kesukarelawanan untuk membantu mangsa bencana`, `Mengutip derma untuk kepentingan peribadi`], ans: 2,
+    ver: `Skema (T5 hlm. 237): MERCY Malaysia diasaskan Tan Sri Dr. Jemilah Mahmood; perikemanusiaan & kesukarelawanan wajar dicontohi.`,
+    say: {
+      q: `Soalan empat puluh. MERCY Malaysia memberikan bantuan perubatan dan membina semula pusat kesihatan di Aceh selepas tsunami pada tahun 2004. Bagaimanakah anda boleh mencontohi usaha itu?`,
+      a: [
+        { t: `Jawapannya C! Menyertai aktiviti kesukarelawanan untuk membantu mangsa bencana.` },
+        { t: `MERCY Malaysia diasaskan oleh Tan Sri Dr. Jemilah Mahmood. Sikap perikemanusiaan dan kesukarelawanan rakyat menaikkan nama baik negara.` },
+        { t: `A, B dan D ialah tindakan negatif. Menunggu, menyebarkan berita tidak sahih, dan mengutip derma untuk diri sendiri, semuanya salah.`, cross: [0, 1, 3] },
+        { t: `Tip: soalan nilai, pilih tindakan positif yang membantu orang lain.`, tip: true },
+      ],
+    },
+    why: `MERCY Malaysia ➜ contohi dengan <b>kesukarelawanan</b> membantu mangsa bencana`,
+    tip: `Soalan "contohi" ➜ pilih tindakan <b>positif & membantu</b>`,
+  },
+];
