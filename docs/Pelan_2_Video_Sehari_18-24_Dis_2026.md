@@ -27,3 +27,16 @@ Nota: Set 02 hanya ada 4 bahagian tinggal, jadi 3 slot lain diisi klip pendek da
 - DISEKAT: huggingface.co (model "dengar" ~1.1 GB: timeline/critique/realness/find) dan api.openverse.org (SFX). Perlu pengguna benarkan dua host ini dalam environment `titiksejarah` untuk fungsi dengar penuh dan carian SFX.
 - Jika dibenarkan: (a) `earshot timeline/critique` untuk semak sync bunyi, (b) SFX berlesen (whoosh/pop) dengan `credits.txt` dipaparkan pada skrin. Paparkan kredit CC-BY dalam kapsyen.
 - Peraturan projek tetap: muzik/SFX tidak boleh ubah jenama; mix akhir −14 LUFS (bukan −16 openverse).
+
+## STATUS (11 Dis 2026) — semua 14 video SIAP & dijadualkan di Zernio (TikTok titiksejarah.my)
+Utama 05:00 UTC (1 PM MYT) · malam 12:00 UTC (8 PM MYT). Kover perlu dilampirkan manual di TikTok.
+| Tarikh | 1 PM | ID | 8 PM | ID |
+|---|---|---|---|---|
+| 18 | Bab10 EP1 | 6b1b7d8991575b208e2a5d29 | Set02 B2 | 6b1b7dca6d8d61622bee2a35 |
+| 19 | EP2 | 6b1b7db3bb35b016ca641977 | Klip Jadual MU/PTM | 6b1b7e0c6d8d61622bee2b08 |
+| 20 | EP3 | 6b1b7dfab16188196ac0a982 | Set02 B3 | 6b1b7e27a230194455d858ea |
+| 21 | EP4 | 6b1b7e3ab16188196ac0aa00 | Klip 3 Soalan | 6b1b7e4c73ed05a762939626 |
+| 22 | EP5 | 6b1b7e6db16188196ac0aa9e | Set02 B4 | 6b1b7e8f6d8d61622bee2c79 |
+| 23 | EP6 | 6b1b7ea7b16188196ac0ab85 | Set02 B5 | 6b1b7ebc6d8d61622bee2d01 |
+| 24 | EP7 | 6b1b7ed9a230194455d85a7d | Kunci Jawapan 40 Soalan | 6b1b7eebb437bdaf4e590fdd |
+Alat: skill `openverse-sfx` + `real-sfx` dipasang di `.claude/skills/`; earshot di venv scratchpad (model dimuat turun). Host dibenarkan: huggingface (+CDN), api.openverse.org, freesound.
