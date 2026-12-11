@@ -85,7 +85,7 @@ Set 02 Soalan 25–32 — Barisan Nasional bermula tahun bila? 🗳️ Senarai N
 ### Bahagian 5 · `LK1_Set02_Bahagian5_Soalan_33-40.mp4` (8:38) · cover `LK1_Set02_Bahagian5_Soalan_33-40_cover.jpg`
 Set 02 Soalan 33–40 — penutup set! 🎯 DBP asalnya Balai Pustaka, DPN 1991, dasar luar probarat, Warisan Dunia UNESCO, Komanwel & MERCY Malaysia. Berapa markah anda daripada 40 keseluruhan? Komen 👇 #TitikSejarah #LatihanSejarah #SejarahSPM #SejarahKertas1 #SejarahTingkatan5 #SPM2026
 
-### Klip 19 Dis · `SET02_Klip_Jadual_MU_vs_PTM1948.mp4` (0:34) · cover: guna bingkai pertama
+### Klip 19 Dis · `SET02_Klip_Jadual_MU_vs_PTM1948.mp4` (0:34) · cover `output/covers/SET02_Klip_Jadual_MU_vs_PTM1948_cover.jpg`
 Malayan Union = tanah jajahan. Persekutuan 1948 = ? 🤔 Jawapan dalam 5 saat! Komen jawapan anda 👇 Soalan penuh Set 02 ada di profil. #TitikSejarah #SejarahSPM #SejarahKertas1 #KuizSejarah #SejarahTingkatan4
 
 ### Klip 21 Dis · `SET02_Klip_3_Soalan_Mengelirukan.mp4` (1:11)
