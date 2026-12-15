@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah Set Baru 180</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Hand';src:url(fonts/PatrickHand.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+/* Same notebook-paper base and chat style as the earlier chat posters */
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63;font-family:'Hand'}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 90px,rgba(201,52,54,.4) 90px,rgba(201,52,54,.4) 93px,transparent 93px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.gold{color:#F5C928}
+.emo{font-family:'Noto Color Emoji';font-size:.9em}
+.chip{display:inline-block;background:#172C63;color:#F5C928;font-family:'Marker';font-size:38px;padding:6px 28px 10px;border-radius:14px;box-shadow:6px 7px 0 #C93436}
+.h1{font-family:'Marker';font-size:128px;line-height:1;white-space:nowrap;color:#C93436;text-shadow:9px 10px 0 #172C63}
+.h2{font-family:'Marker';font-size:66px;line-height:1;white-space:nowrap}
+.hl{background:linear-gradient(to bottom,transparent 52%,#F5C928 52%,#F5C928 94%,transparent 94%);padding:0 14px}
+.who{font-family:'Caveat';font-weight:700;font-size:40px;line-height:1}
+.av{width:100px;height:100px;border-radius:50%;border:5px solid #172C63;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:5px 6px 0 #F5C928}
+.chat{display:flex;flex-direction:column;gap:22px}
+.msg{background:#172C63;color:#F3EBDD;border-radius:12px 40px 40px 40px;box-shadow:9px 10px 0 #F5C928;padding:18px 34px 22px;box-sizing:border-box;font-family:'Hand';font-size:44px;line-height:1.2}
+.msg b{font-family:'Marker';font-weight:normal;color:#F5C928}
+.msg.r{background:#C93436;box-shadow:9px 10px 0 #172C63;border-radius:12px 40px 40px 40px}
+.msg.r b{color:#F5C928}
+/* stat card as a chat bubble */
+.stat{background:#FFFDF7;border:6px solid #172C63;border-radius:12px 40px 40px 40px;box-shadow:10px 12px 0 #172C63;padding:20px 24px 24px;box-sizing:border-box}
+.stat .tt{font-family:'Marker';font-size:27px;text-align:center;color:#C93436;letter-spacing:2px}
+.cols{display:flex;gap:14px;align-items:stretch;margin-top:10px}
+.col{flex:1;background:#F3EBDD;border:4px solid #172C63;border-radius:20px;padding:10px 14px 14px;text-align:center}
+.col .k{font-family:'Marker';font-size:40px;line-height:1}
+.col .n{font-family:'Baloo';font-weight:800;font-size:120px;line-height:.95;color:#172C63}
+.col .n small{font-family:'Marker';font-weight:normal;font-size:34px;color:#C93436;margin-left:6px}
+.col .r{display:flex;justify-content:space-between;font-family:'Baloo';font-weight:800;font-size:26px;line-height:1.35;border-top:3px dashed rgba(23,44,99,.4);padding-top:6px;margin-top:6px}
+.col .r span:last-child{color:#C93436}
+.plus{align-self:center;font-family:'Marker';font-size:70px;color:#C93436}
+.tot{margin-top:14px;background:#C93436;color:#F3EBDD;border:5px solid #172C63;border-radius:18px;text-align:center;font-family:'Marker';font-size:76px;line-height:1.05;padding:6px 0 12px;box-shadow:6px 7px 0 #172C63}
+.tot span{color:#F5C928}
+.ex{left:20px;width:1040px;font-family:'Baloo';font-weight:700;font-size:25px;line-height:1.3;text-align:center;color:rgba(23,44,99,.9)}
+.ex b{color:#C93436;font-weight:800}
+.cta{left:0;width:1080px;display:flex;justify-content:center}
+.cta .b{display:flex;align-items:center;gap:16px;background:#172C63;color:#F3EBDD;border:5px solid #172C63;border-radius:24px;box-shadow:9px 10px 0 #C93436;padding:10px 34px 14px;transform:rotate(-1.5deg)}
+.cta svg{width:70px;display:block}
+.cta .l1{font-family:'Baloo';font-weight:700;font-size:28px;line-height:1}
+.cta .l2{font-family:'Marker';font-size:62px;line-height:1.05;color:#F5C928}
+.foot{left:0;width:1080px;display:flex;justify-content:center;align-items:center;gap:16px}
+.foot .dp{width:76px;height:76px;border:5px solid #172C63;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:5px 6px 0 #172C63}
+.foot .t{font-family:'Marker';font-size:38px;line-height:.95}
+.foot .tg{font-family:'Caveat';font-weight:700;font-size:28px;color:#C93436}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(180);
+
+// 1) Soft sunburst + header
+add(D.burst(), 'left:-460px;top:80px;width:2000px;opacity:.55', 'abs');
+add('<span class="chip">KEMASKINI BARU · SET SOALAN</span>', 'top:120px;transform:rotate(-2deg)', 'abs ctr');
+add('ADA SET BARU!', 'top:215px;transform:rotate(-3deg)', 'abs ctr h1');
+add('<span class="hl">KERTAS 1 &amp; KERTAS 2</span>', 'top:365px;transform:rotate(-2deg)', 'abs ctr h2');
+
+// 2) Chat: messages from Titik Sejarah
+add('<div class="av"></div>', 'left:60px;top:520px', 'abs');
+add('Titik Sejarah', 'left:190px;top:500px', 'abs who');
+const stat = `<div class="stat"><div class="tt">3 JENIS SET · 30 SET SETIAP JENIS</div>
+  <div class="cols">
+    <div class="col"><div class="k">KERTAS 1</div><div class="n">90<small>set</small></div><div class="r"><span>Tingkatan 4</span><span>30</span></div><div class="r"><span>Tingkatan 5</span><span>30</span></div><div class="r"><span>Gabungan T4+5</span><span>30</span></div></div>
+    <div class="plus">+</div>
+    <div class="col"><div class="k">KERTAS 2</div><div class="n">90<small>set</small></div><div class="r"><span>Tingkatan 4</span><span>30</span></div><div class="r"><span>Tingkatan 5</span><span>30</span></div><div class="r"><span>Gabungan T4+5</span><span>30</span></div></div>
+  </div>
+  <div class="tot">= <span>180 SET</span> SOALAN!</div></div>`;
+add(`<div class="msg">Korang, ada <b>tambahan set</b> untuk Kertas 1 dan Kertas 2! <span class="emo">🔥</span></div>${stat}<div class="msg r">Harga masih <b>PROMO 50%</b>. Beli cepat!! <span class="emo">🔥</span></div>`, 'left:190px;top:545px;width:810px', 'abs chat');
+
+// 3) Price proof (from the promo price list; prices unchanged)
+add('Contoh harga promo:<br><b>Bank Soalan Lengkap RM17.45</b> (asal RM34.90) · <b>Pakej Lengkap RM24.95</b> (asal RM49.90)', 'top:1455px', 'abs ex');
+
+// 4) CTA
+add(`<div class="b"><svg viewBox="0 0 120 110"><path d="M10 14 Q10 4 22 4 L98 4 Q110 4 110 16 L110 64 Q110 76 98 76 L50 76 L24 102 L28 76 L22 76 Q10 76 10 64 Z" fill="#F3EBDD" stroke="#F5C928" stroke-width="5"/><circle cx="38" cy="40" r="7" fill="#C93436"/><circle cx="60" cy="40" r="7" fill="#C93436"/><circle cx="82" cy="40" r="7" fill="#C93436"/></svg>
+  <div><div class="l1">Nak beli sekarang?</div><div class="l2">PM DI TIKTOK!</div></div></div>`, 'top:1545px', 'abs cta');
+add(D.star(C.gold), 'left:60px;top:1565px;width:70px;transform:rotate(-12deg)');
+add(D.star(C.red), 'left:950px;top:1575px;width:60px;transform:rotate(10deg)');
+
+// 5) Brand
+add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', 'top:1745px', 'abs foot');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>
