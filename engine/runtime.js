@@ -61,6 +61,7 @@ function makeSceneAPI(sc, tl) {
         rot: o.rot || 0, tOut: cueOf(o.out), pulses: (o.pulse || []).map(cueOf),
         sfx: o.sfx === undefined ? DEFAULT_SFX[anim] : o.sfx, origin: o.origin,
         label: o.label || null, paths: null, fills: null,
+        wob: o.wob || null,
         kb: o.kb || null, inner: o.kb ? el.querySelector('img') : null, tl: o.tl || null, kbFade: o.kbFade,
       };
       if (o.tl) { r.tl.mk = el.querySelector('.mk'); r.tl.mkl = el.querySelector('.mkl'); }
@@ -251,6 +252,9 @@ function applyRec(r, t) {
       r.tl.mk.style.left = pos.toFixed(2) + '%'; r.tl.mkl.style.left = pos.toFixed(2) + '%';
       break;
     }
+    case 'drain': {        // timer bar: empties left-to-right at constant speed
+      clip = `inset(0 ${(p * 100).toFixed(2)}% 0 0)`; break;
+    }
     case 'wipe': clip = `inset(-20px ${((1 - easeInOut(p)) * 100).toFixed(2)}% -20px -20px)`; break;
     case 'wipeD': clip = `inset(-20px -20px ${((1 - easeInOut(p)) * 100).toFixed(2)}% -20px)`; break;
     case 'draw': {
@@ -266,6 +270,11 @@ function applyRec(r, t) {
   for (const pt of r.pulses) {
     if (t >= pt && t <= pt + 0.7) { const q = (t - pt) / 0.7; sc *= 1 + 0.12 * Math.sin(Math.PI * q); pulsing = true; }
   }
+  let wob = '';
+  if (r.wob) {             // gentle idle sway so doodles feel alive: { a: degrees, f: Hz }
+    const a = (r.wob.a ?? 5) * Math.sin(2 * Math.PI * (r.wob.f ?? 0.8) * (t - r.t0)) * clamp((t - r.t0) / 0.4);
+    rot += a; wob = 'w' + a.toFixed(2);
+  }
   let exiting = false;
   if (r.tOut != null && t >= r.tOut) {
     const q = clamp((t - r.tOut) / 0.35);
@@ -276,8 +285,8 @@ function applyRec(r, t) {
   el.style.transform = `translate(${tx.toFixed(1)}px,${ty.toFixed(1)}px) rotate(${rot.toFixed(2)}deg) scale(${sc.toFixed(4)})`;
   el.style.clipPath = clip || '';
   if (r.anim === 'kb' && p < 1) return 'k' + p.toFixed(4);
-  if (p >= 1 && !pulsing && !exiting) return 'D';
-  return p.toFixed(3) + (pulsing ? 'p' + sc.toFixed(3) : '') + (exiting ? 'e' + op.toFixed(3) : '');
+  if (p >= 1 && !pulsing && !exiting) return 'D' + wob;
+  return p.toFixed(3) + wob + (pulsing ? 'p' + sc.toFixed(3) : '') + (exiting ? 'e' + op.toFixed(3) : '');
 }
 
 function applyTransition(cur, prev, p, kind) {

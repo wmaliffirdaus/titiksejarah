@@ -198,3 +198,4 @@ export function makeEpisode(meta, qs) {
 }
 
 export const _layout = { layoutQ, layoutA, BOTTOM };
+export const _kit = { LET, X, W, BOTTOM, plain, nlines, letterBadge, optRows, rowHtml, extraRows, tableHtml, tableH, spk };

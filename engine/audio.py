@@ -181,6 +181,10 @@ def sfx(kind):
         t = np.arange(n) / SR
         f = 480 + 900 * (t / 0.12)
         return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 38) * 0.32
+    if kind == 'tick':                 # soft wooden clock tick for the quiz countdown
+        n = int(0.07 * SR)
+        t = np.arange(n) / SR
+        return (np.sin(2 * np.pi * 1850 * t) * 0.6 + np.sin(2 * np.pi * 920 * t) * 0.4) * np.exp(-t * 85) * 0.30
     if kind in ('paper', 'page'):
         dur = 0.45 if kind == 'paper' else 0.6
         n = int(dur * SR)

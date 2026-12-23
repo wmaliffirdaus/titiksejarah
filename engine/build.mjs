@@ -259,7 +259,7 @@ const TRANS = {
   flip: 'Halaman buku nota diselak ke kiri (page flip).', slideUp: 'Halaman baharu naik dari bawah (slide up).',
   zoom: 'Zoom masuk lembut dengan fade.', wipe: 'Sapuan pen penanda kuning dari kiri ke kanan (marker wipe).',
 };
-const SFXN = { pencil: 'lakaran pensel', scribble: 'tulisan tangan', pop: 'pop lembut', stamp: 'cop/stamp', swish: 'swish ringan', ding: 'ding penekanan', paper: 'kertas', page: 'selak halaman', whoosh: 'whoosh', intro: 'sting jenama (pembuka)', outro: 'sting jenama (penutup)' };
+const SFXN = { pencil: 'lakaran pensel', scribble: 'tulisan tangan', pop: 'pop lembut', stamp: 'cop/stamp', swish: 'swish ringan', ding: 'ding penekanan', tick: 'detik jam', riser: 'riser tegang', paper: 'kertas', page: 'selak halaman', whoosh: 'whoosh', intro: 'sting jenama (pembuka)', outro: 'sting jenama (penutup)' };
 
 function writeDocs(id, ep, scenes, tl, events) {
   fs.mkdirSync(path.join(OUT, 'subtitles'), { recursive: true });
