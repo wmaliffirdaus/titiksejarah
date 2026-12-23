@@ -36,4 +36,4 @@ Kapsyen:
 ## EP 7/7 – Ulang Kaji Bab 10 · `07_Bab10_Ulang_Kaji.mp4` (1:28)
 **Thumbnail:** `output/covers/07_Bab10_Ulang_Kaji_cover.jpg`
 Kapsyen:
-Ulang kaji SELURUH Bab 10 dalam satu video! 📚 Merdeka, persediaan, detik pemasyhuran, kesan dan kedaulatan + kuiz 2 soalan. Save & share dengan rakan SPM! Berapa markah anda? Komen 👇 #TitikSejarah #SejarahSPM #SejarahTingkatan4 #Bab10 #SejarahKertas1 #SPM2026
+Ulang kaji SELURUH Bab 10 dalam satu video! 📚 Merdeka, persediaan, detik pemasyhuran, kesan dan kedaulatan + kuiz 2 soalan. Save & share dengan rakan SPM! Berapa markah anda? Komen 👇 #TitikSejarah #SejarahSPM #SejarahTingkatan4 #Bab10 #SPM2026
