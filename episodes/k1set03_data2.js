@@ -20,7 +20,7 @@ export default [
       { t: 'Jawapannya C! British berunding secara tertutup dengan UMNO, dan mengetepikan PKMM.' },
       { t: 'Mereka tidak puas hati, lalu membentuk Pusat Tenaga Rakyat, iaitu PUTERA.' },
       { t: 'D terbalik! PKMM diketepikan, bukan dilantik. A salah kerana Raja-raja Melayu menentang Malayan Union, dan B salah kerana UMNO tidak diharamkan.', cross: [3, 0, 1] },
-      { t: 'Tip: radikal bermaksud diketepikan, lalu tubuh pakatan sendiri.', tip: true } ] },
+      { t: 'Tip: PKMM diketepikan, lalu golongan radikal membentuk PUTERA.', tip: true } ] },
     why: 'British + UMNO berunding <b>tertutup</b> ➜ PKMM <b>diketepikan</b> ➜ lahir <b>PUTERA</b>', tip: 'PUTERA = <b>Pusat Tenaga Rakyat</b> (PKMM, API, GERAM…)' },
   { n: 11, bab: 'T4 Bab 5 · 5.3 Ciri-ciri PTM 1948', level: 'Sukar', dd: 'scroll', ans: 2, trap: 0,
     stem: 'Di bawah Persekutuan Tanah Melayu 1948, seseorang yang lahir di Persekutuan boleh memohon kewarganegaraan melalui <b>pendaftaran</b> jika telah bermastautin',

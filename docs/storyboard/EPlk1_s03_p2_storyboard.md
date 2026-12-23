@@ -1,6 +1,6 @@
 # Storyboard – Episod lk1_s03_p2: Latihan Kertas 1 · Set 03 · Episod 2 · Soalan 9–16
 
-> Fail: `output/LK1_Set03_Episod2_Soalan_09-16.mp4` · Tempoh sebenar: **6:38** (398.5 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/LK1_Set03_Episod2_Soalan_09-16.mp4` · Tempoh sebenar: **6:39** (399.0 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
@@ -64,8 +64,8 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:55 – 1:23 (27.8 s) |
-| Narasi | Jawapannya C! British berunding secara tertutup dengan UMNO, dan mengetepikan PKMM. Mereka tidak puas hati, lalu membentuk Pusat Tenaga Rakyat, iaitu PUTERA. D terbalik! PKMM diketepikan, bukan dilantik. A salah kerana Raja-raja Melayu menentang Malayan Union, dan B salah kerana UMNO tidak diharamkan. Tip: radikal bermaksud diketepikan, lalu tubuh pakatan sendiri. |
+| Masa | 0:55 – 1:23 (28.3 s) |
+| Narasi | Jawapannya C! British berunding secara tertutup dengan UMNO, dan mengetepikan PKMM. Mereka tidak puas hati, lalu membentuk Pusat Tenaga Rakyat, iaitu PUTERA. D terbalik! PKMM diketepikan, bukan dilantik. A salah kerana Raja-raja Melayu menentang Malayan Union, dan B salah kerana UMNO tidak diharamkan. Tip: PKMM diketepikan, lalu golongan radikal membentuk PUTERA. |
 | Visual | Huruf jawapan gergasi C atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan D; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
 | Teks & kata kunci di skrin | JAWAPAN: C · British + UMNO berunding tertutup ➜ PKMM diketepikan ➜ lahir PUTERA · TIP: PUTERA = Pusat Tenaga Rakyat (PKMM, API, GERAM…) · T4 Bab 5 · 5.1 Latar Belakang PTM 1948 |
@@ -92,7 +92,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:40 – 2:10 (30.6 s) |
+| Masa | 1:40 – 2:11 (30.6 s) |
 | Narasi | Jawapannya C! Lima belas tahun, daripada tempoh dua puluh tahun sebelum permohonan. Pemohon juga mesti lahir di Persekutuan, berkelakuan baik, menguasai bahasa Melayu dan bahasa Inggeris, serta setuju taat setia. A, B dan D angka lain yang sengaja diletak untuk mengelirukan. Tip: ingat dua angka, lima belas daripada dua puluh. Syarat 1948 lebih ketat daripada Malayan Union. |
 | Visual | Huruf jawapan gergasi C atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -106,7 +106,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:10 – 2:24 (13.7 s) |
+| Masa | 2:11 – 2:24 (13.7 s) |
 | Narasi | Soalan dua belas. Parti Komunis Malaya ditubuhkan pada tiga puluh April 1930 di mana? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -120,7 +120,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:24 – 2:46 (22.3 s) |
+| Masa | 2:24 – 2:47 (22.3 s) |
 | Narasi | Jawapannya D! Kuala Pilah, Negeri Sembilan. Ramai akan terfikir bandar besar seperti Kuala Lumpur. Tapi buku teks jelas menyebut Kuala Pilah. PKM bergerak melalui kesatuan sekerja, pertubuhan, akhbar dan sekolah Cina. Tip: PKM ada huruf P dan K. Pilah, Kuala! |
 | Visual | Huruf jawapan gergasi D atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -134,7 +134,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:46 – 3:03 (16.2 s) |
+| Masa | 2:47 – 3:03 (16.2 s) |
 | Narasi | Separuh jalan! Dapat berapa markah setakat ni? Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM7.95! Okay, sambung! Soalan seterusnya. |
 | Visual | Papan markah ?/4, kemudian produk doodle + "300 PDF" + lencana harga. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -176,7 +176,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:44 – 3:56 (12.6 s) |
+| Masa | 3:44 – 3:57 (12.6 s) |
 | Narasi | Soalan empat belas. Pilih pasangan yang betul antara ahli dengan portfolionya dalam Sistem Ahli. |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -190,7 +190,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:56 – 4:21 (24.9 s) |
+| Masa | 3:57 – 4:22 (24.9 s) |
 | Narasi | Jawapannya A! Dato Onn Jaafar memegang Hal Ehwal Dalam Negeri. B dan C ditukar silang. Thuraisingham untuk Pelajaran, Lee Tiang Keng untuk Kesihatan. H.S. Lee pula memegang Pengangkutan. Hasil Bumi di bawah Doktor Ismail. Tip: soalan pasangan suka menukar silang dua jawapan. Semak yang bertukar dahulu. |
 | Visual | Huruf jawapan gergasi A atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan B; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -204,7 +204,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:21 – 4:32 (11.0 s) |
+| Masa | 4:22 – 4:33 (11.0 s) |
 | Narasi | Soalan lima belas. Logo kapal layar Parti Perikatan melambangkan apa? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -218,7 +218,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:32 – 4:57 (25.1 s) |
+| Masa | 4:33 – 4:58 (25.1 s) |
 | Narasi | Jawapannya D! Kesediaan menempuh cabaran. Bayangkan kapal layar meredah ombak. Begitulah semangat perjuangan menuju kemerdekaan. Jangan terperangkap dengan kapal dagang, tentera laut atau Melaka. Lambang bukan makna harfiah. Tip: Perikatan ialah UMNO, MCA dan MIC, bergabung pada Oktober 1954. |
 | Visual | Huruf jawapan gergasi D atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -232,7 +232,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:57 – 5:20 (22.9 s) |
+| Masa | 4:58 – 5:21 (22.9 s) |
 | Narasi | Soalan enam belas. Majlis Perundangan Persekutuan 1955 ada seratus ahli. Lima puluh dua dipilih, tiga puluh lima dilantik, dan dua wakil Negeri-negeri Selat. Berapakah bilangan dalam kumpulan Menteri Besar? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -246,7 +246,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:20 – 5:44 (23.9 s) |
+| Masa | 5:21 – 5:44 (23.9 s) |
 | Narasi | Jawapannya B! Sebelas orang. Tak ingat? Kira sahaja! Lima puluh dua tambah tiga puluh lima tambah dua, jadi lapan puluh sembilan. Seratus tolak lapan puluh sembilan, sebelas. Ramai akan pilih sembilan, sebab teringat sembilan negeri beraja. Tapi jumlahnya tak cukup seratus! Tip: kalau jadual beri jumlah, terus tolak. Markah percuma! |
 | Visual | Huruf jawapan gergasi B atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -260,7 +260,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:44 – 6:01 (17.2 s) |
+| Masa | 5:44 – 6:02 (17.2 s) |
 | Narasi | Itu dia lapan soalan! Semak jawapan, dan kira markah anda. Lapan markah, lagenda sejarah! Enam atau tujuh, hebat! Kurang daripada itu, simpan video ni dan cuba lagi. Komen markah anda, dan soalan mana yang paling susah! |
 | Visual | Lapan kad jawapan pop, tangga gelaran markah, cop ajakan komen. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -274,7 +274,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:01 – 6:08 (7.1 s) |
+| Masa | 6:02 – 6:09 (7.1 s) |
 | Narasi | Episod seterusnya, soalan tujuh belas hingga dua puluh empat. Follow supaya tak terlepas! |
 | Visual | Maskot rasmi dan kad episod seterusnya. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -288,7 +288,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:08 – 6:26 (17.3 s) |
+| Masa | 6:09 – 6:26 (17.3 s) |
 | Narasi | Nak latihan lebih banyak sebelum SPM? Pakej Titik Sejarah ada 300 fail PDF: set Kertas 1 dan Kertas 2. Untuk Tingkatan 4, Tingkatan 5, dan gabungan Tingkatan 4 dan 5. |
 | Visual | Produk doodle Kertas 1 + Kertas 2, cop 300, tiga kad tingkatan. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -302,7 +302,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:26 – 6:33 (7.8 s) |
+| Masa | 6:26 – 6:34 (7.8 s) |
 | Narasi | Semua sekali hanya RM7.95! Berminat? PM kami di TikTok sekarang! |
 | Visual | Lencana harga besar berdenyut; kad "NAK BELI? PM DI TIKTOK"; maskot. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -316,7 +316,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:33 – 6:38 (4.6 s) |
+| Masa | 6:34 – 6:39 (4.6 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin, latar sinar kuning. |
 | Ilustrasi doodle | — |
