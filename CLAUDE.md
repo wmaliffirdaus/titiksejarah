@@ -96,7 +96,7 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   (textbook pages: T4 offset +8, T5 offset +10; T5 book `https://online.fliphtml5.com/llasu/dxpb/files/large/<N>.webp`).
   Titles/captions must say "Set Latihan Titik Sejarah" — NOT "soalan SPM sebenar/ramalan". ~28.4k ElevenLabs characters for Set 01. CREDIT LEDGER UNRELIABLE (Bab6–8 + Kertas2 + Set01 ≈ 75k chars on a '40k' account) — always ask the user for the dashboard balance before a big batch. Part 5 audio needed loudnorm+limiter post-fix for true peak; if it recurs fix the mix stage (engine/audio.py).
   Voice never auditioned for spoken single letters ("Jawapannya B") and "Q, P, R, S" — user to listen at ~0:25 of Part 1 before posting.
-  **INTRO + PROMO (user instruction 2026-12-06) — mandatory in EVERY Latihan Kertas 1 episode** (`episodes/k1promo.js`, wired in `makeEpisode` via `meta.set`/`meta.ep`):
+  **INTRO + PROMO (user instruction 2026-12-06) — Sets 01–02 only; superseded by FORMAT V3 (2026-12-23, end of this file) for new sets** (`episodes/k1promo.js`, wired in `makeEpisode` via `meta.set`/`meta.ep`):
   intro (hook "SPM SEJARAH KERTAS 1 KENA REPEAT?" ➜ "JOM KITA ULANG KAJI!" ➜ "EPISOD LATIHAN KERTAS 1" ➜ "SET n | EPISOD n" ➜ Soalan 1) and, ONLY after all questions/answers/recap,
   a promo outro: B2 – Pakej Kertas 1 · harga promosi RM7.95 · 40 fail latihan Kertas 1 · Tingkatan 4 + 5 (format penuh) · "NAK BELI? PM DI TIKTOK" ➜ brand end card.
   Narration is the user's exact script. Intro at natural pace (tempo 1.0, normal gaps) and promo tempo 1.1 — the user rejected the fast 1.28 as 'rushing'. Intro ≈25 s, promo ≈33 s (longer than the 8–12 / 10–15 s the user asked; offered a trimmed script). Prices must be spoken via a `say` override: "RM7.95" → "tujuh ringgit sembilan puluh lima sen" (raw 'RM7.95' was mispronounced). Subtitles live at y 1372–1502 → lesson content must stay above y 1345 (`BOTTOM`).
@@ -149,3 +149,12 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   Lengths: 01 1:08 · 02 1:21 · 03 1:23 · 04 1:43 · 05 2:15 · 06 1:42 · 07 1:28 (Ulang Kaji has 2 soalan, not 3, to save credits). QC: −14.5…−14.8 LUFS, peak ≤ −1.2 dBFS.
   Used ~6.1k ElevenLabs characters of the first account's ~6.5k remaining; user will switch to another account with balance for Set 02 B2–B5. Covers b10_01…b10_07, captions docs/Bab10_Thumbnail_Caption.md.
   Plan for 18–31 Dec: docs/Pelan_Kandungan_18-31_Dis_2026.md. NEXT: Set 02 Bahagian 2 (Q9–16) for 20 Dec, then new formats (needs new ElevenLabs account).
+- **LATIHAN KERTAS 1 FORMAT V3 (user instruction 2026-12-23) — replaces the 6 Dec intro/promo for every NEW Set episode (Set 03 onward)**; Sets 01–02 stay as they are.
+  Code: `episodes/k1v3.js` (`makeEpisodeV3`, hook visuals `VS`/`PICK`/`BIG`), data `k1set03_data1..5.js`, `k1set04_data1..3.js`, wrappers `eplk1_s03_p1..5`, `eplk1_s04_p1..3`, covers same ids.
+  Fast start ~8 s: a real tricky question from the episode + "Jom kita ulang kaji!" + SET n | EPISOD n, then Soalan 1. Short promo only after Soalan 4 ("Separuh jalan"), full promo after the score scene.
+  Interactive parts: 8-dot tracker, draining timer bar, 5-4-3-2-1 + ticks, PILIH SEKARANG A/B/C/D, big answer reveal, +1 MARKAH, PERANGKAP! stamp, rank ladder, KOMEN MARKAH ANDA. Tempo stays 1.0.
+  **Product (current): 300 PDF, Kertas 1 + Kertas 2, Tingkatan 4 / Tingkatan 5 / gabungan T4+T5, RM7.95 for all 300.** (The 60-PDF / 40-file versions are old.)
+  Posting: ONE video a day, 8 PM MYT, 25 Dec–1 Jan, Set series only (docs/Pelan_25Dis_1Jan_Set_dan_Ulang_Kaji.md). Captions docs/Latihan_K1_Set03_04_Thumbnail_Caption.md. After 1 Jan: not decided.
+  Sources: use the 14 Nov Set 03/04 PDFs (T4+T5), not the 30 Nov T5-only ones. Set 04 Q19 and Q24 reworded because the PDF wording is ambiguous. Set 04 Q25–40 not built yet.
+  ElevenLabs cost measured at 0.4 credit/char (multilingual_v2): ~1,870 credits per Set episode; real cost logged to build/credits.csv.
+  SPM 2026 repeat Kertas 1: 13 Jan 2027, 8.15–9.15 am.

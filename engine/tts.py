@@ -290,6 +290,14 @@ def eleven_request(text, prev_text="", next_text=""):
         headers={"xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "proxy-injected"), "Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=120) as r:
         d = json.loads(r.read())
+        # kredit sebenar setiap permintaan (header character-cost) ➜ build/credits.csv
+        try:
+            root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "build")
+            os.makedirs(root, exist_ok=True)
+            with open(os.path.join(root, "credits.csv"), "a") as f:
+                f.write(f"{r.headers.get('character-cost', '')},{len(text)}\n")
+        except OSError:
+            pass
     return base64.b64decode(d["audio_base64"]), d.get("alignment") or d.get("normalized_alignment")
 
 

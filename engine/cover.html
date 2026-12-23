@@ -87,6 +87,30 @@ const S = {
   'set02_c1': wk('LATIHAN KERTAS 1 · SET 02', 'KLIP', '1', 'TARAF<br><span class="red">MALAYAN UNION?</span><br><span class="hl">JAJAHAN vs ???</span>', 104, 'JADUAL SOALAN 10', 'left:100px;top:980px', D.question(), 'left:780px;top:890px;width:170px', 'Jawab dalam 5 saat'),
   'set02_c2': wk('LATIHAN KERTAS 1 · SET 02', 'KLIP', '2', '3 SOALAN<br><span class="red">PALING</span><br><span class="hl">MENGELIRUKAN</span>', 112, 'SET 02 · 3 SOALAN', 'left:120px;top:980px', D.cross(), 'left:780px;top:890px;width:170px', 'Berapa markah anda? x/3'),
   'set02_c3': wk('LATIHAN KERTAS 1 · SET 02', 'KUNCI', '40', 'KUNCI<br><span class="red">JAWAPAN</span><br><span class="hl">SET 02</span>', 128, '40 SOALAN', 'left:150px;top:980px', D.check(), 'left:780px;top:890px;width:170px', 'Komen markah x/40'),
+  ...Object.fromEntries([
+    // Set 03 & 04 (format v3): soalan cangkuk + visual teka-teki
+    ['lk1_s03_p1', 'SET 03', '1', '<span class="red">SARAWAK</span><br>BEZA <span class="hl">3 UNDI!</span>', 128, [['19', 'SOKONG', 1], ['16', 'TENTANG', 0]], 'SOALAN 1–8'],
+    ['lk1_s03_p2', 'SET 03', '2', 'CARI NOMBOR<br><span class="red">YANG HILANG!</span>', 122, [['52', 'dipilih', 0], ['35', 'dilantik', 0], ['?', 'M. Besar', 2], ['2', 'N. Selat', 0]], 'SOALAN 9–16'],
+    ['lk1_s03_p3', 'SET 03', '3', '<span class="red">SIAPA</span><br>NOMBOR <span class="hl">DUA?</span>', 128, [['1', 'YDPA', 1], ['?', '???', 2], ['3', 'Raja-raja', 0]], 'SOALAN 17–24'],
+    ['lk1_s03_p4', 'SET 03', '4', '<span class="red">MAGERAN</span><br>PENGERUSI<br><span class="hl">TUNKU?</span>', 122, [['✓', 'BETUL', 1], ['✗', 'SALAH', 0]], 'SOALAN 25–32'],
+    ['lk1_s03_p5', 'SET 03', '5', 'KADAR <span class="red">MISKIN</span><br>TAHUN <span class="hl">1990?</span>', 124, [['49.3%', '1970', 0], ['?', '1990', 2], ['7.2%', '2000', 0]], 'SOALAN 33–40'],
+    ['lk1_s04_p1', 'SET 04', '1', 'CERITA <span class="red">TEKUKUR</span><br><span class="hl">RAHSIA APA?</span>', 116, [['1874', 'tekukur', 1], ['1909', 'tekukur', 0]], 'SOALAN 1–8'],
+    ['lk1_s04_p2', 'SET 04', '2', '<span class="red">SABAH</span><br>DISERAHKAN<br><span class="hl">BILA?</span>', 122, [['1/7', 'SARAWAK', 1], ['?', 'SABAH', 2]], 'SOALAN 9–16'],
+    ['lk1_s04_p3', 'SET 04', '3', '<span class="red">DEB</span> DIBUAT<br><span class="hl">AWAL MERDEKA?</span>', 114, [['✓', 'BETUL', 1], ['✗', 'SALAH', 0]], 'SOALAN 17–24'],
+  ].map(([id, set, ep, head, fs, cards, qs]) => [id, () => {
+    add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
+    add(`<div class="chip">LATIHAN KERTAS 1 · ${set}</div>`, '', 'abs top');
+    add(`<span style="font-size:30px">EPISOD</span><b>${ep}</b>`, '', 'abs ep');
+    add(head, `top:420px;font-size:${fs}px`, 'abs head');
+    const n = cards.length, gap = 26, w = Math.floor((960 - gap * (n - 1)) / n);
+    cards.forEach(([t, l, k], i) => {
+      const [bg, c1, c2] = k === 2 ? ['#C93436', '#F5C928', '#fff'] : k === 1 ? ['#F5C928', '#172C63', '#172C63'] : ['#fff', '#C93436', '#172C63'];
+      const big = Math.min(200, Math.floor(w / (t.length * 0.8)));
+      add(`<div style="background:${bg};border:7px solid #172C63;border-radius:22px;box-shadow:12px 12px 0 #172C63;height:330px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Marker;transform:rotate(${i % 2 ? 2.5 : -2.5}deg)"><div style="font-size:${big}px;line-height:1.05;color:${c1}">${t}</div><div style="font-size:${n > 3 ? 36 : 46}px;color:${c2}">${l}</div></div>`, `left:${60 + i * (w + gap)}px;top:880px;width:${w}px`);
+    });
+    add(`<div class="stamp">${qs}</div>`, 'left:50%;top:1290px;transform:translateX(-50%) rotate(-4deg);white-space:nowrap');
+    add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
+  }])),
   'lk1_s02_p1': () => {
     add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
     add('<div class="chip">LATIHAN KERTAS 1 · SET 02</div>', '', 'abs top');
