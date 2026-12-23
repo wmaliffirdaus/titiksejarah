@@ -70,10 +70,10 @@ export default [
   { n: 39, bab: 'T5 Bab 9 · 9.7 Malaysia dalam NAM', level: 'Mudah', dd: 'globe', ans: 3, trap: 1,
     stem: 'Maklumat berikut merujuk penglibatan Malaysia dalam sebuah pertubuhan. Apakah pertubuhan tersebut?',
     info: ['Tuan rumah Sidang Kemuncak <b>ke-13</b> pada tahun 2003', 'Deklarasi Kuala Lumpur tentang isu Palestin dan serangan Amerika Syarikat ke atas Iraq', 'Malaysia menjadi pengerusi pada <b>2003–2006</b>'],
-    opts: ['Persatuan Negara-negara Asia Tenggara (ASEAN)', 'Pertubuhan Kerjasama Islam (OIC)', 'Komanwel', 'Pergerakan Negara-negara Berkecuali (NAM)'],
-    ver: 'Skema (T5 hlm. 212)',
+    opts: ['Persatuan Negara-negara Asia Tenggara (ASEAN)', 'Pertubuhan Kerjasama Islam (OIC)', 'Komanwel', 'Pergerakan Negara-negara Tanpa Pihak (NAM)'],
+    ver: 'Buku teks T5 hlm. 212 (disemak): istilah buku teks "Tanpa Pihak".',
     say: { q: 'Soalan tiga puluh sembilan. Malaysia menjadi tuan rumah Sidang Kemuncak ketiga belas pada tahun 2003, dan pengerusi sehingga 2006. Apakah pertubuhan ini?', a: [
-      { t: 'Jawapannya D! Pergerakan Negara-negara Berkecuali, atau NAM.' },
+      { t: 'Jawapannya D! Pergerakan Negara-negara Tanpa Pihak, atau NAM.' },
       { t: 'Klunya, sidang ketiga belas, tahun 2003, dan pengerusi hingga 2006.' },
       { t: 'Pertubuhan Kerjasama Islam memerangkap kerana ada isu Palestin. Tapi angka tiga belas milik NAM. ASEAN dan Komanwel pun bukan.', cross: [1, 0, 2] },
       { t: 'Tip: sidang ketiga belas, tahun dua ribu tiga. Dua-dua ada angka tiga!', tip: true } ] },
