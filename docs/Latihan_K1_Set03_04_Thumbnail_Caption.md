@@ -18,7 +18,7 @@ Sebelum tengok jawapan, komen A, B, C atau D untuk Soalan 8 👇
 
 📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
 
-#TitikSejarah #SejarahSPM #SPM2026 #SejarahKertas1 #SejarahTingkatan4 #SejarahTingkatan5
+#TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
 
 ## Set 03 · Episod 2 — 26 Dis (Sabtu), 8.00 malam
@@ -36,7 +36,7 @@ Berapa jawapan anda? Komen nombor yang hilang 👇
 
 📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
 
-#TitikSejarah #SejarahSPM #SPM2026 #SejarahKertas1 #SejarahTingkatan4 #SejarahTingkatan5
+#TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
 
 ## Set 03 · Episod 3 — 27 Dis (Ahad), 8.00 malam
@@ -54,7 +54,7 @@ Teka dahulu, kemudian semak di Soalan 24. Komen jawapan anda 👇
 
 📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
 
-#TitikSejarah #SejarahSPM #SPM2026 #SejarahKertas1 #SejarahTingkatan4 #SejarahTingkatan5
+#TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
 
 ## Set 03 · Episod 4 — 28 Dis (Isnin), 8.00 malam
@@ -72,7 +72,7 @@ Komen BETUL atau SALAH sebelum tengok Soalan 32 👇
 
 📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
 
-#TitikSejarah #SejarahSPM #SPM2026 #SejarahKertas1 #SejarahTingkatan4 #SejarahTingkatan5
+#TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
 
 ## Set 03 · Episod 5 — 29 Dis (Selasa), 8.00 malam
@@ -90,7 +90,7 @@ Dah habis Set 03? Komen jumlah markah anda /8 👇
 
 📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
 
-#TitikSejarah #SejarahSPM #SPM2026 #SejarahKertas1 #SejarahTingkatan4 #SejarahTingkatan5
+#TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
 
 ## Set 04 · Episod 1 — 30 Dis (Rabu), 8.00 malam
@@ -108,7 +108,7 @@ Komen DONGENG atau RAHSIA 👇
 
 📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
 
-#TitikSejarah #SejarahSPM #SPM2026 #SejarahKertas1 #SejarahTingkatan4 #SejarahTingkatan5
+#TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
 
 ## Set 04 · Episod 2 — 31 Dis (Khamis), 8.00 malam
@@ -126,7 +126,7 @@ Komen tarikhnya tanpa semak buku 👇
 
 📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
 
-#TitikSejarah #SejarahSPM #SPM2026 #SejarahKertas1 #SejarahTingkatan4 #SejarahTingkatan5
+#TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
 
 ## Set 04 · Episod 3 — 1 Jan (Jumaat), 8.00 malam
@@ -144,6 +144,6 @@ Tahun baharu, markah baharu! Komen markah anda /8 👇
 
 📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
 
-#TitikSejarah #SejarahSPM #SPM2026 #SejarahKertas1 #SejarahTingkatan4 #SejarahTingkatan5
+#TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
 
