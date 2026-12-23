@@ -157,5 +157,7 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   **Product (current): 300 PDF, Kertas 1 + Kertas 2, Tingkatan 4 / Tingkatan 5 / gabungan T4+T5, RM7.95 for all 300.** (The 60-PDF / 40-file versions are old.)
   Posting: ONE video a day, 8 PM MYT, 25 Dec–1 Jan, Set series only (docs/Pelan_25Dis_1Jan_Set_dan_Ulang_Kaji.md). Captions docs/Latihan_K1_Set03_04_Thumbnail_Caption.md. After 1 Jan: not decided.
   Sources: use the 14 Nov Set 03/04 PDFs (T4+T5), not the 30 Nov T5-only ones. Set 04 Q19 and Q24 reworded because the PDF wording is ambiguous. Set 04 Q25–40 not built yet.
-  ElevenLabs cost measured at 0.4 credit/char (multilingual_v2): ~1,870 credits per Set episode; real cost logged to build/credits.csv.
+  ElevenLabs cost measured at 0.4 credit/char (multilingual_v2): 8 episodes cost 12,636 credits (~1,580 each); real cost logged to build/credits.csv.
   SPM 2026 repeat Kertas 1: 13 Jan 2027, 8.15–9.15 am.
+  **ALL 8 DONE & SCHEDULED (2026-12-23)** on Zernio, 12:00 UTC daily 25 Dec–1 Jan. Zernio note: a post created with `is_draft` stays a draft even after `scheduled_for` is set — create with `schedule_minutes`, then `posts_update` for the exact time.
+  Textbook term for NAM is "Pergerakan Negara-negara Tanpa Pihak" (T5 p.212), not "Berkecuali" as in the PDF.

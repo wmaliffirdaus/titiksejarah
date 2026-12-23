@@ -17,4 +17,4 @@ Semua 8.00 malam MYT (12:00 UTC).
 Set 04 · Episod 4–5 (S25–40) belum dibina.
 
 ## Kredit ElevenLabs
-Diukur (header `character-cost`): 0.4 kredit setiap aksara. Set 03 Episod 1 = 1,867 kredit. Lapan episod ≈ 15,000 daripada 30,901. Log sebenar: `build/credits.csv` (tempatan).
+Diukur (header `character-cost`): 0.4 kredit setiap aksara. Lapan episod = 12,636 kredit sebenar (baki anggaran ~18,265 daripada 30,901; semak dashboard).
