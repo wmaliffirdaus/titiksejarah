@@ -17,9 +17,11 @@ Andaian: "satu set sehari" = satu episod Set (8 soalan), seperti Set 01 dan 02.
 Padanan bab ikut susunan Set 01/02; sahkan dengan PDF Set 03/04 sebelum menulis skrip.
 Format ulang kaji: hook peperiksaan ➜ 5 fakta wajib ➜ 1 perangkap ➜ 1 soalan. BUKAN episod bab (Bab 10 EP1–6: 176–226 tontonan).
 
-## Kredit ElevenLabs (diukur daripada skrip Set 02 dan teks sebenar yang dihantar 11 Dis)
-- Episod Set: purata 4,576 aksara baharu; sebenar dihantar ~13% lebih ➜ ~5,200 × 8 = ~41,500
-- Ulang kaji 90 s: ~1,100 aksara ➜ ~1,250 × 8 = ~10,000
-- Jumlah ~51,500; dengan penimbal 10% ~57,000
-- Baki anggaran: 37,000 − 22,416 (dihantar 11 Dis) = ~14,600. Anggaran lama "~22k" SALAH. Pengguna perlu semak dashboard.
-- Jika 40 soalan penuh sehari: ~26,300 × 8 + 10,000 = ~220,000 (video ~40+ min)
+## Kredit ElevenLabs (dibetulkan 23 Dis: aksara ≠ kredit pada akaun ini)
+Diukur melalui pengepala `character-cost` ElevenLabs, 23 Dis: `eleven_multilingual_v2` 110 aksara = 44 kredit (0.4/aksara);
+`eleven_flash_v2_5` 149/110/157 aksara = 30/22/31 kredit (0.2/aksara).
+- Aksara: Set ~5,200 × 8 = ~41,500; ulang kaji ~1,250 × 8 = ~10,000; jumlah ~51,500 (~57,000 dengan penimbal 10%)
+- Kredit, suara sekarang (v2): ~20,600 (~22,800 dengan penimbal)
+- Kredit, Flash v2.5: ~10,300 (~11,400 dengan penimbal)
+- Baki tidak boleh dibaca (kunci tiada user_read): ~28,000 jika kadar 0.4 juga terpakai pada 11 Dis, ~15,000 jika 1:1. Semak dashboard.
+- Sampel A/B: `output/voice_samples/asyraf_A_sekarang_B_flash_jimat.mp3` (setiap ayat: A v2 dahulu, kemudian B Flash). Belum dipilih oleh pengguna.
