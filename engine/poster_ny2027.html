@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Titik Sejarah Selamat Tahun Baru 2027</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Baloo';src:url(fonts/Baloo2.woff2) format('woff2');font-weight:400 800}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F3EBDD url(paper.jpg);color:#172C63;font-family:'Baloo'}
+#c::before{content:'';position:absolute;inset:0;background:
+  linear-gradient(to right,transparent 90px,rgba(201,52,54,.4) 90px,rgba(201,52,54,.4) 93px,transparent 93px),
+  repeating-linear-gradient(to bottom,transparent 0 62px,rgba(23,44,99,.08) 62px 64px)}
+.abs{position:absolute}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.ctr{left:0;width:1080px;text-align:center}
+.red{color:#C93436}
+.chip{display:inline-block;background:#172C63;color:#F5C928;font-family:'Marker';font-size:40px;padding:6px 30px 10px;border-radius:14px;box-shadow:6px 7px 0 #C93436}
+.h1{font-family:'Marker';font-size:104px;line-height:1;white-space:nowrap}
+.hl{background:linear-gradient(to bottom,transparent 52%,#F5C928 52%,#F5C928 94%,transparent 94%);padding:0 16px}
+.yr{font-weight:800;font-size:400px;line-height:1;letter-spacing:-12px;color:#C93436;text-shadow:14px 15px 0 #172C63}
+.cal{left:390px;top:960px;width:300px;box-sizing:border-box;background:#FFFDF7;border:6px solid #172C63;border-radius:22px;box-shadow:10px 11px 0 #172C63;overflow:hidden;text-align:center;transform:rotate(-3deg)}
+.cal .m{background:#C93436;color:#F3EBDD;font-family:'Marker';font-size:40px;padding:8px 0 12px}
+.cal .d{font-weight:800;font-size:150px;line-height:1.05}
+.cal .y{font-family:'Marker';font-size:34px;color:#C93436;padding-bottom:12px}
+.res{left:140px;width:800px;top:1280px;box-sizing:border-box;background:#172C63;color:#F3EBDD;border-radius:28px;box-shadow:10px 12px 0 #F5C928;padding:20px 40px 26px}
+.res .t{font-family:'Marker';font-size:42px;color:#F5C928;text-align:center;margin-bottom:6px}
+.res .li{display:flex;align-items:center;gap:18px;font-weight:700;font-size:32px;line-height:1.2;margin-top:12px}
+.res .b{width:38px;height:38px;flex:none;border:4px solid #F3EBDD;border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:'Marker';font-size:32px;color:#F5C928;line-height:1}
+.note{font-family:'Caveat';font-weight:700;font-size:50px;color:#C93436;line-height:1.1}
+.foot{left:0;width:1080px;top:1740px;display:flex;justify-content:center;align-items:center;gap:18px}
+.foot .dp{width:96px;height:96px;border:5px solid #172C63;background:#fff url(../assets/brand/titik-sejarah-dp-square.jpg) center/cover;box-shadow:6px 7px 0 #172C63;flex:none}
+.foot .t{font-family:'Marker';font-size:44px;line-height:.95}
+.foot .tg{font-family:'Caveat';font-weight:700;font-size:34px;color:#C93436;margin-top:4px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script>
+</head>
+<body>
+<div id="c"></div>
+<script type="module">
+import { D, R, C, setSeed } from './doodles.js';
+const c = document.getElementById('c');
+const add = (html, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; c.appendChild(d); return d; };
+const svg = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+await document.fonts.ready;
+setSeed(2027);
+const N = C.navy, G = C.gold, RD = C.red;
+
+add(D.burst(), 'left:-460px;top:-260px;width:2000px;opacity:.8', 'abs');
+// fireworks
+{
+  let s = '';
+  const fw = (cx, cy, r, col, n = 14) => { for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2; s += R.line(cx + Math.cos(a) * r * .32, cy + Math.sin(a) * r * .32, cx + Math.cos(a) * r, cy + Math.sin(a) * r, { stroke: col, strokeWidth: 7, roughness: .7 }); s += `<circle cx="${cx + Math.cos(a) * (r + 15)}" cy="${cy + Math.sin(a) * (r + 15)}" r="6" fill="${col}"/>`; } };
+  fw(125, 320, 80, RD); fw(955, 290, 70, N, 12); fw(160, 1070, 85, N, 12); fw(930, 1050, 90, RD);
+  add(svg(1080, 1920, s), 'left:0;top:0;width:1080px');
+}
+
+add('<span class="chip">SELAMAT TINGGAL 2026</span>', 'top:150px;transform:rotate(-2deg)', 'abs ctr');
+add('SELAMAT', 'top:270px;transform:rotate(-2deg)', 'abs ctr h1');
+add('<span class="hl">TAHUN BARU</span>', 'top:390px;transform:rotate(-2deg)', 'abs ctr h1');
+add('2027', 'top:520px;transform:rotate(-3deg)', 'abs ctr yr');
+add('<div class="m">JANUARI</div><div class="d">1</div><div class="y">JUMAAT</div>', '', 'abs cal');
+add(D.star(G), 'left:290px;top:990px;width:80px;transform:rotate(-14deg)');
+add(D.star(RD), 'left:735px;top:1150px;width:64px;transform:rotate(12deg)');
+
+add(`<div class="t">AZAM TAHUN BARU KITA</div>` +
+  ['Ulang kaji Sejarah secara konsisten', 'Faham, bukan sekadar hafal', 'Cuba lagi sampai berjaya'].map((t) => `<div class="li"><div class="b">&#10003;</div>${t}</div>`).join(''), '', 'abs res');
+
+add('Semoga 2027 membawa kejayaan buat korang semua!', 'top:1630px', 'abs ctr note');
+add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs foot');
+
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+await Promise.all([...document.images].map((im) => (im.complete ? 0 : new Promise((r) => (im.onload = im.onerror = r)))));
+window.__done = true;
+</script>
+</body>
+</html>
