@@ -69,7 +69,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
 <div id="c">
   <div class="abs title">HARGA PROMO<br><span class="red">DISKAUN 50%!</span></div>
   <div class="abs sub"><b>Special for SPM students</b> · Semua produk digital Titik Sejarah</div>
-  <div class="abs s120"><div class="bd"><b>120</b><span>SET</span></div>
+  <div class="abs s120"><div class="bd"><b>300</b><span>SET</span></div>
     <div><div class="t1">KERTAS 1 + KERTAS 2 · T4 · T5 · GABUNGAN</div>
     <div class="t2"><i>&#10003;</i>Skema jawapan lengkap<br><i>&#10003;</i>Penerangan jelas &amp; terperinci bagi setiap jawapan</div></div></div>
   <div class="abs list" id="list"></div>
@@ -93,12 +93,12 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
 // Regular prices from poster_pakej.html; promo price = exactly 50% of the regular price.
 const P = [
   ['B1', 'Pakej Nota', 20, '<b>Nota</b> T4 + T5', '17.90'],
-  ['B2', 'Pakej Kertas 1', 60, '<b>Kertas 1</b>: T4 20 · T5 20 · Gabungan 20', '15.90'],
-  ['B3', 'Pakej Kertas 2', 60, '<b>Kertas 2</b>: T4 20 · T5 20 · Gabungan 20', '24.90'],
-  ['B4', 'Bank Soalan Lengkap', 120, '<b>Kertas 1 &amp; 2</b>: T4 · T5 · Gabungan', '34.90'],
+  ['B2', 'Pakej Kertas 1', 150, '<b>Kertas 1</b>: T4 50 · T5 50 · Gabungan 50', '15.90'],
+  ['B3', 'Pakej Kertas 2', 150, '<b>Kertas 2</b>: T4 50 · T5 50 · Gabungan 50', '24.90'],
+  ['B4', 'Bank Soalan Lengkap', 300, '<b>Kertas 1 &amp; 2</b>: T4 · T5 · Gabungan', '34.90'],
   ['B5', 'Pakej Peta Minda', 20, '<b>Peta Minda</b> T4 + T5', '12.90'],
-  ['B6', 'Nota + Bank Soalan', 120, '<b>Nota</b> T4 + T5 · <b>120 set</b> Kertas 1 &amp; 2', '44.90'],
-  ['B7', 'Pakej Lengkap', 120, '<b>Nota · 120 set</b> Kertas 1 &amp; 2 · <b>Peta Minda</b>', '49.90', true],
+  ['B6', 'Nota + Bank Soalan', 300, '<b>Nota</b> T4 + T5 · <b>300 set</b> Kertas 1 &amp; 2', '44.90'],
+  ['B7', 'Pakej Lengkap', 300, '<b>Nota · 300 set</b> Kertas 1 &amp; 2 · <b>Peta Minda</b>', '49.90', true],
 ];
 const unit = (id) => (['B1', 'B5'].includes(id) ? 'fail' : 'set');
 const half = (p) => (Math.round(Number(p) * 100) / 2 / 100).toFixed(2); // all prices end in .90, so halves are exact
