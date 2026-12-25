@@ -168,4 +168,7 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   Check with `call_tool` → `posts_get_post` (full raw post). Covers can't be changed through Zernio after publishing. All 8 posts 25 Dec–1 Jan have covers set; user confirmed the first live cover works (Set 03 Ep 1).
 
   **S03 Ep 2–5 + S04 Ep 1–3 re-rendered 25 Dec (new hook + RM17.45) and swapped IN PLACE**: `posts_update_post` with `media_items` + `content` + `platforms` + `tiktok_settings` keeps the same post ID (no delete/recreate). S03 Ep 1 is live with the old RM7.95 — user pins a correction comment.
-- **PLAN 2–12 JAN 2027 APPROVED (2026-12-25)**: docs/Pelan_2-12_Jan_2027.md — S04 Ep 4–5, Set 05 Ep 1–5, 4 tip videos (4, 8, 11, 12 Jan), one a day 12:00 UTC. ElevenLabs balance per user 25 Dec: 17,976 credits.
+- **PLAN 2–12 JAN 2027 APPROVED (2026-12-25)**: docs/Pelan_2-12_Jan_2027.md — S04 Ep 4–5, Set 05 Ep 1–5, 4 tip videos (4, 8, 11, 12 Jan), one a day 12:00 UTC. ElevenLabs balance per user 25 Dec: 17,976 credits.  **Jan batch built 25 Dec:** `k1set04_data4/5.js`, `k1set05_data1..5.js`, wrappers `eplk1_s04_p4/p5`, `eplk1_s05_p1..p5`, tips `eptip_j04/j08/j11/j12.js` (kit `episodes/tipjan.js`: hookT, trap, pair, list),
+  captions docs/Jan2027_Kertas1_Thumbnail_Caption.md. ALWAYS run `node engine/k1lint.mjs s05_p1 … --keys keys.json` before paying for TTS (checks key, I–IV marks, chronology, crosses, layout, char count).
+  Set 05 Q6 statement IV reworded ("Ditubuhkan oleh Parti Komunis Malaya"): the PDF's "Dipimpin oleh Lim Bo Seng" is disputable, he did serve in Force 136. PDF still needs the user's fix.
+  Zernio uploads live in temp/ for 7 days, but attaching them to a post copies video AND cover to permanent storage, so posts can be scheduled weeks ahead.
