@@ -54,10 +54,10 @@ export function pair({ n, of = 5, title, l, r, says, memo, dd, i = 0 }) {
     board: bd(`Tarikh ${n}`, `${plain(title)} · ${l.join(' = ')} · ${r.join(' = ')} · ${plain(memo)}`, 'Dua kad tarikh besar muncul mengikut sebutan; cop petua ingatan.'),
     draw(S, { D }) {
       S.add(`<span class="pill" style="font-size:42px;background:${RED};color:${PAPER}">TARIKH ${n}/${of}</span>`, { anim: 'pop', x: 50, y: 290, w: 440, at: 0, d: -0.3 });
-      if (dd && D[dd]) S.add(D[dd](), { anim: 'pop', x: 860, y: 270, w: 140, at: 0, d: 0.1, sfx: false });
+      if (dd && D[dd]) S.add(D[dd](), { anim: 'pop', x: 885, y: 262, w: 108, at: 0, d: 0.1, sfx: false });
       S.text(title, { size: 'h2', x: 40, y: 420, w: 1000, align: 'center', at: 0, d: -0.2, style: 'font-size:76px' });
       [l, r].forEach(([a, b], k) => S.card(`<div style="display:flex;align-items:center;justify-content:space-between;gap:20px"><div class="t-h3" style="font-size:54px;line-height:1.1">${a}</div><div class="t-big red" style="font-size:${b.length > 8 ? 66 : 92}px;white-space:nowrap">${b}</div></div>`, { color: k ? '' : 'gold', pad: '30px 28px', anim: k ? 'slideR' : 'slideL', x: 50, y: 600 + k * 230, w: 980, at: k, d: 0.15, rot: k ? 1 : -1 }));
-      S.stamp(memo, { x: 50, y: 1130, w: 980, at: 2, d: 0.1, fs: Math.min(60, Math.floor(1500 / plain(memo).length)), style: 'text-align:center;white-space:nowrap' });
+      S.stamp(memo, { x: 50, y: 1130, w: 980, at: 2, d: 0.1, fs: Math.min(60, Math.floor(1330 / plain(memo).length)), style: 'text-align:center;white-space:nowrap' });
     },
   };
 }

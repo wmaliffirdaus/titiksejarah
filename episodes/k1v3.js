@@ -128,7 +128,7 @@ function layoutA(q, cap) {
   else if (q.pre) { g.ex = extraRows(q, exFs, 56); g.pre = y; y += g.ex.h + 4; }
   else if (q.table) { g.tabFs = Math.round(28 * cap); g.tab = y; y += tableH(q.table, g.tabFs) + 14; }
   g.og = optRows(q, optFs, y, 4, Math.round(60 * cap), Math.round(50 * cap)); y = g.og.end + 16;
-  g.why = y; g.whyH = Math.round(nlines(q.why, whyFs, W - 190) * whyFs * 1.28 + 28); y += g.whyH + 14;
+  g.why = y; g.whyH = Math.round(nlines(q.why, whyFs, W - 250) * whyFs * 1.28 + 28); y += g.whyH + 14;
   g.tip = y; g.tipH = Math.round(nlines(q.tip, tipFs, W - 200) * tipFs * 1.28 + 34); y += g.tipH;
   g.end = y;
   return g;
