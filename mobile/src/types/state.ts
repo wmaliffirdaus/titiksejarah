@@ -100,8 +100,8 @@ export interface AppState {
   paperDraft: PaperDraft | null;
   /** SPM item id → latest self-mark. */
   k2Marks: Record<string, K2Mark>;
-  /** Bank Soalan PDF set id → timestamp marked as done. */
+  /** Sets ticked as done in version 1.5, when they were PDFs. Newer progress comes from paperAttempts and k2Marks. */
   bankDone: Record<string, number>;
-  /** Bank Soalan PDF set opened last. */
+  /** Bank Soalan set opened last. */
   bankLast: string | null;
 }

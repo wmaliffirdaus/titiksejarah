@@ -14,9 +14,9 @@ import {
   quizStats,
   streakInfo,
 } from '../../store/selectors';
-import { bankGroup, bankScopes } from '../../data/bank';
+import { setProgress } from '../../store/bank';
+import { bankGroup, bankScopes, bankSetOf } from '../../data/bank';
 import { chapters, forms, getChaptersByForm } from '../../data/syllabus';
-import { getPaper, paperTitle } from '../../data/papers';
 import { dayKey, lastNDays, relativeTime, shortDate } from '../../utils/date';
 import { scorePercent } from '../../utils/quiz';
 import { useState } from 'react';
@@ -114,12 +114,12 @@ export default function ProgressScreen() {
         )}
       </Card>
 
-      <SectionHeader title="Bank Soalan PDF" style={styles.section} />
+      <SectionHeader title="Bank Soalan" style={styles.section} />
       <List>
         {([1, 2] as const).flatMap((k) =>
           bankScopes.map((s) => {
             const sets = bankGroup(k, s.id);
-            const done = sets.filter((x) => state.bankDone[x.id]).length;
+            const done = sets.filter((x) => setProgress(state, x).done).length;
             return (
               <ListRow
                 key={`${k}-${s.id}`}
@@ -139,11 +139,11 @@ export default function ProgressScreen() {
           <SectionHeader title="Kertas 1" style={styles.section} />
           <List>
             {state.paperAttempts.slice(0, 6).map((a) => {
-              const p = getPaper(a.paperId);
+              const p = bankSetOf(a.paperId);
               return (
                 <ListRow
                   key={a.id}
-                  title={p ? paperTitle(p) : a.paperId}
+                  title={p ? `${bankScopes.find((x) => x.id === p.scope)!.label}, set ${p.set}` : a.paperId}
                   subtitle={`${a.score}/${a.total} betul, ${shortDate(a.at)}`}
                   value={`${scorePercent(a.score, a.total)}%`}
                   onPress={() => router.push(`/kertas/${a.paperId}`)}

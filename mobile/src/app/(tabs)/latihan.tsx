@@ -19,9 +19,9 @@ import {
 import { useApp } from '../../store/AppProvider';
 import { chapterQuizAverage, dailyChallengeDone, savedQuestionIds, wrongIds } from '../../store/selectors';
 import { getChaptersByForm } from '../../data/syllabus';
-import { bankScopes, bankSets } from '../../data/bank';
-import { papers } from '../../data/papers';
-import { spmItemsFor } from '../../data/spm';
+import { setProgress } from '../../store/bank';
+import { bankRoute, bankScopeLabel, bankScopes, bankSets, bankTitle, getBankSet } from '../../data/bank';
+import { spmCategoryOf } from '../../data/spm';
 import { countFor, DAILY_SIZE } from '../../utils/quiz';
 import type { Form } from '../../types/content';
 
@@ -36,10 +36,10 @@ export default function PracticeScreen() {
   const bestScore = state.paperAttempts.length ? Math.max(...state.paperAttempts.map((a) => a.score)) : null;
   const draft = state.paperDraft;
   const draftAnswered = draft ? draft.answers.filter((a) => a >= 0).length : 0;
-  const tried = new Set(state.paperAttempts.map((a) => a.paperId)).size;
-  const marked = (cat: 'k2-struktur' | 'k2-esei' | 'kbat') => spmItemsFor(cat).filter((i) => state.k2Marks[i.id]).length;
+  const marked = (cat: 'k2-struktur' | 'k2-esei' | 'kbat') => Object.keys(state.k2Marks).filter((id) => spmCategoryOf(id) === cat).length;
 
-  const bankDone = Object.keys(state.bankDone).length;
+  const bankDone = bankSets.filter((x) => setProgress(state, x).done).length;
+  const last = getBankSet(state.bankLast ?? undefined);
 
   // Deep link from other screens: /latihan?m=kuiz
   useEffect(() => {
@@ -63,13 +63,13 @@ export default function PracticeScreen() {
 
       {mode === 'kertas' ? (
         <>
-          {/* PDF bank */}
+          {/* 300 sets */}
           <View style={styles.bank}>
             <View style={styles.bankHead}>
               <View style={{ flex: 1 }}>
-                <Text style={styles.bankEyebrow}>Khas untuk pelajar</Text>
-                <Text style={type.title}>Bank Soalan PDF</Text>
-                <Text style={[type.small, { marginTop: 2 }]}>{bankSets.length} set, setiap satu dengan skema jawapan</Text>
+                <Text style={styles.bankEyebrow}>Jawab terus dalam telefon</Text>
+                <Text style={type.title}>Bank Soalan</Text>
+                <Text style={[type.small, { marginTop: 2 }]}>{bankSets.length} set dengan semakan dan skema</Text>
               </View>
               {bankDone ? <Text style={styles.bankDone}>{bankDone} siap</Text> : null}
             </View>
@@ -95,22 +95,19 @@ export default function PracticeScreen() {
             ))}
           </View>
 
-          {/* Kertas 1 */}
-          <SectionHeader title="Jawab dalam aplikasi" note="Dengan masa, semakan dan penerangan." style={styles.section} />
-          <View style={styles.paper}>
+          {/* Carry on */}
+          <View style={[styles.paper, { marginTop: spacing.md }]}>
             <GoldFrame />
             <View style={{ flex: 1, gap: 4 }}>
-              <Text style={styles.paperLabel}>Kertas 1 penuh</Text>
-              <Text style={styles.paperTitle}>40 soalan, 1 jam</Text>
+              <Text style={styles.paperLabel}>{draft ? 'Kertas 1 belum siap' : last ? 'Set terakhir' : 'Kertas 1 penuh'}</Text>
+              <Text style={styles.paperTitle}>{draft ? `${draftAnswered} soalan dijawab` : last ? bankTitle(last) : '40 soalan, 1 jam'}</Text>
               <Text style={styles.paperSub}>
-                {draft
-                  ? `Ada kertas belum siap. ${draftAnswered} soalan dijawab.`
-                  : `${papers.length} set. ${tried ? `${tried} sudah dicuba.` : 'Mula dengan set pertama.'}`}
+                {draft ? 'Jawapan dan masa anda disimpan.' : last ? bankScopeLabel(last) : 'Mula dengan set pertama.'}
               </Text>
               <View style={{ height: spacing.md }} />
               <ArrowButton
-                label={draft ? 'Sambung' : 'Pilih kertas'}
-                onPress={() => router.push(draft ? `/kertas/${draft.paperId}` : '/kertas')}
+                label={draft ? 'Sambung' : last ? 'Buka set' : 'Pilih set'}
+                onPress={() => router.push(draft ? `/kertas/${draft.paperId}` : last ? bankRoute(last) : '/bank?k=1')}
               />
             </View>
             <TickRing value={ringValue} total={40} size={118} track={alpha(brand.white, 0.16)}>
@@ -119,21 +116,22 @@ export default function PracticeScreen() {
             </TickRing>
           </View>
 
-          {/* Kertas 2 */}
-          <View style={[styles.grid, { marginTop: spacing.md }]}>
+          {/* Kertas 2 by chapter */}
+          <SectionHeader title="Kertas 2 mengikut bab" note="Pilih bab yang mahu dikuatkan." style={styles.section} />
+          <View style={styles.grid}>
             <PaperTile
               icon="reader"
               tone="navy"
-              title="Kertas 2 struktur"
-              sub={`Bahagian A, ${spmItemsFor('k2-struktur').length} soalan`}
+              title="Struktur"
+              sub="Bahagian A, 600 soalan"
               marked={marked('k2-struktur')}
               onPress={() => router.push('/spm/k2-struktur')}
             />
             <PaperTile
               icon="newspaper"
               tone="navy"
-              title="Kertas 2 esei"
-              sub={`Bahagian B, ${spmItemsFor('k2-esei').length} soalan`}
+              title="Esei"
+              sub="Bahagian B, 750 soalan"
               marked={marked('k2-esei')}
               onPress={() => router.push('/spm/k2-esei')}
             />
@@ -143,7 +141,7 @@ export default function PracticeScreen() {
               icon="bulb"
               iconTone="navy"
               title="KBAT"
-              subtitle={`Soalan pendapat dengan rubrik aras. ${spmItemsFor('kbat').length} soalan.`}
+              subtitle="Soalan pendapat dengan skema. 1350 soalan."
               value={marked('kbat') ? `${marked('kbat')} ditanda` : undefined}
               onPress={() => router.push('/spm/kbat')}
             />

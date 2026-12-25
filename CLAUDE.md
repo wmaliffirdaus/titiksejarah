@@ -60,17 +60,15 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - Content: one chapter pack per chapter in `src/data/packs/` (`t4-b1`…`t5-b10`, Markdown-dialect notes + question tuples +
   terms/people/dates for flashcards + `focus` checklist + `rumusan`); run `node scripts/gen-packs.mjs` after adding one.
   All 20 chapters are written from the user's Drive notes (`source: 'nota'`).
-- SPM practice comes from the user's Drive Bank Soalan (Customer Packages, B4, `source: 'bank'`):
-  Kertas 1 papers in `src/data/papers/` (40 questions, answer key checked in `tests/papers.test.ts`) and Kertas 2 sets in
-  `src/data/k2/`. Imported: ALL Kertas 1 sets (T4 1-10, Format Penuh 1-10 = 800 questions;
-  sets 1-2/T4 1,3 as .ts objects, the rest as text in `src/data/papers/sets/`, format in `papers/parse.ts`, register with
-  `node scripts/gen-k1.mjs`; a test asserts all 20) and ALL Kertas 2 sets (T4 1-10, Format Penuh 1-10; text sets in
-  `src/data/k2/sets/`, compact format in `k2/parse.ts`, register with `node scripts/gen-k2.mjs`; a test asserts all 20). The "168/171/172" Esei/Struktur PDFs in Drive belong to a third party and are not imported.
-- Bank Soalan PDF (v1.5, `/bank`, `/bank/[id]`): 300 sets / 600 PDFs from the paid Drive package B4. The user wants
-  students to open them with NO code and no store button (a student code was built and rejected). Drive ids are only scrambled so links are
-  not readable on GitHub (`src/data/bank/lock.ts`); anyone with the app can open the PDFs. This repo is PUBLIC: never commit a Drive file or
-  folder id of this package. Rebuild with `scripts/gen-bank.ts`. Reader = pdf.js in a WebView (`scripts/pdf-reader/`,
-  `node scripts/gen-pdf-reader.mjs`), files cached by `utils/pdfCache.ts`. "Format penuh" is now shown as "Gabungan".
+- Bank Soalan (v1.6): all 300 sets (150 Kertas 1, 150 Kertas 2; T4, T5, Gabungan, 50 each) are answered INSIDE the app, free and with no
+  code. The user rejected a PDF reader ("why in pdf? i want them practice directly in the phone") and a student code; PDFs are only a small print
+  link. Texts: `src/data/papers/sets/`, `src/data/k2/sets/` (`source: 'bank'`, formats in each `parse.ts`), register with
+  `npx tsx scripts/gen-sets.ts`. Sets load lazily through `getPaper` / `getK2Set`; never import them all in a screen (use `paperIds`,
+  `k2Rows`, `spmRows`). Ids stay `k1-t4-01`, `k1-t5-01`, `k1-penuh-01`, `k2-...` (saved progress uses them). Totals are asserted in
+  `tests/papers.test.ts` (6,000 + 1,350 questions, 26,978 answer points). Typed Kertas 2 answers use their own storage keys
+  (`hooks/useDraftAnswers.ts`), not the main save. The "168/171/172" Esei/Struktur PDFs in Drive belong to a third party and are not imported.
+- This repo is PUBLIC: never commit a Drive file or folder id of the paid package B4. Print links use scrambled ids (`src/data/bank/lock.ts`,
+  rebuild with `scripts/gen-bank.ts`). "Format penuh" is shown as "Gabungan".
 - Premium look (user request): navy cards carry a thin gold inset line (`GoldFrame`), icon tiles are navy/gold or cream/navy, red only for
   numerals and warnings, short gold rule under page titles. Palette unchanged.
 - Features: notes, quizzes, timed Kertas 1 with resume/review, Kertas 2 self-marking with KBAT rubric, flashcards (`/kad`),

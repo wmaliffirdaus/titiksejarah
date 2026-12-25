@@ -28,8 +28,8 @@ export interface PaperQuestion {
 
 export interface Paper {
   id: string;
-  /** 'T4' covers Tingkatan 4 only; 'T4T5' is the full SPM format. */
-  scope: 'T4' | 'T4T5';
+  /** Tingkatan 4 only, Tingkatan 5 only, or both ("Gabungan", the full SPM format). */
+  scope: 'T4' | 'T5' | 'T4T5';
   set: number;
   minutes: number;
   q: PaperQuestion[];

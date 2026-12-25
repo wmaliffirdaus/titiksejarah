@@ -1,12 +1,13 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { bankFileId, bankGroup, bankScopes, bankSets, getBankSet, interactivePaperId } from '../src/data/bank';
+import { bankFileId, bankGroup, bankScopes, bankSets, getBankSet } from '../src/data/bank';
 import { exportBackup, parseBackup } from '../src/utils/backup';
 import { lockedFiles } from '../src/data/bank/files.locked';
 import { chapters, getSubtopic } from '../src/data/syllabus';
 import { allNotes, getNote } from '../src/data/notes';
 import { allQuestions } from '../src/data/quiz';
-import { spmItems } from '../src/data/spm';
+import { setProgress } from '../src/store/bank';
+import { getSpmItem, spmRows } from '../src/data/spm';
 import { featuredFacts } from '../src/data/featured';
 import { buildQuiz, DAILY_SIZE, type QuizContext } from '../src/utils/quiz';
 import { computeStreak, dayKey, longestStreak } from '../src/utils/date';
@@ -51,7 +52,8 @@ test('every question is well-formed', () => {
 });
 
 test('SPM items and featured facts point to real chapters, SPM items carry a source label', () => {
-  for (const it of spmItems) {
+  for (const r of spmRows('k2-struktur').concat(spmRows('k2-esei'))) {
+    const it = getSpmItem(r.id)!;
     assert.ok(chapters.some((c) => c.id === it.chapterId), it.id);
     assert.ok(['bank', 'contoh'].includes(it.source.status), `${it.id} must say where it came from`);
     assert.ok(it.source.label.length > 10, it.id);
@@ -173,7 +175,7 @@ test('recommendation walks the syllabus in order', () => {
   assert.equal(r.kind, 'quiz', 'when every chapter is done, suggest the weakest chapter quiz');
 });
 
-/* ───────── Bank Soalan PDF ───────── */
+/* ───────── Bank Soalan ───────── */
 
 test('bank lists 300 sets in six groups of 50', () => {
   assert.equal(bankSets.length, 300);
@@ -181,22 +183,11 @@ test('bank lists 300 sets in six groups of 50', () => {
   assert.equal(getBankSet('1-t4-51'), undefined);
 });
 
-test('bank links to the in-app paper only for Kertas 1 T4 and Gabungan sets 1 to 10', () => {
-  assert.equal(interactivePaperId(getBankSet('1-t4-07')!), 'k1-t4-07');
-  assert.equal(interactivePaperId(getBankSet('1-gab-10')!), 'k1-penuh-10');
-  assert.equal(bankSets.filter((s) => interactivePaperId(s)).length, 20);
-});
-
-test('bank progress: marking done counts one activity, survives migrate and clears on reset', () => {
-  let s = reducer(createInitialState(), { type: 'openBankSet', setId: '2-t5-03' });
-  s = reducer(s, { type: 'setBankDone', setId: '2-t5-03', done: true });
-  const again = reducer(s, { type: 'setBankDone', setId: '2-t5-03', done: true });
-  assert.equal(again, s);
-  assert.deepEqual(Object.values(s.activity), [1]);
+test('sets ticked in version 1.5 survive migrate and clear on reset', () => {
+  const s = { ...reducer(createInitialState(), { type: 'openBankSet', setId: '2-t5-03' }), bankDone: { '2-t5-03': 1 } };
   const back = migrate(JSON.parse(JSON.stringify(s)));
   assert.equal(back.bankLast, '2-t5-03');
-  assert.ok(back.bankDone['2-t5-03']);
-  assert.deepEqual(reducer(s, { type: 'setBankDone', setId: '2-t5-03', done: false }).bankDone, {});
+  assert.ok(setProgress(back, getBankSet('2-t5-03')!).done);
   assert.deepEqual(reducer(s, { type: 'resetProgress' }).bankDone, {});
   // Saves from v1.4 have no bank fields.
   const { bankDone: _d, bankLast: _l, ...old } = s;

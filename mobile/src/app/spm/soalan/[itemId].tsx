@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { KeyboardAvoidingView, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { alpha, brand, colors, fonts, radius, spacing, type } from '../../../constants/theme';
@@ -7,6 +7,7 @@ import { Screen, StackHeader } from '../../../components/layout';
 import { Badge, Button, Card, EmptyState, IconButton, Segmented } from '../../../components/ui';
 import { QuestionText } from '../../../components/QuestionText';
 import { useBookmark } from '../../../hooks/useBookmark';
+import { useDraftAnswers } from '../../../hooks/useDraftAnswers';
 import { useApp } from '../../../store/AppProvider';
 import { getSpmItem } from '../../../data/spm';
 import { KBAT_RUBRIC } from '../../../data/k2/k2';
@@ -16,19 +17,25 @@ import { shortDate } from '../../../utils/date';
 /** Marks for a rubric level, using the top of each band (Aras 4 = 8, Aras 3 = 6, ...). */
 const ARAS_MARKS = [0, 2, 4, 6, 8];
 
-/**
- * Kertas 2 struktur, esei or KBAT item. The student writes on paper, opens the scheme for each part,
- * ticks the points they covered (or picks a rubric level for KBAT essays), then saves the mark.
- */
 export default function SpmItemScreen() {
   const { itemId } = useLocalSearchParams<{ itemId: string }>();
-  const item = getSpmItem(String(itemId));
+  // The key starts a clean page when the student moves on to the next question.
+  return <SpmItemPage key={itemId} itemId={String(itemId)} />;
+}
+
+/**
+ * Kertas 2 struktur, esei or KBAT item. The student types an answer (or writes on paper), opens the scheme for
+ * each part, ticks the points they covered (or picks a rubric level for KBAT essays), then saves the mark.
+ */
+function SpmItemPage({ itemId }: { itemId: string }) {
+  const item = getSpmItem(itemId);
   const { state, dispatch } = useApp();
-  const bookmark = useBookmark('soalan', String(itemId));
+  const bookmark = useBookmark('soalan', itemId);
   const [revealed, setRevealed] = useState<Record<number, boolean>>({});
   const [ticked, setTicked] = useState<Record<string, boolean>>({});
   const [aras, setAras] = useState<Record<number, number>>({});
   const [saved, setSaved] = useState(false);
+  const { answers, setAnswer } = useDraftAnswers(itemId);
 
   if (!item) {
     return (
@@ -49,6 +56,7 @@ export default function SpmItemScreen() {
   const allRevealed = item.parts.every((_, pi) => revealed[pi]);
   const last = state.k2Marks[item.id];
   const n = item.paper?.match(/soalan (\d+)$/)?.[1];
+  const nextId = item.category !== 'kbat' && Number(n) < 9 ? item.id.replace(/\d$/, String(Number(n) + 1)) : undefined;
 
   function save() {
     dispatch({ type: 'saveK2Mark', itemId: item!.id, mark: { score: selfScore, total: totalMarks, at: Date.now() } });
@@ -56,6 +64,7 @@ export default function SpmItemScreen() {
   }
 
   return (
+    <KeyboardAvoidingView style={{ flex: 1 }} behavior="padding">
     <Screen
       header={
         <StackHeader
@@ -106,8 +115,19 @@ export default function SpmItemScreen() {
                 </View>
               </View>
 
+              <TextInput
+                value={answers[p.label] ?? ''}
+                onChangeText={(t) => setAnswer(p.label, t)}
+                placeholder="Tulis jawapan anda di sini"
+                placeholderTextColor={colors.textSubtle}
+                multiline
+                textAlignVertical="top"
+                accessibilityLabel={`Jawapan ${p.label}`}
+                style={[styles.input, { minHeight: p.marks > 4 ? 150 : 92 }]}
+              />
+
               {!open ? (
-                <Button label="Buka skema" variant="secondary" small onPress={() => setRevealed((r) => ({ ...r, [pi]: true }))} style={{ alignSelf: 'flex-start', marginTop: spacing.md }} />
+                <Button label="Semak dengan skema" variant="secondary" small onPress={() => setRevealed((r) => ({ ...r, [pi]: true }))} style={{ alignSelf: 'flex-start', marginTop: spacing.md }} />
               ) : (
                 <View style={styles.scheme}>
                   {p.rubric ? (
@@ -179,7 +199,7 @@ export default function SpmItemScreen() {
           <Text style={styles.scoreOf}>/{totalMarks}</Text>
         </Text>
         <Text style={[type.small, { color: alpha(brand.white, 0.78), textAlign: 'center' }]}>
-          {allRevealed ? 'Semua skema sudah dibuka.' : 'Buka skema setiap ceraian selepas anda menulis jawapan.'}
+          {allRevealed ? 'Semua skema sudah dibuka.' : 'Semak skema setiap ceraian selepas anda menulis jawapan.'}
         </Text>
         <Button
           label={saved ? 'Markah disimpan' : 'Simpan markah'}
@@ -189,9 +209,13 @@ export default function SpmItemScreen() {
           disabled={!Object.keys(revealed).length}
           style={{ alignSelf: 'stretch', marginTop: spacing.sm }}
         />
+        {saved && nextId ? (
+          <Button label={`Soalan ${Number(n) + 1}`} icon="arrow-forward" variant="secondary" onPress={() => router.replace(`/spm/soalan/${nextId}`)} style={{ alignSelf: 'stretch' }} />
+        ) : null}
       </Card>
       <Text style={styles.source}>{item.source.label}. Skema cadangan, bukan skema pemarkahan rasmi. Jawapan lain yang tepat dan munasabah wajar diterima.</Text>
     </Screen>
+    </KeyboardAvoidingView>
   );
 }
 
@@ -200,6 +224,15 @@ const styles = StyleSheet.create({
   part: { paddingBottom: spacing.xl, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.borderStrong },
   partHead: { flexDirection: 'row', gap: spacing.md, alignItems: 'flex-start' },
   partLabel: { fontFamily: fonts.serif, fontWeight: '700', color: brand.red, fontSize: 17, minWidth: 28 },
+  input: {
+    ...type.body,
+    marginTop: spacing.md,
+    padding: spacing.md,
+    borderRadius: radius.md,
+    borderWidth: 1,
+    borderColor: colors.borderStrong,
+    backgroundColor: brand.white,
+  },
   scheme: { gap: spacing.sm, marginTop: spacing.md, padding: spacing.md, borderRadius: radius.md, backgroundColor: brand.white, borderLeftWidth: 3, borderLeftColor: brand.gold },
   point: { flexDirection: 'row', gap: spacing.sm, alignItems: 'flex-start', paddingVertical: 4 },
   rubricRow: { flexDirection: 'row', gap: spacing.md, paddingVertical: 6, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.borderStrong },

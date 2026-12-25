@@ -15,7 +15,7 @@ import type { Paper, PaperQuestion } from './paper';
  */
 export function parsePaper(src: string): Paper {
   const lines = src.split('\n').map((l) => l.trim()).filter(Boolean);
-  const head = /^SET (\S+) (T4|T4T5) (\d+) (\d+)$/.exec(lines[0] ?? '');
+  const head = /^SET (\S+) (T4|T5|T4T5) (\d+) (\d+)$/.exec(lines[0] ?? '');
   if (!head) throw new Error(`K1 set header missing: ${lines[0]}`);
   const paper: Paper = { id: head[1], scope: head[2] as Paper['scope'], set: Number(head[3]), minutes: Number(head[4]), q: [] };
   const blocks: string[][] = [];

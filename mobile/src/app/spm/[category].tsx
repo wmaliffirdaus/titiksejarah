@@ -1,21 +1,26 @@
 import { useState } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text } from 'react-native';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { spacing, type } from '../../constants/theme';
 import { Screen, StackHeader } from '../../components/layout';
-import { EmptyState, List, ListRow, SectionHeader, Segmented } from '../../components/ui';
+import { EmptyState, List, ListRow, Segmented } from '../../components/ui';
 import { useApp } from '../../store/AppProvider';
-import { spmCategories, spmItemsFor } from '../../data/spm';
+import { spmCategories, spmRows } from '../../data/spm';
+import { bankSetOf } from '../../data/bank';
+import { setLabel } from '../../data/k2/k2';
 import { PAPER_SOURCE } from '../../data/papers/paper';
-import { getChapter } from '../../data/syllabus';
-import type { SpmCategory, SpmItem } from '../../types/content';
+import { getChapter, getChaptersByForm } from '../../data/syllabus';
+import type { Form } from '../../types/content';
 
+const SCOPE = { t4: 'T4', t5: 'T5', gab: 'T4T5' } as const;
+
+/** Kertas 2 questions by chapter: first the chapters, then (with ?bab=) every question of that chapter. */
 export default function SpmCategoryScreen() {
-  const { category } = useLocalSearchParams<{ category: string }>();
+  const { category, bab } = useLocalSearchParams<{ category: string; bab?: string }>();
   const { state } = useApp();
-  const [scope, setScope] = useState<'semua' | 't4' | 'penuh'>('semua');
+  const [form, setForm] = useState<Form>(state.profile.form);
   const cat = spmCategories.find((c) => c.id === category);
-  if (cat?.id === 'k1') return <Redirect href="/kertas" />;
+  if (cat?.id === 'k1') return <Redirect href="/bank?k=1" />;
   if (!cat) {
     return (
       <Screen header={<StackHeader title="Latihan SPM" />}>
@@ -23,61 +28,61 @@ export default function SpmCategoryScreen() {
       </Screen>
     );
   }
+  const id = cat.id;
+  const name = id === 'kbat' ? 'KBAT' : `${cat.title} ${cat.short.toLowerCase()}`;
+  const chapter = bab ? getChapter(bab) : undefined;
 
-  const all = spmItemsFor(cat.id as SpmCategory);
-  const inScope = (it: SpmItem, s: typeof scope) =>
-    s === 'semua' || (s === 't4' ? it.paper?.startsWith('Tingkatan 4') : it.paper?.startsWith('Gabungan'));
-  const items = all.filter((it) => inScope(it, scope));
-  // Group by paper set, e.g. "Tingkatan 4, set 1".
-  const groups = new Map<string, SpmItem[]>();
-  for (const it of items) {
-    const key = it.paper ? it.paper.replace(/, soalan \d+$/, '') : 'Lain-lain';
-    groups.set(key, [...(groups.get(key) ?? []), it]);
+  if (chapter) {
+    return (
+      <Screen header={<StackHeader title={`Bab ${chapter.number}. ${chapter.title}`} subtitle={`${name}, Tingkatan ${chapter.form}`} />}>
+        <List>
+          {spmRows(id, chapter.id).map((r) => {
+            const mark = state.k2Marks[r.id];
+            const set = bankSetOf(r.setId);
+            return (
+              <ListRow
+                key={r.id}
+                title={r.title}
+                subtitle={`${set ? setLabel({ scope: SCOPE[set.scope], set: set.set }) : ''}. ${r.marks} markah.`}
+                value={mark ? `${mark.score}/${mark.total}` : undefined}
+                onPress={() => router.push(`/spm/soalan/${r.id}`)}
+                numberOfLines={id === 'kbat' ? 8 : 2}
+              />
+            );
+          })}
+        </List>
+        <Text style={styles.note}>{PAPER_SOURCE}</Text>
+      </Screen>
+    );
   }
 
   return (
-    <Screen header={<StackHeader title={cat.id === 'kbat' ? 'KBAT' : `${cat.title} ${cat.short.toLowerCase()}`} subtitle="Latihan SPM" />}>
-      <Text style={type.body}>{cat.description} Tulis jawapan di atas kertas, kemudian buka skema dan tanda markah sendiri.</Text>
-      {all.length > 0 && (
-        <Segmented
-          value={scope}
-          onChange={setScope}
-          options={[
-            { value: 'semua', label: 'Semua' },
-            { value: 't4', label: 'Tingkatan 4' },
-            { value: 'penuh', label: 'Gabungan' },
-          ]}
-          style={{ marginTop: spacing.lg }}
-        />
-      )}
-      {items.length === 0 ? (
-        <EmptyState title="Akan ditambah" message="Soalan untuk bahagian ini sedang disediakan." />
-      ) : (
-        [...groups.entries()].map(([g, list]) => (
-          <View key={g} style={{ marginTop: spacing.xl }}>
-            <SectionHeader title={g.charAt(0).toUpperCase() + g.slice(1)} />
-            <List>
-              {list.map((it) => {
-                const ch = getChapter(it.chapterId);
-                const marks = it.parts.reduce((s, p) => s + p.marks, 0);
-                const mark = state.k2Marks[it.id];
-                const n = it.paper?.match(/soalan (\d+)$/)?.[1];
-                return (
-                  <ListRow
-                    key={it.id}
-                    lead={n ?? ''}
-                    title={cat.id === 'kbat' ? it.parts[0].question : it.title}
-                    subtitle={`Tingkatan ${it.form}${ch ? `, Bab ${ch.number}` : ''}. ${marks} markah.`}
-                    value={mark ? `${mark.score}/${mark.total}` : undefined}
-                    onPress={() => router.push(`/spm/soalan/${it.id}`)}
-                    numberOfLines={cat.id === 'kbat' ? 3 : 2}
-                  />
-                );
-              })}
-            </List>
-          </View>
-        ))
-      )}
+    <Screen header={<StackHeader title={name} subtitle="Mengikut bab" />}>
+      <Text style={type.body}>{cat.description}</Text>
+      <Segmented<Form>
+        value={form}
+        onChange={setForm}
+        options={[
+          { value: 4, label: 'Tingkatan 4' },
+          { value: 5, label: 'Tingkatan 5' },
+        ]}
+        style={{ marginTop: spacing.lg, marginBottom: spacing.md }}
+      />
+      <List>
+        {getChaptersByForm(form).map((c) => {
+          const rows = spmRows(id, c.id);
+          const marked = rows.filter((r) => state.k2Marks[r.id]).length;
+          return (
+            <ListRow
+              key={c.id}
+              lead={String(c.number)}
+              title={c.title}
+              subtitle={`${rows.length} soalan${marked ? `, ${marked} sudah ditanda` : ''}`}
+              onPress={rows.length ? () => router.push(`/spm/${id}?bab=${c.id}`) : undefined}
+            />
+          );
+        })}
+      </List>
       <Text style={styles.note}>{PAPER_SOURCE}</Text>
     </Screen>
   );

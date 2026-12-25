@@ -6,7 +6,8 @@ import { brand, colors, fonts, radius, spacing, type } from '../../constants/the
 import { Screen, StackHeader } from '../../components/layout';
 import { List, ListRow, ProgressBar, Segmented, Touchable } from '../../components/ui';
 import { useApp } from '../../store/AppProvider';
-import { bankFormat, bankGroup, bankScopes, bankTitle, getBankSet, type BankKertas, type BankScope, type BankSet } from '../../data/bank';
+import { setProgress } from '../../store/bank';
+import { bankFormat, bankGroup, bankRoute, bankScopes, bankTitle, getBankSet, type BankKertas, type BankScope, type BankSet } from '../../data/bank';
 
 const COLUMNS = 5;
 
@@ -20,16 +21,18 @@ export default function BankScreen() {
   );
 
   const sets = bankGroup(kertas, scope);
-  const done = sets.filter((s) => state.bankDone[s.id]).length;
+  const progress = new Map(sets.map((s) => [s.id, setProgress(state, s)]));
+  const isDone = (s: BankSet) => !!progress.get(s.id)?.done;
+  const done = sets.filter(isDone).length;
   const rows = Array.from({ length: Math.ceil(sets.length / COLUMNS) }, (_, i) => sets.slice(i * COLUMNS, (i + 1) * COLUMNS));
-  const open = (s: BankSet) => router.push(`/bank/${s.id}`);
+  const open = (s: BankSet) => router.push(bankRoute(s));
 
   // Carry on with the paper opened last in this group, else the first set not done yet.
-  const lastHere = last && last.kertas === kertas && last.scope === scope && !state.bankDone[last.id] ? last : undefined;
-  const next = lastHere ?? sets.find((s) => !state.bankDone[s.id]);
+  const lastHere = last && last.kertas === kertas && last.scope === scope && !isDone(last) ? last : undefined;
+  const next = lastHere ?? sets.find((s) => !isDone(s));
 
   return (
-    <Screen header={<StackHeader title="Bank Soalan PDF" subtitle="300 set dengan skema" />}>
+    <Screen header={<StackHeader title="Bank Soalan" subtitle="300 set latihan" />}>
       <Segmented<BankKertas>
         value={kertas}
         onChange={setKertas}
@@ -60,9 +63,9 @@ export default function BankScreen() {
       {next ? (
         <List style={{ marginTop: spacing.lg }}>
           <ListRow
-            icon="document-text"
+            icon="create"
             iconTone="gold"
-            title={lastHere ? `Sambung ${bankTitle(next)}` : `Buka ${bankTitle(next)}`}
+            title={lastHere ? `Sambung ${bankTitle(next)}` : `Mula ${bankTitle(next)}`}
             subtitle={lastHere ? 'Set terakhir yang anda buka' : 'Set seterusnya yang belum siap'}
             onPress={() => open(next)}
           />
@@ -74,18 +77,22 @@ export default function BankScreen() {
         {rows.map((row) => (
           <View key={row[0].id} style={styles.row}>
             {row.map((s) => {
-              const isDone = !!state.bankDone[s.id];
-              const isLast = s.id === lastHere?.id;
+              const p = progress.get(s.id)!;
+              const isLast = s.id === lastHere?.id || p.started;
               return (
                 <Touchable
                   key={s.id}
                   onPress={() => open(s)}
                   scaleTo={0.94}
-                  style={[styles.tile, isLast && styles.tileLast, isDone && styles.tileDone]}
-                  accessibilityLabel={`${bankTitle(s)}${isDone ? ', siap' : ''}`}
+                  style={[styles.tile, isLast && styles.tileLast, p.done && styles.tileDone]}
+                  accessibilityLabel={`${bankTitle(s)}${p.done ? ', siap' : p.started ? ', belum habis' : ''}${p.percent !== null ? `, ${p.percent} peratus` : ''}`}
                 >
-                  <Text style={[styles.num, isDone && { color: brand.white }]}>{s.set}</Text>
-                  {isDone ? <Ionicons name="checkmark" size={13} color={brand.gold} style={styles.tick} /> : null}
+                  <Text style={[styles.num, p.done && { color: brand.white }]}>{s.set}</Text>
+                  {p.percent !== null ? (
+                    <Text style={styles.percent}>{p.percent}%</Text>
+                  ) : p.done ? (
+                    <Ionicons name="checkmark" size={13} color={brand.gold} />
+                  ) : null}
                 </Touchable>
               );
             })}
@@ -94,8 +101,7 @@ export default function BankScreen() {
       </View>
 
       <Text style={styles.note}>
-        Set yang sudah dibuka disimpan dalam telefon dan boleh dibaca tanpa internet. Skema ialah cadangan jawapan Titik Sejarah, bukan
-        skema rasmi Lembaga Peperiksaan.
+        Semua set boleh dijawab tanpa internet. Skema ialah cadangan jawapan Titik Sejarah, bukan skema rasmi Lembaga Peperiksaan.
       </Text>
     </Screen>
   );
@@ -119,6 +125,6 @@ const styles = StyleSheet.create({
   tileLast: { borderColor: brand.gold, backgroundColor: colors.goldSoft },
   tileDone: { backgroundColor: brand.navy, borderColor: brand.navy },
   num: { fontFamily: fonts.serif, fontSize: 20, lineHeight: 24, fontWeight: '700', color: brand.navy },
-  tick: { position: 'absolute', top: 5, right: 6 },
+  percent: { fontFamily: fonts.sansMedium, fontSize: 11, lineHeight: 14, fontWeight: '600', color: brand.gold },
   note: { ...type.small, fontSize: 12, marginTop: spacing.xl },
 });

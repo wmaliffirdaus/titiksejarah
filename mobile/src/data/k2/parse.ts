@@ -14,7 +14,7 @@ import type { K2Part, K2Question, K2Set } from './k2';
  */
 export function parseK2(src: string): K2Set {
   const lines = src.split('\n').map((l) => l.trim()).filter(Boolean);
-  const head = /^SET (\S+) (T4|T4T5) (\d+)$/.exec(lines[0] ?? '');
+  const head = /^SET (\S+) (T4|T5|T4T5) (\d+)$/.exec(lines[0] ?? '');
   if (!head) throw new Error(`K2 set header missing: ${lines[0]}`);
   const set: K2Set = { id: head[1], scope: head[2] as K2Set['scope'], set: Number(head[3]), questions: [] };
   let q: (K2Question & { stim: string[] }) | null = null;

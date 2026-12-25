@@ -1,32 +1,22 @@
-import { useEffect, useState } from 'react';
-import { ActivityIndicator, Linking, StyleSheet, Text, View } from 'react-native';
-import { router, useLocalSearchParams } from 'expo-router';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { brand, colors, spacing, type } from '../../constants/theme';
+import { useEffect } from 'react';
+import { StyleSheet, Text, View } from 'react-native';
+import { Redirect, router, useLocalSearchParams } from 'expo-router';
+import { alpha, brand, fonts, radius, shadow, spacing, type } from '../../constants/theme';
 import { Screen, StackHeader } from '../../components/layout';
-import { Button, EmptyState, IconButton, Segmented } from '../../components/ui';
-import { PdfView } from '../../components/PdfView';
+import { Button, EmptyState, GoldFrame, List, ListRow, SectionHeader, TickRing } from '../../components/ui';
+import { PrintLinks } from '../../components/PrintLinks';
 import { useApp } from '../../store/AppProvider';
-import {
-  bankDownloadUrl,
-  bankFileId,
-  bankId,
-  bankPreviewUrl,
-  bankScopeLabel,
-  bankTitle,
-  getBankSet,
-  interactivePaperId,
-  SETS_PER_GROUP,
-  type BankDoc,
-} from '../../data/bank';
+import { k2Result } from '../../store/bank';
+import { bankRoute, bankScopeLabel, bankTitle, getBankSet, nextBankSet, practiceId, prevBankSet } from '../../data/bank';
+import { getK2Set } from '../../data/k2';
+import type { K2Question } from '../../data/k2/k2';
+import { PAPER_SOURCE } from '../../data/papers/paper';
+import { getChapter } from '../../data/syllabus';
 
-export default function BankViewer() {
+/** One Kertas 2 set: its nine questions with the marks so far. Kertas 1 sets open as a timed paper instead. */
+export default function BankSetScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const { state, dispatch } = useApp();
-  const insets = useSafeAreaInsets();
-  const [doc, setDoc] = useState<BankDoc>('soalan');
-  const [status, setStatus] = useState<'loading' | 'ready' | 'failed'>('loading');
-  const [attempt, setAttempt] = useState(0);
   const set = getBankSet(id);
   const setId = set?.id;
 
@@ -34,9 +24,11 @@ export default function BankViewer() {
     if (setId) dispatch({ type: 'openBankSet', setId });
   }, [setId, dispatch]);
 
-  if (!set) {
+  if (set?.kertas === 1) return <Redirect href={bankRoute(set)} />;
+  const paper = set && getK2Set(practiceId(set));
+  if (!set || !paper) {
     return (
-      <Screen header={<StackHeader title="Bank Soalan PDF" />}>
+      <Screen header={<StackHeader title="Bank Soalan" />}>
         <EmptyState
           title="Set tidak dijumpai"
           message="Sila pilih semula daripada senarai."
@@ -47,129 +39,105 @@ export default function BankViewer() {
     );
   }
 
-  const done = !!state.bankDone[set.id];
-  const paperId = interactivePaperId(set);
-  const fileId = bankFileId(set, doc);
-  const show = (d: BankDoc) => {
-    if (d === doc) return;
-    setDoc(d);
-    setStatus('loading');
-  };
-  // Moving between sets replaces the page, so Back always returns to the list.
-  const move = (n: number) => {
-    setDoc('soalan');
-    setStatus('loading');
-    router.replace(`/bank/${bankId(set.kertas, set.scope, n)}`);
-  };
+  const result = k2Result(state, paper.id);
+  const itemId = (q: K2Question) => `${paper.id}-s${q.n}`;
+  const open = (q: K2Question) => router.push(`/spm/soalan/${itemId(q)}`);
+  // Every struktur question is compulsory, then any three essays.
+  const next = result.done ? undefined : paper.questions.find((q) => !state.k2Marks[itemId(q)]);
+  const before = prevBankSet(set);
+  const after = nextBankSet(set);
+
+  const rows = (section: 'A' | 'B') => (
+    <List>
+      {paper.questions
+        .filter((q) => q.section === section)
+        .map((q) => {
+          const ch = getChapter(q.chapterId);
+          const mark = state.k2Marks[itemId(q)];
+          return (
+            <ListRow
+              key={q.n}
+              lead={String(q.n)}
+              title={q.title}
+              subtitle={ch ? `Tingkatan ${ch.form}, Bab ${ch.number}` : undefined}
+              value={mark ? `${mark.score}/${mark.total}` : undefined}
+              onPress={() => open(q)}
+            />
+          );
+        })}
+    </List>
+  );
 
   return (
-    <View style={styles.root}>
-      <StackHeader
-        title={bankTitle(set)}
-        subtitle={bankScopeLabel(set)}
-        onBack={() => (router.canGoBack() ? router.back() : router.replace('/bank'))}
-        right={<IconButton icon="download-outline" label="Muat turun PDF" onPress={() => void Linking.openURL(bankDownloadUrl(fileId))} />}
-      />
-      <View style={styles.tabs}>
-        <Segmented<BankDoc>
-          value={doc}
-          onChange={show}
-          options={[
-            { value: 'soalan', label: 'Soalan' },
-            { value: 'skema', label: 'Skema jawapan' },
-          ]}
+    <Screen
+      header={
+        <StackHeader
+          title={bankTitle(set)}
+          subtitle={bankScopeLabel(set)}
+          onBack={() => (router.canGoBack() ? router.back() : router.replace(`/bank?k=2&s=${set.scope}`))}
         />
+      }
+    >
+      <View style={styles.hero}>
+        <GoldFrame />
+        <View style={{ flex: 1 }}>
+          <Text style={styles.heroTitle}>{result.done ? 'Set ini sudah siap' : 'Jawab, kemudian semak skema'}</Text>
+          <Text style={styles.heroSub}>
+            Struktur {result.struktur}/4, esei {Math.min(3, result.esei)}/3
+          </Text>
+          {next ? (
+            <Button label={`${result.struktur + result.esei ? 'Sambung' : 'Mula'} soalan ${next.n}`} variant="gold" small onPress={() => open(next)} style={styles.heroButton} />
+          ) : null}
+        </View>
+        <TickRing value={result.score} total={100} size={104} track={alpha(brand.white, 0.16)}>
+          <Text style={styles.score}>{result.score}</Text>
+          <Text style={styles.scoreOf}>/100</Text>
+        </TickRing>
       </View>
 
-      <View style={styles.page}>
-        {status === 'failed' ? (
-          <View style={styles.cover}>
-            <EmptyState
-              title="PDF tidak dapat dibuka"
-              message="Semak sambungan internet anda, kemudian cuba lagi."
-              action="Cuba lagi"
-              onAction={() => {
-                setAttempt((n) => n + 1);
-                setStatus('loading');
-              }}
-            />
-          </View>
-        ) : (
-          <PdfView
-            key={`${fileId}-${attempt}`}
-            fileId={fileId}
-            downloadUrl={bankDownloadUrl(fileId)}
-            previewUrl={bankPreviewUrl(fileId)}
-            title={`${bankTitle(set)}, ${doc}`}
-            onLoaded={() => setStatus((s) => (s === 'failed' ? s : 'ready'))}
-            onFailed={() => setStatus('failed')}
-          />
-        )}
-        {status === 'loading' ? (
-          <View style={styles.cover} pointerEvents="none">
-            <ActivityIndicator color={brand.navy} />
-            <Text style={[type.small, { marginTop: spacing.md }]}>Membuka PDF</Text>
-          </View>
-        ) : null}
-      </View>
+      <SectionHeader title="Bahagian A, struktur" note="Jawab semua. 10 markah setiap soalan." style={{ marginTop: spacing.xl }} />
+      {rows('A')}
+      <SectionHeader title="Bahagian B, esei" note="Jawab mana-mana tiga. 20 markah setiap soalan." style={{ marginTop: spacing.xl }} />
+      {rows('B')}
 
-      <View style={[styles.bar, { paddingBottom: insets.bottom + spacing.md }]}>
-        <IconButton
-          icon="chevron-back"
-          label="Set sebelumnya"
-          onPress={() => set.set > 1 && move(set.set - 1)}
-          color={set.set > 1 ? brand.navy : colors.borderStrong}
-          style={styles.step}
-        />
-        {paperId ? (
-          <Button
-            label="Jawab"
-            icon="timer-outline"
-            variant="secondary"
-            onPress={() => router.push(`/kertas/${paperId}`)}
-            style={styles.action}
-          />
-        ) : null}
+      <View style={styles.steps}>
         <Button
-          label={done ? 'Siap' : 'Tanda siap'}
-          icon={done ? 'checkmark-circle' : undefined}
-          variant={done ? 'primary' : 'gold'}
-          onPress={() => dispatch({ type: 'setBankDone', setId: set.id, done: !done })}
-          style={[styles.action, { flex: 1 }]}
+          label={before ? `Set ${before.set}` : 'Set pertama'}
+          variant="secondary"
+          disabled={!before}
+          onPress={() => before && router.replace(bankRoute(before))}
+          style={{ flex: 1 }}
         />
-        <IconButton
-          icon="chevron-forward"
-          label="Set seterusnya"
-          onPress={() => set.set < SETS_PER_GROUP && move(set.set + 1)}
-          color={set.set < SETS_PER_GROUP ? brand.navy : colors.borderStrong}
-          style={styles.step}
+        <Button
+          label={after ? `Set ${after.set}` : 'Set terakhir'}
+          variant={result.done ? 'gold' : 'secondary'}
+          disabled={!after}
+          onPress={() => after && router.replace(bankRoute(after))}
+          style={{ flex: 1 }}
         />
       </View>
-    </View>
+
+      <PrintLinks set={set} />
+      <Text style={styles.note}>{PAPER_SOURCE}</Text>
+    </Screen>
   );
 }
 
 const styles = StyleSheet.create({
-  root: { flex: 1, backgroundColor: colors.background },
-  tabs: { paddingHorizontal: spacing.lg, paddingBottom: spacing.md },
-  page: {
-    flex: 1,
-    backgroundColor: colors.background,
-    borderTopWidth: StyleSheet.hairlineWidth,
-    borderBottomWidth: StyleSheet.hairlineWidth,
-    borderColor: colors.border,
-  },
-  cover: {
-    position: 'absolute',
-    top: 0,
-    right: 0,
-    bottom: 0,
-    left: 0,
+  hero: {
+    flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: colors.background,
+    gap: spacing.md,
+    backgroundColor: brand.navy,
+    borderRadius: radius.xl,
+    padding: spacing.xl,
+    ...shadow.raised,
   },
-  bar: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, paddingHorizontal: spacing.md, paddingTop: spacing.md },
-  action: { paddingHorizontal: spacing.md },
-  step: { width: 46, height: 46, borderRadius: 23, backgroundColor: brand.white },
+  heroTitle: { fontFamily: fonts.serif, fontSize: 19, lineHeight: 25, fontWeight: '700', color: brand.white },
+  heroSub: { ...type.small, color: alpha(brand.white, 0.72), marginTop: 4 },
+  heroButton: { alignSelf: 'flex-start', marginTop: spacing.md },
+  score: { fontFamily: fonts.serif, fontSize: 28, lineHeight: 32, fontWeight: '700', color: brand.white },
+  scoreOf: { fontFamily: fonts.sans, fontSize: 11, color: alpha(brand.white, 0.7) },
+  steps: { flexDirection: 'row', gap: spacing.sm, marginTop: spacing.xl },
+  note: { ...type.small, fontSize: 12, marginTop: spacing.xl },
 });

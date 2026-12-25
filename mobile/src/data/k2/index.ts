@@ -1,10 +1,36 @@
 import type { K2Set } from './k2';
 import { parseK2 } from './parse';
-import { k2Texts } from './sets';
-import k2penuh01 from './k2-penuh-01';
-import k2t401 from './k2-t4-01';
+import { load } from './sets';
 
-const order = (s: K2Set) => (s.scope === 'T4T5' ? 0 : 100) + s.set;
+const cache = new Map<string, K2Set>();
 
-/** All Kertas 2 sets: Format Penuh first, then Tingkatan 4, each by set number. */
-export const k2Sets: K2Set[] = [k2penuh01, k2t401, ...k2Texts.map(parseK2)].sort((a, b) => order(a) - order(b));
+export function getK2Set(id: string): K2Set | undefined {
+  if (!cache.has(id) && Object.hasOwn(load, id)) {
+    const raw = load[id]();
+    cache.set(id, typeof raw === 'string' ? parseK2(raw) : raw);
+  }
+  return cache.get(id);
+}
+
+/** One Kertas 2 question as shown in the lists by chapter. */
+export interface K2Row {
+  setId: string;
+  n: number;
+  chapterId: string;
+  title: string;
+  kbat: { part: number; marks: number; question: string };
+}
+
+let rows: K2Row[] | undefined;
+
+/** Every Kertas 2 question, without reading the sets. */
+export function k2Rows(): K2Row[] {
+  rows ??= (require('./questions').default as string)
+    .trim()
+    .split('\n')
+    .map((line) => {
+      const [setId, n, chapterId, title, part, marks, question] = line.split('\t');
+      return { setId, n: Number(n), chapterId, title, kbat: { part: Number(part), marks: Number(marks), question } };
+    });
+  return rows;
+}

@@ -6,8 +6,8 @@ import { Card, SourceBadge } from '../components/ui';
 import { chapters } from '../data/syllabus';
 import { allNotes } from '../data/notes';
 import { allQuestions } from '../data/quiz';
-import { papers } from '../data/papers';
-import { k2Sets } from '../data/k2';
+import { PAPER_SIZE, paperIds } from '../data/papers';
+import { bankSets } from '../data/bank';
 
 export default function AboutScreen() {
   const version = Constants.expoConfig?.version ?? '';
@@ -47,8 +47,8 @@ export default function AboutScreen() {
         <View style={styles.stats}>
           <Stat value={`${chapters.length}`} label="bab dalam silibus" />
           <Stat value={`${chaptersWithNotes}`} label="bab dengan nota" />
-          <Stat value={`${allQuestions.length + papers.reduce((n, p) => n + p.q.length, 0)}`} label="soalan objektif" />
-          <Stat value={`${papers.length + k2Sets.length}`} label="kertas latihan" />
+          <Stat value={`${allQuestions.length + paperIds.length * PAPER_SIZE}`} label="soalan objektif" />
+          <Stat value={`${bankSets.length}`} label="kertas latihan" />
         </View>
       </Card>
 

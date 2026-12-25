@@ -6,6 +6,7 @@ import Constants from 'expo-constants';
 import { alpha, brand, colors, fonts, radius, shadow, spacing, type } from '../../constants/theme';
 import { PageTitle, Screen } from '../../components/layout';
 import { BrandSwitch, Button, Card, Divider, List, ListRow, SectionHeader, Segmented, Touchable } from '../../components/ui';
+import { clearDraftAnswers } from '../../hooks/useDraftAnswers';
 import { useApp } from '../../store/AppProvider';
 import { overallProgress, quizStats, streakInfo } from '../../store/selectors';
 import type { Preferences } from '../../types/state';
@@ -294,6 +295,7 @@ export default function ProfileScreen() {
                     style={{ flex: 1 }}
                     onPress={() => {
                       if (dialog === 'all') void applyReminder(false, 0, 0);
+                      void clearDraftAnswers().catch(() => undefined);
                       dispatch({ type: dialog === 'all' ? 'resetAll' : 'resetProgress' });
                       setDialog(null);
                     }}

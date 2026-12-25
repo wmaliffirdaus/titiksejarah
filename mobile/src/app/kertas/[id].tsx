@@ -20,6 +20,8 @@ import {
 } from '../../components/ui';
 import { OptionText, QuestionText } from '../../components/QuestionText';
 import { useApp } from '../../store/AppProvider';
+import { PrintLinks } from '../../components/PrintLinks';
+import { bankRoute, bankSetOf, nextBankSet } from '../../data/bank';
 import { getPaper, paperTitle } from '../../data/papers';
 import { PAPER_SOURCE, type Paper } from '../../data/papers/paper';
 import { getChapter } from '../../data/syllabus';
@@ -45,7 +47,8 @@ export default function PaperScreen() {
       </Screen>
     );
   }
-  return <PaperRunner paper={paper} />;
+  // The key starts a clean page when the student moves on to the next set.
+  return <PaperRunner key={paper.id} paper={paper} />;
 }
 
 function PaperRunner({ paper }: { paper: Paper }) {
@@ -98,6 +101,12 @@ function PaperRunner({ paper }: { paper: Paper }) {
     setNow(Date.now());
     setPhase('exam');
   }
+
+  const bankSet = bankSetOf(paper.id);
+  const bankSetId = bankSet?.id;
+  useEffect(() => {
+    if (bankSetId) dispatch({ type: 'openBankSet', setId: bankSetId });
+  }, [bankSetId, dispatch]);
 
   // Clock
   useEffect(() => {
@@ -169,7 +178,7 @@ function PaperRunner({ paper }: { paper: Paper }) {
       <Screen header={<StackHeader title={paperTitle(paper)} subtitle="Kertas 1 · objektif" />}>
         <Text style={type.display}>Kertas 1</Text>
         <Text style={[type.body, { marginTop: spacing.xs }]}>
-          {paper.scope === 'T4' ? 'Skop Tingkatan 4, bab 1 hingga 10.' : 'Gabungan Tingkatan 4 dan 5, format penuh SPM.'}
+          {paper.scope === 'T4T5' ? 'Gabungan Tingkatan 4 dan 5, format penuh SPM.' : `Skop Tingkatan ${paper.scope === 'T4' ? 4 : 5}, bab 1 hingga 10.`}
         </Text>
         <View style={styles.introStats}>
           <Stat value={total} label="soalan" />
@@ -216,6 +225,7 @@ function PaperRunner({ paper }: { paper: Paper }) {
             />
           ) : null}
         </View>
+        {bankSet ? <PrintLinks set={bankSet} /> : null}
         <Text style={styles.source}>{PAPER_SOURCE}</Text>
       </Screen>
     );
@@ -413,6 +423,8 @@ function PaperResult({
   onRetry: () => void;
 }) {
   const pct = Math.round((attempt.score / attempt.total) * 100);
+  const here = bankSetOf(paper.id);
+  const next = here && nextBankSet(here);
   const blank = attempt.answers.filter((a) => a < 0).length;
 
   const byChapter = useMemo(() => {
@@ -466,6 +478,7 @@ function PaperResult({
 
       <View style={{ gap: spacing.sm, marginTop: spacing.xl }}>
         <Button label="Semak jawapan dan penerangan" onPress={onReview} />
+        {next ? <Button label={`Teruskan ke set ${next.set}`} variant="gold" onPress={() => router.replace(bankRoute(next))} /> : null}
         <Button label="Cuba kertas ini sekali lagi" variant="secondary" onPress={onRetry} />
       </View>
 

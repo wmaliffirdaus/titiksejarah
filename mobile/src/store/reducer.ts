@@ -3,6 +3,8 @@ import type { AppState, Bookmark, BookmarkType, K2Mark, PaperAttempt, PaperDraft
 import { dayKey } from '../utils/date';
 
 export const MAX_ATTEMPTS = 200;
+/** Enough for every Kertas 1 set with a few repeats. */
+export const MAX_PAPERS = 500;
 export const MAX_RECENT = 8;
 
 export function createInitialState(now: number = Date.now()): AppState {
@@ -48,7 +50,6 @@ export type Action =
   | { type: 'recordPaper'; attempt: PaperAttempt }
   | { type: 'saveK2Mark'; itemId: string; mark: K2Mark }
   | { type: 'openBankSet'; setId: string }
-  | { type: 'setBankDone'; setId: string; done: boolean; at?: number }
   | { type: 'resetProgress' }
   | { type: 'resetAll' };
 
@@ -159,7 +160,7 @@ export function reducer(state: AppState, action: Action): AppState {
     case 'recordPaper':
       return {
         ...state,
-        paperAttempts: [action.attempt, ...state.paperAttempts].slice(0, 100),
+        paperAttempts: [action.attempt, ...state.paperAttempts].slice(0, MAX_PAPERS),
         paperDraft: state.paperDraft?.paperId === action.attempt.paperId ? null : state.paperDraft,
         activity: bumpActivity(state.activity, action.attempt.at),
       };
@@ -175,15 +176,6 @@ export function reducer(state: AppState, action: Action): AppState {
 
     case 'openBankSet':
       return state.bankLast === action.setId ? state : { ...state, bankLast: action.setId };
-
-    case 'setBankDone': {
-      const at = action.at ?? Date.now();
-      if (action.done === action.setId in state.bankDone) return state;
-      const bankDone = { ...state.bankDone };
-      if (action.done) bankDone[action.setId] = at;
-      else delete bankDone[action.setId];
-      return { ...state, bankDone, activity: action.done ? bumpActivity(state.activity, at) : state.activity };
-    }
 
     case 'resetProgress':
       return {

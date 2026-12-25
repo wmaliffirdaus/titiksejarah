@@ -98,7 +98,7 @@ export default function Home() {
             <Text style={styles.heroTitle}>Masa untuk kertas penuh</Text>
             <Text style={styles.heroSub}>Jawab 40 soalan dalam satu jam, sama seperti peperiksaan sebenar.</Text>
             <View style={{ height: spacing.md }} />
-            <ArrowButton label="Pilih kertas" onPress={() => router.push('/kertas')} />
+            <ArrowButton label="Pilih kertas" onPress={() => router.push('/bank?k=1')} />
           </>
         )}
       </View>
@@ -113,8 +113,8 @@ export default function Home() {
           badge={daily.done ? 'checkmark' : undefined}
           onPress={() => router.push('/kuiz/harian')}
         />
-        <QuickTile icon="document-text" tone="solid" label="Bank PDF" onPress={() => router.push('/bank')} />
-        <QuickTile icon="timer" tone="solid" label="Kertas 1" onPress={() => router.push(draft ? `/kertas/${draft.paperId}` : '/kertas')} />
+        <QuickTile icon="timer" tone="solid" label="Kertas 1" onPress={() => router.push(draft ? `/kertas/${draft.paperId}` : '/bank?k=1')} />
+        <QuickTile icon="create" tone="solid" label="Kertas 2" onPress={() => router.push('/bank?k=2')} />
         <QuickTile icon="albums" tone="solid" label="Kad imbas" onPress={() => router.push('/kad')} />
       </View>
 

@@ -1,15 +1,20 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { papers, getPaper } from '../src/data/papers';
-import { k2Sets } from '../src/data/k2';
+import { getPaper, paperIds, PAPER_SIZE } from '../src/data/papers';
+import { getK2Set, k2Rows } from '../src/data/k2';
+import { bankSets, practiceId } from '../src/data/bank/sets';
+import { k2Result, setProgress } from '../src/store/bank';
 import { k2Items } from '../src/data/k2/k2';
-import { spmItems, spmItemsFor } from '../src/data/spm';
+import { getSpmItem, spmCategoryOf, spmRows } from '../src/data/spm';
 import { chapters, getChapter } from '../src/data/syllabus';
 import { parseQuestionText } from '../src/utils/questionText';
 import { createInitialState, migrate, reducer } from '../src/store/reducer';
 import { exportBackup, parseBackup } from '../src/utils/backup';
 import { allDates, dateSortKey, glossary } from '../src/data/extras';
 import { clock, displayName } from '../src/utils/date';
+
+const papers = paperIds.map((id) => getPaper(id)!);
+const k2Sets = bankSets.filter((s) => s.kertas === 2).map((s) => getK2Set(practiceId(s))!);
 
 /* ───────── Kertas 1 papers ───────── */
 
@@ -38,16 +43,33 @@ test('every Kertas 1 paper has 40 well-formed questions linked to real subtopics
   assert.equal(getPaper('nope'), undefined);
 });
 
-test('all 20 Kertas 1 sets from the Bank Soalan are imported (800 questions)', () => {
-  const want = [
-    ...Array.from({ length: 10 }, (_, i) => `k1-t4-${String(i + 1).padStart(2, '0')}`),
-    ...Array.from({ length: 10 }, (_, i) => `k1-penuh-${String(i + 1).padStart(2, '0')}`),
+test('all 150 Kertas 1 sets are in the app, with the totals of the Bank Soalan quality report', () => {
+  assert.equal(papers.length, 150);
+  assert.ok(papers.every(Boolean));
+  assert.equal(getPaper('k1-t4-51'), undefined);
+  for (const scope of ['T4', 'T5', 'T4T5'] as const) {
+    const q = papers.filter((p) => p.scope === scope).flatMap((p) => p.q);
+    assert.equal(q.length, 50 * PAPER_SIZE, scope);
+    assert.deepEqual([1, 2, 3].map((lv) => q.filter((x) => x.lv === lv).length), [600, 1000, 400], `${scope} levels`);
+    if (scope !== 'T4T5') assert.ok(q.every((x) => x.c.startsWith(scope.toLowerCase())), `${scope} stays inside its form`);
+  }
+  const t4 = papers.filter((p) => p.scope === 'T4').flatMap((p) => p.q);
+  assert.deepEqual([0, 1, 2, 3].map((a) => t4.filter((x) => x.a === a).length), [501, 499, 500, 500]);
+});
+
+test('every paper id, scope and number agree', () => {
+  for (const s of bankSets) {
+    const p = s.kertas === 1 ? getPaper(practiceId(s)) : getK2Set(practiceId(s));
+    assert.deepEqual([p?.id, p?.scope, p?.set], [practiceId(s), { t4: 'T4', t5: 'T5', gab: 'T4T5' }[s.scope], s.set]);
+  }
+});
+
+test('no question kept layout marks from the PDF', () => {
+  const texts = [
+    ...papers.flatMap((p) => p.q.flatMap((q) => [q.s, q.e, ...q.o])),
+    ...k2Sets.flatMap((s) => s.questions.flatMap((q) => [q.title, q.stimulus ?? '', ...q.parts.flatMap((p) => [p.question, ...p.points])])),
   ];
-  for (const id of want) assert.ok(getPaper(id), `missing ${id}`);
-  assert.equal(papers.length, 20);
-  assert.equal(papers.reduce((n, p) => n + p.q.length, 0), 800);
-  assert.equal(papers.filter((p) => p.scope === 'T4').length, 10);
-  assert.equal(papers.filter((p) => p.scope === 'T4T5').length, 10);
+  for (const t of texts) assert.ok(!/[\u2013\u2014\u203a\u2192\ufffd\ue000-\uf8ff]|\[\d+ markah\]|TITIK SEJARAH/.test(t), t);
 });
 
 test('answer keys match the Skema Jawapan for the imported sets', () => {
@@ -111,15 +133,48 @@ test('Kertas 2 sets turn into struktur, esei and KBAT items with marks that add 
     assert.equal(items.filter((i) => i.category === 'k2-struktur').length, a.length);
     assert.equal(items.filter((i) => i.category === 'k2-esei').length, b.length);
   }
-  // Every Kertas 2 set in the Drive Bank Soalan is imported: Tingkatan 4 sets 1 to 10 and Format Penuh sets 1 to 10.
-  const ids = k2Sets.map((s) => s.id).sort();
-  const want = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].flatMap((n) => [`k2-penuh-${String(n).padStart(2, '0')}`, `k2-t4-${String(n).padStart(2, '0')}`]).sort();
-  assert.deepEqual(ids, want, 'all 20 Kertas 2 sets are present');
-  assert.equal(spmItemsFor('k2-struktur').length, 80);
-  assert.equal(spmItemsFor('k2-esei').length, 100);
-  assert.equal(spmItemsFor('kbat').length, 180, 'one KBAT item per struktur and esei question');
-  assert.equal(new Set(spmItems.map((i) => i.id)).size, spmItems.length, 'SPM item ids are unique');
-  assert.ok(spmItems.every((i) => i.source.status === 'bank'));
+  assert.equal(k2Sets.length, 150);
+  // Totals of the Bank Soalan quality report.
+  const parts = k2Sets.flatMap((s) => s.questions.flatMap((q) => q.parts));
+  assert.equal(parts.length, 4320);
+  assert.equal(parts.filter((p) => p.kbat).length, 1350);
+  const points = (scope: string) => k2Sets.filter((s) => s.scope === scope).flatMap((s) => s.questions.flatMap((q) => q.parts.flatMap((p) => p.points))).length;
+  assert.deepEqual([points('T4'), points('T5'), points('T4T5')], [9016, 8871, 9091]);
+});
+
+test('Kertas 2 lists by chapter match the sets and every row opens', () => {
+  assert.equal(k2Rows().length, 1350);
+  assert.deepEqual([spmRows('k2-struktur').length, spmRows('k2-esei').length, spmRows('kbat').length], [600, 750, 1350]);
+  for (const cat of ['k2-struktur', 'k2-esei', 'kbat'] as const) {
+    for (const r of spmRows(cat)) {
+      const it = getSpmItem(r.id);
+      assert.ok(it, r.id);
+      assert.deepEqual([it.category, it.chapterId, it.parts.reduce((n, p) => n + p.marks, 0)], [cat, r.chapterId, r.marks], r.id);
+      assert.equal(cat === 'kbat' ? it.parts[0].question : it.title, r.title);
+      assert.equal(spmCategoryOf(r.id), cat);
+      assert.equal(it.source.status, 'bank');
+    }
+  }
+  assert.equal(getSpmItem('k2-t4-99-s1'), undefined);
+});
+
+test('set progress: Kertas 1 uses the best score, Kertas 2 counts Bahagian A and the three best essays', () => {
+  let s = createInitialState();
+  const [k1, k2] = [bankSets.find((x) => x.id === '1-t5-23')!, bankSets.find((x) => x.id === '2-t5-23')!];
+  assert.deepEqual(setProgress(s, k1), { done: false, started: false, percent: null });
+  const attempt = { id: 'a', paperId: 'k1-t5-23', answers: [], total: 40, durationSec: 1, at: 1 };
+  s = reducer(s, { type: 'recordPaper', attempt: { ...attempt, score: 30 } });
+  s = reducer(s, { type: 'recordPaper', attempt: { ...attempt, score: 10 } });
+  assert.deepEqual(setProgress(s, k1), { done: true, started: false, percent: 75 });
+  const mark = (n: number, score: number, total: number) => (s = reducer(s, { type: 'saveK2Mark', itemId: `k2-t5-23-s${n}`, mark: { score, total, at: 1 } }));
+  for (const n of [1, 2, 3, 4]) mark(n, 8, 10);
+  mark(5, 5, 20);
+  mark(6, 12, 20);
+  assert.deepEqual(setProgress(s, k2), { done: false, started: true, percent: null });
+  mark(7, 15, 20);
+  mark(8, 18, 20);
+  assert.equal(k2Result(s, 'k2-t5-23').score, 32 + 18 + 15 + 12);
+  assert.deepEqual(setProgress(s, k2), { done: true, started: false, percent: 77 });
 });
 
 /* ───────── State: papers, marks, backup ───────── */

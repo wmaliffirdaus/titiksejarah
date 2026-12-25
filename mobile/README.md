@@ -39,9 +39,9 @@ Useful scripts:
 | **Bab** (chapter) | Subtopics, chapter quiz, flashcards, chapter summary, key dates and the SPM focus checklist |
 | **Baca** (reader) | Note text with tables, callouts and timelines, text size, bookmark, mark as read, previous and next, subtopic quiz |
 | **Latihan** | SPM formats (Kertas 1 papers, Kertas 2 struktur, esei, KBAT), quick quizzes, retry mistakes, saved questions, quiz by chapter |
-| **Bank Soalan PDF** (`/bank`) | 300 sets (150 Kertas 1, 150 Kertas 2) by Tingkatan 4, Tingkatan 5 and Gabungan; in-app reader with Soalan and Skema tabs, pinch zoom, previous/next set, download, done marks; opened sets are kept for offline reading |
+| **Bank Soalan** (`/bank`) | 300 practice sets (150 Kertas 1, 150 Kertas 2) by Tingkatan 4, Tingkatan 5 and Gabungan. A set opens straight into practice and the grid shows each result. Works offline. PDFs are only a print option |
 | **Kertas 1 penuh** | 40 questions in 60 minutes with an OMR-style answer sheet; resumes after leaving the app; auto-submits when time runs out; results by chapter and difficulty with next focus areas; review with the scheme explanation and textbook page |
-| **Kertas 2** | Source-based struktur and esei questions; open the scheme per part, tick points covered, KBAT essays marked with the Aras 1 to 4 rubric; marks are saved |
+| **Kertas 2** | Set page with four struktur and five esei questions and a mark out of 100 (Bahagian A plus the three best essays). Type an answer per part (kept on the phone), open the scheme, tick points covered, KBAT essays use the Aras 1 to 4 rubric. Also listed by chapter |
 | **Kad imbas** | Index-card flashcards for terms, people and dates per chapter |
 | **Garis masa** | All 218 key dates from every chapter in order, grouped by era |
 | **Glosari** | All terms and people, A to Z, searchable |
@@ -58,15 +58,13 @@ Every note, question and SPM item carries a source label that is shown in the ap
 - **Nota Titik Sejarah** (`source: 'nota'`): written from the Titik Sejarah SPM revision notes (Google Drive), which
   summarise the KSSM textbook. All 20 chapters (T4 and T5, Bab 1 to 10) have notes, quiz questions, flashcards,
   a summary and the SPM focus checklist.
-- **Bank Soalan Titik Sejarah** (`source: 'bank'`): transcribed from the Bank Soalan PDFs in Drive with their
-  Skema Jawapan Cadangan. Every Kertas 1 set in Drive is imported: Tingkatan 4 sets 1 to 10 and Format Penuh
-  sets 1 to 10 (20 papers, 800 questions, each with its skema explanation, subtopic, level and textbook page).
-  Every Kertas 2 set is imported too: Tingkatan 4 sets 1 to 10 and Format Penuh sets 1 to 10 (180 questions:
-  80 struktur, 100 esei, 180 KBAT parts, each with its full skema). Kertas 1 text sets live in
-  `src/data/papers/sets/` (compact format in `papers/parse.ts`, register with `node scripts/gen-k1.mjs`).
-- **Bank Soalan PDF**: 600 PDFs in Drive `src/data/bank/files.locked.ts` holds their ids,
-  scrambled so no link is readable in the repository (see `lock.ts`, `scripts/gen-bank.ts`). `src/components/pdfReaderHtml.ts` is the reader (pdf.js), built by
-  `node scripts/gen-pdf-reader.mjs`; the web build shows Drive's preview instead.
+- **Bank Soalan Titik Sejarah** (`source: 'bank'`): all 300 sets, transcribed from the question papers and their
+  Skema Jawapan Cadangan: 6,000 objective questions (skema explanation, subtopic, level, textbook page) and
+  1,350 Kertas 2 questions (600 struktur, 750 esei, 4,320 parts). `tests/papers.test.ts` checks these totals.
+  Texts are in `src/data/papers/sets/` and `src/data/k2/sets/` (formats in each `parse.ts`). After adding or
+  editing a set run `npx tsx scripts/gen-sets.ts`. A set is read only when it is opened.
+- **Printable PDFs**: `src/data/bank/files.locked.ts` holds the Drive ids, scrambled so no link is readable in the
+  repository (see `lock.ts`, `scripts/gen-bank.ts`).
 - Chapter quiz questions are original questions written from the notes. None of the content is past-year or
   predicted SPM material.
 
@@ -88,7 +86,8 @@ mobile/
 │  ├─ components/                UI kit (ui.tsx), layout, NoteBlocks, charts, ChapterCard
 │  ├─ constants/theme.ts         Brand tokens (navy / gold / red / cream only)
 │  ├─ app/kad/                   Flashcards: deck picker + flashcard player
-│  ├─ app/kertas/                Kertas 1 papers: list + timed paper, results and review
+│  ├─ app/bank/                  300 sets: grid, Kertas 2 set page
+│  ├─ app/kertas/                Kertas 1: timed paper, results and review
 │  ├─ app/garis-masa.tsx, glosari.tsx   All-chapter timeline and glossary
 │  ├─ data/                      Content: syllabus, packs/ (one file per chapter), papers/ (Kertas 1), k2/ (Kertas 2), notes/, quiz/, extras, spm.ts
 │  ├─ hooks/                     useBookmark, useFontScale, useQuizContext

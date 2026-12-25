@@ -19,7 +19,7 @@ export interface K2Question {
 
 export interface K2Set {
   id: string;
-  scope: 'T4' | 'T4T5';
+  scope: 'T4' | 'T5' | 'T4T5';
   set: number;
   questions: K2Question[];
 }
@@ -43,7 +43,7 @@ export const KBAT_RUBRIC: { level: string; marks: string; text: string }[] = [
 ];
 
 export function setLabel(s: Pick<K2Set, 'scope' | 'set'>): string {
-  return `${s.scope === 'T4' ? 'Tingkatan 4' : 'Gabungan'}, set ${s.set}`;
+  return `${{ T4: 'Tingkatan 4', T5: 'Tingkatan 5', T4T5: 'Gabungan' }[s.scope]}, set ${s.set}`;
 }
 
 /** Converts a set into SPM items: section A → struktur, section B → esei, every KBAT part → its own KBAT item. */
