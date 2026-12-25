@@ -1,6 +1,6 @@
 # Storyboard – Episod lk1_s03_p3: Latihan Kertas 1 · Set 03 · Episod 3 · Soalan 17–24
 
-> Fail: `output/LK1_Set03_Episod3_Soalan_17-24.mp4` · Tempoh sebenar: **6:30** (390.5 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/LK1_Set03_Episod3_Soalan_17-24.mp4` · Tempoh sebenar: **6:32** (392.3 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
@@ -134,11 +134,11 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:48 – 3:05 (16.2 s) |
-| Narasi | Separuh jalan! Dapat berapa markah setakat ni? Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM7.95! Okay, sambung! Soalan seterusnya. |
+| Masa | 2:48 – 3:07 (18.5 s) |
+| Narasi | Separuh jalan! Dapat berapa markah setakat ni? Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM17.45! Okay, sambung! Soalan seterusnya. |
 | Visual | Papan markah ?/4, kemudian produk doodle + "300 PDF" + lencana harga. |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | SEPARUH JALAN! · MARKAH ANDA ?/4 · 300 PDF · KERTAS 1 + KERTAS 2 · RM7.95 |
+| Teks & kata kunci di skrin | SEPARUH JALAN! · MARKAH ANDA ?/4 · 300 PDF · KERTAS 1 + KERTAS 2 · RM17.45 |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Sapuan pen penanda kuning dari kiri ke kanan (marker wipe). |
 | Kesan bunyi | whoosh, pop lembut, ding penekanan, cop/stamp, swish ringan |
@@ -148,7 +148,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:05 – 3:23 (18.4 s) |
+| Masa | 3:07 – 3:25 (18.4 s) |
 | Narasi | Soalan dua puluh satu. Pasukan bola sepak berbilang kaum negara kita layak ke Sukan Olimpik 1972. Ini kepentingan negara berdaulat dari aspek apa? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -162,7 +162,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:23 – 3:45 (22.4 s) |
+| Masa | 3:25 – 3:48 (22.4 s) |
 | Narasi | Jawapannya C! Kesejahteraan sosial. Kata kuncinya berbilang kaum. Sukan memupuk muhibah dan perpaduan, itulah aspek sosial. D memerangkap kerana Olimpik acara antarabangsa. Tapi fokus soalan ialah pemain berbilang kaum. Tip: nampak kaum, perpaduan, sukan atau budaya, fikir sosial. |
 | Visual | Huruf jawapan gergasi C atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan D; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -176,7 +176,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:45 – 4:00 (15.1 s) |
+| Masa | 3:48 – 4:03 (15.1 s) |
 | Narasi | Soalan dua puluh dua. Selepas merdeka, hal ehwal Islam di Wilayah Persekutuan dan negeri yang tidak beraja, di bawah siapa? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -190,7 +190,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:00 – 4:21 (20.3 s) |
+| Masa | 4:03 – 4:23 (20.3 s) |
 | Narasi | Jawapannya A! Yang di-Pertuan Agong. Negeri yang ada raja, di bawah raja masing-masing. Negeri yang tidak beraja pula, di bawah Yang di-Pertuan Agong. Majlis Raja-Raja, Perdana Menteri dan Ketua Hakim Negara bukan ketua agama di situ. Tip: ada raja, raja. Tiada raja, Agong. |
 | Visual | Huruf jawapan gergasi A atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan C; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -204,7 +204,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:21 – 4:37 (16.6 s) |
+| Masa | 4:23 – 4:40 (16.6 s) |
 | Narasi | Soalan dua puluh tiga. Pada tujuh Ogos 1965, Tunku membawa usul pindaan Perlembagaan di Parlimen. Apakah tujuannya? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -218,7 +218,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:37 – 5:00 (23.1 s) |
+| Masa | 4:40 – 5:03 (23.1 s) |
 | Narasi | Jawapannya D! Membolehkan Singapura keluar daripada Malaysia. Pindaan ini dikenali sebagai pindaan Singapura. A dan B berkaitan pindaan 1963, waktu Malaysia dibentuk. Umur mengundi pula dipinda pada 2019. Tip: enam tiga, masuk. Enam lima, keluar. |
 | Visual | Huruf jawapan gergasi D atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -232,7 +232,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:00 – 5:15 (14.6 s) |
+| Masa | 5:03 – 5:17 (14.6 s) |
 | Narasi | Soalan dua puluh empat. Dalam urutan keutamaan Persekutuan, siapa di tempat kedua, selepas Yang di-Pertuan Agong? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -246,7 +246,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:15 – 5:35 (20.4 s) |
+| Masa | 5:17 – 5:38 (20.4 s) |
 | Narasi | Jawapannya B! Raja Permaisuri Agong. Perlembagaan sebut, isteri Yang di-Pertuan Agong diberi keutamaan daripada semua orang lain, selepas Baginda. Terkejut? Perdana Menteri di tempat keenam, dan Timbalan Perdana Menteri di tempat ketujuh! Tip: istana dahulu, kemudian barulah menteri. |
 | Visual | Huruf jawapan gergasi B atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -260,7 +260,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:35 – 5:53 (17.2 s) |
+| Masa | 5:38 – 5:55 (17.2 s) |
 | Narasi | Itu dia lapan soalan! Semak jawapan, dan kira markah anda. Lapan markah, lagenda sejarah! Enam atau tujuh, hebat! Kurang daripada itu, simpan video ni dan cuba lagi. Komen markah anda, dan soalan mana yang paling susah! |
 | Visual | Lapan kad jawapan pop, tangga gelaran markah, cop ajakan komen. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -274,7 +274,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:53 – 6:00 (7.6 s) |
+| Masa | 5:55 – 6:03 (7.6 s) |
 | Narasi | Episod seterusnya, soalan dua puluh lima hingga tiga puluh dua. Follow supaya tak terlepas! |
 | Visual | Maskot rasmi dan kad episod seterusnya. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -288,7 +288,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:00 – 6:18 (17.3 s) |
+| Masa | 6:03 – 6:20 (17.3 s) |
 | Narasi | Nak latihan lebih banyak sebelum SPM? Pakej Titik Sejarah ada 300 fail PDF: set Kertas 1 dan Kertas 2. Untuk Tingkatan 4, Tingkatan 5, dan gabungan Tingkatan 4 dan 5. |
 | Visual | Produk doodle Kertas 1 + Kertas 2, cop 300, tiga kad tingkatan. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -302,11 +302,11 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:18 – 6:25 (7.8 s) |
-| Narasi | Semua sekali hanya RM7.95! Berminat? PM kami di TikTok sekarang! |
+| Masa | 6:20 – 6:27 (7.4 s) |
+| Narasi | Semua sekali hanya RM17.45! Berminat? PM kami di TikTok sekarang! |
 | Visual | Lencana harga besar berdenyut; kad "NAK BELI? PM DI TIKTOK"; maskot. |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | 300 PDF · SEMUA SEKALI RM7.95 · NAK BELI? PM DI TIKTOK |
+| Teks & kata kunci di skrin | 300 PDF · SEMUA SEKALI RM17.45 · NAK BELI? PM DI TIKTOK |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Zoom masuk lembut dengan fade. |
 | Kesan bunyi | whoosh, pop lembut, ding penekanan |
@@ -316,7 +316,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:25 – 6:30 (4.6 s) |
+| Masa | 6:27 – 6:32 (4.6 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin, latar sinar kuning. |
 | Ilustrasi doodle | — |
