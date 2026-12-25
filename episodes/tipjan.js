@@ -71,7 +71,7 @@ export function list({ id, title, says, items, stamp, stampAt, i = 0, tag = 'TIP
     draw(S) {
       S.text(title, { size: 'h2', x: 40, y: 310, w: 1000, align: 'center', at: 0, d: -0.3, style: 'font-size:82px;line-height:1.1' });
       items.forEach(([a, b, at, d], k) => S.card(`<div style="display:flex;align-items:center;gap:26px"><div class="t-big red" style="font-size:72px;min-width:${a.length > 2 ? 250 : 90}px;text-align:center;white-space:nowrap;line-height:1">${a}</div><div class="t-h3" style="font-size:50px;line-height:1.15">${b}</div></div>`, { color: k % 2 ? '' : 'gold', pad: '20px 22px', notape: true, anim: k % 2 ? 'slideR' : 'slideL', x: 50, y: 480 + k * gap, w: 980, at: at ?? k, d: d ?? 0.1 }));
-      if (stamp) S.stamp(stamp, { x: 50, y: 1215, w: 980, at: stampAt ?? says.length - 1, d: 0.6, fs: Math.min(60, Math.floor(1500 / plain(stamp).length)), style: 'text-align:center;white-space:nowrap' });
+      if (stamp) S.stamp(stamp, { x: 50, y: 1215, w: 980, at: stampAt ?? says.length - 1, d: 0.6, fs: Math.min(60, Math.floor(1330 / plain(stamp).length)), style: 'text-align:center;white-space:nowrap' });
     },
   };
 }
