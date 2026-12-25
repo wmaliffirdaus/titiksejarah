@@ -4,15 +4,15 @@
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
-## Adegan 1 – Hook – soalan mencabar
+## Adegan 1 – Hook – SPM kena repeat? + soalan perangkap
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:00 – 0:08 (8.5 s) |
-| Narasi | MAGERAN dipengerusikan oleh Tunku Abdul Rahman. Betul ke salah? Jom kita ulang kaji! Lapan soalan, kira markah anda. |
-| Visual | Frame pertama lengkap: soalan paling mencabar episod ini, doodle bergoyang, kemudian lencana SET | EPISOD dan cop "JOM KITA ULANG KAJI!". |
+| Masa | 0:00 – 0:08 (8.6 s) |
+| Narasi | SPM Sejarah Kertas 1 kena repeat? FELDA dengan FELCRA. Yang mana pulihkan tanah terbiar? Jom kita ulang kaji! |
+| Visual | Frame pertama lengkap: "SPM SEJARAH KERTAS 1 KENA REPEAT?" + skrol, mahkota, kapal, keris; bertukar kepada soalan perangkap episod; cop "JOM KITA ULANG KAJI!". |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | MAGERANDIPENGERUSIKANTUNKU? · JAWAPAN DALAM SOALAN 32 · SET 3 | EPISOD 4 · SOALAN 25–32 |
+| Teks & kata kunci di skrin | SPM SEJARAH KERTAS 1 KENA REPEAT? · SIAPA PULIHKANTANAH TERBIAR? · JAWAPAN DALAM SOALAN 27 · SET 3 | EPISOD 4 · SOALAN 25–32 |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Tiada (adegan pembuka). |
 | Kesan bunyi | sting jenama (pembuka), ding penekanan, pop lembut, cop/stamp |
