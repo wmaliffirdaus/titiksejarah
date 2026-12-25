@@ -1,7 +1,7 @@
 # Latihan Kertas 1 – Set 03 & Set 04 · Thumbnail + Kapsyen
 
 > 25 Dis 2026 – 1 Jan 2027 · satu video sehari · 8.00 malam · @titiksejarah.my
-> Thumbnail dipasang secara manual di aplikasi TikTok.
+> Thumbnail sudah dipasang secara automatik melalui Zernio (25 Dis 2026).
 
 ## Set 03 · Episod 1 — 25 Dis (Jumaat), 8.00 malam
 
