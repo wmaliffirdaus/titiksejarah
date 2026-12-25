@@ -1,18 +1,18 @@
 # Storyboard – Episod lk1_s04_p2: Latihan Kertas 1 · Set 04 · Episod 2 · Soalan 9–16
 
-> Fail: `output/LK1_Set04_Episod2_Soalan_09-16.mp4` · Tempoh sebenar: **7:14** (434.6 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/LK1_Set04_Episod2_Soalan_09-16.mp4` · Tempoh sebenar: **7:13** (433.5 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
-## Adegan 1 – Hook – soalan mencabar
+## Adegan 1 – Hook – SPM kena repeat? + soalan perangkap
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:00 – 0:11 (11.6 s) |
-| Narasi | Sarawak diserahkan pada satu Julai 1946. Sabah pula, bila? Jom kita ulang kaji! Lapan soalan, kira markah anda. |
-| Visual | Frame pertama lengkap: soalan paling mencabar episod ini, doodle bergoyang, kemudian lencana SET | EPISOD dan cop "JOM KITA ULANG KAJI!". |
+| Masa | 0:00 – 0:08 (8.7 s) |
+| Narasi | SPM Sejarah Kertas 1 kena repeat? Sarawak diserahkan satu Julai. Sabah pula, bila? Jom kita ulang kaji! |
+| Visual | Frame pertama lengkap: "SPM SEJARAH KERTAS 1 KENA REPEAT?" + skrol, mahkota, kapal, keris; bertukar kepada soalan perangkap episod; cop "JOM KITA ULANG KAJI!". |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | SABAH DISERAHKANBILA? · JAWAPAN DALAM SOALAN 10 · SET 4 | EPISOD 2 · SOALAN 9–16 |
+| Teks & kata kunci di skrin | SPM SEJARAH KERTAS 1 KENA REPEAT? · SABAH DISERAHKANBILA? · JAWAPAN DALAM SOALAN 10 · SET 4 | EPISOD 2 · SOALAN 9–16 |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Tiada (adegan pembuka). |
 | Kesan bunyi | sting jenama (pembuka), ding penekanan, pop lembut, cop/stamp |
@@ -22,7 +22,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:11 – 0:28 (17.1 s) |
+| Masa | 0:08 – 0:25 (17.1 s) |
 | Narasi | Soalan sembilan. Pentadbiran Tentera British gagal mengatasi kekurangan makanan, penyakit, rasuah dan pasar gelap. Apakah iktibarnya? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -36,7 +36,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:28 – 0:53 (24.9 s) |
+| Masa | 0:25 – 0:50 (24.9 s) |
 | Narasi | Jawapannya A! Berwaspada, dan tidak mudah mempercayai kuasa asing. Rakyat menaruh harapan kepada British selepas perang, tetapi hampa. B dan C pula suruh bergantung kepada asing. D suruh biarkan sahaja. Itu bukan iktibar! Tip: iktibar bermaksud pengajaran. Pilih yang membina, bukan yang mengulang kesilapan. |
 | Visual | Huruf jawapan gergasi A atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -50,7 +50,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:53 – 1:11 (18.0 s) |
+| Masa | 0:50 – 1:08 (18.0 s) |
 | Narasi | Soalan sepuluh. Sarawak diserahkan kepada British pada satu Julai 1946. Sabah pula diserahkan pada tarikh apa? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -64,7 +64,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:11 – 1:43 (31.4 s) |
+| Masa | 1:08 – 1:40 (31.4 s) |
 | Narasi | Jawapannya D! Lima belas Julai 1946. Hanya dua minggu selepas Sarawak. Tapi Sabah tiada penentangan, kerana British menindas kegiatan berpersatuan di sana. Satu Mac ialah Kongres Melayu Pertama. Sebelas Mei pula penubuhan UMNO. Dua puluh satu Mei juga bukan tarikh penyerahan Sabah. Tip: 1946, April, Julai, Julai. Malayan Union, Sarawak, Sabah. |
 | Visual | Huruf jawapan gergasi D atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan C; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -78,7 +78,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:43 – 2:00 (17.2 s) |
+| Masa | 1:40 – 1:57 (17.2 s) |
 | Narasi | Soalan sebelas. Pada dua puluh Oktober 1947, kedai di seluruh Tanah Melayu ditutup sebagai protes. Siapakah penganjur Hari Hartal ini? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -92,7 +92,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:00 – 2:28 (28.8 s) |
+| Masa | 1:57 – 2:26 (28.8 s) |
 | Narasi | Jawapannya B! PUTERA-AMCJA. Mereka protes selepas British menolak Perlembagaan Rakyat. Protesnya aman, tanpa keganasan. UMNO berunding dengan British. MCA belum wujud lagi, ditubuhkan 1949. Parti Komunis pula terkenal dengan keganasan. Tip: hartal bermaksud tutup kedai. Protes aman, PUTERA-AMCJA. |
 | Visual | Huruf jawapan gergasi B atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan D; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -106,7 +106,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:28 – 2:43 (14.8 s) |
+| Masa | 2:26 – 2:40 (14.8 s) |
 | Narasi | Soalan dua belas. Kenapa kad pengenalan diperkenalkan pada tahun 1948? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -120,7 +120,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:43 – 3:12 (28.8 s) |
+| Masa | 2:40 – 3:09 (28.8 s) |
 | Narasi | Jawapannya C! Untuk mengawal pergerakan, dan membezakan orang awam dengan komunis. Tahun 1948, Darurat baru bermula. Semua yang berumur dua belas tahun ke atas wajib mendaftar dan membawa kad pengenalan. Jadi bukan untuk kewarganegaraan, bukan pilihan raya, dan bukan cukai. Tip: tengok tahun. 1948 bermaksud Darurat, jadi tujuannya keselamatan. |
 | Visual | Huruf jawapan gergasi C atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan B; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -134,11 +134,11 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:12 – 3:28 (16.2 s) |
-| Narasi | Separuh jalan! Dapat berapa markah setakat ni? Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM7.95! Okay, sambung! Soalan seterusnya. |
+| Masa | 3:09 – 3:28 (18.5 s) |
+| Narasi | Separuh jalan! Dapat berapa markah setakat ni? Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM17.45! Okay, sambung! Soalan seterusnya. |
 | Visual | Papan markah ?/4, kemudian produk doodle + "300 PDF" + lencana harga. |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | SEPARUH JALAN! · MARKAH ANDA ?/4 · 300 PDF · KERTAS 1 + KERTAS 2 · RM7.95 |
+| Teks & kata kunci di skrin | SEPARUH JALAN! · MARKAH ANDA ?/4 · 300 PDF · KERTAS 1 + KERTAS 2 · RM17.45 |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Sapuan pen penanda kuning dari kiri ke kanan (marker wipe). |
 | Kesan bunyi | whoosh, pop lembut, ding penekanan, cop/stamp, swish ringan |
@@ -148,7 +148,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:28 – 3:40 (11.5 s) |
+| Masa | 3:28 – 3:39 (11.5 s) |
 | Narasi | Soalan tiga belas. Darurat berlangsung selama dua belas tahun. Yang manakah kesannya? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -162,7 +162,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:40 – 4:15 (34.8 s) |
+| Masa | 3:39 – 4:14 (34.8 s) |
 | Narasi | Jawapannya A! Satu, tiga dan empat. Nombor dua perangkap. Kampung Baru didominasi kaum tertentu, jadi hubungan kaum bukan makin erat, tetapi makin renggang. MCA ditubuhkan pada 1949. Syarat kewarganegaraan dilonggarkan pada 1952. Dan belanja kerajaan meningkat sampai tiga ratus ribu dolar sehari! Tip: kempen anti komunis merapatkan kaum. Kampung Baru pula merenggangkan. |
 | Visual | Huruf jawapan gergasi A atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -176,7 +176,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:15 – 4:31 (16.3 s) |
+| Masa | 4:14 – 4:30 (16.3 s) |
 | Narasi | Soalan empat belas. Sekolah Umum guna bahasa Melayu. Sekolah Jenis Umum guna bahasa Inggeris, Cina atau Tamil. Laporan manakah yang mencadangkannya? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -190,7 +190,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:31 – 4:59 (27.7 s) |
+| Masa | 4:30 – 4:58 (27.7 s) |
 | Narasi | Jawapannya D! Penyata Razak 1956. Kuncinya, Sekolah Umum dan Sekolah Jenis Umum. Dua istilah ini milik Penyata Razak. Barnes mahu sekolah kebangsaan dwibahasa, Melayu dan Inggeris. Fenn-Wu mempertahankan sekolah Cina. Ordinan 1952 pula sebelum Razak. Tip: nampak perkataan Umum, jawab Razak. |
 | Visual | Huruf jawapan gergasi D atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -204,7 +204,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:59 – 5:10 (11.2 s) |
+| Masa | 4:58 – 5:09 (11.2 s) |
 | Narasi | Soalan lima belas. Pilih pasangan yang betul antara parti politik dengan pemimpinnya. |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -218,7 +218,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:10 – 5:35 (24.9 s) |
+| Masa | 5:09 – 5:34 (24.9 s) |
 | Narasi | Jawapannya B! API dipimpin oleh Ahmad Boestamam. Slogannya memang berapi, Merdeka dengan Darah! Tan Cheng Lock memimpin MCA, bukan MIC. John Thivy pula yang memimpin MIC. Dan Tengku Noordin memimpin parti di Labuan. Tip: MIC, Thivy. MCA, Tan Cheng Lock. Jangan tertukar C dan I. |
 | Visual | Huruf jawapan gergasi B atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan C; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -232,7 +232,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:35 – 5:50 (14.9 s) |
+| Masa | 5:34 – 5:49 (14.9 s) |
 | Narasi | Soalan enam belas. Pilihan raya tempatan pertama di Sarawak pada tahun 1956 diadakan bagi majlis mana? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -246,7 +246,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:50 – 6:20 (30.4 s) |
+| Masa | 5:49 – 6:19 (30.4 s) |
 | Narasi | Jawapannya C! Kuching Municipal Council. Kuching dibahagikan kepada sembilan kawasan. Sibu pun ada, tapi setahun kemudian, 1957. George Town di Pulau Pinang, bukan Sarawak. Council Negri pula bukan kerajaan tempatan. Tip: Kuching dahulu 1956, Sibu kemudian 1957. K sebelum S! |
 | Visual | Huruf jawapan gergasi C atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan B; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -260,7 +260,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:20 – 6:37 (17.2 s) |
+| Masa | 6:19 – 6:37 (17.2 s) |
 | Narasi | Itu dia lapan soalan! Semak jawapan, dan kira markah anda. Lapan markah, lagenda sejarah! Enam atau tujuh, hebat! Kurang daripada itu, simpan video ni dan cuba lagi. Komen markah anda, dan soalan mana yang paling susah! |
 | Visual | Lapan kad jawapan pop, tangga gelaran markah, cop ajakan komen. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -288,7 +288,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:44 – 7:02 (17.3 s) |
+| Masa | 6:44 – 7:01 (17.3 s) |
 | Narasi | Nak latihan lebih banyak sebelum SPM? Pakej Titik Sejarah ada 300 fail PDF: set Kertas 1 dan Kertas 2. Untuk Tingkatan 4, Tingkatan 5, dan gabungan Tingkatan 4 dan 5. |
 | Visual | Produk doodle Kertas 1 + Kertas 2, cop 300, tiga kad tingkatan. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -302,11 +302,11 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:02 – 7:10 (7.8 s) |
-| Narasi | Semua sekali hanya RM7.95! Berminat? PM kami di TikTok sekarang! |
+| Masa | 7:01 – 7:08 (7.4 s) |
+| Narasi | Semua sekali hanya RM17.45! Berminat? PM kami di TikTok sekarang! |
 | Visual | Lencana harga besar berdenyut; kad "NAK BELI? PM DI TIKTOK"; maskot. |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | 300 PDF · SEMUA SEKALI RM7.95 · NAK BELI? PM DI TIKTOK |
+| Teks & kata kunci di skrin | 300 PDF · SEMUA SEKALI RM17.45 · NAK BELI? PM DI TIKTOK |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Zoom masuk lembut dengan fade. |
 | Kesan bunyi | whoosh, pop lembut, ding penekanan |
@@ -316,7 +316,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:10 – 7:14 (4.6 s) |
+| Masa | 7:08 – 7:13 (4.6 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin, latar sinar kuning. |
 | Ilustrasi doodle | — |
