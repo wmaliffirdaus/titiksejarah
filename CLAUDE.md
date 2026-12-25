@@ -172,3 +172,6 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   captions docs/Jan2027_Kertas1_Thumbnail_Caption.md. ALWAYS run `node engine/k1lint.mjs s05_p1 … --keys keys.json` before paying for TTS (checks key, I–IV marks, chronology, crosses, layout, char count).
   Set 05 Q6 statement IV reworded ("Ditubuhkan oleh Parti Komunis Malaya"): the PDF's "Dipimpin oleh Lim Bo Seng" is disputable, he did serve in Force 136. PDF still needs the user's fix.
   Zernio uploads live in temp/ for 7 days, but attaching them to a post copies video AND cover to permanent storage, so posts can be scheduled weeks ahead.
+  **ALL 11 DONE & SCHEDULED (2026-12-25)** on Zernio, 12:00 UTC daily 2–12 Jan, covers set. Actual credits for the batch are in build/credits.csv (lines 362 on). Nothing planned after 12 Jan (exam is 13 Jan).
+  Never run two builds at once: engine/audio.py slows to 8–30 min when it competes for the CPU. In k1v3.js the KENAPA card height now uses W-250 (text was cut off at W-190).
+  TikTok Stories: no TikTok Story option found in Zernio (documented for Instagram and Facebook only), so stories are posted by hand.
