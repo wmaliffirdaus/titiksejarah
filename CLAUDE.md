@@ -152,7 +152,8 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   Plan for 18–31 Dec: docs/Pelan_Kandungan_18-31_Dis_2026.md. NEXT: Set 02 Bahagian 2 (Q9–16) for 20 Dec, then new formats (needs new ElevenLabs account).
 - **LATIHAN KERTAS 1 FORMAT V3 (user instruction 2026-12-23) — replaces the 6 Dec intro/promo for every NEW Set episode (Set 03 onward)**; Sets 01–02 stay as they are.
   Code: `episodes/k1v3.js` (`makeEpisodeV3`, hook visuals `VS`/`PICK`/`BIG`), data `k1set03_data1..5.js`, `k1set04_data1..3.js`, wrappers `eplk1_s03_p1..5`, `eplk1_s04_p1..3`, covers same ids.
-  Fast start ~8 s: a real tricky question from the episode + "Jom kita ulang kaji!" + SET n | EPISOD n, then Soalan 1. Short promo only after Soalan 4 ("Separuh jalan"), full promo after the score scene.
+  **Opening (updated 2026-12-25, user asked for stronger hooks):** 3 lines, ~9–10 s: "SPM Sejarah Kertas 1 kena repeat?" as the big title on frame 0 (the proven call-out; dropping it was the change before the slow S03 Ep 1) ➜ one short trap question answered in the FIRST half of the episode ("BOLEH JAWAB TAK?" pill, `hook.say/big/draw`) ➜ "Jom kita ulang kaji!". Analysis: docs/Analisis_Hook_25Dis_2026.md. Benchmark: Set 02 got 1,600–2,100 views on publish day.
+  Short promo only after Soalan 4 ("Separuh jalan"), full promo after the score scene.
   Interactive parts: 8-dot tracker, draining timer bar, 5-4-3-2-1 + ticks, PILIH SEKARANG A/B/C/D, big answer reveal, +1 MARKAH, PERANGKAP! stamp, rank ladder, KOMEN MARKAH ANDA. Tempo stays 1.0.
   **Product (current): 300 PDF, Kertas 1 + Kertas 2, Tingkatan 4 / Tingkatan 5 / gabungan T4+T5, RM17.45 for all 300 (= B4 Bank Soalan Lengkap; user correction 2026-12-25, NOT RM7.95).**
   Price list (promo 50% until SPM 2026 ends, incl. resit): B1 Nota RM8.95 · B2 Kertas 1 (150 set) RM7.95 · B3 Kertas 2 (150 set) RM12.45 · B4 Kertas 1+2 (300 set) RM17.45 · B5 Peta Minda RM6.45 · B6 Nota + Bank Soalan RM22.45 · B7 Lengkap RM24.95. (The 60-PDF / 40-file versions are old.)
@@ -165,3 +166,6 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   **THUMBNAILS ARE NOW SET AUTOMATICALLY (user request 2026-12-25)** — always attach the cover when scheduling; the user no longer does it by hand. Upload the cover JPG (`media_get_media_presigned_url`, image/jpeg),
   then `call_tool` → `posts_update_post` with `post_id`, `scheduled_for`, `platforms: [{platform:"tiktok", accountId}]` (required, else 400) and `tiktok_settings: {allowComment: true, videoCoverImageUrl: <publicUrl>}`.
   Check with `call_tool` → `posts_get_post` (full raw post). Covers can't be changed through Zernio after publishing. All 8 posts 25 Dec–1 Jan have covers set; user confirmed the first live cover works (Set 03 Ep 1).
+
+  **S03 Ep 2–5 + S04 Ep 1–3 re-rendered 25 Dec (new hook + RM17.45) and swapped IN PLACE**: `posts_update_post` with `media_items` + `content` + `platforms` + `tiktok_settings` keeps the same post ID (no delete/recreate). S03 Ep 1 is live with the old RM7.95 — user pins a correction comment.
+- **PLAN 2–12 JAN 2027 APPROVED (2026-12-25)**: docs/Pelan_2-12_Jan_2027.md — S04 Ep 4–5, Set 05 Ep 1–5, 4 tip videos (4, 8, 11, 12 Jan), one a day 12:00 UTC. ElevenLabs balance per user 25 Dec: 17,976 credits.

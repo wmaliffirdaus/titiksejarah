@@ -1,4 +1,4 @@
-# Pelan 2–12 Januari 2027 · Kertas 1 (DRAF – menunggu kelulusan pengguna)
+# Pelan 2–12 Januari 2027 · Kertas 1 (DILULUSKAN 25 Dis)
 
 SPM 2026 ulangan Sejarah Kertas 1: Rabu 13 Jan 2027, 8.15–9.15 pagi. Satu video sehari, 8.00 malam MYT (12:00 UTC).
 Hook semua video: "SPM Sejarah Kertas 1 kena repeat?" + soalan perangkap episod.
@@ -29,7 +29,7 @@ Hook semua video: "SPM Sejarah Kertas 1 kena repeat?" + soalan perangkap episod.
 - Soalan cangkuk dipilih selepas soalan disemak dengan buku teks.
 
 ## Kredit (anggaran, 0.4 kredit/aksara)
-7 episod Set × ~1,580 = ~11,100 · 4 tip = ~1,500 · jumlah ~12,600. Baki anggaran ~18,000 (semak dashboard).
+7 episod Set × ~1,580 = ~11,100 · 4 tip = ~1,500 · jumlah ~12,600. Baki sebenar 25 Dis: 17,976.
 
 ## Titik semakan
 - 28 Dis: bandingkan tontonan hari terbit S03 Ep 2–3 dengan 1,600–2,100. Jika lebih rendah, tukar 1–2 slot Set 05 kepada tip.
