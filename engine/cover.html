@@ -70,6 +70,11 @@ const wk = (chip, top, big, head, headSize, stampTxt, stampPos, dd, ddPos, sub) 
   add('<div class="dp"></div><div><div class="t">TITIK <span class="red">SEJARAH</span></div><div class="tg">Kenali sejarah, fahami masa kini.</div></div>', '', 'abs brand');
 };
 const S = {
+  // Tip Kertas 1, Januari 2027
+  'tip_j04': wk('SEJARAH SPM · ULANG KERTAS 1', 'TIP', '1', '5 LAGI<br><span class="red">SOALAN</span><br><span class="hl">PERANGKAP</span>', 128, 'BERAPA MARKAH?', 'left:50px;top:980px;font-size:56px', D.magnifier(), 'left:760px;top:890px;width:230px', 'FELDA ke FELCRA? 1983 ke 1993?'),
+  'tip_j08': wk('SEJARAH SPM · ULANG KERTAS 1', 'TIP', '2', '5 TARIKH<br><span class="red">MUDAH</span><br><span class="hl">TERTUKAR</span>', 128, '7 OGOS ≠ 9 OGOS', 'left:40px;top:980px;font-size:52px', D.scroll('1965', { ts: 60 }), 'left:690px;top:880px;width:300px', 'Simpan sebelum peperiksaan'),
+  'tip_j11': wk('SEJARAH SPM · ULANG KERTAS 1', 'TIP', '3', '40 SOALAN<br><span class="red">1 JAM</span><br><span class="hl">CUKUP KE?</span>', 128, '45 + 10 + 5', 'left:130px;top:980px', D.bulb(), 'left:760px;top:890px;width:180px', 'Cara bahagi masa Kertas 1'),
+  'tip_j12': wk('SEJARAH SPM · ULANG KERTAS 1', 'TIP', '4', '<span class="red">ESOK</span><br>KERTAS 1!<br><span class="hl">DAH SEDIA?</span>', 134, 'RABU · 8.15 PAGI', 'left:80px;top:980px', D.star(), 'left:770px;top:890px;width:180px', 'Semakan malam terakhir'),
 
   'wk1_d1': wk('SEJARAH SPM · ULANG KERTAS 1', 'HARI', '1', 'KERTAS 1<br><span class="red">DIULANG!</span><br><span class="hl">PELAN 30 HARI</span>', 118, '≈ 30 HARI', 'left:130px;top:980px', D.book('KERTAS 1', '#C93436', { size: 40, y: 145 }), 'left:620px;top:880px;width:300px', 'Pelan ulang kaji paling mudah'),
   'wk1_d1b': wk('SEJARAH SPM · ULANG KERTAS 1', 'BONUS', '1', '<span class="red">30</span> HARI<br>LAGI!<br><span class="hl">BAB 1 DULU</span>', 128, 'HARI 1 / 30', 'left:150px;top:980px', D.check(), 'left:760px;top:900px;width:160px', 'Tanda hari pertama'),
@@ -97,6 +102,13 @@ const S = {
     ['lk1_s04_p1', 'SET 04', '1', 'MINUM <span class="red">AIR</span><br><span class="hl">SUMPAH!</span>', 128, [['?', 'RAJA', 1], ['?', 'RAKYAT', 0]], 'SOALAN 1–8'],
     ['lk1_s04_p2', 'SET 04', '2', '<span class="red">SABAH</span><br>DISERAHKAN<br><span class="hl">BILA?</span>', 122, [['1/7', 'SARAWAK', 1], ['?', 'SABAH', 2]], 'SOALAN 9–16'],
     ['lk1_s04_p3', 'SET 04', '3', '<span class="red">DEB</span> DIBUAT<br><span class="hl">AWAL MERDEKA?</span>', 114, [['✓', 'BETUL', 1], ['✗', 'SALAH', 0]], 'SOALAN 17–24'],
+    ['lk1_s04_p4', 'SET 04', '4', '<span class="red">SIAPA LANTIK</span><br>PERDANA<br><span class="hl">MENTERI?</span>', 112, [['?', 'AGONG', 1], ['?', 'MAJLIS', 0]], 'SOALAN 25–32'],
+    ['lk1_s04_p5', 'SET 04', '5', '<span class="red">PROTON</span> KE<br><span class="hl">PERODUA?</span>', 124, [['83', 'PROTON?', 1], ['83', 'PERODUA?', 0]], 'SOALAN 33–40'],
+    ['lk1_s05_p1', 'SET 05', '1', 'TANAH MELAYU<br><span class="red">JATUH</span> <span class="hl">BILA?</span>', 114, [['41', '1941?', 1], ['42', '1942?', 0]], 'SOALAN 1–8'],
+    ['lk1_s05_p2', 'SET 05', '2', 'RUNDINGAN<br><span class="red">BALING:</span><br><span class="hl">SIAPA?</span>', 116, [['3', 'WAKIL KITA', 1], ['3', 'WAKIL PKM', 0]], 'SOALAN 9–16'],
+    ['lk1_s05_p3', 'SET 05', '3', '<span class="red">McKELL</span><br>DARI <span class="hl">MANA?</span>', 128, [['?', 'BRITAIN', 1], ['?', 'AUSTRALIA', 0]], 'SOALAN 17–24'],
+    ['lk1_s05_p4', 'SET 05', '4', 'MAJLIS BANDARAYA<br><span class="red">DI BAWAH</span><br><span class="hl">SIAPA?</span>', 100, [['?', 'PUSAT', 1], ['?', 'NEGERI', 0]], 'SOALAN 25–32'],
+    ['lk1_s05_p5', 'SET 05', '5', '<span class="red">DEB</span> ADA BERAPA<br><span class="hl">RANCANGAN?</span>', 112, [['3', 'TIGA?', 1], ['4', 'EMPAT?', 0]], 'SOALAN 33–40'],
   ].map(([id, set, ep, head, fs, cards, qs]) => [id, () => {
     add(D.burst(), 'left:-460px;top:-260px;width:2000px', 'abs burst');
     add(`<div class="chip">LATIHAN KERTAS 1 · ${set}</div>`, '', 'abs top');

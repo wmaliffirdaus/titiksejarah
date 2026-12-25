@@ -286,6 +286,10 @@ const promo = () => [
   },
 ];
 
+// susun atur sebenar (untuk engine/k1lint.mjs)
+const fit = (f, q, caps) => { let g; for (const c of caps) { g = f(q, c); if (g.end <= BOTTOM) break; } return g; };
+export const _layout3 = (q) => ({ max: BOTTOM, q: fit(layoutQ, q, [1.6, 1.5, 1.4, 1.3, 1.2, 1.1, 1.0, 0.92, 0.85, 0.78, 0.72, 0.66]), a: fit(layoutA, q, [1.6, 1.5, 1.42, 1.35, 1.25, 1.15, 1.05, 1.0, 0.92, 0.85, 0.78, 0.72, 0.66]) });
+
 export function makeEpisodeV3(meta, qs) {
   const a = qs[0].n, b = qs[qs.length - 1].n, half = Math.floor(qs.length / 2);
   const scenes = [hookScene(meta, a, b)];
@@ -295,7 +299,7 @@ export function makeEpisodeV3(meta, qs) {
   });
   scenes.push(scoreScene(qs, a, b), nextScene(meta.next), ...promo(), END);
   return {
-    id: meta.id, file: meta.file, title: meta.title,
+    id: meta.id, file: meta.file, title: meta.title, hookN: meta.hook.n,
     header: { chip: `LATIHAN K1 • SET 0${meta.set}`, sub: `Soalan ${a}–${b}` },
     src: 'Sumber: Set Latihan Titik Sejarah · Buku Teks KSSM',
     music: meta.music || { key: 60, bpm: 102, variant: 0 },
