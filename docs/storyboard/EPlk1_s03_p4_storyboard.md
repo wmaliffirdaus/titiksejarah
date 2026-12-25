@@ -1,6 +1,6 @@
 # Storyboard – Episod lk1_s03_p4: Latihan Kertas 1 · Set 03 · Episod 4 · Soalan 25–32
 
-> Fail: `output/LK1_Set03_Episod4_Soalan_25-32.mp4` · Tempoh sebenar: **7:05** (425.9 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/LK1_Set03_Episod4_Soalan_25-32.mp4` · Tempoh sebenar: **7:07** (427.7 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
@@ -134,11 +134,11 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:41 – 2:58 (16.2 s) |
-| Narasi | Separuh jalan! Dapat berapa markah setakat ni? Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM7.95! Okay, sambung! Soalan seterusnya. |
+| Masa | 2:41 – 3:00 (18.5 s) |
+| Narasi | Separuh jalan! Dapat berapa markah setakat ni? Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM17.45! Okay, sambung! Soalan seterusnya. |
 | Visual | Papan markah ?/4, kemudian produk doodle + "300 PDF" + lencana harga. |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | SEPARUH JALAN! · MARKAH ANDA ?/4 · 300 PDF · KERTAS 1 + KERTAS 2 · RM7.95 |
+| Teks & kata kunci di skrin | SEPARUH JALAN! · MARKAH ANDA ?/4 · 300 PDF · KERTAS 1 + KERTAS 2 · RM17.45 |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Sapuan pen penanda kuning dari kiri ke kanan (marker wipe). |
 | Kesan bunyi | whoosh, pop lembut, ding penekanan, cop/stamp, swish ringan |
@@ -148,7 +148,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:58 – 3:15 (17.9 s) |
+| Masa | 3:00 – 3:18 (17.9 s) |
 | Narasi | Soalan dua puluh sembilan. Susun mengikut kronologi. Rundingan London. Suruhanjaya Cobbold dibentuk. Jawatankuasa Setia Kawan Malaysia ditubuhkan. Dan referendum Singapura. |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -162,7 +162,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:15 – 3:57 (41.5 s) |
+| Masa | 3:18 – 3:59 (41.5 s) |
 | Narasi | Jawapannya A! R, P, Q, S. Mula-mula Jawatankuasa Setia Kawan, Julai 1961. Kemudian rundingan di London, November 1961. Suruhanjaya Cobbold dibentuk, Januari 1962. Akhir sekali referendum Singapura, September 1962. C memerangkap. Cobbold dibentuk hasil rundingan London, jadi London mesti dahulu. Tip: setia kawan, London, Cobbold, referendum. Kawan dahulu, kemudian berunding, tinjau, dan undi. |
 | Visual | Huruf jawapan gergasi A atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan C; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -176,7 +176,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:57 – 4:14 (17.4 s) |
+| Masa | 3:59 – 4:17 (17.4 s) |
 | Narasi | Soalan tiga puluh. Laporan misi Bangsa-Bangsa Bersatu hanya siap pada empat belas September 1963. Apakah kesannya? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -190,7 +190,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:14 – 4:42 (27.9 s) |
+| Masa | 4:17 – 4:44 (27.9 s) |
 | Narasi | Jawapannya C! Pengisytiharan Malaysia ditangguhkan ke enam belas September 1963. Tarikh asalnya tiga puluh satu Ogos. Itulah sebabnya kita sambut Hari Malaysia pada enam belas September! Perjanjian tidak dibatalkan, hanya ditangguh. Singapura tetap menyertai, dan Brunei tidak menyertai. Tip: laporan siap empat belas, Malaysia lahir dua hari kemudian. |
 | Visual | Huruf jawapan gergasi C atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan B; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -204,7 +204,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:42 – 4:58 (15.5 s) |
+| Masa | 4:44 – 5:00 (15.5 s) |
 | Narasi | Soalan tiga puluh satu. Operasi Sri Aman di Sarawak pada tahun 1973 berjaya apabila apa berlaku? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -218,7 +218,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:58 – 5:34 (36.0 s) |
+| Masa | 5:00 – 5:36 (36.0 s) |
 | Narasi | Jawapannya B! Kira-kira lima ratus anggota komunis keluar dari hutan dan menyerah diri. Memorandum persefahaman ditandatangani di Rumah Sri Aman. Aman, sesuai dengan namanya! Hat Yai pula perjanjian tahun 1989 di Thailand. Tugu Negara dan Operasi Hammer bukan hasil operasi ini. Tip: Sarawak, Sri Aman, 1973. Semenanjung, Hat Yai, 1989. |
 | Visual | Huruf jawapan gergasi B atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan C; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -232,7 +232,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:34 – 5:49 (15.5 s) |
+| Masa | 5:36 – 5:51 (15.5 s) |
 | Narasi | Soalan tiga puluh dua. Rusuhan kaum berlaku pada tiga belas Mei 1969. Yang manakah langkah mengatasinya? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -246,7 +246,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:49 – 6:11 (22.1 s) |
+| Masa | 5:51 – 6:14 (22.1 s) |
 | Narasi | Jawapannya D! Dua, tiga dan empat. Nombor satu perangkap! MAGERAN dipengerusikan oleh Tun Abdul Razak, bukan Tunku. Darurat diisytiharkan. Perlembagaan digantung, Parlimen ditangguhkan, perintah berkurung dikenakan, dan Akta Hasutan dikuatkuasakan. Tip: MAGERAN ada huruf R. R untuk Razak! |
 | Visual | Huruf jawapan gergasi D atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -260,7 +260,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:11 – 6:29 (17.2 s) |
+| Masa | 6:14 – 6:31 (17.2 s) |
 | Narasi | Itu dia lapan soalan! Semak jawapan, dan kira markah anda. Lapan markah, lagenda sejarah! Enam atau tujuh, hebat! Kurang daripada itu, simpan video ni dan cuba lagi. Komen markah anda, dan soalan mana yang paling susah! |
 | Visual | Lapan kad jawapan pop, tangga gelaran markah, cop ajakan komen. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -274,7 +274,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:29 – 6:36 (7.1 s) |
+| Masa | 6:31 – 6:38 (7.1 s) |
 | Narasi | Episod seterusnya, lapan soalan terakhir Set 3. Follow supaya tak terlepas! |
 | Visual | Maskot rasmi dan kad episod seterusnya. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -288,7 +288,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:36 – 6:53 (17.3 s) |
+| Masa | 6:38 – 6:55 (17.3 s) |
 | Narasi | Nak latihan lebih banyak sebelum SPM? Pakej Titik Sejarah ada 300 fail PDF: set Kertas 1 dan Kertas 2. Untuk Tingkatan 4, Tingkatan 5, dan gabungan Tingkatan 4 dan 5. |
 | Visual | Produk doodle Kertas 1 + Kertas 2, cop 300, tiga kad tingkatan. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -302,11 +302,11 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:53 – 7:01 (7.8 s) |
-| Narasi | Semua sekali hanya RM7.95! Berminat? PM kami di TikTok sekarang! |
+| Masa | 6:55 – 7:03 (7.4 s) |
+| Narasi | Semua sekali hanya RM17.45! Berminat? PM kami di TikTok sekarang! |
 | Visual | Lencana harga besar berdenyut; kad "NAK BELI? PM DI TIKTOK"; maskot. |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | 300 PDF · SEMUA SEKALI RM7.95 · NAK BELI? PM DI TIKTOK |
+| Teks & kata kunci di skrin | 300 PDF · SEMUA SEKALI RM17.45 · NAK BELI? PM DI TIKTOK |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Zoom masuk lembut dengan fade. |
 | Kesan bunyi | whoosh, pop lembut, ding penekanan |
@@ -316,7 +316,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 7:01 – 7:05 (4.6 s) |
+| Masa | 7:03 – 7:07 (4.6 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin, latar sinar kuning. |
 | Ilustrasi doodle | — |
