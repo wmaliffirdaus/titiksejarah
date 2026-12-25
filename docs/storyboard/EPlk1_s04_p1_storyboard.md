@@ -1,18 +1,18 @@
 # Storyboard – Episod lk1_s04_p1: Latihan Kertas 1 · Set 04 · Episod 1 · Soalan 1–8
 
-> Fail: `output/LK1_Set04_Episod1_Soalan_01-08.mp4` · Tempoh sebenar: **6:41** (401.1 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/LK1_Set04_Episod1_Soalan_01-08.mp4` · Tempoh sebenar: **6:42** (402.9 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
-## Adegan 1 – Hook – soalan mencabar
+## Adegan 1 – Hook – SPM kena repeat? + soalan perangkap
 
 | Perkara | Butiran |
 |---|---|
 | Masa | 0:00 – 0:09 (9.6 s) |
-| Narasi | Cerita Tekukur dalam akhbar 1920. Dongeng, atau mesej rahsia? Jom kita ulang kaji! Lapan soalan, kira markah anda. |
-| Visual | Frame pertama lengkap: soalan paling mencabar episod ini, doodle bergoyang, kemudian lencana SET | EPISOD dan cop "JOM KITA ULANG KAJI!". |
+| Narasi | SPM Sejarah Kertas 1 kena repeat? Rakyat Srivijaya minum air sumpah. Ini ciri raja, atau rakyat? Jom kita ulang kaji! |
+| Visual | Frame pertama lengkap: "SPM SEJARAH KERTAS 1 KENA REPEAT?" + skrol, mahkota, kapal, keris; bertukar kepada soalan perangkap episod; cop "JOM KITA ULANG KAJI!". |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | CERITA TEKUKURTAHUN 1920 · JAWAPAN DALAM SOALAN 6 · SET 4 | EPISOD 1 · SOALAN 1–8 |
+| Teks & kata kunci di skrin | SPM SEJARAH KERTAS 1 KENA REPEAT? · MINUMAIR SUMPAH! · JAWAPAN DALAM SOALAN 1 · SET 4 | EPISOD 1 · SOALAN 1–8 |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Tiada (adegan pembuka). |
 | Kesan bunyi | sting jenama (pembuka), ding penekanan, pop lembut, cop/stamp |
@@ -134,11 +134,11 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:38 – 2:55 (16.2 s) |
-| Narasi | Separuh jalan! Dapat berapa markah setakat ni? Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM7.95! Okay, sambung! Soalan seterusnya. |
+| Masa | 2:38 – 2:57 (18.5 s) |
+| Narasi | Separuh jalan! Dapat berapa markah setakat ni? Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM17.45! Okay, sambung! Soalan seterusnya. |
 | Visual | Papan markah ?/4, kemudian produk doodle + "300 PDF" + lencana harga. |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | SEPARUH JALAN! · MARKAH ANDA ?/4 · 300 PDF · KERTAS 1 + KERTAS 2 · RM7.95 |
+| Teks & kata kunci di skrin | SEPARUH JALAN! · MARKAH ANDA ?/4 · 300 PDF · KERTAS 1 + KERTAS 2 · RM17.45 |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Sapuan pen penanda kuning dari kiri ke kanan (marker wipe). |
 | Kesan bunyi | whoosh, pop lembut, ding penekanan, cop/stamp, swish ringan |
@@ -148,7 +148,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:55 – 3:06 (11.6 s) |
+| Masa | 2:57 – 3:08 (11.6 s) |
 | Narasi | Soalan lima. Apakah kesan nasionalisme dari aspek politik, sebelum Perang Dunia Kedua? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -162,7 +162,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:06 – 3:34 (28.1 s) |
+| Masa | 3:08 – 3:37 (28.1 s) |
 | Narasi | Jawapannya A! Bilangan orang Melayu dalam Malayan Civil Service meningkat. Daripada tujuh orang pada tahun 1930, kepada dua puluh orang pada tahun 1937. Jawatan dalam pentadbiran, itulah politik. C perangkap! Dana belajar ke luar negara diletakkan di bawah ekonomi. Majalah dan madrasah pula sosial. Tip: politik tentang kuasa dan jawatan. |
 | Visual | Huruf jawapan gergasi A atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan C; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -176,7 +176,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:34 – 3:49 (14.9 s) |
+| Masa | 3:37 – 3:51 (14.9 s) |
 | Narasi | Soalan enam. Cerita Tekukur, yang tersiar dalam akhbar Melayu pada tahun 1920, sebenarnya tentang apa? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -190,7 +190,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:49 – 4:18 (28.9 s) |
+| Masa | 3:51 – 4:20 (28.9 s) |
 | Narasi | Jawapannya D! Mesej politik kemerdekaan, secara berselindung. Penulis guna watak haiwan supaya British tak syak. Tekukur nombor 1874, dan tekukur nombor 1909, merujuk tarikh negeri Melayu dikuasai British! Jadi bukan dongeng, bukan iklan burung, dan bukan laporan pertanian. Tip: nampak watak haiwan dalam akhbar zaman penjajah, fikir maksud tersirat. |
 | Visual | Huruf jawapan gergasi D atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -204,7 +204,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:18 – 4:36 (18.0 s) |
+| Masa | 4:20 – 4:38 (18.0 s) |
 | Narasi | Soalan tujuh. Susun mengikut kronologi. KMM dibubarkan oleh Jepun. KRIS ditubuhkan. Ahli KMM dibebaskan dari penjara British. Dan PKMM ditubuhkan. |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -218,7 +218,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:36 – 5:09 (32.9 s) |
+| Masa | 4:38 – 5:11 (32.9 s) |
 | Narasi | Jawapannya C! R, P, Q, S. Jepun membebaskan ahli KMM dari penjara. Tapi pada Jun 1942, KMM dibubarkan kerana menuntut kemerdekaan. KRIS ditubuhkan pada Jun 1945. Selepas Jepun kalah, perjuangan diteruskan melalui PKMM. KMM mesti bubar dahulu, barulah muncul KRIS. Jadi A, B dan D salah. Tip: bebas, bubar, KRIS, PKMM. |
 | Visual | Huruf jawapan gergasi C atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -232,7 +232,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:09 – 5:22 (13.4 s) |
+| Masa | 5:11 – 5:25 (13.4 s) |
 | Narasi | Soalan lapan. Bintang Tiga menguasai bandar dan balai polis selama empat belas hari. Apakah tindak balas orang Melayu? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -246,7 +246,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:22 – 5:47 (25.0 s) |
+| Masa | 5:25 – 5:50 (25.0 s) |
 | Narasi | Jawapannya B! Dua, tiga dan empat. Nombor satu salah. MPAJA itulah Bintang Tiga! Orang Melayu menentang mereka, bukan menyertai. Mereka membentuk Gerakan Fi-Sabilillah. Kiai Salleh di Johor, dan Tuan Haji Bakri di Sungai Manik, Perak. Tip: MPAJA dan Bintang Tiga ialah kumpulan yang sama. Jangan tertukar! |
 | Visual | Huruf jawapan gergasi B atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -260,7 +260,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:47 – 6:05 (17.2 s) |
+| Masa | 5:50 – 6:07 (17.2 s) |
 | Narasi | Itu dia lapan soalan! Semak jawapan, dan kira markah anda. Lapan markah, lagenda sejarah! Enam atau tujuh, hebat! Kurang daripada itu, simpan video ni dan cuba lagi. Komen markah anda, dan soalan mana yang paling susah! |
 | Visual | Lapan kad jawapan pop, tangga gelaran markah, cop ajakan komen. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -274,7 +274,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:05 – 6:11 (6.3 s) |
+| Masa | 6:07 – 6:13 (6.3 s) |
 | Narasi | Episod seterusnya, soalan sembilan hingga enam belas. Follow supaya tak terlepas! |
 | Visual | Maskot rasmi dan kad episod seterusnya. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -288,7 +288,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:11 – 6:28 (17.3 s) |
+| Masa | 6:13 – 6:30 (17.3 s) |
 | Narasi | Nak latihan lebih banyak sebelum SPM? Pakej Titik Sejarah ada 300 fail PDF: set Kertas 1 dan Kertas 2. Untuk Tingkatan 4, Tingkatan 5, dan gabungan Tingkatan 4 dan 5. |
 | Visual | Produk doodle Kertas 1 + Kertas 2, cop 300, tiga kad tingkatan. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -302,11 +302,11 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:28 – 6:36 (7.8 s) |
-| Narasi | Semua sekali hanya RM7.95! Berminat? PM kami di TikTok sekarang! |
+| Masa | 6:30 – 6:38 (7.4 s) |
+| Narasi | Semua sekali hanya RM17.45! Berminat? PM kami di TikTok sekarang! |
 | Visual | Lencana harga besar berdenyut; kad "NAK BELI? PM DI TIKTOK"; maskot. |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | 300 PDF · SEMUA SEKALI RM7.95 · NAK BELI? PM DI TIKTOK |
+| Teks & kata kunci di skrin | 300 PDF · SEMUA SEKALI RM17.45 · NAK BELI? PM DI TIKTOK |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Zoom masuk lembut dengan fade. |
 | Kesan bunyi | whoosh, pop lembut, ding penekanan |
@@ -316,7 +316,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:36 – 6:41 (4.6 s) |
+| Masa | 6:38 – 6:42 (4.6 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin, latar sinar kuning. |
 | Ilustrasi doodle | — |
