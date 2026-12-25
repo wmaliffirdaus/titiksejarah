@@ -26,7 +26,7 @@ export default function SpmCategoryScreen() {
 
   const all = spmItemsFor(cat.id as SpmCategory);
   const inScope = (it: SpmItem, s: typeof scope) =>
-    s === 'semua' || (s === 't4' ? it.paper?.startsWith('Tingkatan 4') : it.paper?.startsWith('Format penuh'));
+    s === 'semua' || (s === 't4' ? it.paper?.startsWith('Tingkatan 4') : it.paper?.startsWith('Gabungan'));
   const items = all.filter((it) => inScope(it, scope));
   // Group by paper set, e.g. "Tingkatan 4, set 1".
   const groups = new Map<string, SpmItem[]>();
@@ -45,7 +45,7 @@ export default function SpmCategoryScreen() {
           options={[
             { value: 'semua', label: 'Semua' },
             { value: 't4', label: 'Tingkatan 4' },
-            { value: 'penuh', label: 'Format penuh' },
+            { value: 'penuh', label: 'Gabungan' },
           ]}
           style={{ marginTop: spacing.lg }}
         />

@@ -22,6 +22,8 @@ export function createInitialState(now: number = Date.now()): AppState {
     paperAttempts: [],
     paperDraft: null,
     k2Marks: {},
+    bankDone: {},
+    bankLast: null,
   };
 }
 
@@ -45,6 +47,8 @@ export type Action =
   | { type: 'clearPaperDraft' }
   | { type: 'recordPaper'; attempt: PaperAttempt }
   | { type: 'saveK2Mark'; itemId: string; mark: K2Mark }
+  | { type: 'openBankSet'; setId: string }
+  | { type: 'setBankDone'; setId: string; done: boolean; at?: number }
   | { type: 'resetProgress' }
   | { type: 'resetAll' };
 
@@ -169,6 +173,18 @@ export function reducer(state: AppState, action: Action): AppState {
       };
     }
 
+    case 'openBankSet':
+      return state.bankLast === action.setId ? state : { ...state, bankLast: action.setId };
+
+    case 'setBankDone': {
+      const at = action.at ?? Date.now();
+      if (action.done === action.setId in state.bankDone) return state;
+      const bankDone = { ...state.bankDone };
+      if (action.done) bankDone[action.setId] = at;
+      else delete bankDone[action.setId];
+      return { ...state, bankDone, activity: action.done ? bumpActivity(state.activity, at) : state.activity };
+    }
+
     case 'resetProgress':
       return {
         ...state,
@@ -183,6 +199,8 @@ export function reducer(state: AppState, action: Action): AppState {
         paperAttempts: [],
         paperDraft: null,
         k2Marks: {},
+        bankDone: {},
+        bankLast: null,
       };
 
     case 'resetAll':
@@ -220,5 +238,7 @@ export function migrate(raw: unknown): AppState {
     paperAttempts: Array.isArray(s.paperAttempts) ? s.paperAttempts : [],
     paperDraft: s.paperDraft && typeof s.paperDraft === 'object' && Array.isArray(s.paperDraft.answers) ? s.paperDraft : null,
     k2Marks: s.k2Marks && typeof s.k2Marks === 'object' ? s.k2Marks : {},
+    bankDone: s.bankDone && typeof s.bankDone === 'object' ? s.bankDone : {},
+    bankLast: typeof s.bankLast === 'string' ? s.bankLast : null,
   };
 }

@@ -5,7 +5,7 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { alpha, brand, colors, fonts, radius, spacing, type } from '../../constants/theme';
-import { Badge, Button, Card, EmptyState, IconButton, ProgressBar, SourceBadge, Touchable, TickRing } from '../../components/ui';
+import { Badge, Button, Card, EmptyState, IconButton, ProgressBar, SourceBadge, Touchable, TickRing, GoldFrame } from '../../components/ui';
 import { useApp } from '../../store/AppProvider';
 import { savedQuestionIds, wrongIds } from '../../store/selectors';
 import { buildQuiz, gradeFor, scorePercent, type QuizContext, type QuizSet } from '../../utils/quiz';
@@ -73,7 +73,13 @@ export default function QuizScreen() {
         </View>
         <EmptyState
           icon={quizKey === 'kesilapan' ? 'happy-outline' : 'hourglass-outline'}
-          title={quizKey === 'kesilapan' ? 'Tiada kesilapan untuk diulang' : quizKey === 'simpanan' ? 'Tiada soalan disimpan' : 'Soalan belum tersedia'}
+          title={
+            quizKey === 'kesilapan'
+              ? 'Tiada kesilapan untuk diulang'
+              : quizKey === 'simpanan'
+                ? 'Tiada soalan disimpan'
+                : 'Soalan belum tersedia'
+          }
           message={
             quizKey === 'kesilapan'
               ? 'Hebat! Soalan yang anda jawab salah akan muncul di sini untuk latihan semula.'
@@ -153,10 +159,20 @@ export default function QuizScreen() {
     const wrongCount = total - score;
     return (
       <View style={styles.root}>
-        <ScrollView contentContainerStyle={{ padding: spacing.lg, paddingTop: insets.top + spacing.lg, paddingBottom: insets.bottom + spacing.xxxl }}>
+        <ScrollView
+          contentContainerStyle={{ padding: spacing.lg, paddingTop: insets.top + spacing.lg, paddingBottom: insets.bottom + spacing.xxxl }}
+        >
           <View style={styles.resultHero}>
+            <GoldFrame />
             <Text style={[type.caption, { color: brand.gold }]}>Keputusan {quiz.title}</Text>
-            <TickRing value={score} total={total} ticks={48} size={160} track={alpha(brand.white, 0.16)} style={{ marginVertical: spacing.xl }}>
+            <TickRing
+              value={score}
+              total={total}
+              ticks={48}
+              size={160}
+              track={alpha(brand.white, 0.16)}
+              style={{ marginVertical: spacing.xl }}
+            >
               <Text style={styles.scorePct}>{pct}%</Text>
               <Text style={styles.scoreRaw}>
                 {score}/{total} betul
@@ -196,7 +212,9 @@ export default function QuizScreen() {
                   {!ok && a ? (
                     <Text style={[type.small, { color: brand.red }]}>Jawapan anda: {pq.question.options[pq.order[a.chosen]]}</Text>
                   ) : null}
-                  <Text style={[type.small, { color: brand.navy, fontWeight: '700' }]}>Jawapan betul: {pq.question.options[pq.question.answer]}</Text>
+                  <Text style={[type.small, { color: brand.navy, fontWeight: '700' }]}>
+                    Jawapan betul: {pq.question.options[pq.question.answer]}
+                  </Text>
                   <Text style={type.small}>{pq.question.explanation}</Text>
                 </Card>
               );
@@ -239,8 +257,7 @@ export default function QuizScreen() {
           {current.order.map((orig, di) => {
             const isAnswer = di === current.correctIndex;
             const isChosen = di === selected;
-            const state =
-              !answered ? 'idle' : isAnswer ? 'correct' : isChosen ? 'wrong' : 'dim';
+            const state = !answered ? 'idle' : isAnswer ? 'correct' : isChosen ? 'wrong' : 'dim';
             return (
               <Touchable
                 key={di}
@@ -276,7 +293,9 @@ export default function QuizScreen() {
           >
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm }}>
               <Ionicons name={isCorrect ? 'checkmark-circle' : 'information-circle'} size={22} color={isCorrect ? brand.navy : brand.red} />
-              <Text style={[styles.feedbackTitle, { color: isCorrect ? brand.navy : brand.red }]}>{isCorrect ? 'Betul' : 'Kurang tepat'}</Text>
+              <Text style={[styles.feedbackTitle, { color: isCorrect ? brand.navy : brand.red }]}>
+                {isCorrect ? 'Betul' : 'Kurang tepat'}
+              </Text>
             </View>
             {!isCorrect ? (
               <Text style={[type.small, { color: brand.navy, fontWeight: '700' }]}>
@@ -291,7 +310,11 @@ export default function QuizScreen() {
 
       {answered ? (
         <View style={[styles.bottomBar, { paddingBottom: insets.bottom + spacing.md }]}>
-          <Button label={index + 1 >= total ? 'Lihat keputusan' : 'Soalan seterusnya'} icon={index + 1 >= total ? 'trophy' : 'arrow-forward'} onPress={nextQuestion} />
+          <Button
+            label={index + 1 >= total ? 'Lihat keputusan' : 'Soalan seterusnya'}
+            icon={index + 1 >= total ? 'trophy' : 'arrow-forward'}
+            onPress={nextQuestion}
+          />
         </View>
       ) : null}
 
@@ -334,7 +357,17 @@ function SaveQuestionButton({ id }: { id: string }) {
   );
 }
 
-function ResultStat({ icon, label, value, color }: { icon: React.ComponentProps<typeof Ionicons>['name']; label: string; value: string | number; color: string }) {
+function ResultStat({
+  icon,
+  label,
+  value,
+  color,
+}: {
+  icon: React.ComponentProps<typeof Ionicons>['name'];
+  label: string;
+  value: string | number;
+  color: string;
+}) {
   return (
     <View style={styles.resultStat}>
       <Ionicons name={icon} size={20} color={color} />
@@ -374,7 +407,15 @@ const styles = StyleSheet.create({
     paddingBottom: spacing.md,
   },
   qMeta: { flexDirection: 'row', gap: spacing.sm, marginTop: spacing.sm, flexWrap: 'wrap' },
-  prompt: { fontFamily: fonts.serif, fontSize: 21, lineHeight: 29, fontWeight: '700', color: brand.navy, marginTop: spacing.lg, marginBottom: spacing.xl },
+  prompt: {
+    fontFamily: fonts.serif,
+    fontSize: 21,
+    lineHeight: 29,
+    fontWeight: '700',
+    color: brand.navy,
+    marginTop: spacing.lg,
+    marginBottom: spacing.xl,
+  },
   option: {
     flexDirection: 'row',
     alignItems: 'center',

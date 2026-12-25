@@ -511,8 +511,8 @@ export function Divider({ style }: { style?: StyleProp<ViewStyle> }) {
 export type TileTone = 'navy' | 'gold' | 'red' | 'solid' | 'white';
 
 const tileTones: Record<TileTone, { bg: string; fg: string }> = {
-  navy: { bg: alpha(brand.navy, 0.08), fg: brand.navy },
-  gold: { bg: alpha(brand.gold, 0.28), fg: brand.navy },
+  navy: { bg: brand.cream, fg: brand.navy },
+  gold: { bg: brand.navy, fg: brand.gold },
   red: { bg: alpha(brand.red, 0.1), fg: brand.red },
   solid: { bg: brand.navy, fg: brand.gold },
   white: { bg: alpha(brand.white, 0.14), fg: brand.gold },
@@ -526,6 +526,14 @@ export function IconTile({ icon, tone = 'navy', size = 40, style }: { icon: Icon
       <Ionicons name={icon} size={Math.round(size * 0.5)} color={t.fg} />
     </View>
   );
+}
+
+/**
+ * Thin gold line set in from the edge of a navy card, like the tooled border of a bound book.
+ * Put it first inside the card; `corner` is the card's own radius.
+ */
+export function GoldFrame({ corner = radius.xl }: { corner?: number }) {
+  return <View pointerEvents="none" style={[styles.goldFrame, { borderRadius: corner - 7 }]} />;
 }
 
 /** A compact card with an icon, a figure and a label. Use two or three in a row. */
@@ -759,6 +767,7 @@ const styles = StyleSheet.create({
   badgeMuted: { paddingHorizontal: 0 },
   badgeText: { fontFamily: fonts.sansMedium, fontSize: 12, fontWeight: '600' },
   statValue: { fontFamily: fonts.serif, fontSize: 24, lineHeight: 28, fontWeight: '700', color: brand.navy },
+  goldFrame: { position: 'absolute', top: 7, right: 7, bottom: 7, left: 7, borderWidth: 1, borderColor: alpha(brand.gold, 0.5) },
   statTile: { flex: 1, padding: spacing.md, gap: 6, borderRadius: radius.lg },
   statTileValue: { fontFamily: fonts.serif, fontSize: 22, lineHeight: 26, fontWeight: '700', color: brand.navy, marginTop: 2 },
   statTileLabel: { fontFamily: fonts.sans, fontSize: 12, lineHeight: 15, color: colors.textMuted },

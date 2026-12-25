@@ -15,5 +15,5 @@ export function getPaper(id: string): Paper | undefined {
 }
 
 export function paperTitle(p: Paper): string {
-  return `${p.scope === 'T4' ? 'Tingkatan 4' : 'Format penuh'}, set ${p.set}`;
+  return `${p.scope === 'T4' ? 'Tingkatan 4' : 'Gabungan'}, set ${p.set}`;
 }

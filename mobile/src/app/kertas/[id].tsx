@@ -5,7 +5,19 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { alpha, brand, colors, fonts, radius, shadow, spacing, type } from '../../constants/theme';
 import { Screen, StackHeader } from '../../components/layout';
-import { Button, Card, EmptyState, IconButton, List, ListRow, ProgressBar, Segmented, Stat, TickRing } from '../../components/ui';
+import {
+  Button,
+  Card,
+  EmptyState,
+  GoldFrame,
+  IconButton,
+  List,
+  ListRow,
+  ProgressBar,
+  Segmented,
+  Stat,
+  TickRing,
+} from '../../components/ui';
 import { OptionText, QuestionText } from '../../components/QuestionText';
 import { useApp } from '../../store/AppProvider';
 import { getPaper, paperTitle } from '../../data/papers';
@@ -24,7 +36,12 @@ export default function PaperScreen() {
   if (!paper) {
     return (
       <Screen header={<StackHeader title="Kertas 1" />}>
-        <EmptyState title="Kertas tidak dijumpai" message="Kertas ini mungkin telah dikemas kini." action="Senarai kertas" onAction={() => router.replace('/kertas')} />
+        <EmptyState
+          title="Kertas tidak dijumpai"
+          message="Kertas ini mungkin telah dikemas kini."
+          action="Senarai kertas"
+          onAction={() => router.replace('/kertas')}
+        />
       </Screen>
     );
   }
@@ -59,7 +76,8 @@ function PaperRunner({ paper }: { paper: Paper }) {
   const answered = answers.filter((a) => a >= 0).length;
 
   const saveDraft = useCallback(
-    (next: number[]) => dispatch({ type: 'savePaperDraft', draft: { paperId: paper.id, answers: next, elapsedSec: elapsedNow(), updatedAt: Date.now() } }),
+    (next: number[]) =>
+      dispatch({ type: 'savePaperDraft', draft: { paperId: paper.id, answers: next, elapsedSec: elapsedNow(), updatedAt: Date.now() } }),
     [dispatch, paper.id, elapsedNow],
   );
 
@@ -151,7 +169,7 @@ function PaperRunner({ paper }: { paper: Paper }) {
       <Screen header={<StackHeader title={paperTitle(paper)} subtitle="Kertas 1 · objektif" />}>
         <Text style={type.display}>Kertas 1</Text>
         <Text style={[type.body, { marginTop: spacing.xs }]}>
-          {paper.scope === 'T4' ? 'Skop Tingkatan 4, bab 1 hingga 10.' : 'Format penuh SPM, Tingkatan 4 dan 5.'}
+          {paper.scope === 'T4' ? 'Skop Tingkatan 4, bab 1 hingga 10.' : 'Gabungan Tingkatan 4 dan 5, format penuh SPM.'}
         </Text>
         <View style={styles.introStats}>
           <Stat value={total} label="soalan" />
@@ -234,7 +252,9 @@ function PaperRunner({ paper }: { paper: Paper }) {
                   <Text style={[type.caption, { flex: 1 }]}>
                     {ch ? `Tingkatan ${ch.form}, Bab ${ch.number}` : ''} · {q.t} · {LEVELS[q.lv]}
                   </Text>
-                  <Text style={[styles.verdict, { color: right ? brand.navy : brand.red }]}>{right ? 'Betul' : mine < 0 ? 'Kosong' : 'Salah'}</Text>
+                  <Text style={[styles.verdict, { color: right ? brand.navy : brand.red }]}>
+                    {right ? 'Betul' : mine < 0 ? 'Kosong' : 'Salah'}
+                  </Text>
                 </View>
                 <QuestionText text={q.s} scale={0.94} />
                 <View style={{ gap: 6, marginTop: spacing.md }}>
@@ -245,7 +265,11 @@ function PaperRunner({ paper }: { paper: Paper }) {
                       <View key={oi} style={[styles.revOpt, isAns && styles.revOptRight, isMine && !isAns && styles.revOptWrong]}>
                         <Text style={[styles.revLetter, isMine && !isAns && { color: brand.red }]}>{LETTERS[oi]}</Text>
                         <OptionText text={o} color={isMine && !isAns ? brand.red : brand.navy} />
-                        {isAns ? <Ionicons name="checkmark" size={18} color={brand.navy} /> : isMine ? <Ionicons name="close" size={18} color={brand.red} /> : null}
+                        {isAns ? (
+                          <Ionicons name="checkmark" size={18} color={brand.navy} />
+                        ) : isMine ? (
+                          <Ionicons name="close" size={18} color={brand.red} />
+                        ) : null}
                       </View>
                     );
                   })}
@@ -332,7 +356,12 @@ function PaperRunner({ paper }: { paper: Paper }) {
             </Text>
             <View style={styles.grid}>
               {answers.map((a, i) => (
-                <Pressable key={i} onPress={() => go(i)} style={[styles.cell, a >= 0 && styles.cellDone, i === idx && styles.cellNow]} accessibilityLabel={`Soalan ${i + 1}`}>
+                <Pressable
+                  key={i}
+                  onPress={() => go(i)}
+                  style={[styles.cell, a >= 0 && styles.cellDone, i === idx && styles.cellNow]}
+                  accessibilityLabel={`Soalan ${i + 1}`}
+                >
                   <Text style={[styles.cellNum, a >= 0 && { color: brand.white }]}>{i + 1}</Text>
                   <Text style={[styles.cellAns, a >= 0 && { color: brand.gold }]}>{a >= 0 ? LETTERS[a] : '·'}</Text>
                 </Pressable>
@@ -372,7 +401,17 @@ function PaperRunner({ paper }: { paper: Paper }) {
   );
 }
 
-function PaperResult({ paper, attempt, onReview, onRetry }: { paper: Paper; attempt: PaperAttempt; onReview: () => void; onRetry: () => void }) {
+function PaperResult({
+  paper,
+  attempt,
+  onReview,
+  onRetry,
+}: {
+  paper: Paper;
+  attempt: PaperAttempt;
+  onReview: () => void;
+  onRetry: () => void;
+}) {
   const pct = Math.round((attempt.score / attempt.total) * 100);
   const blank = attempt.answers.filter((a) => a < 0).length;
 
@@ -399,11 +438,18 @@ function PaperResult({ paper, attempt, onReview, onRetry }: { paper: Paper; atte
     .slice(0, 3);
 
   const verdict =
-    pct >= 80 ? 'Cemerlang. Kekalkan dengan satu kertas setiap minggu.' : pct >= 60 ? 'Baik. Ulang kaji bab yang lemah di bawah.' : pct >= 40 ? 'Sederhana. Baca semula nota bab yang lemah, kemudian cuba lagi.' : 'Perlu usaha lagi. Mulakan dengan nota dan kuiz bab sebelum mencuba kertas penuh.';
+    pct >= 80
+      ? 'Cemerlang. Kekalkan dengan satu kertas setiap minggu.'
+      : pct >= 60
+        ? 'Baik. Ulang kaji bab yang lemah di bawah.'
+        : pct >= 40
+          ? 'Sederhana. Baca semula nota bab yang lemah, kemudian cuba lagi.'
+          : 'Perlu usaha lagi. Mulakan dengan nota dan kuiz bab sebelum mencuba kertas penuh.';
 
   return (
     <Screen header={<StackHeader title="Keputusan" subtitle={paperTitle(paper)} />}>
       <View style={styles.scoreBlock}>
+        <GoldFrame />
         <TickRing value={attempt.score} total={attempt.total} size={168} track={alpha(brand.white, 0.16)}>
           <Text style={styles.score}>
             {attempt.score}
@@ -485,7 +531,16 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.sm,
     paddingVertical: spacing.sm,
   },
-  timer: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 12, height: 32, borderRadius: radius.pill, backgroundColor: brand.white, ...shadow.soft },
+  timer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    paddingHorizontal: 12,
+    height: 32,
+    borderRadius: radius.pill,
+    backgroundColor: brand.white,
+    ...shadow.soft,
+  },
   timerLow: { borderColor: brand.red, backgroundColor: colors.redSoft },
   timerText: { fontFamily: fonts.sansMedium, fontWeight: '700', fontSize: 14, color: brand.navy, fontVariant: ['tabular-nums'] },
   bigNum: { fontFamily: fonts.serif, fontSize: 34, lineHeight: 38, fontWeight: '700', color: brand.red, marginBottom: spacing.sm },
@@ -501,7 +556,15 @@ const styles = StyleSheet.create({
     backgroundColor: brand.white,
   },
   optSel: { borderColor: brand.navy, backgroundColor: alpha(brand.gold, 0.14) },
-  bubble: { width: 32, height: 32, borderRadius: 11, borderWidth: 1.5, borderColor: alpha(brand.navy, 0.45), alignItems: 'center', justifyContent: 'center' },
+  bubble: {
+    width: 32,
+    height: 32,
+    borderRadius: 11,
+    borderWidth: 1.5,
+    borderColor: alpha(brand.navy, 0.45),
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
   bubbleSel: { backgroundColor: brand.navy, borderColor: brand.navy },
   bubbleText: { fontFamily: fonts.sansMedium, fontWeight: '700', fontSize: 13, color: brand.navy },
   examFoot: {
@@ -511,8 +574,22 @@ const styles = StyleSheet.create({
     paddingTop: spacing.md,
     backgroundColor: colors.background,
   },
-  overlay: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, backgroundColor: alpha(brand.black, 0.45), justifyContent: 'flex-end' },
-  sheet: { backgroundColor: colors.background, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, padding: spacing.lg, gap: spacing.sm },
+  overlay: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    backgroundColor: alpha(brand.black, 0.45),
+    justifyContent: 'flex-end',
+  },
+  sheet: {
+    backgroundColor: colors.background,
+    borderTopLeftRadius: radius.xl,
+    borderTopRightRadius: radius.xl,
+    padding: spacing.lg,
+    gap: spacing.sm,
+  },
   sheetHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginTop: spacing.sm },
   cell: {
@@ -532,14 +609,40 @@ const styles = StyleSheet.create({
   scoreBlock: { alignItems: 'center', padding: spacing.xl, borderRadius: radius.xl, backgroundColor: brand.navy, ...shadow.raised },
   score: { fontFamily: fonts.serif, fontSize: 44, lineHeight: 50, fontWeight: '700', color: brand.white },
   scoreOf: { fontSize: 20, color: alpha(brand.white, 0.6) },
-  levelRow: { flexDirection: 'row', padding: spacing.md, borderRadius: radius.lg, backgroundColor: brand.white, borderWidth: StyleSheet.hairlineWidth, borderColor: colors.cardEdge },
-  reviewItem: { marginTop: spacing.xl, paddingBottom: spacing.xl, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.borderStrong },
+  levelRow: {
+    flexDirection: 'row',
+    padding: spacing.md,
+    borderRadius: radius.lg,
+    backgroundColor: brand.white,
+    borderWidth: StyleSheet.hairlineWidth,
+    borderColor: colors.cardEdge,
+  },
+  reviewItem: {
+    marginTop: spacing.xl,
+    paddingBottom: spacing.xl,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: colors.borderStrong,
+  },
   reviewHead: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, marginBottom: spacing.md },
   qNum: { fontFamily: fonts.serif, fontSize: 22, fontWeight: '700', color: brand.red, minWidth: 28 },
   verdict: { fontFamily: fonts.sansMedium, fontSize: 13, fontWeight: '700' },
-  revOpt: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, paddingVertical: 8, paddingHorizontal: spacing.md, borderRadius: 10 },
+  revOpt: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+    paddingVertical: 8,
+    paddingHorizontal: spacing.md,
+    borderRadius: 10,
+  },
   revOptRight: { backgroundColor: colors.highlight },
   revOptWrong: { backgroundColor: colors.redSoft },
   revLetter: { fontFamily: fonts.serif, fontWeight: '700', fontSize: 15, color: brand.navy, width: 18 },
-  explain: { marginTop: spacing.md, padding: spacing.md, borderLeftWidth: 3, borderLeftColor: brand.gold, backgroundColor: brand.white, borderRadius: 12 },
+  explain: {
+    marginTop: spacing.md,
+    padding: spacing.md,
+    borderLeftWidth: 3,
+    borderLeftColor: brand.gold,
+    backgroundColor: brand.white,
+    borderRadius: 12,
+  },
 });

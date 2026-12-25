@@ -182,7 +182,12 @@ export default function ProfileScreen() {
         note="Data hanya disimpan dalam telefon ini. Buat salinan sebelum memadam aplikasi atau bertukar telefon."
       />
       <List>
-        <ListRow icon="cloud-upload" title="Buat salinan data" subtitle="Kongsi teks salinan ke WhatsApp, Nota atau Google Drive." onPress={() => void shareBackup()} />
+        <ListRow
+          icon="cloud-upload"
+          title="Buat salinan data"
+          subtitle="Kongsi teks salinan ke WhatsApp, Nota atau Google Drive."
+          onPress={() => void shareBackup()}
+        />
         <ListRow
           icon="cloud-download"
           title="Pulihkan daripada salinan"
@@ -192,13 +197,24 @@ export default function ProfileScreen() {
             setDialog('restore');
           }}
         />
-        <ListRow icon="bookmark" iconTone="gold" title="Simpanan saya" subtitle={`${state.bookmarks.length} nota, soalan dan topik.`} onPress={() => router.push('/simpanan')} />
+        <ListRow
+          icon="bookmark"
+          iconTone="gold"
+          title="Simpanan saya"
+          subtitle={`${state.bookmarks.length} nota, soalan dan topik.`}
+          onPress={() => router.push('/simpanan')}
+        />
       </List>
       {backupMsg ? <Text style={[type.small, { marginTop: spacing.sm }]}>{backupMsg}</Text> : null}
 
       <SectionHeader title="Aplikasi" style={styles.section} />
       <List>
-        <ListRow icon="information-circle" title="Tentang Titik Sejarah" subtitle={`Versi ${version}`} onPress={() => router.push('/tentang')} />
+        <ListRow
+          icon="information-circle"
+          title="Tentang Titik Sejarah"
+          subtitle={`Versi ${version}`}
+          onPress={() => router.push('/tentang')}
+        />
         <ListRow
           icon="download"
           iconTone="gold"
@@ -342,7 +358,15 @@ const styles = StyleSheet.create({
   avatar: { width: 72, height: 72, borderRadius: 22, borderWidth: 2, borderColor: brand.gold, backgroundColor: brand.white },
   name: { fontFamily: fonts.serif, fontSize: 20, lineHeight: 25, fontWeight: '700', color: brand.navy },
   meta: { ...type.small, marginTop: 1 },
-  editBtn: { alignSelf: 'flex-start', marginTop: spacing.sm, paddingHorizontal: 12, height: 28, borderRadius: radius.pill, backgroundColor: alpha(brand.navy, 0.08), justifyContent: 'center' },
+  editBtn: {
+    alignSelf: 'flex-start',
+    marginTop: spacing.sm,
+    paddingHorizontal: 12,
+    height: 28,
+    borderRadius: radius.pill,
+    backgroundColor: alpha(brand.navy, 0.08),
+    justifyContent: 'center',
+  },
   editText: { fontFamily: fonts.sansMedium, fontSize: 12, fontWeight: '700', color: brand.navy },
   ledger: {
     flexDirection: 'row',

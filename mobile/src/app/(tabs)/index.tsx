@@ -3,7 +3,18 @@ import { router } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { alpha, brand, colors, fonts, radius, shadow, spacing, type } from '../../constants/theme';
 import { Screen } from '../../components/layout';
-import { ArrowButton, IconTile, List, ListRow, ProgressBar, QuickTile, SectionHeader, TextLink, Touchable } from '../../components/ui';
+import {
+  ArrowButton,
+  GoldFrame,
+  IconTile,
+  List,
+  ListRow,
+  ProgressBar,
+  QuickTile,
+  SectionHeader,
+  TextLink,
+  Touchable,
+} from '../../components/ui';
 import { currentWeek, WeekDays } from '../../components/charts';
 import { useApp } from '../../store/AppProvider';
 import { chapterProgress, dailyChallengeDone, formProgress, recommendation, streakInfo } from '../../store/selectors';
@@ -36,7 +47,12 @@ export default function Home() {
             {name}
           </Text>
         </View>
-        <Touchable onPress={() => router.push('/kemajuan')} accessibilityLabel={`${streak.current} hari berturut-turut`} style={styles.streak} scaleTo={0.94}>
+        <Touchable
+          onPress={() => router.push('/kemajuan')}
+          accessibilityLabel={`${streak.current} hari berturut-turut`}
+          style={styles.streak}
+          scaleTo={0.94}
+        >
           <Ionicons name="flame" size={16} color={brand.gold} />
           <Text style={styles.streakText}>{streak.current}</Text>
         </Touchable>
@@ -51,8 +67,7 @@ export default function Home() {
 
       {/* Continue */}
       <View style={styles.hero}>
-        <View style={styles.heroDotLarge} pointerEvents="none" />
-        <View style={styles.heroDotSmall} pointerEvents="none" />
+        <GoldFrame />
         {rec.kind === 'read' ? (
           <>
             <Text style={styles.heroLabel}>Sambung dari sini</Text>
@@ -93,14 +108,14 @@ export default function Home() {
       <View style={styles.quickRow}>
         <QuickTile
           icon="flash"
-          tone="gold"
+          tone="solid"
           label="Cabaran harian"
           badge={daily.done ? 'checkmark' : undefined}
           onPress={() => router.push('/kuiz/harian')}
         />
-        <QuickTile icon="document-text" tone="solid" label="Kertas 1" onPress={() => router.push(draft ? `/kertas/${draft.paperId}` : '/kertas')} />
-        <QuickTile icon="albums" tone="red" label="Kad imbas" onPress={() => router.push('/kad')} />
-        <QuickTile icon="git-commit" tone="navy" label="Garis masa" onPress={() => router.push('/garis-masa')} />
+        <QuickTile icon="document-text" tone="solid" label="Bank PDF" onPress={() => router.push('/bank')} />
+        <QuickTile icon="timer" tone="solid" label="Kertas 1" onPress={() => router.push(draft ? `/kertas/${draft.paperId}` : '/kertas')} />
+        <QuickTile icon="albums" tone="solid" label="Kad imbas" onPress={() => router.push('/kad')} />
       </View>
 
       {/* Today's goal */}
@@ -142,11 +157,11 @@ export default function Home() {
           return (
             <Touchable
               key={f.form}
-              style={[styles.formCard, dark ? styles.formNavy : styles.formGold]}
+              style={[styles.formCard, dark ? styles.formNavy : styles.formLight]}
               onPress={() => router.push({ pathname: '/nota', params: { t: String(f.form) } })}
               accessibilityLabel={f.label}
             >
-              <View style={[styles.formTag, dark ? { backgroundColor: alpha(brand.white, 0.14) } : { backgroundColor: alpha(brand.navy, 0.1) }]}>
+              <View style={[styles.formTag, dark ? { backgroundColor: alpha(brand.white, 0.14) } : { backgroundColor: brand.cream }]}>
                 <Text style={[styles.formTagText, { color: dark ? brand.gold : brand.navy }]}>
                   {state.profile.form === f.form ? 'Tingkatan anda' : f.label}
                 </Text>
@@ -158,7 +173,7 @@ export default function Home() {
               <ProgressBar
                 value={p}
                 height={5}
-                color={dark ? brand.gold : brand.navy}
+                color={brand.gold}
                 track={dark ? alpha(brand.white, 0.16) : alpha(brand.navy, 0.14)}
                 style={{ marginTop: spacing.md }}
               />
@@ -249,14 +264,11 @@ const styles = StyleSheet.create({
     marginTop: spacing.xl,
     backgroundColor: brand.navy,
     borderRadius: radius.xl,
-    padding: spacing.xl,
+    padding: spacing.xxl,
     gap: 6,
     overflow: 'hidden',
     ...shadow.raised,
   },
-  // "Titik" means dot: two quiet gold circles sit behind the card text.
-  heroDotLarge: { position: 'absolute', width: 190, height: 190, borderRadius: 95, right: -60, top: -70, borderWidth: 26, borderColor: alpha(brand.gold, 0.1) },
-  heroDotSmall: { position: 'absolute', width: 18, height: 18, borderRadius: 9, right: 34, top: 30, backgroundColor: brand.gold },
   heroLabel: { fontFamily: fonts.sansMedium, fontSize: 13, fontWeight: '600', color: brand.gold },
   heroTitle: { fontFamily: fonts.serif, fontSize: 22, lineHeight: 28, fontWeight: '700', color: brand.white, paddingRight: spacing.xxxl },
   heroSub: { ...type.small, color: alpha(brand.white, 0.72) },
@@ -278,7 +290,7 @@ const styles = StyleSheet.create({
   forms: { flexDirection: 'row', gap: spacing.md },
   formCard: { flex: 1, borderRadius: radius.xl, padding: spacing.lg, minHeight: 200, ...shadow.card },
   formNavy: { backgroundColor: brand.navy },
-  formGold: { backgroundColor: brand.gold },
+  formLight: { backgroundColor: brand.white, borderWidth: 1.5, borderColor: brand.gold },
   formTag: { alignSelf: 'flex-start', paddingHorizontal: 10, paddingVertical: 4, borderRadius: radius.pill },
   formTagText: { fontFamily: fonts.sansMedium, fontSize: 11, fontWeight: '700' },
   formNum: { fontFamily: fonts.serif, fontSize: 52, lineHeight: 58, fontWeight: '700', marginTop: spacing.sm },
@@ -291,9 +303,25 @@ const styles = StyleSheet.create({
     backgroundColor: alpha(brand.navy, 0.06),
     overflow: 'hidden',
   },
-  factMark: { position: 'absolute', right: 14, top: -14, fontFamily: fonts.serif, fontSize: 110, lineHeight: 120, color: alpha(brand.gold, 0.55) },
+  factMark: {
+    position: 'absolute',
+    right: 14,
+    top: -14,
+    fontFamily: fonts.serif,
+    fontSize: 110,
+    lineHeight: 120,
+    color: alpha(brand.gold, 0.55),
+  },
   factTitle: { ...type.heading, marginTop: 4, paddingRight: spacing.xxl },
   factText: { fontFamily: fonts.serif, fontSize: 16, lineHeight: 25, fontStyle: 'italic', color: brand.navy, marginTop: 6 },
-  codeTile: { width: 40, height: 40, borderRadius: 13, backgroundColor: alpha(brand.gold, 0.28), alignItems: 'center', justifyContent: 'center', paddingHorizontal: 3 },
+  codeTile: {
+    width: 40,
+    height: 40,
+    borderRadius: 13,
+    backgroundColor: alpha(brand.gold, 0.28),
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: 3,
+  },
   codeText: { fontFamily: fonts.serif, fontSize: 14, fontWeight: '700', color: brand.navy },
 });

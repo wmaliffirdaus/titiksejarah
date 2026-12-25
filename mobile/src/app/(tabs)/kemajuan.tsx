@@ -2,10 +2,19 @@ import { StyleSheet, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import { alpha, brand, fonts, radius, shadow, spacing, type } from '../../constants/theme';
 import { PageTitle, Screen } from '../../components/layout';
-import { Card, EmptyState, List, ListRow, ProgressBar, SectionHeader, Segmented, StatTile, TickRing } from '../../components/ui';
+import { Card, EmptyState, GoldFrame, List, ListRow, ProgressBar, SectionHeader, Segmented, StatTile, TickRing } from '../../components/ui';
 import { Legend, ScoreBars, WeekStrip } from '../../components/charts';
 import { useApp } from '../../store/AppProvider';
-import { chapterProgress, chapterQuizAverage, chaptersCompletedCount, formProgress, overallProgress, quizStats, streakInfo } from '../../store/selectors';
+import {
+  chapterProgress,
+  chapterQuizAverage,
+  chaptersCompletedCount,
+  formProgress,
+  overallProgress,
+  quizStats,
+  streakInfo,
+} from '../../store/selectors';
+import { bankGroup, bankScopes } from '../../data/bank';
 import { chapters, forms, getChaptersByForm } from '../../data/syllabus';
 import { getPaper, paperTitle } from '../../data/papers';
 import { dayKey, lastNDays, relativeTime, shortDate } from '../../utils/date';
@@ -24,7 +33,10 @@ export default function ProgressScreen() {
   const recentScores = state.attempts
     .slice(0, 7)
     .reverse()
-    .map((a, i) => ({ label: `${state.attempts.length - Math.min(7, state.attempts.length) + i + 1}`, value: scorePercent(a.score, a.total) }));
+    .map((a, i) => ({
+      label: `${state.attempts.length - Math.min(7, state.attempts.length) + i + 1}`,
+      value: scorePercent(a.score, a.total),
+    }));
   const bestPaper = state.paperAttempts.length ? Math.max(...state.paperAttempts.map((a) => scorePercent(a.score, a.total))) : null;
 
   return (
@@ -32,6 +44,7 @@ export default function ProgressScreen() {
       <PageTitle eyebrow="Rekod ulang kaji" title="Kemajuan" />
 
       <View style={styles.summary}>
+        <GoldFrame />
         <TickRing value={Math.round(overall * 100)} total={100} ticks={48} size={124} track={alpha(brand.white, 0.16)}>
           <Text style={styles.ringValue}>{Math.round(overall * 100)}%</Text>
           <Text style={styles.ringLabel}>silibus</Text>
@@ -73,7 +86,9 @@ export default function ProgressScreen() {
           <Text style={type.caption}>Rekod {streak.longest} hari</Text>
         </View>
         <WeekStrip days={week} />
-        <Text style={[type.small, { fontSize: 12 }]}>Satu aktiviti ialah satu subtopik dibaca, satu kuiz, satu kertas atau satu set kad imbas.</Text>
+        <Text style={[type.small, { fontSize: 12 }]}>
+          Satu aktiviti ialah satu subtopik dibaca, satu kuiz, satu kertas atau satu set kad imbas.
+        </Text>
       </Card>
 
       <SectionHeader title="Skor kuiz terkini" style={styles.section} />
@@ -90,9 +105,34 @@ export default function ProgressScreen() {
             />
           </>
         ) : (
-          <EmptyState title="Belum ada skor" message="Jawab satu kuiz untuk melihat carta skor anda di sini." action="Pergi ke latihan" onAction={() => router.push('/latihan')} />
+          <EmptyState
+            title="Belum ada skor"
+            message="Jawab satu kuiz untuk melihat carta skor anda di sini."
+            action="Pergi ke latihan"
+            onAction={() => router.push('/latihan?m=kuiz')}
+          />
         )}
       </Card>
+
+      <SectionHeader title="Bank Soalan PDF" style={styles.section} />
+      <List>
+        {([1, 2] as const).flatMap((k) =>
+          bankScopes.map((s) => {
+            const sets = bankGroup(k, s.id);
+            const done = sets.filter((x) => state.bankDone[x.id]).length;
+            return (
+              <ListRow
+                key={`${k}-${s.id}`}
+                title={`Kertas ${k}, ${s.label}`}
+                value={`${done}/${sets.length}`}
+                onPress={() => router.push(`/bank?k=${k}&s=${s.id}`)}
+              >
+                <ProgressBar value={done / sets.length} style={{ marginTop: 6 }} />
+              </ListRow>
+            );
+          }),
+        )}
+      </List>
 
       {state.paperAttempts.length ? (
         <>

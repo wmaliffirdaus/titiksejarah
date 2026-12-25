@@ -39,6 +39,7 @@ Useful scripts:
 | **Bab** (chapter) | Subtopics, chapter quiz, flashcards, chapter summary, key dates and the SPM focus checklist |
 | **Baca** (reader) | Note text with tables, callouts and timelines, text size, bookmark, mark as read, previous and next, subtopic quiz |
 | **Latihan** | SPM formats (Kertas 1 papers, Kertas 2 struktur, esei, KBAT), quick quizzes, retry mistakes, saved questions, quiz by chapter |
+| **Bank Soalan PDF** (`/bank`) | 300 sets (150 Kertas 1, 150 Kertas 2) by Tingkatan 4, Tingkatan 5 and Gabungan; in-app reader with Soalan and Skema tabs, pinch zoom, previous/next set, download, done marks; opened sets are kept for offline reading |
 | **Kertas 1 penuh** | 40 questions in 60 minutes with an OMR-style answer sheet; resumes after leaving the app; auto-submits when time runs out; results by chapter and difficulty with next focus areas; review with the scheme explanation and textbook page |
 | **Kertas 2** | Source-based struktur and esei questions; open the scheme per part, tick points covered, KBAT essays marked with the Aras 1 to 4 rubric; marks are saved |
 | **Kad imbas** | Index-card flashcards for terms, people and dates per chapter |
@@ -63,6 +64,9 @@ Every note, question and SPM item carries a source label that is shown in the ap
   Every Kertas 2 set is imported too: Tingkatan 4 sets 1 to 10 and Format Penuh sets 1 to 10 (180 questions:
   80 struktur, 100 esei, 180 KBAT parts, each with its full skema). Kertas 1 text sets live in
   `src/data/papers/sets/` (compact format in `papers/parse.ts`, register with `node scripts/gen-k1.mjs`).
+- **Bank Soalan PDF**: 600 PDFs in Drive `src/data/bank/files.locked.ts` holds their ids,
+  scrambled so no link is readable in the repository (see `lock.ts`, `scripts/gen-bank.ts`). `src/components/pdfReaderHtml.ts` is the reader (pdf.js), built by
+  `node scripts/gen-pdf-reader.mjs`; the web build shows Drive's preview instead.
 - Chapter quiz questions are original questions written from the notes. None of the content is past-year or
   predicted SPM material.
 

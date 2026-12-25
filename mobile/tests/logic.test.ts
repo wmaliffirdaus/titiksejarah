@@ -1,5 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { bankFileId, bankGroup, bankScopes, bankSets, getBankSet, interactivePaperId } from '../src/data/bank';
+import { exportBackup, parseBackup } from '../src/utils/backup';
+import { lockedFiles } from '../src/data/bank/files.locked';
 import { chapters, getSubtopic } from '../src/data/syllabus';
 import { allNotes, getNote } from '../src/data/notes';
 import { allQuestions } from '../src/data/quiz';
@@ -168,4 +171,41 @@ test('recommendation walks the syllabus in order', () => {
   for (const c of chapters.filter((x) => x.form === 4)) s = reducer(s, { type: 'markChapter', chapterId: c.id, done: true });
   r = recommendation(s);
   assert.equal(r.kind, 'quiz', 'when every chapter is done, suggest the weakest chapter quiz');
+});
+
+/* ───────── Bank Soalan PDF ───────── */
+
+test('bank lists 300 sets in six groups of 50', () => {
+  assert.equal(bankSets.length, 300);
+  for (const k of [1, 2] as const) for (const s of bankScopes) assert.equal(bankGroup(k, s.id).length, 50);
+  assert.equal(getBankSet('1-t4-51'), undefined);
+});
+
+test('bank links to the in-app paper only for Kertas 1 T4 and Gabungan sets 1 to 10', () => {
+  assert.equal(interactivePaperId(getBankSet('1-t4-07')!), 'k1-t4-07');
+  assert.equal(interactivePaperId(getBankSet('1-gab-10')!), 'k1-penuh-10');
+  assert.equal(bankSets.filter((s) => interactivePaperId(s)).length, 20);
+});
+
+test('bank progress: marking done counts one activity, survives migrate and clears on reset', () => {
+  let s = reducer(createInitialState(), { type: 'openBankSet', setId: '2-t5-03' });
+  s = reducer(s, { type: 'setBankDone', setId: '2-t5-03', done: true });
+  const again = reducer(s, { type: 'setBankDone', setId: '2-t5-03', done: true });
+  assert.equal(again, s);
+  assert.deepEqual(Object.values(s.activity), [1]);
+  const back = migrate(JSON.parse(JSON.stringify(s)));
+  assert.equal(back.bankLast, '2-t5-03');
+  assert.ok(back.bankDone['2-t5-03']);
+  assert.deepEqual(reducer(s, { type: 'setBankDone', setId: '2-t5-03', done: false }).bankDone, {});
+  assert.deepEqual(reducer(s, { type: 'resetProgress' }).bankDone, {});
+  // Saves from v1.4 have no bank fields.
+  const { bankDone: _d, bankLast: _l, ...old } = s;
+  assert.deepEqual(migrate(old).bankDone, {});
+});
+
+test('every bank set has its own question paper and skema, and no plain id sits in the project data', () => {
+  const ids = bankSets.flatMap((s) => [bankFileId(s, 'soalan'), bankFileId(s, 'skema')]);
+  assert.ok(ids.every((x) => /^[\w-]{25,}$/.test(x)));
+  assert.equal(new Set(ids).size, 600);
+  assert.match(lockedFiles.data, /^[0-9a-f]+$/);
 });

@@ -8,7 +8,7 @@
     "**/*.ts",
     "**/*.tsx"
   ],
-  "exclude": [
+  "exclude": ["scripts", 
     "node_modules",
     "tests"
   ]

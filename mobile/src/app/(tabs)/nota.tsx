@@ -30,11 +30,7 @@ export default function NotesScreen() {
 
   return (
     <Screen tabbed>
-      <PageTitle
-        eyebrow="Sejarah KSSM"
-        title="Nota"
-        subtitle="Nota ringkas mengikut susunan buku teks"
-      />
+      <PageTitle eyebrow="Sejarah KSSM" title="Nota" subtitle="Nota ringkas mengikut susunan buku teks" />
 
       <View style={styles.search}>
         <Ionicons name="search" size={18} color={colors.textSubtle} />
@@ -57,9 +53,9 @@ export default function NotesScreen() {
       {!searching ? (
         <View style={styles.tools}>
           <QuickTile icon="git-commit" tone="solid" label="Garis masa" onPress={() => router.push('/garis-masa')} />
-          <QuickTile icon="text" tone="gold" label="Glosari" onPress={() => router.push('/glosari')} />
-          <QuickTile icon="albums" tone="red" label="Kad imbas" onPress={() => router.push('/kad')} />
-          <QuickTile icon="bookmark" tone="navy" label="Simpanan" onPress={() => router.push('/simpanan')} />
+          <QuickTile icon="text" tone="solid" label="Glosari" onPress={() => router.push('/glosari')} />
+          <QuickTile icon="albums" tone="solid" label="Kad imbas" onPress={() => router.push('/kad')} />
+          <QuickTile icon="bookmark" tone="solid" label="Simpanan" onPress={() => router.push('/simpanan')} />
         </View>
       ) : null}
 

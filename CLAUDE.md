@@ -43,7 +43,7 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - Form 5 textbook: https://online.fliphtml5.com/llasu/dxpb/ (offset not yet checked).
 
 ## Reference material (user's Google Drive, readable via the Google Drive connector)
-- Folder "Digital Products": `1WGLCfnZNNM1edEErQYApSTbli6l815Ci` → `Nota Sejarah SPM/Tingkatan 4` and `Tingkatan 5` hold the user's own
+- Folder "Digital Products": (find it by name in Drive) → `Nota Sejarah SPM/Tingkatan 4` and `Tingkatan 5` hold the user's own
   chapter-by-chapter revision notes (PDF, written from the KSSM textbook) — use these as the fact source for scripts.
 - Tingkatan 4 Bab 3 notes: "Bab 03 - Konflik Dunia dan Pendudukan Jepun di Negara Kita.pdf" (file id `1auFM9EP9B6ph3imqsSqNy6kOAZ38hb-b`).
   Subtopics: 3.1 Nasionalisme sebelum Perang Dunia · 3.2 Latar Belakang Perang Dunia · 3.3 Perang Dunia Kedua · 3.4 PD2 di Asia Pasifik ·
@@ -60,12 +60,19 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - Content: one chapter pack per chapter in `src/data/packs/` (`t4-b1`…`t5-b10`, Markdown-dialect notes + question tuples +
   terms/people/dates for flashcards + `focus` checklist + `rumusan`); run `node scripts/gen-packs.mjs` after adding one.
   All 20 chapters are written from the user's Drive notes (`source: 'nota'`).
-- SPM practice comes from the user's Drive Bank Soalan (folder `1UF7iFsXmaJT5dLVaJPe8Ty0JsopNOxCn`, `source: 'bank'`):
+- SPM practice comes from the user's Drive Bank Soalan (Customer Packages, B4, `source: 'bank'`):
   Kertas 1 papers in `src/data/papers/` (40 questions, answer key checked in `tests/papers.test.ts`) and Kertas 2 sets in
   `src/data/k2/`. Imported: ALL Kertas 1 sets (T4 1-10, Format Penuh 1-10 = 800 questions;
   sets 1-2/T4 1,3 as .ts objects, the rest as text in `src/data/papers/sets/`, format in `papers/parse.ts`, register with
   `node scripts/gen-k1.mjs`; a test asserts all 20) and ALL Kertas 2 sets (T4 1-10, Format Penuh 1-10; text sets in
   `src/data/k2/sets/`, compact format in `k2/parse.ts`, register with `node scripts/gen-k2.mjs`; a test asserts all 20). The "168/171/172" Esei/Struktur PDFs in Drive belong to a third party and are not imported.
+- Bank Soalan PDF (v1.5, `/bank`, `/bank/[id]`): 300 sets / 600 PDFs from the paid Drive package B4. The user wants
+  students to open them with NO code and no store button (a student code was built and rejected). Drive ids are only scrambled so links are
+  not readable on GitHub (`src/data/bank/lock.ts`); anyone with the app can open the PDFs. This repo is PUBLIC: never commit a Drive file or
+  folder id of this package. Rebuild with `scripts/gen-bank.ts`. Reader = pdf.js in a WebView (`scripts/pdf-reader/`,
+  `node scripts/gen-pdf-reader.mjs`), files cached by `utils/pdfCache.ts`. "Format penuh" is now shown as "Gabungan".
+- Premium look (user request): navy cards carry a thin gold inset line (`GoldFrame`), icon tiles are navy/gold or cream/navy, red only for
+  numerals and warnings, short gold rule under page titles. Palette unchanged.
 - Features: notes, quizzes, timed Kertas 1 with resume/review, Kertas 2 self-marking with KBAT rubric, flashcards (`/kad`),
   timeline (`/garis-masa`), glossary (`/glosari`), backup/restore code (Profil), daily reminder (expo-notifications).
 - Design (user request, v1.4): modern card UI inspired by the user's reference shots, brand palette unchanged:

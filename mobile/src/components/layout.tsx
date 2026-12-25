@@ -83,7 +83,8 @@ export function PageTitle({ eyebrow, title, subtitle, right }: { eyebrow?: strin
         <Text style={styles.pageTitleText} accessibilityRole="header">
           {title}
         </Text>
-        {subtitle ? <Text style={[type.small, { marginTop: 4 }]}>{subtitle}</Text> : null}
+        <View style={styles.titleRule} />
+        {subtitle ? <Text style={[type.small, { marginTop: spacing.sm }]}>{subtitle}</Text> : null}
       </View>
       {right}
     </View>
@@ -106,5 +107,6 @@ const styles = StyleSheet.create({
   headerTitle: { ...type.heading, fontSize: 17 },
   headerRight: { flexDirection: 'row', alignItems: 'center', minWidth: 40, justifyContent: 'flex-end' },
   pageTitle: { flexDirection: 'row', alignItems: 'center', marginBottom: spacing.xl, gap: spacing.md },
+  titleRule: { width: 34, height: 3, borderRadius: 2, backgroundColor: brand.gold, marginTop: 6 },
   pageTitleText: { fontFamily: fonts.serif, fontSize: 30, lineHeight: 36, fontWeight: '700', color: brand.navy },
 });
