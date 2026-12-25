@@ -195,18 +195,18 @@ ${D.R.rect(120, 30, 440, 92, { fill: NAVY, strokeWidth: 5 })}
 <text x="340" y="94" font-family="Marker" font-size="56" fill="${GOLD}" text-anchor="middle">KERTAS 1</text>
 ${[165, 225, 285, 345].map((y) => `${D.R.rect(156, y, 40, 40, { fill: PAPER, strokeWidth: 3 })}<path d="M164 ${y + 20} L174 ${y + 32} L192 ${y + 6}" stroke="${RED}" stroke-width="7" fill="none" stroke-linecap="round"/>${D.R.line(218, y + 22, 528, y + 22, { strokeWidth: 5 })}`).join('')}
 </svg>`;
-const priceTag = (sz) => `<div style="width:100%;height:100%;border-radius:50%;background:${RED};border:10px solid ${NAVY};box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);box-shadow:8px 9px 0 ${NAVY}"><div style="font-family:Marker;font-size:${Math.round(sz * 0.095)}px;color:${CREAM}">SEMUA SEKALI</div><div style="font-family:Marker;font-size:${Math.round(sz * 0.235)}px;color:${GOLD};line-height:1.05">RM7.95</div></div>`;
-const RM = 'tujuh ringgit sembilan puluh lima sen';
+const priceTag = (sz) => `<div style="width:100%;height:100%;border-radius:50%;background:${RED};border:10px solid ${NAVY};box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);box-shadow:8px 9px 0 ${NAVY}"><div style="font-family:Marker;font-size:${Math.round(sz * 0.095)}px;color:${CREAM}">SEMUA SEKALI</div><div style="font-family:Marker;font-size:${Math.round(sz * 0.2)}px;color:${GOLD};line-height:1.05">RM17.45</div></div>`;
+const RM = 'tujuh belas ringgit empat puluh lima sen';
 
 function midScene(half) {
   return {
     id: 'separuh', bg: 'grid', transition: 'wipe', chrome: false, lead: 0.45, gap: 0.3, tail: 0.3,
     lines: [
       N('Separuh jalan! Dapat berapa markah setakat ni?'),
-      N('Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM7.95!', `Nak lebih banyak latihan? Kami ada tiga ratus pi di ef Kertas 1 dan Kertas 2, hanya ${RM}!`),
+      N('Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM17.45!', `Nak lebih banyak latihan? Kami ada tiga ratus pi di ef Kertas 1 dan Kertas 2, hanya ${RM}!`),
       N('Okay, sambung! Soalan seterusnya.'),
     ],
-    board: bd('Separuh jalan + promo ringkas', `SEPARUH JALAN! · MARKAH ANDA ?/${half} · 300 PDF · KERTAS 1 + KERTAS 2 · RM7.95`, 'Papan markah ?/4, kemudian produk doodle + "300 PDF" + lencana harga.'),
+    board: bd('Separuh jalan + promo ringkas', `SEPARUH JALAN! · MARKAH ANDA ?/${half} · 300 PDF · KERTAS 1 + KERTAS 2 · RM17.45`, 'Papan markah ?/4, kemudian produk doodle + "300 PDF" + lencana harga.'),
     draw(S, { D }) {
       S.text('SEPARUH <span class="hl">JALAN!</span>', { size: 'title', x: 30, y: 240, w: 1020, align: 'center', at: 0, d: -0.3, anim: 'pop', style: 'font-size:118px' });
       S.card(`<div style="display:flex;align-items:center;justify-content:center;gap:26px"><div class="t-h3" style="font-size:54px">MARKAH ANDA</div><div class="t-big" style="font-size:120px;line-height:1;color:${RED}">?/${half}</div></div>`, { color: 'gold', pad: '14px 20px', anim: 'pop', x: 90, y: 415, w: 900, at: 0, d: 0.9, pulse: [{ at: 0.7 }] });
@@ -275,8 +275,8 @@ const promo = () => [
   },
   {
     id: 'promo-2', bg: 'dots', transition: 'zoom', chrome: false, lead: 0.4, gap: 0.35, tail: 0.5,
-    lines: [N('Semua sekali hanya RM7.95!', `Semua sekali hanya ${RM}!`), N('Berminat? PM kami di TikTok sekarang!')],
-    board: bd('Promo – harga & ajakan', '300 PDF · SEMUA SEKALI RM7.95 · NAK BELI? PM DI TIKTOK', 'Lencana harga besar berdenyut; kad "NAK BELI? PM DI TIKTOK"; maskot.'),
+    lines: [N('Semua sekali hanya RM17.45!', `Semua sekali hanya ${RM}!`), N('Berminat? PM kami di TikTok sekarang!')],
+    board: bd('Promo – harga & ajakan', '300 PDF · SEMUA SEKALI RM17.45 · NAK BELI? PM DI TIKTOK', 'Lencana harga besar berdenyut; kad "NAK BELI? PM DI TIKTOK"; maskot.'),
     draw(S, { D }) {
       S.add('<div style="text-align:center"><span class="pill" style="font-size:46px">300 PDF · KERTAS 1 + 2</span></div>', { anim: 'pop', x: 40, y: 250, w: 1000, at: 0, d: -0.3 });
       S.add(priceTag(520), { anim: 'pop', x: 280, y: 360, w: 520, h: 520, at: 0, d: 0.4, pulse: [{ at: 0.75 }], sfx: 'ding' });

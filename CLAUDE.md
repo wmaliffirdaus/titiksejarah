@@ -154,7 +154,8 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   Code: `episodes/k1v3.js` (`makeEpisodeV3`, hook visuals `VS`/`PICK`/`BIG`), data `k1set03_data1..5.js`, `k1set04_data1..3.js`, wrappers `eplk1_s03_p1..5`, `eplk1_s04_p1..3`, covers same ids.
   Fast start ~8 s: a real tricky question from the episode + "Jom kita ulang kaji!" + SET n | EPISOD n, then Soalan 1. Short promo only after Soalan 4 ("Separuh jalan"), full promo after the score scene.
   Interactive parts: 8-dot tracker, draining timer bar, 5-4-3-2-1 + ticks, PILIH SEKARANG A/B/C/D, big answer reveal, +1 MARKAH, PERANGKAP! stamp, rank ladder, KOMEN MARKAH ANDA. Tempo stays 1.0.
-  **Product (current): 300 PDF, Kertas 1 + Kertas 2, Tingkatan 4 / Tingkatan 5 / gabungan T4+T5, RM7.95 for all 300.** (The 60-PDF / 40-file versions are old.)
+  **Product (current): 300 PDF, Kertas 1 + Kertas 2, Tingkatan 4 / Tingkatan 5 / gabungan T4+T5, RM17.45 for all 300 (= B4 Bank Soalan Lengkap; user correction 2026-12-25, NOT RM7.95).**
+  Price list (promo 50% until SPM 2026 ends, incl. resit): B1 Nota RM8.95 · B2 Kertas 1 (150 set) RM7.95 · B3 Kertas 2 (150 set) RM12.45 · B4 Kertas 1+2 (300 set) RM17.45 · B5 Peta Minda RM6.45 · B6 Nota + Bank Soalan RM22.45 · B7 Lengkap RM24.95. (The 60-PDF / 40-file versions are old.)
   Posting: ONE video a day, 8 PM MYT, 25 Dec–1 Jan, Set series only (docs/Pelan_25Dis_1Jan_Set_dan_Ulang_Kaji.md). Captions docs/Latihan_K1_Set03_04_Thumbnail_Caption.md. After 1 Jan: not decided.
   Sources: use the 14 Nov Set 03/04 PDFs (T4+T5), not the 30 Nov T5-only ones. Set 04 Q19 and Q24 reworded because the PDF wording is ambiguous. Set 04 Q25–40 not built yet.
   ElevenLabs cost measured at 0.4 credit/char (multilingual_v2): 8 episodes cost 12,661 credits (~1,580 each); real cost logged to build/credits.csv.

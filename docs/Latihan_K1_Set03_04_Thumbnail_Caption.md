@@ -16,7 +16,7 @@
 
 Sebelum tengok jawapan, komen A, B, C atau D untuk Soalan 8 👇
 
-📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
+📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM17.45 untuk SEMUA. PM di TikTok!
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
@@ -35,7 +35,7 @@ PKM ditubuhkan di Kuala Lumpur atau Kuala Pilah? 🤔
 
 Komen jawapan anda dulu, kemudian semak di Soalan 12 👇
 
-📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
+📚 300 PDF latihan Kertas 1 + 2 · RM17.45 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
@@ -54,7 +54,7 @@ Union Jack diturunkan di Stadium Merdeka. BETUL atau SALAH? 🤨
 
 Komen BETUL atau SALAH dulu, kemudian semak di Soalan 19 👇
 
-📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
+📚 300 PDF latihan Kertas 1 + 2 · RM17.45 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
@@ -73,7 +73,7 @@ FELDA atau FELCRA: yang mana pulihkan tanah terbiar? 🌾
 
 Komen FELDA atau FELCRA dulu, kemudian semak di Soalan 27 👇
 
-📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
+📚 300 PDF latihan Kertas 1 + 2 · RM17.45 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
@@ -92,7 +92,7 @@ Kadar kemiskinan 1970: 49.3%. Tahun 1990 tinggal berapa? 📉
 
 Komen jawapan anda dulu, kemudian semak di Soalan 36 👇
 
-📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
+📚 300 PDF latihan Kertas 1 + 2 · RM17.45 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
@@ -111,7 +111,7 @@ SET 04 bermula! 8 soalan: Srivijaya, waadat, nasionalisme, KMM & Bintang Tiga.
 
 Komen RAJA atau RAKYAT dulu, kemudian semak di Soalan 1 👇
 
-📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
+📚 300 PDF latihan Kertas 1 + 2 · RM17.45 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
@@ -130,7 +130,7 @@ Sarawak diserahkan 1 Julai 1946. SABAH pula bila? 🗓️
 
 Komen tarikhnya dulu, kemudian semak di Soalan 10 👇
 
-📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
+📚 300 PDF latihan Kertas 1 + 2 · RM17.45 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
@@ -149,7 +149,7 @@ Dasar Ekonomi Baru dibuat pada awal merdeka. BETUL atau SALAH? 🤔
 
 Komen BETUL atau SALAH dulu, kemudian semak di Soalan 19 👇
 
-📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
+📚 300 PDF latihan Kertas 1 + 2 · RM17.45 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
