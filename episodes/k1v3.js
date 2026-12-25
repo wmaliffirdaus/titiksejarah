@@ -1,5 +1,5 @@
 // Titik Sejarah – Latihan Kertas 1, format v3 (dari Set 03, 25 Dis 2026): pembukaan pantas + kuiz interaktif.
-// Aliran: hook (soalan sebenar episod) ➜ Soalan 1–4 ➜ SEPARUH JALAN + promo ringkas ➜ Soalan 5–8 ➜ papan markah ➜ seterusnya ➜ promo penuh ➜ kad jenama.
+// Aliran: hook ("SPM kena repeat?" + soalan perangkap episod) ➜ Soalan 1–4 ➜ SEPARUH JALAN + promo ringkas ➜ Soalan 5–8 ➜ papan markah ➜ seterusnya ➜ promo penuh ➜ kad jenama.
 // Set 01/02 kekal guna k1lib.js + k1promo.js. Palet jenama sahaja; tiada statistik rekaan.
 import { NAVY, GOLD, RED, PAPER, NOW, END } from './b4lib.js';
 import { _kit } from './k1lib.js';
@@ -13,6 +13,7 @@ function extraRows(q, fs, labW) {
 const mini = (svg) => svg.replace('<svg ', '<svg style="width:100%;height:104px;display:block" ');     // doodle sudut: tinggi tetap
 const CREAM = '#F3EBDD', CWM = 0.64;
 const N = (text, say) => ({ text, tempo: 1.0, ...(say ? { say } : {}) });     // rentak semula jadi
+const SHOW = { anim: 'pop', at: 1, d: 0, sfx: false };                       // muncul bersama soalan perangkap (ayat ke-2)
 const bd = (name, text, visual, anim) => ({ name, text, visual, doodle: 'Doodle, cop, kad.', anim: anim || 'Elemen muncul mengikut sebutan.' });
 const STAR = { Mudah: 1, Sederhana: 2, Sukar: 3 };
 const disc = (html, sz, bg, col, fs, bw = 6) => `<div style="width:${sz}px;height:${sz}px;border-radius:50%;background:${bg};border:${bw}px solid ${NAVY};box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-family:Marker;font-size:${fs}px;color:${col};line-height:1">${html}</div>`;
@@ -26,38 +27,48 @@ function tracker(S, idx, n, st) {
 const stars = (lv) => `<div style="font-family:Marker;font-size:25px;color:${NAVY};white-space:nowrap">${lv.toUpperCase()} <span style="color:${RED};letter-spacing:3px">${'★'.repeat(STAR[lv] || 1)}</span><span style="color:rgba(23,44,99,.25);letter-spacing:3px">${'★'.repeat(3 - (STAR[lv] || 1))}</span></div>`;
 
 // ---------------------------------------------------------------- hook
-// meta.hook = { say, big (HTML besar), draw?(S,D) , n (nombor soalan yang menjawab) }
+// Cangkuk terbukti (10/10 video Set 01–02 melepasi 2,000 tontonan): ayat + bingkai pertama "SPM Sejarah Kertas 1 kena repeat?",
+// kemudian soalan perangkap episod (soalan yang dijawab awal), kemudian "Jom kita ulang kaji!".
+// meta.hook = { say, sayAs?, big (HTML besar), fs, draw(S,D), n (nombor soalan yang menjawab) }
 function hookScene(meta, a, b) {
-  const h = meta.hook;
+  const h = meta.hook, gone = { at: 1, d: -0.12 };
   return {
-    id: 'hook', bg: 'dots', chrome: false, lead: 0.15, gap: 0.3, tail: 0.25,
-    lines: [N(h.say, h.sayAs), N('Jom kita ulang kaji! Lapan soalan, kira markah anda.')],
-    board: bd('Hook – soalan mencabar', `${plain(h.big)} · JAWAPAN DALAM SOALAN ${h.n} · SET ${meta.set} | EPISOD ${meta.ep} · SOALAN ${a}–${b}`, 'Frame pertama lengkap: soalan paling mencabar episod ini, doodle bergoyang, kemudian lencana SET | EPISOD dan cop "JOM KITA ULANG KAJI!".'),
+    id: 'hook', bg: 'dots', chrome: false, lead: 0.15, gap: 0.2, tail: 0.2,
+    lines: [N('SPM Sejarah Kertas 1 kena repeat?'), N(h.say, h.sayAs), N('Jom kita ulang kaji!')],
+    board: bd('Hook – SPM kena repeat? + soalan perangkap', `SPM SEJARAH KERTAS 1 KENA REPEAT? · ${plain(h.big)} · JAWAPAN DALAM SOALAN ${h.n} · SET ${meta.set} | EPISOD ${meta.ep} · SOALAN ${a}–${b}`, 'Frame pertama lengkap: "SPM SEJARAH KERTAS 1 KENA REPEAT?" + skrol, mahkota, kapal, keris; bertukar kepada soalan perangkap episod; cop "JOM KITA ULANG KAJI!".'),
     draw(S, { D }) {
       S.add(D.burst(), { anim: 'none', at: 'start', d: -0.35, x: -460, y: -260, w: 2000, sfx: false, cls: 'burst' });
-      S.add(`<div style="text-align:center"><span class="pill" style="font-size:40px;background:${RED};color:${PAPER}">BOLEH JAWAB TAK?</span></div>`, { ...NOW, x: 40, y: 232, w: 1000 });
-      S.text(h.big, { size: 'title', x: 30, y: 325, w: 1020, align: 'center', ...NOW, style: `font-size:${h.fs || 100}px;line-height:1.12` });
+      // 1 – panggilan kepada calon ulangan
+      S.text('SPM SEJARAH<br><span class="red">KERTAS 1</span><br><span class="hl">KENA REPEAT?</span>', { size: 'title', x: 30, y: 236, w: 1020, align: 'center', ...NOW, out: gone, style: 'font-size:152px;line-height:1.1' });
+      S.svg(D.scroll('', {}), { ...NOW, out: gone, x: 70, y: 775, w: 200, pulse: [{ at: 0, d: 0.5 }] });
+      S.add(D.crown(), { ...NOW, out: gone, x: 310, y: 800, w: 180, pulse: [{ at: 0, d: 0.9 }] });
+      S.svg(D.ship(), { ...NOW, out: gone, x: 520, y: 780, w: 250, pulse: [{ at: 0, d: 1.3 }] });
+      S.add(D.keris(), { ...NOW, out: gone, x: 860, y: 765, w: 100, pulse: [{ at: 0, d: 1.7 }] });
+      // 2 – soalan perangkap episod ini
+      S.add(`<div style="text-align:center"><span class="pill" style="font-size:40px;background:${RED};color:${PAPER}">BOLEH JAWAB TAK?</span></div>`, { ...SHOW, x: 40, y: 232, w: 1000 });
+      S.text(h.big, { size: 'title', x: 30, y: 325, w: 1020, align: 'center', ...SHOW, sfx: 'pop', style: `font-size:${h.fs || 100}px;line-height:1.12` });
       h.draw(S, D);
-      S.card(`<div class="t-big" style="font-size:66px;text-align:center;line-height:1.1;white-space:nowrap">SET ${meta.set} <span class="red">|</span> EPISOD ${meta.ep}</div>`, { color: 'gold', pad: '12px 20px', anim: 'pop', x: 150, y: 1050, w: 780, at: 1, d: 0.05 });
-      S.stamp('JOM KITA ULANG KAJI!', { x: 60, y: 1205, w: 960, at: 1, d: 0.3, fs: 68, style: 'text-align:center;white-space:nowrap' });
+      // 3 – ajakan
+      S.card(`<div class="t-big" style="font-size:66px;text-align:center;line-height:1.1;white-space:nowrap">SET ${meta.set} <span class="red">|</span> EPISOD ${meta.ep}</div>`, { color: 'gold', pad: '12px 20px', ...NOW, x: 150, y: 1050, w: 780, pulse: [{ at: 2 }] });
+      S.stamp('JOM KITA ULANG KAJI!', { x: 60, y: 1205, w: 960, at: 2, d: 0.05, fs: 68, style: 'text-align:center;white-space:nowrap' });
     },
   };
 }
-// visual siap guna untuk hook
+// visual siap guna untuk hook (muncul pada ayat ke-2)
 export const VS = (l, r, sub) => (S, D) => {
-  S.card(`<div class="t-big" style="font-size:170px;text-align:center;line-height:1">${l[0]}</div><div class="t-label" style="font-size:44px;text-align:center">${l[1]}</div>`, { color: 'gold', notape: true, ...NOW, x: 70, y: 660, w: 420, rot: -3, wob: { a: 2.2, f: 0.7 } });
-  S.card(`<div class="t-big" style="font-size:170px;text-align:center;line-height:1;color:${RED}">${r[0]}</div><div class="t-label" style="font-size:44px;text-align:center">${r[1]}</div>`, { notape: true, ...NOW, x: 590, y: 660, w: 420, rot: 3, wob: { a: -2.2, f: 0.7 } });
-  S.add(D.vs(), { ...NOW, x: 450, y: 730, w: 180, z: 3, pulse: [{ at: 0, d: 0.7 }] });
-  if (sub) S.text(sub, { size: 'label', ...NOW, x: 40, y: 965, w: 1000, align: 'center', style: 'font-size:44px' });
+  S.card(`<div class="t-big" style="font-size:170px;text-align:center;line-height:1">${l[0]}</div><div class="t-label" style="font-size:44px;text-align:center">${l[1]}</div>`, { color: 'gold', notape: true, ...SHOW, x: 70, y: 660, w: 420, rot: -3, wob: { a: 2.2, f: 0.7 } });
+  S.card(`<div class="t-big" style="font-size:170px;text-align:center;line-height:1;color:${RED}">${r[0]}</div><div class="t-label" style="font-size:44px;text-align:center">${r[1]}</div>`, { notape: true, ...SHOW, x: 590, y: 660, w: 420, rot: 3, wob: { a: -2.2, f: 0.7 } });
+  S.add(D.vs(), { ...SHOW, x: 450, y: 730, w: 180, z: 3, pulse: [{ at: 1, d: 0.7 }] });
+  if (sub) S.text(sub, { size: 'label', ...SHOW, x: 40, y: 965, w: 1000, align: 'center', style: 'font-size:44px' });
 };
 export const PICK = (icon, l, r) => (S, D) => {
-  S.add(D[icon](), { ...NOW, x: icon === 'question' ? 470 : 400, y: 630, w: icon === 'question' ? 140 : 280, wob: { a: 5, f: 0.8 } });
-  S.card(`<div class="t-h3" style="font-size:50px;text-align:center;line-height:1.1">${l}</div>`, { color: 'gold', notape: true, ...NOW, x: 50, y: 880, w: 470, rot: -2, pad: '18px 14px', pulse: [{ at: 0.5 }] });
-  S.card(`<div class="t-h3" style="font-size:50px;text-align:center;line-height:1.1;color:${RED}">${r}</div>`, { notape: true, ...NOW, x: 560, y: 880, w: 470, rot: 2, pad: '18px 14px', pulse: [{ at: 0.8 }] });
+  S.add(D[icon](), { ...SHOW, x: icon === 'question' ? 470 : icon === 'inscription' ? 450 : 400, y: icon === 'inscription' ? 610 : 630, w: icon === 'question' ? 140 : icon === 'inscription' ? 180 : 280, wob: { a: 5, f: 0.8 } });
+  S.card(`<div class="t-h3" style="font-size:50px;text-align:center;line-height:1.1">${l}</div>`, { color: 'gold', notape: true, ...SHOW, x: 50, y: 880, w: 470, rot: -2, pad: '18px 14px', pulse: [{ at: 1.5 }] });
+  S.card(`<div class="t-h3" style="font-size:50px;text-align:center;line-height:1.1;color:${RED}">${r}</div>`, { notape: true, ...SHOW, x: 560, y: 880, w: 470, rot: 2, pad: '18px 14px', pulse: [{ at: 1.8 }] });
 };
 export const BIG = (items) => (S, D) => {           // deretan kad: [[atas, bawah, warna]]
   const n = items.length, gap = 24, w = Math.floor((980 - gap * (n - 1)) / n);
-  items.forEach(([t, s, c], i) => S.card(`<div class="t-big" style="font-size:${n > 3 ? 88 : 110}px;text-align:center;line-height:1.05;${c === 'red' ? `color:${GOLD}` : ''}">${t}</div><div class="t-label" style="font-size:${n > 3 ? 35 : 38}px;text-align:center;line-height:1.1;${c === 'red' ? `color:${PAPER}` : ''}">${s}</div>`, { color: c || '', notape: true, pad: '18px 8px', ...NOW, x: 50 + i * (w + gap), y: 700, w, h: 270, wob: { a: c === 'red' ? 3.5 : 1.2, f: 0.8 }, ...(c === 'red' ? { pulse: [{ at: 0, d: 0.8 }] } : {}) }));
+  items.forEach(([t, s, c], i) => S.card(`<div class="t-big" style="font-size:${n > 3 ? 88 : 110}px;text-align:center;line-height:1.05;${c === 'red' ? `color:${GOLD}` : ''}">${t}</div><div class="t-label" style="font-size:${n > 3 ? 35 : 38}px;text-align:center;line-height:1.1;${c === 'red' ? `color:${PAPER}` : ''}">${s}</div>`, { color: c || '', notape: true, pad: '18px 8px', ...SHOW, x: 50 + i * (w + gap), y: 700, w, h: 270, wob: { a: c === 'red' ? 3.5 : 1.2, f: 0.8 }, ...(c === 'red' ? { pulse: [{ at: 1, d: 0.8 }] } : {}) }));
 };
 
 // ---------------------------------------------------------------- soalan

@@ -1,18 +1,18 @@
 # Storyboard – Episod lk1_s03_p2: Latihan Kertas 1 · Set 03 · Episod 2 · Soalan 9–16
 
-> Fail: `output/LK1_Set03_Episod2_Soalan_09-16.mp4` · Tempoh sebenar: **6:39** (399.0 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/LK1_Set03_Episod2_Soalan_09-16.mp4` · Tempoh sebenar: **6:39** (399.3 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
-## Adegan 1 – Hook – soalan mencabar
+## Adegan 1 – Hook – SPM kena repeat? + soalan perangkap
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:00 – 0:08 (8.4 s) |
-| Narasi | Seratus ahli majlis. Boleh cari nombor yang hilang? Jom kita ulang kaji! Lapan soalan, kira markah anda. |
-| Visual | Frame pertama lengkap: soalan paling mencabar episod ini, doodle bergoyang, kemudian lencana SET | EPISOD dan cop "JOM KITA ULANG KAJI!". |
+| Masa | 0:00 – 0:08 (8.7 s) |
+| Narasi | SPM Sejarah Kertas 1 kena repeat? Parti Komunis Malaya, ditubuhkan di Kuala Lumpur, atau Kuala Pilah? Jom kita ulang kaji! |
+| Visual | Frame pertama lengkap: "SPM SEJARAH KERTAS 1 KENA REPEAT?" + skrol, mahkota, kapal, keris; bertukar kepada soalan perangkap episod; cop "JOM KITA ULANG KAJI!". |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | CARI NOMBORYANG HILANG! · JAWAPAN DALAM SOALAN 16 · SET 3 | EPISOD 2 · SOALAN 9–16 |
+| Teks & kata kunci di skrin | SPM SEJARAH KERTAS 1 KENA REPEAT? · PKM DITUBUHKANDI MANA? · JAWAPAN DALAM SOALAN 12 · SET 3 | EPISOD 2 · SOALAN 9–16 |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Tiada (adegan pembuka). |
 | Kesan bunyi | sting jenama (pembuka), ding penekanan, pop lembut, cop/stamp |
@@ -64,7 +64,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:55 – 1:23 (28.3 s) |
+| Masa | 0:55 – 1:24 (28.3 s) |
 | Narasi | Jawapannya C! British berunding secara tertutup dengan UMNO, dan mengetepikan PKMM. Mereka tidak puas hati, lalu membentuk Pusat Tenaga Rakyat, iaitu PUTERA. D terbalik! PKMM diketepikan, bukan dilantik. A salah kerana Raja-raja Melayu menentang Malayan Union, dan B salah kerana UMNO tidak diharamkan. Tip: PKMM diketepikan, lalu golongan radikal membentuk PUTERA. |
 | Visual | Huruf jawapan gergasi C atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan D; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -78,7 +78,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:23 – 1:40 (16.8 s) |
+| Masa | 1:24 – 1:40 (16.8 s) |
 | Narasi | Soalan sebelas. Di bawah Persekutuan Tanah Melayu 1948, berapa lama perlu bermastautin untuk memohon kewarganegaraan melalui pendaftaran? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -106,7 +106,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:11 – 2:24 (13.7 s) |
+| Masa | 2:11 – 2:25 (13.7 s) |
 | Narasi | Soalan dua belas. Parti Komunis Malaya ditubuhkan pada tiga puluh April 1930 di mana? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -120,7 +120,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:24 – 2:47 (22.3 s) |
+| Masa | 2:25 – 2:47 (22.3 s) |
 | Narasi | Jawapannya D! Kuala Pilah, Negeri Sembilan. Ramai akan terfikir bandar besar seperti Kuala Lumpur. Tapi buku teks jelas menyebut Kuala Pilah. PKM bergerak melalui kesatuan sekerja, pertubuhan, akhbar dan sekolah Cina. Tip: PKM ada huruf P dan K. Pilah, Kuala! |
 | Visual | Huruf jawapan gergasi D atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -148,7 +148,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:03 – 3:17 (14.4 s) |
+| Masa | 3:03 – 3:18 (14.4 s) |
 | Narasi | Soalan tiga belas. Kempen Bulan Rakyat Melawan Penjahat menarik lebih empat ratus ribu sukarelawan berbilang kaum. Apakah kesannya? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -162,7 +162,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:17 – 3:44 (26.7 s) |
+| Masa | 3:18 – 3:44 (26.7 s) |
 | Narasi | Jawapannya B! Hubungan antara kaum semakin erat. Klunya ada dalam soalan. Sukarelawan berbilang kaum! Mereka bekerjasama menentang komunis. Darurat tidak tamat serta-merta, ia berakhir pada 1960. Rundingan Baling pula gagal, dan komunis tidak diiktiraf. Tip: gariskan kata kunci dalam petikan. Jawapan selalunya tersembunyi di situ. |
 | Visual | Huruf jawapan gergasi B atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan D; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -246,7 +246,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:21 – 5:44 (23.9 s) |
+| Masa | 5:21 – 5:45 (23.9 s) |
 | Narasi | Jawapannya B! Sebelas orang. Tak ingat? Kira sahaja! Lima puluh dua tambah tiga puluh lima tambah dua, jadi lapan puluh sembilan. Seratus tolak lapan puluh sembilan, sebelas. Ramai akan pilih sembilan, sebab teringat sembilan negeri beraja. Tapi jumlahnya tak cukup seratus! Tip: kalau jadual beri jumlah, terus tolak. Markah percuma! |
 | Visual | Huruf jawapan gergasi B atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -260,7 +260,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:44 – 6:02 (17.2 s) |
+| Masa | 5:45 – 6:02 (17.2 s) |
 | Narasi | Itu dia lapan soalan! Semak jawapan, dan kira markah anda. Lapan markah, lagenda sejarah! Enam atau tujuh, hebat! Kurang daripada itu, simpan video ni dan cuba lagi. Komen markah anda, dan soalan mana yang paling susah! |
 | Visual | Lapan kad jawapan pop, tangga gelaran markah, cop ajakan komen. |
 | Ilustrasi doodle | Doodle, cop, kad. |

@@ -27,14 +27,15 @@ Sebelum tengok jawapan, komen A, B, C atau D untuk Soalan 8 👇
 - Thumbnail: `output/covers/LK1_Set03_Episod2_Soalan_09-16_cover.jpg`
 
 ```
-52 + 35 + ? + 2 = 100. Boleh cari nombor yang hilang? 🧮
+SPM Sejarah Kertas 1 kena repeat?
+PKM ditubuhkan di Kuala Lumpur atau Kuala Pilah? 🤔
 
 📝 Set Latihan Titik Sejarah · Set 03 · Episod 2 (Soalan 9–16)
 8 soalan: PUTERA, PKM, Darurat, Sistem Ahli, Perikatan & pilihan raya 1955.
 
-Berapa jawapan anda? Komen nombor yang hilang 👇
+Komen jawapan anda dulu, kemudian semak di Soalan 12 👇
 
-📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
+📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
@@ -45,14 +46,15 @@ Berapa jawapan anda? Komen nombor yang hilang 👇
 - Thumbnail: `output/covers/LK1_Set03_Episod3_Soalan_17-24_cover.jpg`
 
 ```
-Siapa orang nombor DUA dalam Persekutuan? Perdana Menteri ke? 🤔
+SPM Sejarah Kertas 1 kena repeat?
+Union Jack diturunkan di Stadium Merdeka. BETUL atau SALAH? 🤨
 
 📝 Set Latihan Titik Sejarah · Set 03 · Episod 3 (Soalan 17–24)
 8 soalan: Suruhanjaya Reid, 31 Ogos 1957, PBB, Perlembagaan & Raja Berperlembagaan.
 
-Teka dahulu, kemudian semak di Soalan 24. Komen jawapan anda 👇
+Komen BETUL atau SALAH dulu, kemudian semak di Soalan 19 👇
 
-📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
+📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
@@ -63,14 +65,15 @@ Teka dahulu, kemudian semak di Soalan 24. Komen jawapan anda 👇
 - Thumbnail: `output/covers/LK1_Set03_Episod4_Soalan_25-32_cover.jpg`
 
 ```
-MAGERAN dipengerusikan oleh Tunku Abdul Rahman. BETUL atau SALAH? 🤨
+SPM Sejarah Kertas 1 kena repeat?
+FELDA atau FELCRA: yang mana pulihkan tanah terbiar? 🌾
 
 📝 Set Latihan Titik Sejarah · Set 03 · Episod 4 (Soalan 25–32)
 8 soalan: umur mengundi, FELCRA, pembentukan Malaysia, Sri Aman & 13 Mei 1969.
 
-Komen BETUL atau SALAH sebelum tengok Soalan 32 👇
+Komen FELDA atau FELCRA dulu, kemudian semak di Soalan 27 👇
 
-📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
+📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
@@ -81,14 +84,15 @@ Komen BETUL atau SALAH sebelum tengok Soalan 32 👇
 - Thumbnail: `output/covers/LK1_Set03_Episod5_Soalan_33-40_cover.jpg`
 
 ```
-1970: 49.3% rakyat miskin. Tahun 1990 tinggal berapa? 📉
+SPM Sejarah Kertas 1 kena repeat?
+Kadar kemiskinan 1970: 49.3%. Tahun 1990 tinggal berapa? 📉
 
 📝 Set Latihan Titik Sejarah · Set 03 · Episod 5 (Soalan 33–40)
 8 soalan terakhir Set 03: kebudayaan, DEB & DPN, dasar luar, ASEAN, NAM & Deklarasi Langkawi.
 
-Dah habis Set 03? Komen jumlah markah anda /8 👇
+Komen jawapan anda dulu, kemudian semak di Soalan 36 👇
 
-📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
+📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
@@ -99,14 +103,15 @@ Dah habis Set 03? Komen jumlah markah anda /8 👇
 - Thumbnail: `output/covers/LK1_Set04_Episod1_Soalan_01-08_cover.jpg`
 
 ```
-Cerita Tekukur 1920: dongeng kanak-kanak atau mesej rahsia? 🐦
+SPM Sejarah Kertas 1 kena repeat?
+Rakyat Srivijaya minum AIR SUMPAH! Ini ciri raja atau rakyat? 😳
 
 📝 Set Latihan Titik Sejarah · Set 04 · Episod 1 (Soalan 1–8)
 SET 04 bermula! 8 soalan: Srivijaya, waadat, nasionalisme, KMM & Bintang Tiga.
 
-Komen DONGENG atau RAHSIA 👇
+Komen RAJA atau RAKYAT dulu, kemudian semak di Soalan 1 👇
 
-📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
+📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
@@ -117,14 +122,15 @@ Komen DONGENG atau RAHSIA 👇
 - Thumbnail: `output/covers/LK1_Set04_Episod2_Soalan_09-16_cover.jpg`
 
 ```
+SPM Sejarah Kertas 1 kena repeat?
 Sarawak diserahkan 1 Julai 1946. SABAH pula bila? 🗓️
 
 📝 Set Latihan Titik Sejarah · Set 04 · Episod 2 (Soalan 9–16)
 8 soalan: BMA, hartal 1947, kad pengenalan, Darurat, Penyata Razak & pilihan raya Sarawak.
 
-Komen tarikhnya tanpa semak buku 👇
+Komen tarikhnya dulu, kemudian semak di Soalan 10 👇
 
-📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
+📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
@@ -135,14 +141,15 @@ Komen tarikhnya tanpa semak buku 👇
 - Thumbnail: `output/covers/LK1_Set04_Episod3_Soalan_17-24_cover.jpg`
 
 ```
+SPM Sejarah Kertas 1 kena repeat?
 Dasar Ekonomi Baru dibuat pada awal merdeka. BETUL atau SALAH? 🤔
 
 📝 Set Latihan Titik Sejarah · Set 04 · Episod 3 (Soalan 17–24)
 8 soalan: Banda Hilir, Perjanjian 1957, FELDA, Jean Bodin, patriotisme & Common Law.
 
-Tahun baharu, markah baharu! Komen markah anda /8 👇
+Komen BETUL atau SALAH dulu, kemudian semak di Soalan 19 👇
 
-📚 Nak lagi banyak latihan? 300 PDF set Kertas 1 + Kertas 2 (Tingkatan 4, Tingkatan 5 & gabungan T4+T5) – RM7.95 untuk SEMUA. PM di TikTok!
+📚 300 PDF latihan Kertas 1 + 2 · RM7.95 semua · PM di TikTok
 
 #TitikSejarah #SejarahSPM #SPM2026 #SejarahTingkatan4 #SejarahTingkatan5
 ```
