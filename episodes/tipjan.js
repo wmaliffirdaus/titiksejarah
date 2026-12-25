@@ -38,8 +38,8 @@ export function trap({ n, of = 5, q, l, r, ans, ask, tell, note, dd, i = 0 }) {
       S.card(`<div class="t-h3" style="font-size:64px;line-height:1.22;text-align:center">${q}</div>`, { tear: true, anim: 'slideU', x: 50, y: 420, w: 980, at: 0, d: 0 });
       cards.forEach(([t, s], k) => {
         const x = 50 + k * 510;
-        S.card(`<div class="t-big" style="font-size:${Math.min(116, Math.floor(700 / t.length))}px;text-align:center;line-height:1.1;white-space:nowrap">${t}</div><div class="t-label" style="font-size:38px;text-align:center">${s}</div>`, { color: k ? '' : 'gold', notape: true, pad: '34px 10px', anim: 'pop', x, y: 750, w: 470, at: 0, d: 0.7 + k * 0.35, rot: k ? 2 : -2 });
-        S.add(k === ans ? D.check() : D.cross(), { anim: 'stamp', x: x + 165, y: 905, w: 140, at: 1, d: k === ans ? 0 : 0.35, sfx: k === ans ? 'ding' : 'swish', z: 5 });
+        S.card(`<div class="t-big" style="font-size:${Math.min(116, Math.floor(600 / t.length))}px;text-align:center;line-height:1.1;white-space:nowrap">${t}</div><div class="t-label" style="font-size:38px;text-align:center">${s}</div>`, { color: k ? '' : 'gold', notape: true, pad: '34px 10px', anim: 'pop', x, y: 750, w: 470, at: 0, d: 0.7 + k * 0.35, rot: k ? 2 : -2 });
+        S.add(k === ans ? D.check() : D.cross(), { anim: 'stamp', x: x + 335, y: 655, w: 120, at: 1, d: k === ans ? 0 : 0.35, sfx: k === ans ? 'ding' : 'swish', z: 5 });
       });
       S.add(D.vs(), { anim: 'pop', x: 465, y: 775, w: 150, at: 0, d: 1.2, z: 3, sfx: false, out: { at: 1, d: -0.1 } });
       S.card(`<div class="t-h3" style="font-size:52px;text-align:center;line-height:1.22">${note}</div>`, { color: 'gold', anim: 'slideU', x: 70, y: 1080, w: 940, at: 1, d: 0.9 });
