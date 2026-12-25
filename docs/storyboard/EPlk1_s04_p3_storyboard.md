@@ -1,18 +1,18 @@
 # Storyboard – Episod lk1_s04_p3: Latihan Kertas 1 · Set 04 · Episod 3 · Soalan 17–24
 
-> Fail: `output/LK1_Set04_Episod3_Soalan_17-24.mp4` · Tempoh sebenar: **7:01** (421.1 s) · 1080×1920, 9:16, 30 fps
+> Fail: `output/LK1_Set04_Episod3_Soalan_17-24.mp4` · Tempoh sebenar: **7:03** (423.1 s) · 1080×1920, 9:16, 30 fps
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
-## Adegan 1 – Hook – soalan mencabar
+## Adegan 1 – Hook – SPM kena repeat? + soalan perangkap
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:00 – 0:08 (8.3 s) |
-| Narasi | Dasar Ekonomi Baru, dibuat pada awal merdeka. Betul ke salah? Jom kita ulang kaji! Lapan soalan, kira markah anda. |
-| Visual | Frame pertama lengkap: soalan paling mencabar episod ini, doodle bergoyang, kemudian lencana SET | EPISOD dan cop "JOM KITA ULANG KAJI!". |
+| Masa | 0:00 – 0:08 (8.5 s) |
+| Narasi | SPM Sejarah Kertas 1 kena repeat? Dasar Ekonomi Baru, dibuat pada awal merdeka. Betul ke salah? Jom kita ulang kaji! |
+| Visual | Frame pertama lengkap: "SPM SEJARAH KERTAS 1 KENA REPEAT?" + skrol, mahkota, kapal, keris; bertukar kepada soalan perangkap episod; cop "JOM KITA ULANG KAJI!". |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | DASAR EKONOMI BARUAWAL MERDEKA? · JAWAPAN DALAM SOALAN 19 · SET 4 | EPISOD 3 · SOALAN 17–24 |
+| Teks & kata kunci di skrin | SPM SEJARAH KERTAS 1 KENA REPEAT? · DASAR EKONOMI BARUAWAL MERDEKA? · JAWAPAN DALAM SOALAN 19 · SET 4 | EPISOD 3 · SOALAN 17–24 |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Tiada (adegan pembuka). |
 | Kesan bunyi | sting jenama (pembuka), ding penekanan, pop lembut, cop/stamp |
@@ -22,7 +22,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:08 – 0:26 (18.6 s) |
+| Masa | 0:08 – 0:27 (18.6 s) |
 | Narasi | Soalan tujuh belas. Pada dua puluh Februari 1956, seratus ribu orang berhimpun di Padang Banda Hilir, Melaka. Apakah yang diumumkan oleh Tunku? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -36,7 +36,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:26 – 1:00 (34.1 s) |
+| Masa | 0:27 – 1:01 (34.1 s) |
 | Narasi | Jawapannya A! Negara akan merdeka pada tiga puluh satu Ogos 1957. Bayangkan, seratus ribu orang melaungkan Merdeka bersama-sama! Pilihan raya umum sudah berlalu pada 1955. Malayan Union bubar pada 1948. Malaysia pula hanya dicadangkan pada 1961. Tip: semak tahun setiap pilihan. Yang tak kena masa, terus buang. |
 | Visual | Huruf jawapan gergasi A atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan C; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -50,7 +50,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:00 – 1:16 (15.4 s) |
+| Masa | 1:01 – 1:16 (15.4 s) |
 | Narasi | Soalan lapan belas. Yang manakah terkandung dalam Perjanjian Persekutuan Tanah Melayu, lima Ogos 1957? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -120,7 +120,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:40 – 3:00 (20.9 s) |
+| Masa | 2:40 – 3:01 (20.9 s) |
 | Narasi | Jawapannya B! Berdiri tegak ketika lagu Negaraku dimainkan. Lambang negara ialah identiti dan simbol perpaduan kita. Ubah lirik, guna Jata Negara untuk iklan, dan biarkan bendera koyak, semuanya tidak hormat. Tip: ini soalan markah percuma. Jangan fikir terlalu rumit! |
 | Visual | Huruf jawapan gergasi B atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -134,11 +134,11 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:00 – 3:17 (16.2 s) |
-| Narasi | Separuh jalan! Dapat berapa markah setakat ni? Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM7.95! Okay, sambung! Soalan seterusnya. |
+| Masa | 3:01 – 3:19 (18.5 s) |
+| Narasi | Separuh jalan! Dapat berapa markah setakat ni? Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM17.45! Okay, sambung! Soalan seterusnya. |
 | Visual | Papan markah ?/4, kemudian produk doodle + "300 PDF" + lencana harga. |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | SEPARUH JALAN! · MARKAH ANDA ?/4 · 300 PDF · KERTAS 1 + KERTAS 2 · RM7.95 |
+| Teks & kata kunci di skrin | SEPARUH JALAN! · MARKAH ANDA ?/4 · 300 PDF · KERTAS 1 + KERTAS 2 · RM17.45 |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Sapuan pen penanda kuning dari kiri ke kanan (marker wipe). |
 | Kesan bunyi | whoosh, pop lembut, ding penekanan, cop/stamp, swish ringan |
@@ -148,7 +148,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:17 – 3:29 (12.5 s) |
+| Masa | 3:19 – 3:32 (12.5 s) |
 | Narasi | Soalan dua puluh satu. Kedaulatan ialah kuasa tertinggi yang kekal dan tidak terbatas. Siapakah tokoh ini? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -162,7 +162,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:29 – 3:52 (23.3 s) |
+| Masa | 3:32 – 3:55 (23.3 s) |
 | Narasi | Jawapannya A! Jean Bodin, ahli falsafah politik Perancis. Kata kuncinya, kekal dan tidak terbatas. Aristotle terbalik, kerajaan terikat oleh undang-undang. Ibnu Khaldun pula tentang semangat kekitaan. Tun Salleh Abas juga bukan. Tip: Bodin, tidak terbatas. Aristotle, terikat undang-undang. |
 | Visual | Huruf jawapan gergasi A atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan B; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -176,7 +176,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:52 – 4:04 (11.9 s) |
+| Masa | 3:55 – 4:07 (11.9 s) |
 | Narasi | Soalan dua puluh dua. Yang manakah peranan pemerintah untuk memupuk patriotisme? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -190,7 +190,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:04 – 4:26 (21.8 s) |
+| Masa | 4:07 – 4:29 (21.8 s) |
 | Narasi | Jawapannya C! Dua, tiga dan empat. Baca nombor satu betul-betul. Menghadkan kempen? Sepatutnya memperbanyakkan! Yang betul, sambutan Hari Kebangsaan, Sejarah jadi mata pelajaran teras, dan nama tokoh diabadikan pada jalan. Tip: awas kata kerja negatif seperti menghadkan, menghalang, dan mengurangkan. |
 | Visual | Huruf jawapan gergasi C atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -204,7 +204,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:26 – 4:39 (12.8 s) |
+| Masa | 4:29 – 4:41 (12.8 s) |
 | Narasi | Soalan dua puluh tiga. Common Law of England mula digunakan di Sarawak melalui undang-undang apa? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -218,7 +218,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:39 – 5:06 (26.6 s) |
+| Masa | 4:41 – 5:08 (26.6 s) |
 | Narasi | Jawapannya D! The Sarawak Application of Laws Ordinance 1949. Nampak susah? Jawapannya ada nama Sarawak, sama seperti dalam soalan! C untuk Sabah, dua tahun kemudian. Charter of Justice pula di Negeri-negeri Selat. B tentang kuasa membuat undang-undang. Tip: Sarawak empat sembilan, Sabah lima satu. |
 | Visual | Huruf jawapan gergasi D atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan C; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -232,7 +232,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:06 – 5:28 (22.2 s) |
+| Masa | 5:08 – 5:30 (22.2 s) |
 | Narasi | Soalan dua puluh empat. Susun mengikut kronologi. Perjanjian Persekutuan Tanah Melayu 1948. Mesyuarat pertama Majlis Negeri Perak. Perlembagaan Persekutuan Tanah Melayu berkuat kuasa. Dan Perlembagaan Sarawak. |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -246,7 +246,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:28 – 6:08 (39.9 s) |
+| Masa | 5:30 – 6:10 (39.9 s) |
 | Narasi | Jawapannya B! Q, P, S, R. Paling awal, Majlis Negeri Perak, tahun 1877. Kemudian Perjanjian Persekutuan Tanah Melayu, 1948. Perlembagaan Sarawak, Ogos 1956. Dan akhir sekali, Perlembagaan Persekutuan, tiga puluh satu Ogos 1957. A, C dan D ada peristiwa yang tersalah tempat. Tip: cari yang paling awal dan paling akhir dahulu. Terus boleh buang dua pilihan! |
 | Visual | Huruf jawapan gergasi B atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -260,7 +260,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:08 – 6:25 (17.2 s) |
+| Masa | 6:10 – 6:27 (17.2 s) |
 | Narasi | Itu dia lapan soalan! Semak jawapan, dan kira markah anda. Lapan markah, lagenda sejarah! Enam atau tujuh, hebat! Kurang daripada itu, simpan video ni dan cuba lagi. Komen markah anda, dan soalan mana yang paling susah! |
 | Visual | Lapan kad jawapan pop, tangga gelaran markah, cop ajakan komen. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -274,7 +274,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:25 – 6:31 (5.9 s) |
+| Masa | 6:27 – 6:33 (5.9 s) |
 | Narasi | Banyak lagi set latihan akan datang. Follow Titik Sejarah supaya tak terlepas! |
 | Visual | Maskot rasmi dan kad episod seterusnya. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -288,7 +288,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:31 – 6:48 (17.3 s) |
+| Masa | 6:33 – 6:51 (17.3 s) |
 | Narasi | Nak latihan lebih banyak sebelum SPM? Pakej Titik Sejarah ada 300 fail PDF: set Kertas 1 dan Kertas 2. Untuk Tingkatan 4, Tingkatan 5, dan gabungan Tingkatan 4 dan 5. |
 | Visual | Produk doodle Kertas 1 + Kertas 2, cop 300, tiga kad tingkatan. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -302,11 +302,11 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:48 – 6:56 (7.8 s) |
-| Narasi | Semua sekali hanya RM7.95! Berminat? PM kami di TikTok sekarang! |
+| Masa | 6:51 – 6:58 (7.4 s) |
+| Narasi | Semua sekali hanya RM17.45! Berminat? PM kami di TikTok sekarang! |
 | Visual | Lencana harga besar berdenyut; kad "NAK BELI? PM DI TIKTOK"; maskot. |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | 300 PDF · SEMUA SEKALI RM7.95 · NAK BELI? PM DI TIKTOK |
+| Teks & kata kunci di skrin | 300 PDF · SEMUA SEKALI RM17.45 · NAK BELI? PM DI TIKTOK |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Zoom masuk lembut dengan fade. |
 | Kesan bunyi | whoosh, pop lembut, ding penekanan |
@@ -316,7 +316,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:56 – 7:01 (4.6 s) |
+| Masa | 6:58 – 7:03 (4.6 s) |
 | Narasi | — (tiada narasi) |
 | Visual | Gambar profil rasmi Titik Sejarah (imej asal, tidak diubah) di tengah skrin, latar sinar kuning. |
 | Ilustrasi doodle | — |
