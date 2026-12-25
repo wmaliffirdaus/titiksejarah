@@ -4,15 +4,15 @@
 
 **Muzik latar (keseluruhan episod):** Muzik pendidikan asli (marimba lembut + pad), dikecilkan (ducking) secara automatik semasa narasi.
 
-## Adegan 1 – Hook – soalan mencabar
+## Adegan 1 – Hook – SPM kena repeat? + soalan perangkap
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:00 – 0:12 (12.6 s) |
-| Narasi | Tahun 1970, hampir separuh rakyat miskin. Tahun 1990, berapa? Jom kita ulang kaji! Lapan soalan, kira markah anda. |
-| Visual | Frame pertama lengkap: soalan paling mencabar episod ini, doodle bergoyang, kemudian lencana SET | EPISOD dan cop "JOM KITA ULANG KAJI!". |
+| Masa | 0:00 – 0:10 (10.8 s) |
+| Narasi | SPM Sejarah Kertas 1 kena repeat? Kadar kemiskinan tahun 1990, tinggal berapa? Jom kita ulang kaji! |
+| Visual | Frame pertama lengkap: "SPM SEJARAH KERTAS 1 KENA REPEAT?" + skrol, mahkota, kapal, keris; bertukar kepada soalan perangkap episod; cop "JOM KITA ULANG KAJI!". |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | KADAR KEMISKINANTAHUN 1990? · JAWAPAN DALAM SOALAN 36 · SET 3 | EPISOD 5 · SOALAN 33–40 |
+| Teks & kata kunci di skrin | SPM SEJARAH KERTAS 1 KENA REPEAT? · KADAR KEMISKINANTAHUN 1990? · JAWAPAN DALAM SOALAN 36 · SET 3 | EPISOD 5 · SOALAN 33–40 |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Tiada (adegan pembuka). |
 | Kesan bunyi | sting jenama (pembuka), ding penekanan, pop lembut, cop/stamp |
@@ -22,7 +22,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:12 – 0:23 (11.0 s) |
+| Masa | 0:10 – 0:21 (11.0 s) |
 | Narasi | Soalan tiga puluh tiga. Yang manakah prinsip Dasar Kebudayaan Kebangsaan? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -36,7 +36,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:23 – 0:45 (22.3 s) |
+| Masa | 0:21 – 0:44 (22.3 s) |
 | Narasi | Jawapannya A! Satu, tiga dan empat. Nombor dua terus salah. Dasar kebudayaan kita tidak berteraskan budaya Barat. Tiga prinsipnya, budaya rantau Melayu sebagai tunjang, budaya lain yang sesuai diterima, dan Islam sebagai unsur penting. Tip: jumpa satu yang pelik, buang. Terus dapat jawapan! |
 | Visual | Huruf jawapan gergasi A atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -50,7 +50,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 0:45 – 1:00 (14.6 s) |
+| Masa | 0:44 – 0:58 (14.6 s) |
 | Narasi | Soalan tiga puluh empat. Bagaimanakah anda boleh menyokong dasar Satu Murid Satu Sukan, dan Rancangan Integrasi Murid untuk Perpaduan? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -64,7 +64,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:00 – 1:23 (22.6 s) |
+| Masa | 0:58 – 1:21 (22.6 s) |
 | Narasi | Jawapannya C! Bersukan bersama rakan pelbagai kaum. Kuncinya perkataan integrasi dan perpaduan. Main sama-sama, barulah rapat. A hanya kaum sendiri, B mengelak, dan D pentingkan diri. Semuanya tidak memupuk perpaduan. Tip: elakkan pilihan yang ada perkataan sahaja. Selalunya terlalu sempit. |
 | Visual | Huruf jawapan gergasi C atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -78,7 +78,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:23 – 1:34 (11.6 s) |
+| Masa | 1:21 – 1:32 (11.6 s) |
 | Narasi | Soalan tiga puluh lima. Yang manakah strategi sosial Dasar Pembangunan Nasional? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -92,7 +92,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:34 – 1:58 (23.4 s) |
+| Masa | 1:32 – 1:56 (23.4 s) |
 | Narasi | Jawapannya B! Satu dan tiga. Bantuan pendidikan untuk golongan miskin, dan mewujudkan masyarakat perdagangan bumiputera. Kedua-duanya tentang manusia. Penanaman semula ialah strategi ekonomi. Teknologi hijau pula strategi alam sekitar. Tip: sosial tentang orang. Ekonomi tentang hasil. Alam sekitar tentang bumi. |
 | Visual | Huruf jawapan gergasi B atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -106,7 +106,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 1:58 – 2:19 (21.0 s) |
+| Masa | 1:56 – 2:17 (21.0 s) |
 | Narasi | Soalan tiga puluh enam. Kadar kemiskinan negara kita pada 1970 ialah empat puluh sembilan perpuluhan tiga peratus. Pada tahun 1990, berapakah kadarnya? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -120,7 +120,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:19 – 2:40 (21.6 s) |
+| Masa | 2:17 – 2:38 (21.6 s) |
 | Narasi | Jawapannya D! Tujuh belas perpuluhan satu peratus. Daripada hampir separuh, turun kepada tujuh belas peratus dalam masa dua puluh tahun. Itulah pencapaian Dasar Ekonomi Baru. A, B dan C angka yang terlalu tinggi. Tip: ingat tiga angka. Empat puluh sembilan, tujuh belas, tujuh. |
 | Visual | Huruf jawapan gergasi D atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan C; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -134,11 +134,11 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:40 – 2:56 (16.2 s) |
-| Narasi | Separuh jalan! Dapat berapa markah setakat ni? Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM7.95! Okay, sambung! Soalan seterusnya. |
+| Masa | 2:38 – 2:57 (18.5 s) |
+| Narasi | Separuh jalan! Dapat berapa markah setakat ni? Nak lebih banyak latihan? Kami ada 300 PDF Kertas 1 dan Kertas 2, hanya RM17.45! Okay, sambung! Soalan seterusnya. |
 | Visual | Papan markah ?/4, kemudian produk doodle + "300 PDF" + lencana harga. |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | SEPARUH JALAN! · MARKAH ANDA ?/4 · 300 PDF · KERTAS 1 + KERTAS 2 · RM7.95 |
+| Teks & kata kunci di skrin | SEPARUH JALAN! · MARKAH ANDA ?/4 · 300 PDF · KERTAS 1 + KERTAS 2 · RM17.45 |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Sapuan pen penanda kuning dari kiri ke kanan (marker wipe). |
 | Kesan bunyi | whoosh, pop lembut, ding penekanan, cop/stamp, swish ringan |
@@ -148,7 +148,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 2:56 – 3:08 (12.1 s) |
+| Masa | 2:57 – 3:09 (12.1 s) |
 | Narasi | Soalan tiga puluh tujuh. Pilih pasangan yang betul antara cabaran dasar luar dengan tindakan Malaysia. |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -162,7 +162,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 3:08 – 3:39 (30.5 s) |
+| Masa | 3:09 – 3:39 (30.5 s) |
 | Narasi | Jawapannya C! Politik antarabangsa, Tun Abdul Razak melawat China pada tahun 1974. A dan B ditukar silang. PETRONAS untuk ekonomi, manakala FPDA, Perjanjian Pertahanan Lima Negara, untuk pertahanan. AMDA pun perjanjian pertahanan, jadi D salah kumpulan. Tip: singkatan yang ada huruf D, seperti FPDA dan AMDA, D untuk Defence. Pertahanan! |
 | Visual | Huruf jawapan gergasi C atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan A; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -204,7 +204,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:21 – 4:39 (18.2 s) |
+| Masa | 4:21 – 4:40 (18.2 s) |
 | Narasi | Soalan tiga puluh sembilan. Malaysia menjadi tuan rumah Sidang Kemuncak ketiga belas pada tahun 2003, dan pengerusi sehingga 2006. Apakah pertubuhan ini? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -218,7 +218,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 4:39 – 5:06 (27.3 s) |
+| Masa | 4:40 – 5:07 (27.3 s) |
 | Narasi | Jawapannya D! Pergerakan Negara-negara Tanpa Pihak, atau NAM. Klunya, sidang ketiga belas, tahun 2003, dan pengerusi hingga 2006. Pertubuhan Kerjasama Islam memerangkap kerana ada isu Palestin. Tapi angka tiga belas milik NAM. ASEAN dan Komanwel pun bukan. Tip: sidang ketiga belas, tahun dua ribu tiga. Dua-dua ada angka tiga! |
 | Visual | Huruf jawapan gergasi D atas sinar kuning; "+1 MARKAH"; pangkah satu demi satu; cop PERANGKAP pada pilihan B; kad KENAPA dan TIP. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -232,7 +232,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 5:06 – 5:24 (17.4 s) |
+| Masa | 5:07 – 5:24 (17.4 s) |
 | Narasi | Soalan terakhir, soalan empat puluh! Deklarasi Langkawi 1989 menangani pencemaran dan kesan rumah hijau. Apakah tindakan anda yang selaras? |
 | Visual | Kad soalan, papan kemajuan 8 bulatan, bintang aras, bar masa yang menyusut, jam undur 5–1 dan butang "PILIH A B C D". |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -274,7 +274,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:02 – 6:08 (6.5 s) |
+| Masa | 6:02 – 6:09 (6.5 s) |
 | Narasi | Set 3 dah habis! Lepas ni, Set 4 pula. Follow supaya tak terlepas! |
 | Visual | Maskot rasmi dan kad episod seterusnya. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -288,7 +288,7 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:08 – 6:26 (17.3 s) |
+| Masa | 6:09 – 6:26 (17.3 s) |
 | Narasi | Nak latihan lebih banyak sebelum SPM? Pakej Titik Sejarah ada 300 fail PDF: set Kertas 1 dan Kertas 2. Untuk Tingkatan 4, Tingkatan 5, dan gabungan Tingkatan 4 dan 5. |
 | Visual | Produk doodle Kertas 1 + Kertas 2, cop 300, tiga kad tingkatan. |
 | Ilustrasi doodle | Doodle, cop, kad. |
@@ -302,11 +302,11 @@
 
 | Perkara | Butiran |
 |---|---|
-| Masa | 6:26 – 6:34 (7.8 s) |
-| Narasi | Semua sekali hanya RM7.95! Berminat? PM kami di TikTok sekarang! |
+| Masa | 6:26 – 6:34 (7.4 s) |
+| Narasi | Semua sekali hanya RM17.45! Berminat? PM kami di TikTok sekarang! |
 | Visual | Lencana harga besar berdenyut; kad "NAK BELI? PM DI TIKTOK"; maskot. |
 | Ilustrasi doodle | Doodle, cop, kad. |
-| Teks & kata kunci di skrin | 300 PDF · SEMUA SEKALI RM7.95 · NAK BELI? PM DI TIKTOK |
+| Teks & kata kunci di skrin | 300 PDF · SEMUA SEKALI RM17.45 · NAK BELI? PM DI TIKTOK |
 | Animasi | Elemen muncul mengikut sebutan. |
 | Transisi masuk | Zoom masuk lembut dengan fade. |
 | Kesan bunyi | whoosh, pop lembut, ding penekanan |
