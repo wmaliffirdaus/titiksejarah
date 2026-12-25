@@ -161,3 +161,6 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   SPM 2026 repeat Kertas 1: 13 Jan 2027, 8.15–9.15 am.
   **ALL 8 DONE & SCHEDULED (2026-12-23)** on Zernio, 12:00 UTC daily 25 Dec–1 Jan. Zernio note: a post created with `is_draft` stays a draft even after `scheduled_for` is set — create with `schedule_minutes`, then `posts_update` for the exact time.
   Textbook term for NAM is "Pergerakan Negara-negara Tanpa Pihak" (T5 p.212), not "Berkecuali" as in the PDF.
+  **THUMBNAILS ARE NOW SET AUTOMATICALLY (user request 2026-12-25)** — always attach the cover when scheduling; the user no longer does it by hand. Upload the cover JPG (`media_get_media_presigned_url`, image/jpeg),
+  then `call_tool` → `posts_update_post` with `post_id`, `scheduled_for`, `platforms: [{platform:"tiktok", accountId}]` (required, else 400) and `tiktok_settings: {allowComment: true, videoCoverImageUrl: <publicUrl>}`.
+  Check with `call_tool` → `posts_get_post` (full raw post). Covers can't be changed through Zernio after publishing. All 8 posts 25 Dec–1 Jan have covers set; first live result to check = 25 Dec 8 PM.
