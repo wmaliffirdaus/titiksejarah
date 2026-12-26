@@ -1,6 +1,6 @@
 // Drawing helpers shared by the version-2 chapters (Bab 6 onward). Doodle-notebook look, brand palette + established doodle greys/greens.
 import { NAVY, GOLD, RED, PAPER, NOW, MALAYA, ALL, BORNEO } from './b4lib.js';
-import { nb, mkr, pill, head } from './widelib.js';
+import { nb, mkr, pill, head, road } from './widelib.js';
 export const CREAM = '#F3EBDD', GREY = '#B8BFCC', WOOD = '#B98A5A', GREEN = '#5E7D3A', LN = '#3F5DA8';
 export { NAVY, GOLD, RED, PAPER, NOW, MALAYA, ALL, BORNEO };
 const mk = (x, y, s, size, c = NAVY, a = 'middle') => `<text x="${x}" y="${y}" font-family="Marker" font-size="${size}" fill="${c}" text-anchor="${a}">${s}</text>`;
@@ -8,8 +8,12 @@ const mk = (x, y, s, size, c = NAVY, a = 'middle') => `<text x="${x}" y="${y}" f
 export const body = (t, fs = 44, a = 'left', c = NAVY) => `<div class="t-body" style="font-size:${fs}px;line-height:1.14;text-align:${a};color:${c}">${nb(t)}</div>`;
 export const card = (html, o = {}) => `<div class="card notape ${o.color || ''}" style="padding:${o.pad || '18px 26px'};box-sizing:border-box;${o.h ? `height:${o.h}px;display:flex;flex-direction:column;justify-content:center;` : ''}">${html}</div>`;
 export const bubble = (t, fs = 46) => `<div class="bubble" style="font-size:${fs}px;text-align:center">${t}</div>`;
-export const num = (t, fs = 200, c = RED, a = 'left') => `<div class="t-big" style="font-size:${fs}px;color:${c};white-space:nowrap;line-height:1;text-align:${a}">${t}</div>`;
-export const slab = (t, fs = 150, c = RED) => `<div style="background:${c};border:8px solid ${c === RED ? CREAM : NAVY};outline:5px solid ${NAVY};border-radius:16px;padding:12px 24px;font-family:Marker;font-size:${fs}px;line-height:1.1;color:${c === GOLD ? NAVY : CREAM};text-align:center;white-space:nowrap">${t}</div>`;
+export const num = (t, fs = 200, c = RED, a = 'left') => `<div class="t-big" data-fit="4" style="font-family:Marker;font-size:${fs}px;color:${c};white-space:nowrap;line-height:1;text-align:${a}">${t}</div>`;
+export const slab = (t, fs = 150, c = RED) => `<div style="background:${c};border:8px solid ${c === RED ? CREAM : NAVY};outline:5px solid ${NAVY};border-radius:16px;padding:12px 24px;color:${c === GOLD ? NAVY : CREAM};text-align:center;white-space:nowrap"><div data-fit="70" style="font-family:Marker;font-size:${fs}px;line-height:1.1">${t}</div></div>`;
+// one-line Marker text that shrinks to fit the element width minus `pad`
+export const one = (t, fs, c = NAVY, a = 'left', pad = 0) => `<div data-fit="${pad}" style="font-family:Marker;font-size:${fs}px;line-height:1.1;white-space:nowrap;color:${c};text-align:${a}">${t}</div>`;
+// cream stage so navy hair, songkok and trousers stay visible on a navy page
+export const stage = (S, x, y, w, h, o = {}) => S.add(`<div style="height:${h}px;box-sizing:border-box;background:${CREAM};border:6px solid ${GOLD};border-radius:26px"></div>`, { anim: 'pop', x, y, w, sfx: false, z: 0, ...o });
 export const ground = (S, o = {}) => S.add(`<div style="height:10px;background:${NAVY};border-radius:6px"></div>`, { anim: 'fade', x: 40, y: 858, w: 1840, at: 'start', d: -0.2, sfx: false, ...o });
 // a row of people (or any drawings) sliding in one after another
 export const row = (S, list, o) => list.forEach((p, i) => S.add(p, { anim: 'slideU', x: o.x + i * o.step, y: o.y, w: o.w, at: o.at, d: (o.d || 0) + i * (o.gap ?? 0.12), sfx: i ? false : 'pop', out: o.out, z: o.z }));
@@ -44,6 +48,39 @@ export const flag = (D, c1 = RED, t = '') => `<svg viewBox="0 0 280 260">${D.R.l
 export const sheet = (D, title, n = 6, o = {}) => `<svg viewBox="0 0 420 520">${D.R.rect(14, 14, 392, 492, { fill: o.fill || PAPER, strokeWidth: 6 })}${D.R.rect(14, 14, 392, 84, { fill: o.c || NAVY, strokeWidth: 5 })}${mk(210, 72, title, Math.min(48, Math.floor(610 / title.length)), GOLD)}${Array.from({ length: n }, (_, i) => D.R.line(50, 146 + i * 56, i % 3 === 2 ? 270 : 370, 146 + i * 56, { strokeWidth: 5, stroke: GREY, roughness: 0.8 })).join('')}</svg>`;
 export const mapIcon = (S, D, w = 300) => D.map({ bounds: MALAYA, w, land: S.land }).svg;
 
-// ---------- standard scenes used once per chapter ----------
-// revision strip: one memory picture per subtopic; items [svg, w, html, cue, color?]
+// final score card, shown over the quiz board on TEN_END (line 4 of the last quiz scene)
+export const score = (S, D, at) => {
+  S.add(`<div class="card gold notape" style="padding:30px">${mkr('MARKAH ANDA', 84, NAVY, 'center')}<div style="font-family:Marker;font-size:300px;line-height:1.1;text-align:center;color:${RED}">?/10</div></div>`, { anim: 'pop', x: 110, y: 210, w: 800, at: 4.02, d: 0.1, sfx: 'ding' });
+  S.add(bubble('Tulis di<br><b class="red">KOMEN</b>', 56), { anim: 'pop', x: 960, y: 260, w: 340, at: at(4, 'markah') });
+  S.add(`<div class="card notape">${mkr('Kongsi dengan<br><span class="red">rakan sekelas!</span>', 44, NAVY, 'center')}</div>`, { anim: 'pop', x: 940, y: 540, w: 400, at: at(4, 'kongsikan') });
+};
+// winding road with stops drawn one by one. stops: [x, y, label, text, cue, icon svg, icon width, icon height above the stop, last?]
+export const trail = (S, D, stops, o = {}) => {
+  S.svg(road(D, `M-40 ${stops[0][1] + 60} C 40 ${stops[0][1] + 60} ${stops[0][0] - 80} ${stops[0][1]} ${stops[0][0]} ${stops[0][1]}`), { ...NOW, x: 0, y: 0, w: 1920, sfx: false });
+  stops.forEach(([x, y, yr, t, c, ic, iw, dy], i) => {
+    if (i) { const [a, b] = stops[i - 1]; S.svg(road(D, `M${a} ${b} C ${(a + x) / 2} ${b} ${(a + x) / 2} ${y} ${x} ${y}`), { x: 0, y: 0, w: 1920, at: c, d: -0.35, dur: 0.6, sfx: 'pencil', z: 1 }); }
+    const tw = o.tw || 300, lx = Math.max(20, Math.min(x - tw / 2, 1900 - tw));
+    S.add(`<div style="width:58px;height:58px;border-radius:50%;background:${i === stops.length - 1 ? GOLD : RED};border:7px solid ${NAVY}"></div>`, { anim: 'pop', x: x - 36, y: y - 36, w: 72, at: c, z: 4 });
+    S.add(pill(yr, o.pfs || 46), { anim: 'pop', x: x - 150, y: y + 44, w: 300, at: c, d: 0.05, sfx: false, z: 4 });
+    if (t) S.add(body(t, o.fs || 38, 'center'), { anim: 'fade', x: lx, y: y + 138, w: tw, at: c, d: 0.2, sfx: false, z: 4 });
+    if (ic) S.add(ic, { anim: 'pop', x: Math.min(x - iw / 2, 1880 - iw), y: y - dy, w: iw, at: c, d: 0.15, sfx: false, z: 4 });
+  });
+};
+// "count your marks" card with ten empty circles (line l)
+export const tenIntro = (S, l, at) => {
+  S.add(mkr('Kira markah anda!', 110, GOLD, 'center'), { anim: 'pop', x: 100, y: 130, w: 1720, at: l });
+  for (let i = 0; i < 10; i++) S.add(`<div style="width:134px;height:134px;box-sizing:border-box;border-radius:50%;background:${CREAM};border:8px solid ${GOLD};display:flex;align-items:center;justify-content:center;font-family:Marker;font-size:66px;color:${NAVY}">${i + 1}</div>`, { anim: 'pop', x: 120 + i * 171, y: 360, w: 134, at: at(l, 'sepuluh'), d: i * 0.07, sfx: i % 3 ? false : 'pop' });
+  S.add(mkr('10 soalan kuiz sepanjang video ini', 76, CREAM, 'center'), { anim: 'wipe', x: 100, y: 600, w: 1720, at: at(l, 'kuiz') });
+};
+export const TEN_START = { text: 'Kira markah anda: ada **sepuluh soalan** kuiz sepanjang video ini!', src: ['B6v2', 0, 3] };
+// recap page header "7.1  Title", leaves when the next line starts (last = stays)
+export const recap = (S, k, n, t, last) => S.add(`<div style="display:flex;align-items:center;gap:30px;white-space:nowrap"><span class="pill" style="font-size:56px">${n}</span>${mkr(t, 60)}</div>`, { anim: 'wipe', x: 100, y: 100, w: 1700, at: k, d: k ? 0 : -0.3, out: last ? undefined : { at: k + 1, d: -0.15 }, sfx: false });
+// ten key words: [word, clue, cue]
+export const keywords = (S, L, l, at, title) => {
+  head(S, title || `${L.length} kata kunci <span class="red">wajib ingat</span>`, { at: l, d: l ? 0 : -0.3 });
+  L.forEach(([k, s, w], i) => S.add(`<div class="card notape ${i % 3 ? '' : 'gold'}" style="height:118px;padding:8px 26px;display:flex;align-items:center;justify-content:space-between;white-space:nowrap">${mkr(k, 44)}<span class="t-label red" style="font-size:40px">${s}</span></div>`, { anim: 'pop', x: 80 + (i % 2) * 895, y: 210 + Math.floor(i / 2) * 134, w: 870, at: at(l, w) }));
+};
+// three or four people sitting behind the negotiating table, all in one element
+export const people = (list, w = 180, gap = 0) => `<div style="display:flex;justify-content:center;gap:${gap}px">${list.map((p) => `<div style="width:${w}px;flex:none">${p}</div>`).join('')}</div>`;
+export const O = (k) => ({ at: k, d: -0.15 });
 export { nb, mkr, pill, head };

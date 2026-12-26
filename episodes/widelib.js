@@ -26,7 +26,7 @@ export const shop = (D, name, c = GOLD, goods = 0) => {
 };
 export const shutter = (D) => `<svg viewBox="0 0 276 246">${D.R.rect(4, 4, 268, 238, { fill: '#B8BFCC', strokeWidth: 5 })}${[34, 64, 94, 124, 154, 184, 214].map((y) => D.R.line(8, y, 268, y, { strokeWidth: 3 })).join('')}${D.R.circle(138, 222, 16, { fill: NAVY })}</svg>`;
 // tear-off calendar page
-export const calendar = (D, day, month) => `<svg viewBox="0 0 320 340">${D.R.rect(12, 30, 296, 296, { fill: PAPER, strokeWidth: 6 })}${D.R.rect(12, 30, 296, 74, { fill: RED, strokeWidth: 6 })}${[80, 240].map((x) => D.R.rect(x - 8, 8, 16, 48, { fill: GOLD, strokeWidth: 3 })).join('')}${mk(160, 82, month, 40, { c: CREAM })}${mk(160, 262, day, 160)}</svg>`;
+export const calendar = (D, day, month) => `<svg viewBox="0 0 320 340">${D.R.rect(12, 30, 296, 296, { fill: PAPER, strokeWidth: 6 })}${D.R.rect(12, 30, 296, 74, { fill: RED, strokeWidth: 6 })}${[80, 240].map((x) => D.R.rect(x - 8, 8, 16, 48, { fill: GOLD, strokeWidth: 3 })).join('')}${mk(160, 82, month, 40, { c: CREAM })}${mk(160, String(day).length > 2 ? 244 : 262, day, String(day).length > 2 ? 104 : 160)}</svg>`;
 // one stretch of road between two stops, with a dashed centre line. Absolute 1920x1080 coordinates.
 export const road = (D, d) => `<svg viewBox="0 0 1920 1080"><path d="${d}" fill="none" stroke="${NAVY}" stroke-width="54" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${CREAM}" stroke-width="42" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${GOLD}" stroke-width="7" stroke-linecap="round" stroke-dasharray="26 22" data-nodraw="1" class="fadein"/></svg>`;
 // representative (kept generic, always shown with an ILUSTRASI label)

@@ -7,6 +7,7 @@ const easeOut = (p) => 1 - Math.pow(1 - p, 3);
 const easeInOut = (p) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2);
 const backOut = (p) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(p - 1, 3) + c1 * Math.pow(p - 1, 2); };
 
+let fitCtx = null;
 const DEFAULT_DUR = { fade: 0.45, pop: 0.5, slideL: 0.55, slideR: 0.55, slideU: 0.55, slideD: 0.55, draw: 1.3, wipe: 0.9, wipeD: 0.8, stamp: 0.35, zoom: 0.6, none: 0.01 };
 const DEFAULT_SFX = { draw: 'pencil', pop: 'pop', stamp: 'stamp', wipe: 'scribble', slideL: 'swish', slideR: 'swish', slideU: 'swish', slideD: 'swish' };
 const TR = 0.55; // default scene transition length (s)
@@ -55,6 +56,15 @@ function makeSceneAPI(sc, tl) {
       if (o.align) el.style.textAlign = o.align;
       if (o.style) el.setAttribute('style', el.getAttribute('style') + ';' + o.style);
       (sc.inner || sc.div).appendChild(el);
+      // data-fit="<horizontal padding>": shrink one-line text until its longest line fits the element width
+      if (w != null && html.includes('data-fit')) el.querySelectorAll('[data-fit]').forEach((f) => {
+        const fs = parseFloat(f.style.fontSize), cx = (fitCtx = fitCtx || document.createElement('canvas').getContext('2d'));
+        const tmp = document.createElement('div');
+        cx.font = `${fs}px ${f.style.fontFamily || 'Marker'}`;
+        const wide = Math.max(...f.innerHTML.split(/<br\s*\/?>/).map((x) => { tmp.innerHTML = x; return cx.measureText(tmp.textContent).width; }));
+        const room = Number(f.dataset.w || w) - Number(f.dataset.fit) - 6;
+        if (wide > room) f.style.fontSize = Math.floor((fs * room) / wide) + 'px';
+      });
       const anim = o.anim || 'fade';
       const r = {
         el, anim, t0: cue(o), dur: o.dur ?? DEFAULT_DUR[anim] ?? 0.5,
@@ -408,7 +418,7 @@ export const TS = {
     state.subs = tl.subs;
     state.caps = tl.caps || [];
     state.header = tl.header;
-    await document.fonts.ready;
+    await Promise.all(['Marker', 'Hand', 'Caveat', 'Baloo', 'Typewriter'].map((f) => document.fonts.load(`40px ${f}`)));
     await loadLand();
     const mod = await import(tl.episodeUrl + '?v=' + Date.now());
     const ep = mod.default;

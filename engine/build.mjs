@@ -41,7 +41,7 @@ const SAY = [
   [/Westphalia/g, 'Westfalia'], [/\bOc Eo\b/g, 'Ok Eo'], [/\bMy Son\b/g, 'Mi Son'], [/Bab 1\b/g, 'Bab satu'],
   [/\bM\b/g, 'Masihi'], [/\bSM\b/g, 'Sebelum Masihi'],
 ];
-const plain = (s) => s.replace(/\*\*|~~/g, '');
+const plain = (s) => s.replace(/\*\*|~~/g, '').replace(/(^|\s)\*([^*\s][^*]*)\*/g, '$1$2');
 // Spoken text keeps **keyword** markup (the mbrola engine stresses keywords; other engines strip it).
 const toSay = (s) => { let x = s.replace(/~~/g, ''); for (const [a, b] of SAY) x = x.replace(a, b); return x; };
 
@@ -107,7 +107,7 @@ function captionChunks(text, say, words, start, end) {
     const n = (w.match(/\*\*/g) || []).length;
     if (w.startsWith('**')) k = true;
     if (n % 2 === 1) kw = !kw;
-    return { w: w.replace(/\*\*|~~/g, ''), k: k || (n === 2), t: times[i] };
+    return { w: w.replace(/\*\*|~~/g, '').replace(/^\*|\*(?=[.,!?:;]*$)/g, ''), k: k || (n === 2), t: times[i] };
   });
   const chunks = [];
   let cur = [];
@@ -125,6 +125,38 @@ function captionChunks(text, say, words, start, end) {
   }));
 }
 
+// layout check run in the page on a still: text that leaves its box or the picture area, and text hidden behind another element
+function layoutLint() {
+  const out = [], H = window.innerHeight, W = window.innerWidth, land = W > H, bottom = land ? 888 : 1920;
+  for (const el of document.querySelectorAll('.scene .el')) {
+    const sc = el.closest('.scene');
+    if (sc.style.display === 'none' || !el.offsetWidth || parseFloat(getComputedStyle(el).opacity) < 0.7 || getComputedStyle(el).visibility === 'hidden') continue;
+    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    while (w.nextNode()) {
+      const n = w.currentNode, t = n.textContent.trim(); if (!t || n.parentElement.tagName === 'STYLE') continue;
+      const r = document.createRange(); r.selectNodeContents(n);
+      const svg = n.parentElement.closest('svg');
+      const b = svg ? n.parentElement.getBoundingClientRect() : r.getBoundingClientRect(); if (!b.width) continue;
+      const tag = `"${t.slice(0, 40)}"`;
+      if (b.left < 8 || b.right > W - 8) out.push(`${tag} leaves the screen (x ${Math.round(b.left)}-${Math.round(b.right)})`);
+      if (land && b.bottom > bottom && !sc.querySelector('[src*="titik-sejarah-dp"]') && getComputedStyle(sc).display !== 'none' && !el.closest('.endcard')) out.push(`${tag} reaches the caption area (y ${Math.round(b.bottom)})`);
+      let a = n.parentElement;
+      while (a && a !== el.parentElement && !svg) {
+        const cs = getComputedStyle(a), boxed = (cs.backgroundColor !== 'rgba(0, 0, 0, 0)' && cs.display !== 'inline') || parseFloat(cs.borderTopWidth) > 0;
+        if (boxed) { const c = a.getBoundingClientRect(); if (b.right > c.right + 3 || b.left < c.left - 3 || b.bottom > c.bottom + 6 + b.height * 0.2 || b.top < c.top - 6 - b.height * 0.2) out.push(`${tag} overflows its box`); break; }
+        a = a.parentElement;
+      }
+      if (svg) { const c = svg.getBoundingClientRect(); if (b.right > c.right + 2 || b.left < c.left - 2) out.push(`${tag} overflows its drawing`); }
+      for (const q of [0.12, 0.5, 0.88]) {
+        const hit = document.elementFromPoint(b.left + b.width * q, b.top + b.height * 0.5), top = hit && hit.closest('.el');
+        if (!top || top === el || top.contains(el) || !sc.contains(top) || top.textContent.includes(n.textContent.trim())) continue;
+        const cs = getComputedStyle(hit), svgHit = hit.ownerSVGElement && cs.fill !== 'none';
+        if (svgHit || cs.backgroundColor !== 'rgba(0, 0, 0, 0)' || (hit.childNodes.length && [...hit.childNodes].some((k) => k.nodeType === 3 && k.textContent.trim()))) { out.push(`${tag} is covered by "${(top.textContent || '').trim().slice(0, 30) || 'a drawing'}"`); break; }
+      }
+    }
+  }
+  return [...new Set(out)];
+}
 const srtTime = (t) => { const ms = Math.round(t * 1000); const h = Math.floor(ms / 3600000), m = Math.floor((ms % 3600000) / 60000), s = Math.floor((ms % 60000) / 1000); return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')},${String(ms % 1000).padStart(3, '0')}`; };
 const mmss = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
 
@@ -252,6 +284,7 @@ async function buildEpisode(id, srv, browser) {
     fs.mkdirSync(path.join(BUILD, 'stills'), { recursive: true });
     for (const s of list) {
       await page.evaluate((x) => window.TS.seek(x), s);
+      if (flag('lint')) for (const m of await page.evaluate(layoutLint)) console.log(`  LINT ${mmss(s)} scene ${tl.scenes.findIndex((c) => s < c.end)}: ${m}`);
       const f = path.join(BUILD, 'stills', `ep${id}_${s.toFixed(1).padStart(6, '0')}.jpg`);
       await page.screenshot({ path: f, type: 'jpeg', quality: 85 });
     }
