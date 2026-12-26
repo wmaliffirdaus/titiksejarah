@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**104 of 251 posts scheduled.** script 104/251 · voice 104/251 · video 104/251 · thumbnail 104/251 · caption 104/251 · product cta 104/251 · follow cta 104/251 · checked 104/251 · scheduled 104/251
+**118 of 251 posts scheduled.** script 118/251 · voice 118/251 · video 118/251 · thumbnail 118/251 · caption 118/251 · product cta 118/251 · follow cta 118/251 · checked 118/251 · scheduled 118/251
 
 ## Extras – 1/6 finished
 
@@ -31,7 +31,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_01_uk | 2027-01-21 | Ulang Kaji Bab 1 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B1 | 2027-02-20 | Sejarah Tingkatan 5 Bab 1: Kedaulatan Negara – Video Penuh + 12 Kuiz (KSSM/SPM) | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
-## Weekend practice – 20/32 finished
+## Weekend practice – 22/32 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -55,8 +55,8 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | k5_2_09 | 2027-03-14 | Kertas 2 #9: cara jawab soalan KBAT campuran | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_10 | 2027-03-20 | Kertas 1 #10: Muhibah atau MAPEN? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_2_10 | 2027-03-21 | Kertas 2 #10: cara jawab memulihkan perpaduan selepas 1969 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| k5_1_11 | 2027-03-27 | Kertas 1 #11: KBSR dahulu atau KBSM? |  |  |  |  |  |  |  |  |  |
-| k5_2_11 | 2027-03-28 | Kertas 2 #11: cara jawab Dasar Pendidikan Kebangsaan |  |  |  |  |  |  |  |  |  |
+| k5_1_11 | 2027-03-27 | Kertas 1 #11: KBSR dahulu atau KBSM? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_2_11 | 2027-03-28 | Kertas 2 #11: cara jawab Dasar Pendidikan Kebangsaan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_12 | 2027-04-03 | Kertas 1 #12: Yang mana matlamat DEB? |  |  |  |  |  |  |  |  |  |
 | k5_2_12 | 2027-04-04 | Kertas 2 #12: cara jawab pelaksanaan DEB |  |  |  |  |  |  |  |  |  |
 | k5_1_13 | 2027-04-10 | Kertas 1 #13: Strategi DPN: pilih yang betul |  |  |  |  |  |  |  |  |  |
@@ -265,22 +265,22 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_07_uk | 2027-03-29 | Ulang Kaji Bab 7 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B7 | 2027-04-10 | Sejarah Tingkatan 5 Bab 7: Membina Kesejahteraan Negara – Video Penuh + 12 Kuiz (KSSM/SPM) |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 8 – 0/13 finished
+## T5 Bab 8 – 12/13 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| t5_08_00 | 2027-03-30 | Kemiskinan 49.3% menjadi 7.2%: apa yang berubah? |  |  |  |  |  |  |  |  |  |
-| t5_08_01 | 2027-03-31 | Serampang dua mata: apa maksudnya dalam DEB? |  |  |  |  |  |  |  |  |  |
-| q5_08_01 | 2027-04-01 | 2 matlamat DEB: boleh sebut kedua-duanya? |  |  |  |  |  |  |  |  |  |
-| t5_08_02 | 2027-04-01 | Buku Hijau 1974 dan PNB 1978: DEB dalam tindakan |  |  |  |  |  |  |  |  |  |
-| q5_08_02 | 2027-04-02 | Rancangan Buku Hijau: tentang apa? |  |  |  |  |  |  |  |  |  |
-| t5_08_03 | 2027-04-02 | DEB berakhir pada 1990. Apa selepas itu? |  |  |  |  |  |  |  |  |  |
-| q5_08_03 | 2027-04-05 | DEB sudah ada. Jadi kenapa perlu DPN? |  |  |  |  |  |  |  |  |  |
-| t5_08_04 | 2027-04-05 | Bagaimana DPN menyambung kerja DEB? |  |  |  |  |  |  |  |  |  |
-| q5_08_04 | 2027-04-06 | DEB atau DPN? 3 soalan banding |  |  |  |  |  |  |  |  |  |
-| t5_08_05 | 2027-04-06 | Dari Proton Saga ke Perodua: hasil DEB dan DPN |  |  |  |  |  |  |  |  |  |
-| q5_08_05 | 2027-04-07 | Kadar kemiskinan: isi nombor yang hilang |  |  |  |  |  |  |  |  |  |
-| t5_08_uk | 2027-04-07 | Ulang Kaji Bab 8 dalam 3 minit + kuiz |  |  |  |  |  |  |  |  |  |
+| t5_08_00 | 2027-03-30 | Kemiskinan 49.3% menjadi 7.2%: apa yang berubah? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_08_01 | 2027-03-31 | Serampang dua mata: apa maksudnya dalam DEB? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_08_01 | 2027-04-01 | 2 matlamat DEB: boleh sebut kedua-duanya? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_08_02 | 2027-04-01 | Buku Hijau 1974 dan PNB 1978: DEB dalam tindakan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_08_02 | 2027-04-02 | Rancangan Buku Hijau: tentang apa? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_08_03 | 2027-04-02 | DEB berakhir pada 1990. Apa selepas itu? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_08_03 | 2027-04-05 | DEB sudah ada. Jadi kenapa perlu DPN? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_08_04 | 2027-04-05 | Bagaimana DPN menyambung kerja DEB? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_08_04 | 2027-04-06 | DEB atau DPN? 3 soalan banding | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_08_05 | 2027-04-06 | Dari Proton Saga ke Perodua: hasil DEB dan DPN | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_08_05 | 2027-04-07 | Kadar kemiskinan: isi nombor yang hilang | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_08_uk | 2027-04-07 | Ulang Kaji Bab 8 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B8 | 2027-04-17 | Sejarah Tingkatan 5 Bab 8: Membina Kemakmuran Negara – Video Penuh + 15 Kuiz (KSSM/SPM) |  |  |  |  |  |  |  |  |  |
 
 ## T5 Bab 9 – 0/19 finished

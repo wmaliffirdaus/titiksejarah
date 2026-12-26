@@ -301,3 +301,33 @@ Kertas 2 Siri 10: cara jawab esei 20 markah tentang memulihkan perpaduan selepas
 Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 11: KBSR dahulu atau KBSM?
+
+- Tarikh: 2027-03-27, 20:00
+- Video: `output/T5_K1_11_KBSR_atau_KBSM.mp4`
+- Thumbnail: `output/covers/T5_K1_11_KBSR_atau_KBSM_cover.jpg`
+- Zernio: `6b30226ad7dcfcd033785397`
+
+KBSR dahulu atau KBSM? 📚
+
+Kertas 1 Siri 11: 8 soalan objektif Bab 7 dengan sebab setiap jawapan. Set Latihan Titik Sejarah.
+
+Berapa markah anda daripada 8? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 11: cara jawab Dasar Pendidikan Kebangsaan
+
+- Tarikh: 2027-03-28, 20:00
+- Video: `output/T5_K2_11_Struktur_Dasar_Pendidikan.mp4`
+- Thumbnail: `output/covers/T5_K2_11_Struktur_Dasar_Pendidikan_cover.jpg`
+- Zernio: `6b30226e137dd52cdc52167d`
+
+Soalan kata "buktikan". Apa yang perlu ditulis? ✍️
+
+Kertas 2 Siri 11: cara jawab struktur 10 markah tentang Dasar Pendidikan Kebangsaan. Set Latihan Titik Sejarah.
+
+Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
