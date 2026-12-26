@@ -75,7 +75,8 @@ export const hook = (o) => mk({ id: 'hook', bg: 'dots', chrome: false, lead: 0.1
   S.add(`<div style="height:${T.h}px;display:flex;align-items:center;justify-content:center">${fitText(o.title, { w: T.w, h: T.h, max: L ? 170 : 176, min: 60, font: 'Marker', lh: 1.04, a: 'center' })}</div>`, { ...NOW, x: T.x, y: T.y, w: T.w, sfx: false });
   const B = L ? { x: 160, y: 470, w: 1600, h: 390 } : { x: 40, y: 640, w: 1000, h: 430 };
   split(B, n, n, 20).forEach((b, i) => S.add(pic(o.ic[i](D), b.w, b.h), { ...NOW, x: b.x, y: b.y, w: b.w, sfx: false, wob: { a: 2.2, f: 0.55 + i * 0.12 }, pulse: o.pulse && o.pulse[i] != null ? [{ at: q(o.pulse[i]) }] : undefined }));
-  if (o.stamp) { const fs = Math.min(L ? 92 : 90, Math.floor((L ? 1500 : 1380) / bare(o.stamp).length)); S.stamp(o.stamp, { x: L ? 360 : 70, y: L ? 700 : 1130, w: L ? 1200 : 940, at: q(o.stampAt ?? 1), d: 0.05, fs, style: `text-align:center;white-space:nowrap${L ? ';background:' + PAPER : ''}`, z: 6 }); }
+  if (o.stamp) { const fs = Math.min(L ? 92 : 90, Math.floor((L ? 1500 : 1380) / bare(o.stamp).length)); const sw = L ? Math.min(1500, Math.round(bare(o.stamp).length * fs * 0.68 + 110)) : 940; const so = { x: L ? 960 - sw / 2 : 70, y: L ? 700 : 1130, w: sw, at: q(o.stampAt ?? 1), d: 0.05, style: 'text-align:center;white-space:nowrap', z: 6 };
+    if (L) S.add(`<span class="rstamp" style="font-size:${fs}px;background:${PAPER}">${o.stamp}</span>`, { anim: 'stamp', sfx: 'stamp', rot: -5, ...so }); else S.stamp(o.stamp, { fs, ...so }); }
 });
 // subtopic title card
 export const tajuk = (no, title, icon, o = {}) => mk({ id: 'tajuk', transition: 'wipe', bg: 'navy', chrome: false, lines: [o.say || `Subtopik ${no}: **${bare(title)}**.`], sayNo: no, tag: 'tajuk', ...o }, (S, D) => {
@@ -114,7 +115,7 @@ export const masa = (o) => mk({ transition: 'paper', bg: 'grid', ...o }, (S, D, 
   const b = head(S, o.head), n = o.items.length, L = land(S), g = L ? 40 : 26, cs = split(b, n, L ? n : 1, g);
   o.items.forEach(([yr, t, at, ic], i) => {
     const c = cs[i], yh = L ? 96 : c.h, yw = L ? c.w : 250;
-    S.add(`<div style="height:${L ? yh : c.h}px;background:${i % 2 ? GOLD : RED};border:5px solid ${NAVY};border-radius:18px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;padding:6px">${fitText(yr, { w: yw - 26, h: (L ? yh : c.h) - 24, max: 72, min: 30, font: 'Marker', lh: 1.02, a: 'center', c: i % 2 ? NAVY : CREAM })}</div>`, { anim: 'pop', x: c.x, y: c.y, w: yw, at: q(at), d: -0.15 });
+    S.add(`<div style="height:${L ? yh : c.h}px;background:${i % 2 ? GOLD : RED};border:5px solid ${NAVY};border-radius:18px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;padding:6px">${fitText(L ? yr.replace(/<br\s*\/?>/g, ' ') : yr, { w: yw - 26, h: (L ? yh : c.h) - 24, max: 72, min: 30, font: 'Marker', lh: 1.02, a: 'center', c: i % 2 ? NAVY : CREAM })}</div>`, { anim: 'pop', x: c.x, y: c.y, w: yw, at: q(at), d: -0.15 });
     const r = L ? { x: c.x, y: c.y + yh + 16, w: c.w, h: c.h - yh - 16 } : { x: c.x + yw + 16, y: c.y, w: c.w - yw - 16, h: c.h };
     cell(S, r, { ic: ic && ic(D), t, at: q(at), d: 0.05, anim: 'slideR', k: 0.3, sfx: false });
     if (i) S.add(`<div style="font-family:Marker;font-size:44px;line-height:1;color:${RED};text-align:center">${L ? '➜' : '⬇'}</div>`, { anim: 'pop', x: L ? c.x - g - 4 : c.x + yw / 2 - 25, y: L ? c.y + 24 : c.y - g - 10, w: 50, at: q(at), d: -0.25, sfx: false, z: 5 });
@@ -150,9 +151,9 @@ export const tanya = (o) => mk({ id: 'tanya', transition: 'zoom', bg: 'grid', ta
 export const soalan = (k, n, Q) => mk({ id: `q${k}`, tag: 'kuiz', bg: 'grid', transition: k === 1 ? 'wipe' : 'paper', gap: 0.25, tail: 0.5, lines: [{ text: Q.say || Q.q, pause: Q.pause || 3.2 }, ...[].concat(Q.a)], quiz: Q }, (S, D, q) => {
   const L = land(S), a = area(S), m = Q.opts.length, W = L ? 1220 : a.w, OX = a.x;
   for (let i = 0; i < n; i++) S.add(`<div style="width:62px;height:62px;border-radius:50%;box-sizing:border-box;border:5px solid ${NAVY};background:${i < k - 1 ? GOLD : i === k - 1 ? RED : PAPER};color:${i === k - 1 ? CREAM : NAVY};font-family:Marker;font-size:36px;display:flex;align-items:center;justify-content:center">${i + 1}</div>`, { ...NOW, x: (L ? 1560 - n * 38 : 540 - n * 38) + i * 76, y: a.y, w: 62, sfx: false });
-  const qh = L ? 190 : 300, qy = L ? a.y : a.y + 80;
+  const qh = L ? 200 : 300, qy = L ? a.y + 36 : a.y + 80;
   S.add(`<div class="card tear" style="height:${qh}px;display:flex;align-items:center;justify-content:center;padding:14px 34px 30px">${fitText(Q.q, { w: W - 80, h: qh - 50, max: 66, font: 'Marker', lh: 1.1, a: 'center' })}</div>`, { anim: 'slideU', x: OX, y: qy, w: W, at: 0, d: -0.25, style: 'filter:drop-shadow(6px 7px 0 rgba(23,44,99,.85))' });
-  const oy = qy + qh + 24, oh = m === 2 ? (L ? 150 : 170) : L ? 116 : (m > 3 ? 116 : 136), og = 18, ow = W;
+  const oy = qy + qh + 24, oh = m === 2 ? (L ? 160 : 170) : L ? 126 : (m > 3 ? 116 : 136), og = 18, ow = W;
   Q.opts.forEach((t, i) => {
     const y = oy + i * (oh + og), box = (bg) => `<div class="card notape ${bg}" style="height:${oh}px;display:flex;align-items:center;gap:24px;padding:8px 26px"><div style="font-family:Marker;font-size:58px;color:${RED};width:52px">${'ABCD'[i]}</div>${fitText(t, { w: ow - 230, h: oh - 26, max: 54 })}</div>`;
     S.add(box(''), { anim: 'slideR', x: OX, y, w: ow, at: 0, d: 0.35 + i * 0.22, sfx: i ? false : 'swish' });

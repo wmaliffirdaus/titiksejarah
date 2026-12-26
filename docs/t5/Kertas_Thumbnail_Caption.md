@@ -121,3 +121,33 @@ Kertas 2 Siri 4: cara jawab esei 20 markah tentang Yang di-Pertuan Agong dan pen
 Simpan untuk ulang kaji. Bahagian mana paling susah? Komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 5: Tanah: Senarai Negeri atau Persekutuan?
+
+- Tarikh: 2027-02-13, 21:30
+- Video: `output/T5_K1_05_Kuasa_Persekutuan_Negeri.mp4`
+- Thumbnail: `output/covers/T5_K1_05_Kuasa_Persekutuan_Negeri_cover.jpg`
+- Zernio: `6b2fd5c65387d4dea2c4de34`
+
+Tanah: Senarai Negeri atau Senarai Persekutuan? 🌾
+
+Kertas 1 Siri 5: 8 soalan objektif Bab 4 (4.1–4.2) dengan sebab setiap jawapan. Set Latihan Titik Sejarah.
+
+Berapa markah anda daripada 8? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 5: cara jawab pembahagian kuasa Persekutuan dan negeri
+
+- Tarikh: 2027-02-14, 21:30
+- Video: `output/T5_K2_05_Struktur_Pembahagian_Kuasa.mp4`
+- Thumbnail: `output/covers/T5_K2_05_Struktur_Pembahagian_Kuasa_cover.jpg`
+- Zernio: `6b2fd5c95387d4dea2c4de43`
+
+Soalan tanya tujuan, anda tulis senarai? 0 markah! ✍️
+
+Kertas 2 Siri 5: cara jawab struktur 10 markah tentang pembahagian kuasa Persekutuan dan negeri. Set Latihan Titik Sejarah.
+
+Simpan untuk ulang kaji. Kata tanya mana paling mengelirukan? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5

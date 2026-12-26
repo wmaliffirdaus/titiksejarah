@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**41 of 251 posts scheduled.** script 41/251 · voice 41/251 · video 41/251 · thumbnail 41/251 · caption 41/251 · product cta 41/251 · follow cta 41/251 · checked 41/251 · scheduled 41/251
+**52 of 251 posts scheduled.** script 52/251 · voice 52/251 · video 52/251 · thumbnail 52/251 · caption 52/251 · product cta 52/251 · follow cta 52/251 · checked 52/251 · scheduled 52/251
 
 ## Extras – 1/6 finished
 
@@ -31,7 +31,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_01_uk | 2027-01-21 | Ulang Kaji Bab 1 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B1 | 2027-02-20 | Bab 1 Tingkatan 5 penuh: Kedaulatan Negara |  |  |  |  |  |  |  |  |  |
 
-## Weekend practice – 8/32 finished
+## Weekend practice – 10/32 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -43,8 +43,8 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | k5_2_03 | 2027-01-31 | Kertas 2 #3: cara jawab ciri utama Perlembagaan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_04 | 2027-02-06 | Kertas 1 #4: Durbar atau Majlis Raja-Raja? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_2_04 | 2027-02-07 | Kertas 2 #4: cara jawab Yang di-Pertuan Agong dan pengasingan kuasa | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| k5_1_05 | 2027-02-13 | Kertas 1 #5: Tanah: Senarai Negeri atau Persekutuan? |  |  |  |  |  |  |  |  |  |
-| k5_2_05 | 2027-02-14 | Kertas 2 #5: cara jawab pembahagian kuasa Persekutuan dan negeri |  |  |  |  |  |  |  |  |  |
+| k5_1_05 | 2027-02-13 | Kertas 1 #5: Tanah: Senarai Negeri atau Persekutuan? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_2_05 | 2027-02-14 | Kertas 2 #5: cara jawab pembahagian kuasa Persekutuan dan negeri | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_06 | 2027-02-20 | Kertas 1 #6: FELDA atau FELCRA? |  |  |  |  |  |  |  |  |  |
 | k5_2_06 | 2027-02-21 | Kertas 2 #6: cara jawab kerjasama Persekutuan dan negeri |  |  |  |  |  |  |  |  |  |
 | k5_1_07 | 2027-02-27 | Kertas 1 #7: Susun langkah pembentukan Malaysia |  |  |  |  |  |  |  |  |  |
@@ -102,19 +102,19 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_03_uk | 2027-02-09 | Ulang Kaji Bab 3 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B3 | 2027-03-06 | Bab 3 Tingkatan 5 penuh: Raja Berperlembagaan dan Demokrasi Berparlimen |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 4 – 0/11 finished
+## T5 Bab 4 – 9/11 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| t5_04_00 | 2027-02-10 | Siapa pegang kuasa tanah: Persekutuan atau negeri? |  |  |  |  |  |  |  |  |  |
-| t5_04_01 | 2027-02-11 | Persekutuan, konfederasi, kesatuan: 3 perkataan, 3 maksud |  |  |  |  |  |  |  |  |  |
-| q5_04_01 | 2027-02-12 | 4 negeri dalam NNMB 1896: sebut semua |  |  |  |  |  |  |  |  |  |
-| t5_04_02 | 2027-02-12 | Tanah, pelajaran, perumahan: siapa yang berkuasa? |  |  |  |  |  |  |  |  |  |
-| q5_04_02 | 2027-02-15 | Senarai Persekutuan, Negeri atau Bersama? Kuiz pantas |  |  |  |  |  |  |  |  |  |
-| t5_04_03 | 2027-02-15 | FELDA, koridor wilayah, ESSCOM: apa yang menghubungkannya? |  |  |  |  |  |  |  |  |  |
-| q5_04_03 | 2027-02-16 | RASCOM atau ESSCOM: mana satu di Sabah? |  |  |  |  |  |  |  |  |  |
-| t5_04_04 | 2027-02-16 | Bila undang-undang negeri bercanggah dengan Persekutuan, siapa menang? |  |  |  |  |  |  |  |  |  |
-| q5_04_04 | 2027-02-17 | Perkara 75 dan penyelarasan: kuiz 3 soalan |  |  |  |  |  |  |  |  |  |
+| t5_04_00 | 2027-02-10 | Siapa pegang kuasa tanah: Persekutuan atau negeri? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_04_01 | 2027-02-11 | Persekutuan, konfederasi, kesatuan: 3 perkataan, 3 maksud | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_04_01 | 2027-02-12 | 4 negeri dalam NNMB 1896: sebut semua | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_04_02 | 2027-02-12 | Tanah, pelajaran, perumahan: siapa yang berkuasa? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_04_02 | 2027-02-15 | Senarai Persekutuan, Negeri atau Bersama? Kuiz pantas | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_04_03 | 2027-02-15 | FELDA, koridor wilayah, ESSCOM: apa yang menghubungkannya? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_04_03 | 2027-02-16 | RASCOM atau ESSCOM: mana satu di Sabah? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_04_04 | 2027-02-16 | Bila undang-undang negeri bercanggah dengan Persekutuan, siapa menang? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_04_04 | 2027-02-17 | Perkara 75 dan penyelarasan: kuiz 3 soalan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | t5_04_uk | 2027-02-17 | Ulang Kaji Bab 4 dalam 3 minit + kuiz |  |  |  |  |  |  |  |  |  |
 | T5B4 | 2027-03-20 | Bab 4 Tingkatan 5 penuh: Sistem Persekutuan |  |  |  |  |  |  |  |  |  |
 
