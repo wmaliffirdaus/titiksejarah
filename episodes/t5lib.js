@@ -174,8 +174,8 @@ export const soalan = (k, n, Q) => mk({ id: `q${k}`, tag: 'kuiz', bg: 'grid', tr
 // ---------------------------------------------------------------- Kertas 2: one part of the question, every point worth a mark
 // o: { no: '(a)', q: html, m: 4, items: [[html, cue, mark?]], tip?: [html, cue], kbat? }
 export const jawab = (o) => mk({ transition: 'paper', bg: 'lined', tag: 'jawab', ...o }, (S, D, q) => {
-  const L = land(S), a = area(S), hh = L ? 170 : 230, n = o.items.length;
-  S.add(`<div class="card gold notape" style="height:${hh}px;display:flex;align-items:center;gap:22px;padding:12px 24px"><div style="font-family:Marker;font-size:78px;color:${RED};flex:none">${o.no}</div><div style="width:${a.w - 350}px">${fitText(o.q, { w: a.w - 360, h: hh - 36, max: 52, font: 'Hand' })}</div></div>`, { anim: 'wipe', x: a.x, y: a.y, w: a.w, at: 0, d: -0.35 });
+  const L = land(S), a0 = area(S), a = L ? { ...a0, y: a0.y + 28, h: a0.h - 28 } : a0, hh = L ? 160 : 230, n = o.items.length, xk = o.no.length > 3 ? 160 : 0;
+  S.add(`<div class="card gold notape" style="height:${hh}px;display:flex;align-items:center;gap:22px;padding:12px 24px"><div style="font-family:Marker;font-size:78px;color:${RED};flex:none">${o.no}</div><div style="width:${a.w - 350 - xk}px">${fitText(o.q, { w: a.w - 360 - xk, h: hh - 36, max: 52, font: 'Hand' })}</div></div>`, { anim: 'wipe', x: a.x, y: a.y, w: a.w, at: 0, d: -0.35 });
   S.add(`<div style="width:150px;height:150px;border-radius:50%;background:${RED};border:6px solid ${NAVY};box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Marker;color:${CREAM};line-height:1"><span style="font-size:64px">${o.m}</span><span style="font-size:26px">MARKAH</span></div>`, { anim: 'stamp', x: a.x + a.w - 176, y: a.y + hh / 2 - 75, w: 150, at: 0, d: 0.1, z: 4 });
   const th = o.tip ? (L ? 110 : 150) : 0, b = { x: a.x, y: a.y + hh + 26, w: a.w, h: a.h - hh - 26 - (th ? th + 24 : 0) };
   split(b, n, L && n > 3 ? 2 : 1, 18).forEach((c, i) => {

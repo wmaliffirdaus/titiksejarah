@@ -39,3 +39,10 @@ export function makeShort({ id, bab, title, ic, stamp, stampAt, lines, scenes, c
   return { id, file: `youtube/shorts/${id}`, title: plain(lines.map((l) => l.text || l).join(' ')), header: { chip: chip || `T5 BAB ${bab}`, sub: sub || '' }, src: src || SRC5(bab), voice: { tempo: TEMPO }, sfxSet: 'b', lead: 0.7, music: { key: 60, bpm: 106, variant: 1, ...(music || {}) }, introSfx: 'intro',
     t5: { bab, hook: h.kitHook, chip: chip || `SEJARAH TING. 5 · BAB ${bab}`, badge: ['60', 'SAAT'], coverSub: sub || '' }, scenes: [h, ...scenes, ...[produk(close[0]), akhir(close[1])].map(compile)] };
 }
+// one quiz question from a finished episode, as question k of n. The spoken number is fixed when it does not fit (only that line is new voice).
+export const soalanSemula = (ep, id, k, n) => {
+  const s = take(ep, [id])[0], old = s.lines[0].text, bare = old.replace(/^(Uji diri! )?Soalan \w+\. /, ''), want = n === 1 ? '' : `Soalan ${bilang(k)}. `;
+  if (bare === old) throw new Error(`${ep.id}:${id} question line has no number`);
+  const lines = s.lines.map((l, i) => { if (i || (want && old.startsWith(want))) return l; const { src, say, ...r } = l; return { ...r, text: want + bare }; });
+  return { ...compile(soalan(k, n, s.quiz)), lines, header: { ...s.header, sub: 'Kuiz' }, src: s.src };
+};

@@ -151,3 +151,33 @@ Kertas 2 Siri 5: cara jawab struktur 10 markah tentang pembahagian kuasa Perseku
 Simpan untuk ulang kaji. Kata tanya mana paling mengelirukan? Komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 6: FELDA atau FELCRA?
+
+- Tarikh: 2027-02-20, 21:30
+- Video: `output/T5_K1_06_Kerjasama_Persekutuan.mp4`
+- Thumbnail: `output/covers/T5_K1_06_Kerjasama_Persekutuan_cover.jpg`
+- Zernio: `6b2fda8dc026005a437ce91f`
+
+FELDA atau FELCRA? Ramai tertukar 🌱
+
+Kertas 1 Siri 6: 8 soalan objektif Bab 4 (4.3–4.4) dengan sebab setiap jawapan. Set Latihan Titik Sejarah.
+
+Berapa markah anda daripada 8? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 6: cara jawab kerjasama Persekutuan dan negeri
+
+- Tarikh: 2027-02-21, 21:30
+- Video: `output/T5_K2_06_Esei_Kerjasama_Persekutuan.mp4`
+- Thumbnail: `output/covers/T5_K2_06_Esei_Kerjasama_Persekutuan_cover.jpg`
+- Zernio: `6b2fda9001b52546fb05e91a`
+
+Soalan BUKTIKAN 8 markah: senarai agensi sahaja tidak cukup ✍️
+
+Kertas 2 Siri 6: cara jawab esei 20 markah tentang kerjasama Persekutuan dan negeri. Formula: bukti + manfaat. Set Latihan Titik Sejarah.
+
+Simpan untuk ulang kaji. Bahagian mana paling susah? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5

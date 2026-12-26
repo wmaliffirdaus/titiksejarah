@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**52 of 251 posts scheduled.** script 52/251 · voice 52/251 · video 52/251 · thumbnail 52/251 · caption 52/251 · product cta 52/251 · follow cta 52/251 · checked 52/251 · scheduled 52/251
+**59 of 251 posts scheduled.** script 59/251 · voice 59/251 · video 59/251 · thumbnail 59/251 · caption 59/251 · product cta 59/251 · follow cta 59/251 · checked 59/251 · scheduled 59/251
 
 ## Extras – 1/6 finished
 
@@ -31,7 +31,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_01_uk | 2027-01-21 | Ulang Kaji Bab 1 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B1 | 2027-02-20 | Bab 1 Tingkatan 5 penuh: Kedaulatan Negara |  |  |  |  |  |  |  |  |  |
 
-## Weekend practice – 10/32 finished
+## Weekend practice – 12/32 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -45,8 +45,8 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | k5_2_04 | 2027-02-07 | Kertas 2 #4: cara jawab Yang di-Pertuan Agong dan pengasingan kuasa | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_05 | 2027-02-13 | Kertas 1 #5: Tanah: Senarai Negeri atau Persekutuan? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_2_05 | 2027-02-14 | Kertas 2 #5: cara jawab pembahagian kuasa Persekutuan dan negeri | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| k5_1_06 | 2027-02-20 | Kertas 1 #6: FELDA atau FELCRA? |  |  |  |  |  |  |  |  |  |
-| k5_2_06 | 2027-02-21 | Kertas 2 #6: cara jawab kerjasama Persekutuan dan negeri |  |  |  |  |  |  |  |  |  |
+| k5_1_06 | 2027-02-20 | Kertas 1 #6: FELDA atau FELCRA? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_2_06 | 2027-02-21 | Kertas 2 #6: cara jawab kerjasama Persekutuan dan negeri | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_07 | 2027-02-27 | Kertas 1 #7: Susun langkah pembentukan Malaysia |  |  |  |  |  |  |  |  |  |
 | k5_2_07 | 2027-02-28 | Kertas 2 #7: cara jawab langkah pembentukan Malaysia |  |  |  |  |  |  |  |  |  |
 | k5_1_08 | 2027-03-06 | Kertas 1 #8: RASCOM diwujudkan kerana apa? |  |  |  |  |  |  |  |  |  |
@@ -102,7 +102,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_03_uk | 2027-02-09 | Ulang Kaji Bab 3 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B3 | 2027-03-06 | Bab 3 Tingkatan 5 penuh: Raja Berperlembagaan dan Demokrasi Berparlimen |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 4 – 9/11 finished
+## T5 Bab 4 – 10/11 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -115,7 +115,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | q5_04_03 | 2027-02-16 | RASCOM atau ESSCOM: mana satu di Sabah? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | t5_04_04 | 2027-02-16 | Bila undang-undang negeri bercanggah dengan Persekutuan, siapa menang? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_04_04 | 2027-02-17 | Perkara 75 dan penyelarasan: kuiz 3 soalan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| t5_04_uk | 2027-02-17 | Ulang Kaji Bab 4 dalam 3 minit + kuiz |  |  |  |  |  |  |  |  |  |
+| t5_04_uk | 2027-02-17 | Ulang Kaji Bab 4 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B4 | 2027-03-20 | Bab 4 Tingkatan 5 penuh: Sistem Persekutuan |  |  |  |  |  |  |  |  |  |
 
 ## YouTube Shorts – 0/78 finished
@@ -201,14 +201,14 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | S125 | 2027-05-01 | Satu kes pulau menang, satu lagi kalah. Yang mana? |  |  |  |  |  |  |  |  |  |
 | S126 | 2027-05-02 | Bab 10 Tingkatan 5 dalam 60 saat: Persada Dunia |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 5 – 0/15 finished
+## T5 Bab 5 – 4/15 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| t5_05_00 | 2027-02-18 | Malaysia asalnya dirancang untuk 31 Ogos 1963. Kenapa berubah? |  |  |  |  |  |  |  |  |  |
-| t5_05_01 | 2027-02-19 | 5 wilayah, satu cadangan besar: Gagasan Malaysia |  |  |  |  |  |  |  |  |  |
-| q5_05_01 | 2027-02-22 | Wilayah mana dalam Gagasan Malaysia? Kuiz peta |  |  |  |  |  |  |  |  |  |
-| t5_05_02 | 2027-02-22 | Idea penyatuan ini timbul pada 1887, bukan 1961 |  |  |  |  |  |  |  |  |  |
+| t5_05_00 | 2027-02-18 | Malaysia asalnya dirancang untuk 31 Ogos 1963. Kenapa berubah? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_05_01 | 2027-02-19 | 5 wilayah, satu cadangan besar: Gagasan Malaysia | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_05_01 | 2027-02-22 | Wilayah mana dalam Gagasan Malaysia? Kuiz peta | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_05_02 | 2027-02-22 | Idea penyatuan ini timbul pada 1887, bukan 1961 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_05_02 | 2027-02-23 | 27 Mei 1961: siapa, di mana, umum apa? |  |  |  |  |  |  |  |  |  |
 | t5_05_03 | 2027-02-23 | Ada yang menyokong, ada yang membantah: sebabnya apa? |  |  |  |  |  |  |  |  |  |
 | q5_05_03 | 2027-02-24 | Sokong atau bantah? Kuiz reaksi Gagasan Malaysia |  |  |  |  |  |  |  |  |  |

@@ -136,3 +136,18 @@ Kuiz 4.4: 3 soalan tentang faktor yang mengukuhkan Persekutuan. Ingat: wang, tan
 Berapa betul? Tulis di komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Ulang Kaji Bab 4 dalam 3 minit + kuiz
+
+- Tarikh: 2027-02-17, 21:30
+- Video: `output/T5_Bab4_05_Ulang_Kaji.mp4`
+- Thumbnail: `output/covers/T5_Bab4_05_Ulang_Kaji_cover.jpg`
+- Zernio: `6b2fda8a841bbec158a074a7`
+
+Bab 4 dalam 2 minit + 3 soalan uji diri ✅
+
+Sistem Persekutuan: semua subtopik 4.1 hingga 4.4 dalam satu video.
+
+Berapa betul daripada 3? Tulis markah di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
