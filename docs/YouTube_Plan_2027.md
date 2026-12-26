@@ -29,7 +29,7 @@ Jumlah Shorts ± 280 = lebih kurang 40 minggu. **Selepas 27 Mac, video penuh per
 | 23/01 | Bab 7 Usaha ke Arah Kemerdekaan (versi baharu, 1440p) | **Dijadualkan** (Zernio `6b2f847f97ae131f0ef47442`) |
 | 30/01 | Bab 8 Pilihan Raya (versi baharu, 1440p) | **Dijadualkan** (Zernio `6b2f8f6af8416b37ae876031`) |
 | 06/02 | Bab 9 Perlembagaan 1957 (versi baharu, 1440p) | **Dijadualkan** (Zernio `6b2f9398d08fb3348f44c6cd`) |
-| 13/02 | Bab 10 Pemasyhuran Kemerdekaan | sedia dibina (`B10`) |
+| 13/02 | Bab 10 Pemasyhuran Kemerdekaan (versi baharu, 1440p) | **Dijadualkan** (Zernio `6b2f99ba8872a45734634f90`) |
 | 20/02 | Kertas 2: Cara Menjawab KBAT | perlu wrapper 16:9 |
 | 27/02 – 27/03 | Set Latihan Kertas 1: Set 01 – 05 (40 soalan) | perlu ujian susun atur 16:9 |
 
