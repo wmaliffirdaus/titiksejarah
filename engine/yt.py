@@ -37,7 +37,13 @@ def cuts(segs):
             a = sc[r[0]]['start'] + (SK if r[0] else 0); b = sc[r[-1]]['end']
             if g.get('until') and r is run[-1]:
                 b = next(s['start'] for s in t['subs'] if a < s['start'] < b and plain(s['text']).startswith(g['until'])) - 0.12
-            out.append((src(g['ep']), a, b, [s for s in t['subs'] if a - 0.3 <= s['start'] < b - 0.05]))
+            subs = [s for s in t['subs'] if a - 0.3 <= s['start'] < b - 0.05]
+            if g.get('stop') and r is run[-1]:   # stop: [seconds, 'text']  cut in a pause inside the last line, before that text
+                b, w = g['stop']; subs = subs[:-1] + [{**subs[-1], 'end': b, 'text': plain(subs[-1]['text']).split(w)[0].strip()}]
+            fx = ''
+            if g.get('hide') and r is run[-1]:   # hide: [x, y, w, h, dy]  cover outdated text in the last scene with the empty paper dy pixels lower
+                x, y, w, h, dy = g['hide']; fx = f"split[p][q];[q]crop={w}:{h}:{x}:{y + dy}[q];[p][q]overlay={x}:{y}:enable='gte(t,{sc[r[-1]]['start'] - a + SK:.2f})',"
+            out.append((src(g['ep']), a, b, subs, fx))
     return out
 
 def srt(name):
@@ -46,15 +52,18 @@ def srt(name):
 
 def ts(x): h = int(x // 3600); m = int(x % 3600 // 60); return f'{h:02}:{m:02}:{int(x % 60):02},{int(x * 1000 % 1000):03}'
 
-def join(parts, out, crf='19', extra=''):
+def join(parts, out, crf='19', extra='', cover=None):
     a, f, n, t, srt = [], '', len(parts), 0, []
-    for i, (file, t0, t1, subs) in enumerate(parts):
-        d = t1 - t0; a += ['-ss', f'{t0:.3f}', '-t', f'{d:.3f}', '-i', file]
-        f += (f'[{i}:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p,setpts=PTS-STARTPTS[v{i}];'
+    for i, (file, t0, t1, subs, *fx) in enumerate(parts):
+        d = t1 - t0; fx = fx[0] if fx else ''; a += ['-ss', f'{t0:.3f}', '-t', f'{d:.3f}', '-i', file]
+        f += (f'[{i}:v]setpts=PTS-STARTPTS,fps=30,scale=1080:1920,setsar=1,{fx}format=yuv420p[v{i}];'
               f'[{i}:a]aresample=44100,asetpts=PTS-STARTPTS,afade=t=in:d=0.10,afade=t=out:st={d - 0.18:.3f}:d=0.18,apad,atrim=0:{d:.3f}[a{i}];')
         for s in subs: srt.append((max(t, t + s['start'] - t0), min(t + d, t + s['end'] - t0), plain(s['text'])))
         t += d
-    f += ''.join(f'[v{i}][a{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=1[v][a]' + extra
+    f += ''.join(f'[v{i}][a{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=1[v][a]'
+    if cover:   # cover: [jpg, seconds]  a complete first frame when the old episode opens on empty paper
+        a += ['-loop', '1', '-t', str(cover[1]), '-i', cover[0]]; f = f[:-6] + f"[v0_][a];[{n}:v]scale=1080:1920,fps=30,setsar=1,format=yuv420p[cv];[v0_][cv]overlay=enable='lt(t,{cover[1]})':eof_action=pass[v]"
+    f += extra
     sh('ffmpeg', '-y', '-v', 'error', *a, '-filter_complex', f, '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', crf,
        '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out)
     open(out[:-4] + '.srt', 'w').write('\n'.join(f'{i + 1}\n{ts(x)} --> {ts(y)}\n{z}\n' for i, (x, y, z) in enumerate(srt)))
@@ -62,7 +71,7 @@ def join(parts, out, crf='19', extra=''):
 
 def short(s):
     p = cuts(s['segs']) + [(END, 0, dur(END), [])]
-    out = f"output/youtube/shorts/{s['id']}.mp4"; join(p, out); d = dur(out)
+    out = f"output/youtube/shorts/{s['id']}.mp4"; join(p, out, cover=[out[:-4] + '.jpg', s['open']] if s.get('open') else None); d = dur(out)
     txt = open(out[:-4] + '.srt').read()
     bad = re.findall(r'(?i)tiktok|follow|profil|\bRM ?\d|\bPM di|esok|episod seterusnya', txt)
     return f"{s['id']:<28}{d:6.1f}s {'OK' if d < 175 else 'TOO LONG'} {('CHECK WORDS ' + str(set(bad))) if bad else ''}"

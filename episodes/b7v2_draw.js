@@ -37,7 +37,7 @@ export const DRAW = [
     head(S, 'Jalan ke <span class="red">kemerdekaan</span>');
     K.trail(S, D, [
       [260, 570, '1949', 'Jawatankuasa Hubungan Antara Kaum', at(0, '1949'), people([D.rakyat(), tcl(D), india(D)], 125), 380, 210],
-      [720, 600, '1951', '<b>Sistem Ahli</b><br>Laporan Barnes<br>Laporan Fenn-Wu', at(0, '1951'), chair(D), 190, 310],
+      [720, 588, '1951', '<b>Sistem Ahli</b><br>Laporan Barnes<br>Laporan Fenn-Wu', at(0, '1951'), chair(D), 190, 310],
       [1190, 530, '1954', '<b>Persidangan</b> dan <b>Konvensyen</b> Kebangsaan', at(1, '1954'), hall(D, 'KONVENSYEN'), 330, 285],
       [1640, 600, '1956', 'Penyata Jawatankuasa Pelajaran', at(1, '1956'), D.book('PENYATA|1956', RED, { size: 24 }), 220, 320],
     ], { tw: 400, fs: 44, pfs: 58 });
@@ -64,7 +64,7 @@ export const DRAW = [
     vsplit(S, { y: 110, h: 750 });
     S.add(num('API', 130), { anim: 'pop', x: 90, y: 104, w: 400, at: at(0, 'Angkatan') }); S.add(pill('1946', 50), { anim: 'pop', x: 380, y: 140, w: 220, at: 0 }); S.add(body('Angkatan Pemuda Insaf', 46), { anim: 'fade', x: 95, y: 240, w: 600, at: at(0, 'Angkatan'), sfx: false });
     S.add(who(D.person({ hat: 'hair', shirt: RED, pants: NAVY, pose: 'up' }), 'AHMAD BOESTAMAM', '', 290, 38), { anim: 'slideL', x: 60, y: 330, w: 420, at: at(0, 'Ahmad') }); S.add(bubble('“Merdeka dengan Darah”', 58), { anim: 'pop', x: 480, y: 330, w: 440, at: at(0, 'Merdeka dengan') });
-    S.stamp('DIHARAMKAN', { x: 485, y: 620, w: 440, at: at(0, 'diharamkan'), fs: 58 });
+    S.stamp('DIHARAMKAN', { x: 480, y: 620, w: 410, at: at(0, 'diharamkan'), fs: 52 });
     S.add(num('UMNO', 130), { anim: 'pop', x: 1010, y: 104, w: 520, at: at(1, 'UMNO') }); S.add(who(onn(D), "DATO' ONN JAAFAR", '', 290, 38), { anim: 'slideR', x: 1000, y: 330, w: 420, at: at(1, 'Dato') });
     S.add(bubble('“Hidup Melayu”', 58), { anim: 'pop', x: 1430, y: 270, w: 420, at: at(1, 'Hidup') }); S.arrow(1640, 410, 1640, 500, { at: at(1, '1951'), color: RED }); S.add(pill('1951', 46), { anim: 'pop', x: 1690, y: 425, w: 170, at: at(1, '1951') });
     S.add(`<div class="bubble" style="font-size:72px;text-align:center;background:${GOLD}">“Merdeka”</div>`, { anim: 'pop', x: 1430, y: 530, w: 420, at: at(1, 'kepada') }); S.add(card(mkr('melalui <span class="red">perundingan</span>', 46, NAVY, 'center')), { anim: 'slideU', x: 1450, y: 700, w: 400, at: at(1, 'perundingan') });

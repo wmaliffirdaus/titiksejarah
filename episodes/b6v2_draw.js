@@ -42,15 +42,15 @@ export const DRAW = [
     head(S, 'Jalan <span class="red">Darurat 1948–1960</span>');
     S.svg(road(D, 'M-40 620 C 40 620 110 560 190 560'), { ...NOW, x: 0, y: 0, w: 1920, sfx: false });
     const P = [[190, 560], [480, 660], [770, 540], [1040, 660], [1300, 530], [1560, 650], [1770, 470]];
-    const T = [['1948', 'Darurat · PKM diharamkan · kad pengenalan', at(0, '1948')], ['1949', 'MCA ditubuhkan', at(0, '1949')], ['1950', 'Rancangan Briggs', at(1, '1950')], ['1951', 'Gurney dibunuh', at(1, '1951')], ['1952', 'Perang saraf', at(2, '1952')], ['1955', 'Rundingan Baling', at(2, '1955')], ['1960', 'Darurat tamat!', at(2, '1960')]];
-    const IC = [soldier(D), hall(D, 'MCA'), kampungBaru(D), D.cross(), D.heart(), longTable(D), D.star()], IW = [170, 230, 280, 130, 150, 270, 200];
+    const T = [['1948', 'Darurat · PKM diharamkan · kad pengenalan', at(0, '1948')], ['1949', 'MCA ditubuhkan', at(0, '1949')], ['1950', 'Rancangan Briggs', at(1, '1950')], ['1951', 'Gurney dibunuh', at(1, '1951')], ['1952', 'Perang saraf', at(2, '1952')], ['1955', 'Rundingan Baling', at(2, '1955')], ['1960', 'Darurat<br>tamat!', at(2, '1960')]];
+    const IC = [soldier(D), hall(D, 'MCA'), kampungBaru(D), D.cross(), D.heart(), longTable(D), D.star()], IW = [170, 230, 280, 130, 150, 190, 200];
     P.forEach(([x, y], i) => {
       const [yr, t, c] = T[i], up = y < 620;
       if (i) { const [a, b] = P[i - 1]; S.svg(road(D, `M${a} ${b} C ${(a + x) / 2} ${b} ${(a + x) / 2} ${y} ${x} ${y}`), { x: 0, y: 0, w: 1920, at: c, d: -0.35, dur: 0.6, sfx: 'pencil', z: 1 }); }
       S.add(`<div style="width:58px;height:58px;border-radius:50%;background:${i === 6 ? GOLD : RED};border:7px solid ${NAVY}"></div>`, { anim: 'pop', x: x - 36, y: y - 36, w: 72, at: c, z: 4 });
       S.add(pill(yr, 46), { anim: 'pop', x: x - 110, y: y + (up ? 44 : 44), w: 220, at: c, d: 0.05, sfx: false, z: 4 });
-      S.add(body(t, 38, 'center'), { anim: 'fade', x: Math.min(x - 140, 1610), y: y + 138, w: 280, at: c, d: 0.2, sfx: false, z: 4 });
-      S.add(IC[i], { anim: 'pop', x: Math.min(x - IW[i] / 2, 1850 - IW[i]), y: y - (i === 0 ? 290 : i === 1 ? 215 : i === 5 ? 115 : i === 6 ? 240 : 185), w: IW[i], at: c, d: 0.15, sfx: false, z: 4 });
+      S.add(body(t, 38, 'center'), { anim: 'fade', x: i === 6 ? 1710 : x - 140, y: y + 138, w: i === 6 ? 150 : 280, at: c, d: 0.2, sfx: false, z: 4 });
+      S.add(IC[i], { anim: 'pop', x: Math.min(x - IW[i] / 2, 1850 - IW[i]), y: y - (i === 0 ? 290 : i === 1 ? 215 : i === 5 ? 100 : i === 6 ? 240 : 185), w: IW[i], at: c, d: 0.15, sfx: false, z: 4 });
     });
   },
   // 2 – 6.1 what is communism
