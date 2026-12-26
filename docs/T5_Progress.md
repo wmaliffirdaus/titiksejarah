@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**197 of 251 posts scheduled.** script 197/251 · voice 197/251 · video 197/251 · thumbnail 197/251 · caption 197/251 · product cta 197/251 · follow cta 197/251 · checked 197/251 · scheduled 197/251
+**217 of 251 posts scheduled.** script 217/251 · voice 217/251 · video 217/251 · thumbnail 217/251 · caption 217/251 · product cta 217/251 · follow cta 217/251 · checked 217/251 · scheduled 217/251
 
 ## Extras – 6/6 finished ✔
 
@@ -118,7 +118,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_04_uk | 2027-02-17 | Ulang Kaji Bab 4 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B4 | 2027-03-20 | Sejarah Tingkatan 5 Bab 4: Sistem Persekutuan – Video Penuh + 12 Kuiz (KSSM/SPM) |  |  |  |  |  |  |  |  |  |
 
-## YouTube Shorts – 32/78 finished
+## YouTube Shorts – 52/78 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -154,26 +154,26 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | S078 | 2027-03-15 | PESAT: 5 huruf untuk cari idea KBAT | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | S079 | 2027-03-16 | Jawapan panjang tetapi markah sikit? Semak ini | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | S080 | 2027-03-17 | Terlupa fakta dalam Kertas 2? Jangan tinggalkan kosong | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| S081 | 2027-03-18 | Isi + Huraian + Contoh: tengok satu ayat jadi jawapan |  |  |  |  |  |  |  |  |  |
-| S082 | 2027-03-19 | Kertas 2: bahagi 150 minit begini |  |  |  |  |  |  |  |  |  |
-| S083 | 2027-03-20 | Sarawak dan Sabah ada kuasa imigresen sendiri. Apa lagi? |  |  |  |  |  |  |  |  |  |
-| S084 | 2027-03-21 | Ringkasan kilat Bab 4 Tingkatan 5: Sistem Persekutuan |  |  |  |  |  |  |  |  |  |
-| S085 | 2027-03-22 | Siapa Residen pertama Negeri Sembilan? |  |  |  |  |  |  |  |  |  |
-| S086 | 2027-03-23 | Persekutuan atau konfederasi? Lihat siapa simpan kedaulatan |  |  |  |  |  |  |  |  |  |
-| S087 | 2027-03-24 | Lahad Datu 2013: bagaimana ESSCOM lahir |  |  |  |  |  |  |  |  |  |
-| S088 | 2027-03-25 | Senarai Bersama: pilih contoh yang betul |  |  |  |  |  |  |  |  |  |
-| S089 | 2027-03-26 | Kenapa Persekutuan dan negeri perlu bekerjasama? |  |  |  |  |  |  |  |  |  |
-| S090 | 2027-03-27 | 16 September, bukan 31 Ogos: apa yang berlaku pada 1963? |  |  |  |  |  |  |  |  |  |
-| S091 | 2027-03-28 | Ringkasan kilat Bab 5 Tingkatan 5: Pembentukan Malaysia |  |  |  |  |  |  |  |  |  |
-| S092 | 2027-03-29 | 24, 16 dan 15 kerusi: wilayah mana? |  |  |  |  |  |  |  |  |  |
-| S093 | 2027-03-30 | JSKM atau JAK? Dua jawatankuasa yang mudah tertukar |  |  |  |  |  |  |  |  |  |
-| S094 | 2027-03-31 | Idea pada 1887, menjadi nyata pada 1963 |  |  |  |  |  |  |  |  |  |
-| S095 | 2027-04-01 | Suruhanjaya Cobbold: berapa bahagian penduduk menyokong? |  |  |  |  |  |  |  |  |  |
-| S096 | 2027-04-02 | Apa kebaikan bersatu dalam Malaysia? Jawab gaya SPM |  |  |  |  |  |  |  |  |  |
-| S097 | 2027-04-03 | Tugu Negara pernah diletupkan. Bila? |  |  |  |  |  |  |  |  |  |
-| S098 | 2027-04-04 | Ringkasan kilat Bab 6 Tingkatan 5: Cabaran Selepas Malaysia |  |  |  |  |  |  |  |  |  |
-| S099 | 2027-04-05 | Siapa Ketua Menteri Sarawak dalam krisis 1966? |  |  |  |  |  |  |  |  |  |
-| S100 | 2027-04-06 | Sri Aman 1973 atau Hat Yai 1989? Jangan tertukar |  |  |  |  |  |  |  |  |  |
+| S081 | 2027-03-18 | Isi + Huraian + Contoh: tengok satu ayat jadi jawapan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S082 | 2027-03-19 | Kertas 2: bahagi 150 minit begini | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S083 | 2027-03-20 | Sarawak dan Sabah ada kuasa imigresen sendiri. Apa lagi? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S084 | 2027-03-21 | Ringkasan kilat Bab 4 Tingkatan 5: Sistem Persekutuan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S085 | 2027-03-22 | Siapa Residen pertama Negeri Sembilan? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S086 | 2027-03-23 | Persekutuan atau konfederasi? Lihat siapa simpan kedaulatan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S087 | 2027-03-24 | Lahad Datu 2013: bagaimana ESSCOM lahir | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S088 | 2027-03-25 | Senarai Bersama: pilih contoh yang betul | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S089 | 2027-03-26 | Kenapa Persekutuan dan negeri perlu bekerjasama? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S090 | 2027-03-27 | 16 September, bukan 31 Ogos: apa yang berlaku pada 1963? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S091 | 2027-03-28 | Ringkasan kilat Bab 5 Tingkatan 5: Pembentukan Malaysia | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S092 | 2027-03-29 | 24, 16 dan 15 kerusi: wilayah mana? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S093 | 2027-03-30 | JSKM atau JAK? Dua jawatankuasa yang mudah tertukar | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S094 | 2027-03-31 | Idea pada 1887, menjadi nyata pada 1963 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S095 | 2027-04-01 | Suruhanjaya Cobbold: berapa bahagian penduduk menyokong? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S096 | 2027-04-02 | Apa kebaikan bersatu dalam Malaysia? Jawab gaya SPM | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S097 | 2027-04-03 | Tugu Negara pernah diletupkan. Bila? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S098 | 2027-04-04 | Ringkasan kilat Bab 6 Tingkatan 5: Cabaran Selepas Malaysia | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S099 | 2027-04-05 | Siapa Ketua Menteri Sarawak dalam krisis 1966? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S100 | 2027-04-06 | Sri Aman 1973 atau Hat Yai 1989? Jangan tertukar | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | S101 | 2027-04-07 | RASCOM: kenapa Rajang menjadi tumpuan? |  |  |  |  |  |  |  |  |  |
 | S102 | 2027-04-08 | Siapa mengetuai MAGERAN? |  |  |  |  |  |  |  |  |  |
 | S103 | 2027-04-09 | Apa pengajaran 13 Mei untuk generasi kita? |  |  |  |  |  |  |  |  |  |

@@ -634,3 +634,343 @@ Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @
 Like dan subscribe untuk video seterusnya 👇
 
 #TitikSejarah #SejarahSPM #Kertas2 #KBAT #SPM2027
+
+## S081: Isi + Huraian + Contoh: tengok satu ayat jadi jawapan
+
+- Tarikh: 2027-03-18, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S081.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S081_cover.jpg`
+- Zernio: `6b304279c441f16b08e089af`
+
+Tengok satu ayat pendek menjadi jawapan yang lengkap.
+
+Isi, huraian, contoh. Video penuh cara menjawab Kertas 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #Kertas2 #KBAT #SPM2027
+
+## S082: Kertas 2: bahagi 150 minit begini
+
+- Tarikh: 2027-03-19, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S082.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S082_cover.jpg`
+- Zernio: `6b30427ac441f16b08e089b6`
+
+Kertas 2, seratus lima puluh minit. Bahagi masa begini.
+
+Urus masa. Video penuh cara menjawab Kertas 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #Kertas2 #KBAT #SPM2027
+
+## S083: Sarawak dan Sabah ada kuasa imigresen sendiri. Apa lagi?
+
+- Tarikh: 2027-03-20, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S083.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S083_cover.jpg`
+- Zernio: `6b30427d0d3d746bd82d08c3`
+
+Sarawak dan Sabah ada kuasa tambahan, termasuk hal imigresen. Apa lagi?
+
+Kuasa tambahan, Bab 4 Sejarah Tingkatan 5. Video penuh Bab 4 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S084: Ringkasan kilat Bab 4 Tingkatan 5: Sistem Persekutuan
+
+- Tarikh: 2027-03-21, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S084.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S084_cover.jpg`
+- Zernio: `6b30428085dda6fa4dd9eabf`
+
+Satu bab, ringkasan kilat. Bab 4 Tingkatan 5, Sistem Persekutuan. Mula!
+
+Bab 4 Sejarah Tingkatan 5. Video penuh Bab 4 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S085: Siapa Residen pertama Negeri Sembilan?
+
+- Tarikh: 2027-03-22, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S085.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S085_cover.jpg`
+- Zernio: `6b304282c441f16b08e089e2`
+
+Siapa Residen pertama Negeri Sembilan? Nama ini ramai yang lupa.
+
+Latar belakang, Bab 4 Sejarah Tingkatan 5. Video penuh Bab 4 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S086: Persekutuan atau konfederasi? Lihat siapa simpan kedaulatan
+
+- Tarikh: 2027-03-23, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S086.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S086_cover.jpg`
+- Zernio: `6b30428585dda6fa4dd9eaca`
+
+Persekutuan, atau konfederasi? Bezanya, siapa yang menyimpan kedaulatan.
+
+3 perkataan, 3 maksud, Bab 4 Sejarah Tingkatan 5. Video penuh Bab 4 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S087: Lahad Datu 2013: bagaimana ESSCOM lahir
+
+- Tarikh: 2027-03-24, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S087.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S087_cover.jpg`
+- Zernio: `6b304287cf1a0d9b2cb57098`
+
+Lahad Datu, 2013. Satu pencerobohan membawa kepada penubuhan ESSCOM.
+
+Keselamatan Sabah, Bab 4 Sejarah Tingkatan 5. Video penuh Bab 4 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S088: Senarai Bersama: pilih contoh yang betul
+
+- Tarikh: 2027-03-25, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S088.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S088_cover.jpg`
+- Zernio: `6b3042890d3d746bd82d08ed`
+
+Senarai Persekutuan, Negeri, atau Bersama. Perumahan dalam senarai mana?
+
+Senarai Bersama, Bab 4 Sejarah Tingkatan 5. Video penuh Bab 4 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S089: Kenapa Persekutuan dan negeri perlu bekerjasama?
+
+- Tarikh: 2027-03-26, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S089.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S089_cover.jpg`
+- Zernio: `6b30428bc441f16b08e089f1`
+
+Kenapa Persekutuan dan negeri perlu bekerjasama? Ini contoh jawapan KBAT.
+
+Bab 4 Sejarah Tingkatan 5. Video penuh Bab 4 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S090: 16 September, bukan 31 Ogos: apa yang berlaku pada 1963?
+
+- Tarikh: 2027-03-27, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S090.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S090_cover.jpg`
+- Zernio: `6b30428e0d3d746bd82d08ff`
+
+Malaysia dirancang untuk 31 Ogos 1963. Kenapa ia menjadi 16 September?
+
+Pengisytiharan Malaysia, Bab 5 Sejarah Tingkatan 5. Video penuh Bab 5 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S091: Ringkasan kilat Bab 5 Tingkatan 5: Pembentukan Malaysia
+
+- Tarikh: 2027-03-28, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S091.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S091_cover.jpg`
+- Zernio: `6b30429085dda6fa4dd9eb04`
+
+Satu bab, ringkasan kilat. Bab 5 Tingkatan 5, Pembentukan Malaysia. Mula!
+
+Bab 5 Sejarah Tingkatan 5. Video penuh Bab 5 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S092: 24, 16 dan 15 kerusi: wilayah mana?
+
+- Tarikh: 2027-03-29, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S092.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S092_cover.jpg`
+- Zernio: `6b30429332a86666f63fc0c1`
+
+Dua puluh empat, enam belas, dan lima belas kerusi Parlimen. Wilayah mana dapat paling banyak?
+
+Perjanjian Malaysia, Bab 5 Sejarah Tingkatan 5. Video penuh Bab 5 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S093: JSKM atau JAK? Dua jawatankuasa yang mudah tertukar
+
+- Tarikh: 2027-03-30, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S093.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S093_cover.jpg`
+- Zernio: `6b30429532a86666f63fc0d6`
+
+JSKM, atau JAK? Dua jawatankuasa ini mudah tertukar.
+
+Langkah pembentukan, Bab 5 Sejarah Tingkatan 5. Video penuh Bab 5 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S094: Idea pada 1887, menjadi nyata pada 1963
+
+- Tarikh: 2027-03-31, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S094.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S094_cover.jpg`
+- Zernio: `6b30429832a86666f63fc0f3`
+
+Idea menggabungkan wilayah ini muncul pada 1887. Tujuh puluh enam tahun sebelum Malaysia!
+
+Perkembangan idea, Bab 5 Sejarah Tingkatan 5. Video penuh Bab 5 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S095: Suruhanjaya Cobbold: berapa bahagian penduduk menyokong?
+
+- Tarikh: 2027-04-01, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S095.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S095_cover.jpg`
+- Zernio: `6b30429a0d3d746bd82d0952`
+
+Suruhanjaya Cobbold bertanya kepada penduduk. Berapa bahagian menyokong Malaysia?
+
+Suruhanjaya Cobbold, Bab 5 Sejarah Tingkatan 5. Video penuh Bab 5 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S096: Apa kebaikan bersatu dalam Malaysia? Jawab gaya SPM
+
+- Tarikh: 2027-04-02, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S096.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S096_cover.jpg`
+- Zernio: `6b30429d32a86666f63fc111`
+
+Apakah kebaikan bersatu dalam sebuah negara? Ini contoh jawapan KBAT.
+
+Bab 5 Sejarah Tingkatan 5. Video penuh Bab 5 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S097: Tugu Negara pernah diletupkan. Bila?
+
+- Tarikh: 2027-04-03, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S097.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S097_cover.jpg`
+- Zernio: `6b30429fc441f16b08e08a3e`
+
+Tugu Negara pernah dibom. Tahukah anda, tahun berapa?
+
+Ancaman komunis, Bab 6 Sejarah Tingkatan 5. Video penuh Bab 6 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S098: Ringkasan kilat Bab 6 Tingkatan 5: Cabaran Selepas Malaysia
+
+- Tarikh: 2027-04-04, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S098.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S098_cover.jpg`
+- Zernio: `6b3042a185dda6fa4dd9eb49`
+
+Satu bab, ringkasan kilat. Bab 6 Tingkatan 5, cabaran selepas pembentukan Malaysia. Mula!
+
+Bab 6 Sejarah Tingkatan 5. Video penuh Bab 6 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S099: Siapa Ketua Menteri Sarawak dalam krisis 1966?
+
+- Tarikh: 2027-04-05, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S099.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S099_cover.jpg`
+- Zernio: `6b3042a332a86666f63fc139`
+
+Sarawak, 1966. Siapa Ketua Menteri yang dipecat, kemudian menang di mahkamah?
+
+Krisis Sarawak 1966, Bab 6 Sejarah Tingkatan 5. Video penuh Bab 6 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S100: Sri Aman 1973 atau Hat Yai 1989? Jangan tertukar
+
+- Tarikh: 2027-04-06, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S100.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S100_cover.jpg`
+- Zernio: `6b3042a685dda6fa4dd9eb5f`
+
+Sri Aman, atau Hat Yai? Dua nama, dua tempat, dua tahun.
+
+Ancaman komunis, Bab 6 Sejarah Tingkatan 5. Video penuh Bab 6 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
