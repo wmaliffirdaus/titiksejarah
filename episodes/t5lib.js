@@ -56,7 +56,7 @@ export function split(b, n, cols, gap = 24) {
 const ghost = (S, b, at) => S.add(`<div style="height:${b.h}px;box-sizing:border-box;border:5px dashed rgba(23,44,99,.25);border-radius:22px"></div>`, { anim: 'fade', x: b.x, y: b.y, w: b.w, at, d: -0.2, sfx: false });
 
 // ---------------------------------------------------------------- scenes
-const mk = (o, draw) => ({ gap: 0.3, tail: 0.35, ...o, lines: (o.lines || []).map(obj), kitDraw: draw });
+const mk = (o, draw) => ({ gap: 0.42, tail: 0.7, ...o, lines: (o.lines || []).map(obj), kitDraw: draw });
 export const compile = (s) => {
   if (!s.kitDraw) return s;
   const { kitDraw, ...r } = s;
@@ -69,7 +69,7 @@ export const compile = (s) => {
   return { ...r, board: r.board || { name: r.id, visual: bare(r.head || r.id) }, draw(S, TS) { kitDraw(S, TS.D, cue, TS); } };
 };
 // HOOK: complete picture on frame 1. ic: [[svgFn, xFrac, wFrac]], stamp appears on a cue
-export const hook = (o) => mk({ id: 'hook', bg: 'dots', chrome: false, lead: 0.15, ...o }, (S, D, q) => {
+export const hook = (o) => mk({ id: 'hook', bg: 'dots', chrome: false, lead: 0.15, kitHook: { title: o.title, ic: o.ic, stamp: o.stamp }, ...o }, (S, D, q) => {
   const L = land(S), n = o.ic.length;
   const T = L ? { x: 100, y: 120, w: 1720, h: 330 } : { x: 40, y: 215, w: 1000, h: 400 };
   S.add(`<div style="height:${T.h}px;display:flex;align-items:center;justify-content:center">${fitText(o.title, { w: T.w, h: T.h, max: L ? 170 : 176, min: 60, font: 'Marker', lh: 1.04, a: 'center' })}</div>`, { ...NOW, x: T.x, y: T.y, w: T.w, sfx: false });
@@ -170,6 +170,26 @@ export const soalan = (k, n, Q) => mk({ id: `q${k}`, tag: 'kuiz', bg: 'grid', tr
   cell(S, wb, { ic: L && Q.ic ? Q.ic(D) : L ? D.star() : Q.ic ? Q.ic(D) : null, t: Q.why, color: 'navy', at: q(Q.whyAt ?? 1.35), anim: 'slideU', max: 58, k: 0.24 });
 });
 
+// ---------------------------------------------------------------- Kertas 2: one part of the question, every point worth a mark
+// o: { no: '(a)', q: html, m: 4, items: [[html, cue, mark?]], tip?: [html, cue], kbat? }
+export const jawab = (o) => mk({ transition: 'paper', bg: 'lined', tag: 'jawab', ...o }, (S, D, q) => {
+  const L = land(S), a = area(S), hh = L ? 170 : 230, n = o.items.length;
+  S.add(`<div class="card gold notape" style="height:${hh}px;display:flex;align-items:center;gap:22px;padding:12px 24px"><div style="font-family:Marker;font-size:78px;color:${RED};flex:none">${o.no}</div><div style="width:${a.w - 350}px">${fitText(o.q, { w: a.w - 360, h: hh - 36, max: 52, font: 'Hand' })}</div></div>`, { anim: 'wipe', x: a.x, y: a.y, w: a.w, at: 0, d: -0.35 });
+  S.add(`<div style="width:150px;height:150px;border-radius:50%;background:${RED};border:6px solid ${NAVY};box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Marker;color:${CREAM};line-height:1"><span style="font-size:64px">${o.m}</span><span style="font-size:26px">MARKAH</span></div>`, { anim: 'stamp', x: a.x + a.w - 176, y: a.y + hh / 2 - 75, w: 150, at: 0, d: 0.1, z: 4 });
+  const th = o.tip ? (L ? 110 : 150) : 0, b = { x: a.x, y: a.y + hh + 26, w: a.w, h: a.h - hh - 26 - (th ? th + 24 : 0) };
+  split(b, n, L && n > 3 ? 2 : 1, 18).forEach((c, i) => {
+    const [t, at, mk1 = 1] = o.items[i];
+    S.add(`<div class="card notape" style="height:${c.h}px;display:flex;align-items:center;gap:20px;padding:10px 22px"><div style="width:${c.w - (mk1 ? 220 : 60)}px">${fitText(t, { w: c.w - (mk1 ? 230 : 70), h: c.h - 34, max: 54 })}</div></div>`, { anim: i % 2 ? 'slideR' : 'slideL', x: c.x, y: c.y, w: c.w, at: q(at), d: -0.1 });
+    if (mk1) S.add(`<div style="background:${NAVY};color:${GOLD};font-family:Marker;font-size:44px;border-radius:16px;padding:6px 0;text-align:center">✓ ${mk1}</div>`, { anim: 'stamp', x: c.x + c.w - 146, y: c.y + c.h / 2 - 38, w: 120, at: q(at), d: 0.55, z: 3, sfx: i ? 'pop' : 'ding' });
+  });
+  if (th) S.add(`<div class="card notape navy" style="height:${th}px;display:flex;align-items:center;gap:18px;padding:8px 22px"><div style="width:74px;flex:none">${D.bulb()}</div>${fitText(o.tip[0], { w: a.w - 190, h: th - 30, max: 48, c: CREAM })}</div>`, { anim: 'slideU', x: a.x, y: a.y + a.h - th, w: a.w, at: q(o.tip[1]), d: 0 });
+});
+// half-way score check for Kertas 1
+export const mk1 = () => mk({ id: 'separuh', tag: 'separuh', bg: 'grid', transition: 'wipe', chrome: false, lines: ['Separuh jalan! Dapat berapa markah setakat ini?'], tail: 0.5 }, (S, D) => {
+  S.add(fitText('SEPARUH <span class="hl">JALAN!</span>', { w: 1000, h: 200, max: 128, font: 'Marker', a: 'center' }), { anim: 'pop', x: 40, y: 330, w: 1000, at: 0, d: -0.3 });
+  S.add(`<div class="card gold" style="height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center"><div style="font-family:Marker;font-size:64px">MARKAH ANDA</div><div style="font-family:Marker;font-size:190px;line-height:1;color:${RED}">?/4</div></div>`, { anim: 'pop', x: 140, y: 570, w: 800, at: 0.3, pulse: [{ at: 0.75 }] });
+  S.add(pic(D.star(), 180, 180), { anim: 'pop', x: 110, y: 1010, w: 180, at: 0.5, wob: { a: 6, f: 0.7 } }); S.add(pic(D.crown(), 220, 180), { anim: 'pop', x: 430, y: 1010, w: 220, at: 0.6, wob: { a: 4, f: 0.6 } }); S.add(pic(D.star(), 180, 180), { anim: 'pop', x: 790, y: 1010, w: 180, at: 0.7, wob: { a: -6, f: 0.7 } });
+});
 // ---------------------------------------------------------------- closing: product + follow/subscribe (voice from the CTA bank, 0 credits)
 import { ctaLine, PRICE } from './epcta5.js';
 const NAME = { b1: 'PAKEJ NOTA', b2: 'PAKEJ KERTAS 1', b3: 'PAKEJ KERTAS 2', b4: 'BANK SOALAN LENGKAP', b5: 'PAKEJ PETA MINDA', b6: 'NOTA + BANK SOALAN', b7: 'PAKEJ LENGKAP' };
@@ -213,8 +233,8 @@ export function makeT5(o) {
   const sb = o.short || o.sub || '', pf = { chip: o.chip || `T5 BAB ${o.bab}${o.no ? ` • ${o.no}` : ''}`, sub: sb };
   if (sb.length > 28) throw new Error(`${o.id}: header text too long (${sb.length} > 28): ${sb}`);
   return {
-    id: o.id, file: o.file, title: o.title, header: pf, src: o.src || SRC5(o.bab, o.no), voice: { tempo: TEMPO, ...(o.voice || {}) }, sfxSet: 'b', t5: { bab: o.bab, no: o.no, close: o.close, name: o.name },
-    lead: 0.55, music: { key: 60, bpm: 104, variant: 0, ...(o.music || {}) }, introSfx: o.introSfx === undefined ? 'intro' : o.introSfx,
+    id: o.id, file: o.file, title: o.title, header: pf, src: o.src || SRC5(o.bab, o.no), voice: { tempo: TEMPO, ...(o.voice || {}) }, sfxSet: 'b', t5: { bab: o.bab, no: o.no, close: o.close, name: o.name, cap: o.cap, hook: o.scenes[0].kitHook, chip: o.coverChip || `SEJARAH TING. 5 · BAB ${o.bab}`, badge: o.badge || (o.id[0] === 'q' ? ['KUIZ', o.no] : o.no ? ['TOPIK', o.no] : /uk$/.test(o.id) ? ['ULANG', 'KAJI'] : ['BAB', String(o.bab)]), coverSub: o.coverSub || o.sub },
+    lead: 0.75, music: { key: 60, bpm: 104, variant: 0, ...(o.music || {}) }, introSfx: o.introSfx === undefined ? 'intro' : o.introSfx,
     scenes: [...o.scenes, produk(o.close[0]), akhir(o.close[1])].map(compile),
   };
 }

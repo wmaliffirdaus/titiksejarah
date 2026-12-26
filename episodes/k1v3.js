@@ -306,3 +306,6 @@ export function makeEpisodeV3(meta, qs) {
     scenes,
   };
 }
+
+// bahagian yang diguna semula oleh siri Tingkatan 5 (episodes/k5lib.js)
+export const _v3 = { qScene, aScene, scoreScene, layoutQ, layoutA };
