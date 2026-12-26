@@ -1,6 +1,6 @@
 # Bab 8 – Video penuh YouTube (Sabtu 30 Januari 2027, 10:00 pagi)
 
-**Status:** belum dijadualkan (external_id yt-B8)
+**Status:** dijadualkan, Zernio `6b2f8f6af8416b37ae876031` (external_id yt-B8)
 **Fail:** `output/Bab8_Pilihan_Raya_PENUH_16x9.mp4` (2560×1440, 30 fps, 11:28)
 **Thumbnail:** `output/covers/Bab8_Pilihan_Raya_PENUH_16x9_thumbnail.jpg`
 

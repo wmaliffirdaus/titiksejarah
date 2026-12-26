@@ -43,7 +43,7 @@
 | Teks & kata kunci di skrin |  |
 | Animasi |  |
 | Transisi masuk | Halaman buku nota diselak ke kiri (page flip). |
-| Kesan bunyi | selak halaman, swish ringan, ding penekanan, cop/stamp, pop lembut |
+| Kesan bunyi | selak halaman, swish ringan, tulisan tangan, ding penekanan, cop/stamp, pop lembut |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
 ## Adegan 4 – Dua pihak satu rombongan

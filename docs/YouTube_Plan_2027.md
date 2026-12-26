@@ -27,7 +27,7 @@ Jumlah Shorts ± 280 = lebih kurang 40 minggu. **Selepas 27 Mac, video penuh per
 | 09/01 | Bab 5 Persekutuan Tanah Melayu 1948 (versi baharu, 1440p) | **Dijadualkan** (Zernio `6b2f65135a1ace396eab9a6a`) |
 | 16/01 | Bab 6 Ancaman Komunis dan Darurat (versi baharu, 1440p) | **Dijadualkan** (Zernio `6b2f7df9be13368813ff0062`) |
 | 23/01 | Bab 7 Usaha ke Arah Kemerdekaan (versi baharu, 1440p) | **Dijadualkan** (Zernio `6b2f847f97ae131f0ef47442`) |
-| 30/01 | Bab 8 Pilihan Raya | sedia dibina (`B8`) |
+| 30/01 | Bab 8 Pilihan Raya (versi baharu, 1440p) | **Dijadualkan** (Zernio `6b2f8f6af8416b37ae876031`) |
 | 06/02 | Bab 9 Perlembagaan 1957 | sedia dibina (`B9`) |
 | 13/02 | Bab 10 Pemasyhuran Kemerdekaan | sedia dibina (`B10`) |
 | 20/02 | Kertas 2: Cara Menjawab KBAT | perlu wrapper 16:9 |
