@@ -106,3 +106,78 @@ Kuiz 3.3: 3 soalan. Soalan 3 ramai tertukar!
 Berapa betul? Tulis di komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kenapa kuasa negara dibahagi kepada tiga badan?
+
+- Tarikh: 2027-02-05, 20:00
+- Video: `output/T5_Bab3_04_Subtopik_3.4.mp4`
+- Thumbnail: `output/covers/T5_Bab3_04_Subtopik_3.4_cover.jpg`
+- Zernio: `6b2fd314ab87c5187d534ac8`
+
+Kenapa kuasa negara dibahagi kepada tiga badan? ⚖️
+
+3.4 Pilihan raya, 4 kebebasan asasi dan pengasingan kuasa. Ingat G-L-T: gubal, laksana, tafsir.
+
+Bebas bersuara bermaksud boleh tulis apa sahaja? Beri sebab di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Parlimen ada 3 komponen. Boleh sebut semua?
+
+- Tarikh: 2027-02-08, 17:30
+- Video: `output/T5_Bab3_Kuiz_3.4.mp4`
+- Thumbnail: `output/covers/T5_Bab3_Kuiz_3.4_cover.jpg`
+- Zernio: `6b2fd31b84477a8db028165d`
+
+Parlimen ada 3 komponen. Boleh sebut semua? 🏛️
+
+Kuiz 3.4: 3 soalan tentang pengasingan kuasa.
+
+Berapa betul? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## 4 perkara yang menjadikan demokrasi kita unik
+
+- Tarikh: 2027-02-08, 21:30
+- Video: `output/T5_Bab3_05_Subtopik_3.5.mp4`
+- Thumbnail: `output/covers/T5_Bab3_05_Subtopik_3.5_cover.jpg`
+- Zernio: `6b2fd31dab87c5187d534aed`
+
+4 perkara yang menjadikan demokrasi kita unik ⭐
+
+3.5 Gabungan tradisional dan moden, semak dan imbang, budi bicara raja, kerjasama politik. Ingat G-S-B-K.
+
+Kenapa raja yang berkecuali dalam politik baik untuk negara? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Budi bicara raja atau atas nasihat? Kuiz 3 soalan
+
+- Tarikh: 2027-02-09, 17:30
+- Video: `output/T5_Bab3_Kuiz_3.5.mp4`
+- Thumbnail: `output/covers/T5_Bab3_Kuiz_3.5_cover.jpg`
+- Zernio: `6b2fd320ab87c5187d534af8`
+
+Budi bicara raja atau atas nasihat? 🤔
+
+Kuiz 3.5: 3 soalan tentang keunikan demokrasi kita.
+
+Berapa betul? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Ulang Kaji Bab 3 dalam 3 minit + kuiz
+
+- Tarikh: 2027-02-09, 21:30
+- Video: `output/T5_Bab3_06_Ulang_Kaji.mp4`
+- Thumbnail: `output/covers/T5_Bab3_06_Ulang_Kaji_cover.jpg`
+- Zernio: `6b2fd322ab87c5187d534b05`
+
+Bab 3 dalam 2 minit + 3 soalan uji diri ✅
+
+Raja Berperlembagaan dan Demokrasi Berparlimen: semua subtopik 3.1 hingga 3.5.
+
+Berapa betul daripada 3? Tulis markah di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5

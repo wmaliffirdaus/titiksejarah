@@ -91,3 +91,33 @@ Latihan Kertas 2 Siri 3: cara jawab soalan struktur 10 markah, ciri utama Perlem
 Anda mula dengan persamaan atau perbezaan? Komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 4: Durbar atau Majlis Raja-Raja?
+
+- Tarikh: 2027-02-06, 20:00
+- Video: `output/T5_K1_04_Raja_Berperlembagaan.mp4`
+- Thumbnail: `output/covers/T5_K1_04_Raja_Berperlembagaan_cover.jpg`
+- Zernio: `6b2fd317f86fda67b980f3a4`
+
+Durbar atau Majlis Raja-Raja? Ramai tertukar 👑
+
+Kertas 1 Siri 4: 8 soalan objektif Bab 3 dengan sebab setiap jawapan. Set Latihan Titik Sejarah.
+
+Berapa markah anda daripada 8? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 4: cara jawab Yang di-Pertuan Agong dan pengasingan kuasa
+
+- Tarikh: 2027-02-07, 20:00
+- Video: `output/T5_K2_04_Esei_YDPA_Pengasingan_Kuasa.mp4`
+- Thumbnail: `output/covers/T5_K2_04_Esei_YDPA_Pengasingan_Kuasa_cover.jpg`
+- Zernio: `6b2fd319394cecfbc58870ac`
+
+Soalan pengasingan kuasa 8 markah: jangan tulis nama badan sahaja! ✍️
+
+Kertas 2 Siri 4: cara jawab esei 20 markah tentang Yang di-Pertuan Agong dan pengasingan kuasa. Ingat N-K-F: nama, ketua, fungsi. Set Latihan Titik Sejarah.
+
+Simpan untuk ulang kaji. Bahagian mana paling susah? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5

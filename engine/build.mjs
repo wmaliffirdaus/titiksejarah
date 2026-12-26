@@ -41,7 +41,7 @@ if (!eps.length || eps.includes('all')) eps = ALL;
 const SAY = [
   [/Westphalia/g, 'Westfalia'], [/\bOc Eo\b/g, 'Ok Eo'], [/\bMy Son\b/g, 'Mi Son'], [/Bab 1\b/g, 'Bab satu'],
   [/\bM\b/g, 'Masihi'], [/\bSM\b/g, 'Sebelum Masihi'],
-  [/49\.3 peratus/g, 'empat puluh sembilan perpuluhan tiga peratus'], [/17\.1 peratus/g, 'tujuh belas perpuluhan satu peratus'], [/\b7\.2 peratus/g, 'tujuh perpuluhan dua peratus'], [/Tun Dr\. Mahathir/g, 'Tun Doktor Mahathir'],
+  [/49\.3 peratus/g, 'empat puluh sembilan perpuluhan tiga peratus'], [/17\.1 peratus/g, 'tujuh belas perpuluhan satu peratus'], [/\b7\.2 peratus/g, 'tujuh perpuluhan dua peratus'], [/Tun Dr\. Mahathir/g, 'Tun Doktor Mahathir'], [/P'an-p'an/g, 'Pan-pan'], [/Chih-t'u/g, 'Chi-tu'], [/\b3K\b/g, 'tiga K'], [/\*\*Dr\. Jemilah/g, '**Doktor Jemilah'], [/\bIMT-GT\b/g, 'I M T, G T'], [/\bMSPO\b/g, 'M S P O'],
 ];
 const plain = (s) => s.replace(/\*\*|~~/g, '').replace(/(^|\s)\*([^*\s][^*]*)\*/g, '$1$2');
 // Spoken text keeps **keyword** markup (the mbrola engine stresses keywords; other engines strip it).

@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**34 of 251 posts scheduled.** script 34/251 · voice 34/251 · video 34/251 · thumbnail 34/251 · caption 34/251 · product cta 34/251 · follow cta 34/251 · checked 34/251 · scheduled 34/251
+**41 of 251 posts scheduled.** script 41/251 · voice 41/251 · video 41/251 · thumbnail 41/251 · caption 41/251 · product cta 41/251 · follow cta 41/251 · checked 41/251 · scheduled 41/251
 
 ## Extras – 1/6 finished
 
@@ -31,7 +31,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_01_uk | 2027-01-21 | Ulang Kaji Bab 1 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B1 | 2027-02-20 | Bab 1 Tingkatan 5 penuh: Kedaulatan Negara |  |  |  |  |  |  |  |  |  |
 
-## Weekend practice – 6/32 finished
+## Weekend practice – 8/32 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -41,8 +41,8 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | k5_2_02 | 2027-01-24 | Kertas 2 #2: cara jawab kepentingan dan langkah mempertahankan kedaulatan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_03 | 2027-01-30 | Kertas 1 #3: Yang mana ciri moden Perlembagaan? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_2_03 | 2027-01-31 | Kertas 2 #3: cara jawab ciri utama Perlembagaan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| k5_1_04 | 2027-02-06 | Kertas 1 #4: Durbar atau Majlis Raja-Raja? |  |  |  |  |  |  |  |  |  |
-| k5_2_04 | 2027-02-07 | Kertas 2 #4: cara jawab Yang di-Pertuan Agong dan pengasingan kuasa |  |  |  |  |  |  |  |  |  |
+| k5_1_04 | 2027-02-06 | Kertas 1 #4: Durbar atau Majlis Raja-Raja? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_2_04 | 2027-02-07 | Kertas 2 #4: cara jawab Yang di-Pertuan Agong dan pengasingan kuasa | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_05 | 2027-02-13 | Kertas 1 #5: Tanah: Senarai Negeri atau Persekutuan? |  |  |  |  |  |  |  |  |  |
 | k5_2_05 | 2027-02-14 | Kertas 2 #5: cara jawab pembahagian kuasa Persekutuan dan negeri |  |  |  |  |  |  |  |  |  |
 | k5_1_06 | 2027-02-20 | Kertas 1 #6: FELDA atau FELCRA? |  |  |  |  |  |  |  |  |  |
@@ -84,7 +84,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_02_uk | 2027-01-29 | Ulang Kaji Bab 2 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B2 | 2027-02-27 | Bab 2 Tingkatan 5 penuh: Perlembagaan Persekutuan |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 3 – 7/13 finished
+## T5 Bab 3 – 12/13 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -95,11 +95,11 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | q5_03_02 | 2027-02-04 | Siapa mempengerusikan Durbar? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | t5_03_03 | 2027-02-04 | Siapa memilih Yang di-Pertuan Agong? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_03_03 | 2027-02-05 | Berapa tahun tempoh pemerintahan Yang di-Pertuan Agong? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| t5_03_04 | 2027-02-05 | Kenapa kuasa negara dibahagi kepada tiga badan? |  |  |  |  |  |  |  |  |  |
-| q5_03_04 | 2027-02-08 | Parlimen ada 3 komponen. Boleh sebut semua? |  |  |  |  |  |  |  |  |  |
-| t5_03_05 | 2027-02-08 | 4 perkara yang menjadikan demokrasi kita unik |  |  |  |  |  |  |  |  |  |
-| q5_03_05 | 2027-02-09 | Budi bicara raja atau atas nasihat? Kuiz 3 soalan |  |  |  |  |  |  |  |  |  |
-| t5_03_uk | 2027-02-09 | Ulang Kaji Bab 3 dalam 3 minit + kuiz |  |  |  |  |  |  |  |  |  |
+| t5_03_04 | 2027-02-05 | Kenapa kuasa negara dibahagi kepada tiga badan? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_03_04 | 2027-02-08 | Parlimen ada 3 komponen. Boleh sebut semua? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_03_05 | 2027-02-08 | 4 perkara yang menjadikan demokrasi kita unik | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_03_05 | 2027-02-09 | Budi bicara raja atau atas nasihat? Kuiz 3 soalan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_03_uk | 2027-02-09 | Ulang Kaji Bab 3 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B3 | 2027-03-06 | Bab 3 Tingkatan 5 penuh: Raja Berperlembagaan dan Demokrasi Berparlimen |  |  |  |  |  |  |  |  |  |
 
 ## T5 Bab 4 – 0/11 finished

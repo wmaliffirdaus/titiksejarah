@@ -35,6 +35,9 @@ export const BANK = {
   y7: P('b7', 'Kalau anda mahu ulang kaji lengkap, Pakej Lengkap Titik Sejarah menggabungkan nota, peta minda dan bank soalan. Harganya $. Mesej kami di TikTok.'),
   y4: P('b4', 'Untuk latihan, Bank Soalan Lengkap Titik Sejarah ada soalan Kertas 1 dan Kertas 2. Harganya $. Mesej kami di TikTok.'),
   sL: 'Kalau video ini membantu, tekan like dan subscribe Titik Sejarah, supaya anda tak terlepas bab seterusnya!',
+  // ---- end of the syllabus (Bab 10 revision)
+  fz: 'Tahniah, sepuluh bab Tingkatan 5 sudah selesai! Simpan, kongsi, dan follow Titik Sejarah untuk latihan seterusnya!',
+  sZ: 'Kalau video ini membantu, tekan like dan subscribe Titik Sejarah, untuk lebih banyak ulang kaji Sejarah SPM!',
 };
 export const ctaLine = (k) => { const i = Object.keys(BANK).indexOf(k); if (i < 0) throw new Error('no CTA line ' + k); const l = BANK[k]; return { ...(typeof l === 'string' ? { text: l } : l), src: ['cta5', i, 0], cta: k }; };
 export default {
