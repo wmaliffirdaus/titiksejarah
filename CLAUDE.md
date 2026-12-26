@@ -194,3 +194,4 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   On-screen text that paraphrases the textbook must not be in quotation marks.
 - **YOUTUBE FULL VIDEOS = 1440p (user wants best quality, 2026-12-26)**: render with `TS_SCALE=1.33333333` (2560x1440; `2` = 4K but far slower). 15 min of video = about 23 min to render, in the background, one build at a time.
   Send the user a 1080p review copy, not 720p.
+  Bab 4 was re-exported at 1440p and swapped into the same post (`6b2f5955ab74959d46e7d57b`, 2 Jan 02:00 UTC) with `posts_update_post`: resend `media_items` with thumbnail + subtitles and `platforms` with the full platformSpecificData.
