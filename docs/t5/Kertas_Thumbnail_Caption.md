@@ -391,3 +391,63 @@ Kertas 2 Siri 13: cara jawab struktur 10 markah tentang pencapaian DEB dan DPN. 
 Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 14: Susun ASA, MAPHILINDO, ASEAN
+
+- Tarikh: 2027-04-17, 20:00
+- Video: `output/T5_K1_14_Dasar_Luar_ASEAN.mp4`
+- Thumbnail: `output/covers/T5_K1_14_Dasar_Luar_ASEAN_cover.jpg`
+- Zernio: `6b302d242bdd3140a876fb8c`
+
+ASA, MAPHILINDO, ASEAN: yang mana dahulu? 🌾
+
+Kertas 1 Siri 14: 8 soalan objektif Bab 9 dengan sebab setiap jawapan. Set Latihan Titik Sejarah.
+
+Berapa markah anda daripada 8? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 14: cara jawab Malaysia dalam PBB dan ASEAN
+
+- Tarikh: 2027-04-18, 20:00
+- Video: `output/T5_K2_14_Esei_PBB_dan_ASEAN.mp4`
+- Thumbnail: `output/covers/T5_K2_14_Esei_PBB_dan_ASEAN_cover.jpg`
+- Zernio: `6b302d272bdd3140a876fb95`
+
+Soalan "Buktikan": apa yang pemeriksa mahu? ✍️
+
+Kertas 2 Siri 14: cara jawab esei 20 markah tentang Malaysia dalam PBB dan ASEAN. Set Latihan Titik Sejarah.
+
+Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 15: Tunku dan OIC: fakta mana yang betul?
+
+- Tarikh: 2027-04-24, 20:00
+- Video: `output/T5_K1_15_Tunku_dan_OIC.mp4`
+- Thumbnail: `output/covers/T5_K1_15_Tunku_dan_OIC_cover.jpg`
+- Zernio: `6b302d2a2bdd3140a876fbac`
+
+Tunku dan OIC: fakta mana yang betul? 🌙
+
+Kertas 1 Siri 15: 8 soalan objektif NAM dan OIC dengan sebab setiap jawapan. Set Latihan Titik Sejarah.
+
+Berapa markah anda daripada 8? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 15: cara jawab Malaysia dalam NAM dan OIC
+
+- Tarikh: 2027-04-25, 20:00
+- Video: `output/T5_K2_15_Struktur_NAM_dan_OIC.mp4`
+- Thumbnail: `output/covers/T5_K2_15_Struktur_NAM_dan_OIC_cover.jpg`
+- Zernio: `6b302d2e6a9f39e5cb33fcbd`
+
+Soalan sebut dua bidang, anda jawab satu? ✍️
+
+Kertas 2 Siri 15: cara jawab struktur 10 markah tentang NAM dan OIC. Set Latihan Titik Sejarah.
+
+Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
