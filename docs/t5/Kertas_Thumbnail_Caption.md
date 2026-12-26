@@ -271,3 +271,33 @@ Kertas 2 Siri 9: tiga jenis arahan KBAT dan cara memulakan jawapan. Set Latihan 
 Simpan untuk ulang kaji. Arahan mana paling susah? Komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 10: Muhibah atau MAPEN?
+
+- Tarikh: 2027-03-20, 20:00
+- Video: `output/T5_K1_10_Muhibah_atau_MAPEN.mp4`
+- Thumbnail: `output/covers/T5_K1_10_Muhibah_atau_MAPEN_cover.jpg`
+- Zernio: `6b301c34d3e6d22e5bbaeaf0`
+
+Majlis Muhibah atau MAPEN? Pilih yang betul 🤝
+
+Kertas 1 Siri 10: 8 soalan objektif Bab 6 dan 7 dengan sebab setiap jawapan. Set Latihan Titik Sejarah.
+
+Berapa markah anda daripada 8? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 10: cara jawab memulihkan perpaduan selepas 1969
+
+- Tarikh: 2027-03-21, 20:00
+- Video: `output/T5_K2_10_Esei_Memulihkan_Perpaduan.mp4`
+- Thumbnail: `output/covers/T5_K2_10_Esei_Memulihkan_Perpaduan_cover.jpg`
+- Zernio: `6b301c3793826783cc503090`
+
+Soalan minta langkah politik, anda tulis DEB? Hati-hati ✍️
+
+Kertas 2 Siri 10: cara jawab esei 20 markah tentang memulihkan perpaduan selepas 1969. Set Latihan Titik Sejarah.
+
+Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
