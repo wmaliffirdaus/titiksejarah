@@ -182,3 +182,9 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   Bab 1–3 full videos are already on YouTube (REqNGCr1LeM, 8k53Bt1jjfA, 5Cut6omCDQ8). Shorts go in playlist `PLErsscrGY_cQ`, full videos in `PLHTfnH_aYpOk`.
   YouTube posts: `call_tool` → `posts_create_post` with `media_items[].thumbnail`, `platforms[].platformSpecificData` {title, visibility, madeForKids:false, categoryId:"27", playlistId, defaultLanguage:"ms"}, `scheduled_for`, `external_id: yt-S00n`.
   Schedule one week at a time; the user reviews before the next week. Set 02 Bahagian 2 MP4 does not match its timeline, so do not cut from it.
+  **Bab 4 full video scheduled** for 2 Jan 2027 02:00 UTC (Zernio `6b2f5955ab74959d46e7d57b`, external_id yt-B4).
+- **BAB 5–10 QUALITY UPGRADE (user request 2026-12-26)** — do NOT render epB5…epB10 as plain compilations. Per chapter: (1) audit against every textbook page,
+  (2) one central question asked in the first seconds and answered at the end, (3) native 16:9 scenes with one big picture each (`episodes/widelib.js`, `reuse()` keeps
+  the stored voice = 0 credits), (4) credits only for missing facts and story bridges, (5) running quiz score, share prompt, next-chapter teaser.
+  Bab 5 pilot: sample `episodes/epB5s.js`, script `episodes/b5v2_script.js`, audit `docs/Bab5_V2_Semakan_dan_Skrip.md`; cost check `node engine/v2count.mjs 5 [out.md]` (needs `build/epb5_0N/timeline.json`).
+  Waiting for the user's approval of look + credits before generating voice.
