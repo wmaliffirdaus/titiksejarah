@@ -74,16 +74,16 @@ Jumlah Shorts ± 280 = lebih kurang 40 minggu. **Selepas 27 Mac, video penuh per
 | 01/02 | S036 | Kenapa Tunku ke London Naik KAPAL LAUT, Bukan Kapal Terbang? 🚢 | dijadualkan |
 | 02/02 | S037 | Di Manakah Rundingan Kemerdekaan di London? Kuiz 2 Soalan 🇬🇧 | dijadualkan |
 | 03/02 | S038 | Perlembagaan Kita Dirangka oleh 5 Orang Asing? Betul ke? | dijadualkan |
-| 04/02 | S039 | Kenapa 31 Ogos Dipilih Sebagai Tarikh Merdeka? | dibina |
-| 05/02 | S040 | Perkara 3, 152 atau 153? Kuiz Perlembagaan 2 Soalan | dibina |
-| 06/02 | S041 | 5 Perkara Penting Dalam 1 Perjanjian. Boleh Sebut Semua? | dibina |
-| 07/02 | S042 | Ulang Kaji Bab 9 Sejarah Tingkatan 4 dalam 3 Minit – Perlembagaan 1957 | dibina |
-| 08/02 | S043 | 75 Ribu Bendera Ditempah dari JEPUN! Untuk Apa? 🇲🇾 | dibina |
-| 09/02 | S044 | Lagu Negaraku Asalnya Lagu Negeri Mana? Kuiz 2 Soalan 🎵 | dibina |
-| 10/02 | S045 | 11:58 Malam, Semua Lampu Dipadamkan… Detik Sebelum Merdeka 🌙 | dibina |
-| 11/02 | S046 | 8:15 Pagi, 31 Ogos 1957: 7 Laungan Merdeka di Stadium Merdeka | dibina |
-| 12/02 | S047 | Siapakah Timbalan Perdana Menteri Pertama? Kuiz 2 Soalan | dibina |
-| 13/02 | S048 | Ulang Kaji Bab 10 Sejarah Tingkatan 4 dalam 1 Minit – Pemasyhuran Kemerdekaan | dibina |
+| 04/02 | S039 | Kenapa 31 Ogos Dipilih Sebagai Tarikh Merdeka? | dijadualkan |
+| 05/02 | S040 | Perkara 3, 152 atau 153? Kuiz Perlembagaan 2 Soalan | dijadualkan |
+| 06/02 | S041 | 5 Perkara Penting Dalam 1 Perjanjian. Boleh Sebut Semua? | dijadualkan |
+| 07/02 | S042 | Ulang Kaji Bab 9 Sejarah Tingkatan 4 dalam 3 Minit – Perlembagaan 1957 | dijadualkan |
+| 08/02 | S043 | 75 Ribu Bendera Ditempah dari JEPUN! Untuk Apa? 🇲🇾 | dijadualkan |
+| 09/02 | S044 | Lagu Negaraku Asalnya Lagu Negeri Mana? Kuiz 2 Soalan 🎵 | dijadualkan |
+| 10/02 | S045 | 11:58 Malam, Semua Lampu Dipadamkan… Detik Sebelum Merdeka 🌙 | dijadualkan |
+| 11/02 | S046 | 8:15 Pagi, 31 Ogos 1957: 7 Laungan Merdeka di Stadium Merdeka | dijadualkan |
+| 12/02 | S047 | Siapakah Timbalan Perdana Menteri Pertama? Kuiz 2 Soalan | dijadualkan |
+| 13/02 | S048 | Ulang Kaji Bab 10 Sejarah Tingkatan 4 dalam 1 Minit – Pemasyhuran Kemerdekaan | dijadualkan |
 
 **Mulai 13 Jan, corak mingguan** (ikut bab video penuh minggu itu, supaya Shorts membawa penonton ke video penuh):
 | Isnin | Selasa | Rabu | Khamis | Jumaat | Sabtu | Ahad |
