@@ -134,8 +134,8 @@ export const DRAW = [
   // 8 – AMCJA
   (S, { D }) => {
     const o1 = { at: 1, d: -0.15 }, o2 = { at: 2, d: -0.1 };
-    S.add(banner(D, 'AMCJA', GOLD), { anim: 'pop', x: 110, y: 110, w: 860, at: 0.18, out: o1 });
-    S.add(body('All Malaya Council of Joint Action', 52, 'center'), { anim: 'fade', x: 110, y: 492, w: 860, at: 0.24, out: o1 });
+    S.add(banner(D, 'AMCJA', GOLD), { anim: 'pop', x: 110, y: 110, w: 860, at: 0, out: o1 });
+    S.add(body('All Malaya Council of Joint Action', 52, 'center'), { anim: 'fade', x: 110, y: 492, w: 860, at: 0.1, out: o1 });
     S.add(D.person({ hat: 'hair', shirt: PAPER, pants: NAVY, sash: GOLD, pose: 'present' }), { anim: 'slideU', x: 360, y: 530, w: 270, at: 0.38, sfx: 'pop', out: o1 });
     S.tag('TAN CHENG LOCK', 'Pengerusi AMCJA', { x: 640, y: 640, w: 400, at: 0.45, out: o1 });
     S.illus({ x: 200, y: 800, at: 0.45, out: o1 });
@@ -313,7 +313,7 @@ export const DRAW = [
     S.add(mkr('Peringkat negeri:<br><span class="red">sultan mengesahkan</span><br>rang undang-undang', 62), { anim: 'wipe', x: 800, y: 590, w: 1050, at: 0.6, out: o1 });
     head(S, '<span class="red">Ciri 3:</span> Perundangan', { at: 1, d: 0 });
     const step = (ic, w, t) => `<div style="display:flex;flex-direction:column;align-items:center;gap:22px"><div style="width:${w}px">${ic}</div>${mkr(t, 46, NAVY, 'center')}</div>`;
-    S.add(step(doc(D, 'RANG|UNDANG-UNDANG', { fs: 40 }), 270, 'Rang undang-undang'), { anim: 'pop', x: 80, y: 260, w: 480, at: 1.27, out: o2 });
+    S.add(step(doc(D, 'RANG|UNDANG-UNDANG', { fs: 40 }), 270, 'Rang undang-undang'), { anim: 'pop', x: 80, y: 260, w: 480, at: 1, out: o2 });
     S.arrow(560, 470, 700, 470, { at: 1.49, color: RED, out: o2 });
     S.add(step(D.crown(), 380, 'Majlis Raja-Raja:<br><span class="red">perkenan</span>'), { anim: 'pop', x: 700, y: 330, w: 520, at: 1.55, sfx: 'ding', out: o2 });
     S.arrow(1220, 470, 1360, 470, { at: 1.8, color: RED, out: o2 });
@@ -422,7 +422,7 @@ export const DRAW = [
     H(0, '5.1', 'Latar belakang');
     strip(S, [[table, 460, '<b>Jawatankuasa Kerja</b><br>25 Julai 1946', 0.08], [D.book('PERLEMBAGAAN|RAKYAT', RED, { size: 17 }), 270, '<b>PUTERA-AMCJA</b><br>Perlembagaan Rakyat', 0.59], [`<div style="position:relative">${shutter(D)}</div>`, 330, '<span class="hl">Hartal</span><br>20 Oktober 1947', 0.91, 'gold']], { fs: 50, num: false, from: 0, out: O(0) });
     H(1, '5.2', '3 faktor');
-    strip(S, [[protest(D)[0], 270, 'Penentangan <span class="hl">Malayan Union</span>', 1.35], [D.crown(), 400, 'Cadangan <span class="hl">Raja-raja Melayu dan UMNO</span>', 1.52], [officer(D), 270, 'Sokongan <span class="hl">pentadbir British</span>', 1.76]], { fs: 50, from: 1, out: O(1) });
+    strip(S, [[protest(D)[0], 270, 'Penentangan <span class="hl">Malayan Union</span>', 1], [D.crown(), 400, 'Cadangan <span class="hl">Raja-raja Melayu dan UMNO</span>', 1.52], [officer(D), 270, 'Sokongan <span class="hl">pentadbir British</span>', 1.76]], { fs: 50, from: 1, out: O(1) });
     H(2, '5.3', '4 ciri');
     strip(S, [[m, 280, '<b>11 negeri</b>, tanpa Singapura', 2.12], [officer(D), 230, '<span class="hl">Pesuruhjaya Tinggi</span>', 2.34], [D.crown(), 320, '<span class="hl">Majlis Raja-Raja</span>', 2.57, 'gold'], [lock(D), 230, 'Kewarganegaraan <b>diperketat</b>', 2.77]], { fs: 50, num: false, from: 2, out: O(2) });
     H(3, '5.4', 'Kesan');

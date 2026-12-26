@@ -56,7 +56,7 @@ export const DRAW = [
   // 2 – 6.1 what is communism
   (S, { D }, at) => {
     const o1 = O(1);
-    S.add(who(D.person({ hat: 'hair', shirt: NAVY, mood: 'normal' }), 'KARL MARX', '', 300, 46), { anim: 'slideU', x: 100, y: 180, w: 420, at: at(0, 'Karl'), out: o1 });
+    S.add(who(D.person({ hat: 'hair', shirt: NAVY, mood: 'normal' }), 'KARL MARX', '', 300, 46), { anim: 'slideU', x: 100, y: 180, w: 420, at: 0, out: o1 });
     S.add(who(D.person({ hat: 'hair', shirt: '#3F5DA8' }), 'FRIEDRICH ENGELS', '', 300, 46), { anim: 'slideU', x: 540, y: 180, w: 420, at: at(0, 'Friedrich'), out: o1 });
     S.add(D.book('COMMUNIST|MANIFESTO', RED, { size: 17 }), { anim: 'pop', x: 1010, y: 210, w: 380, at: at(0, 'Communist'), sfx: 'pop', out: o1 }); S.add(D.book('DAS|KAPITAL', NAVY, { size: 24 }), { anim: 'pop', x: 1430, y: 210, w: 380, at: at(0, 'Das Kapital'), sfx: 'pop', out: o1 });
     S.add(mkr('Pengasas <span class="red">komunisme</span>', 70, NAVY, 'center'), { anim: 'wipe', x: 980, y: 740, w: 860, at: at(0, 'penulis'), out: o1 }); S.illus({ x: 120, y: 160, at: 0, out: o1 });
@@ -115,7 +115,7 @@ export const DRAW = [
   (S, { D }, at) => {
     const o1 = O(1), o2 = O(2);
     head(S, 'Semasa <span class="red">pendudukan Jepun</span>', { out: o1 });
-    S.add(who(boss(D), 'PKM', '', 300, 60), { anim: 'slideL', x: 90, y: 200, w: 420, at: at(0, 'PKM'), out: o1 }); S.add(who(officer(D), 'BRITISH', '', 300, 60), { anim: 'slideR', x: 1410, y: 200, w: 420, at: at(0, 'British'), out: o1 });
+    S.add(who(boss(D), 'PKM', '', 300, 60), { anim: 'slideL', x: 90, y: 200, w: 420, at: 0, out: o1 }); S.add(who(officer(D), 'BRITISH', '', 300, 60), { anim: 'slideR', x: 1410, y: 200, w: 420, at: at(0, 'British'), out: o1 });
     S.add(slab('MPAJA · 1942', 96, GOLD), { anim: 'stamp', x: 570, y: 210, w: 780, at: at(0, 'MPAJA'), rot: -1, sfx: 'stamp', out: o1 });
     S.arrow(1390, 480, 540, 480, { at: at(0, 'Mereka'), color: RED, dur: 1, out: o1 });
     [[crate(D, 'SENJATA'), 'senjata', 'Senjata'], [D.shield(), 'latihan', 'Latihan'], [K.lorry(D), 'bekalan', 'Bekalan']].forEach(([s, w, t], i) => S.add(`<div style="width:${[230, 170, 260][i]}px;margin:0 auto">${s}</div>${mkr(t, 50, NAVY, 'center')}`, { anim: 'pop', x: 560 + i * 270, y: 530, w: 270, at: at(0, w), out: o1 }));
@@ -136,7 +136,7 @@ export const DRAW = [
   (S, { D }, at) => {
     const o1 = O(2);
     head(S, 'PKM <span class="red">menyusup masuk</span>', { out: o1 });
-    S.add(hall(D, 'PMFTU'), { anim: 'pop', x: 110, y: 230, w: 640, at: at(0, 'PMFTU'), out: o1 }); S.add(boss(D), { anim: 'slideL', x: 345, y: 470, w: 170, at: at(0, 'PMFTU'), d: 0.4, z: 5, out: o1 });
+    S.add(hall(D, 'PMFTU'), { anim: 'pop', x: 110, y: 230, w: 640, at: 0, out: o1 }); S.add(boss(D), { anim: 'slideL', x: 345, y: 470, w: 170, at: at(0, 'PMFTU'), d: 0.4, z: 5, out: o1 });
     S.add(pill('Dis 1947 – Mei 1948', 46), { anim: 'pop', x: 170, y: 740, w: 520, at: at(0, 'Disember'), out: o1 });
     S.add(num('335', 330, RED, 'center'), { anim: 'pop', x: 830, y: 200, w: 1000, at: at(0, '335'), sfx: 'ding', out: o1 }); S.add(mkr('kesatuan sekerja dikuasai', 64, NAVY, 'center'), { anim: 'wipe', x: 830, y: 530, w: 1000, at: at(0, 'kesatuan'), out: o1 });
     ['PKMM', 'MDU', 'PUTERA-AMCJA'].forEach((t, i) => S.add(card(`${mkr(t, i === 2 ? 34 : 60, NAVY, 'center')}`, { color: i % 2 ? '' : 'gold', h: 150 }), { anim: 'pop', x: 830 + i * 340, y: 690, w: 320, at: at(1, t), out: o1 }));
@@ -211,9 +211,9 @@ export const DRAW = [
   (S, { D }, at) => {
     const o1 = O(1), o2 = O(2);
     head(S, '<span class="red">Tindakan 3:</span> Ancam rakyat');
-    row(S, [D.rakyat({ mood: 'sad' }), D.wanita({ mood: 'sad' }), tcl(D, { mood: 'sad' })], { x: 100, step: 250, y: 220, w: 320, at: at(0, 'Penduduk'), out: o1 }); S.add(card(mkr('Enggan bekerjasama', 54, NAVY, 'center')), { anim: 'pop', x: 190, y: 730, w: 620, at: at(0, 'enggan'), out: o1 });
+    row(S, [D.rakyat({ mood: 'sad' }), D.wanita({ mood: 'sad' }), tcl(D, { mood: 'sad' })], { x: 100, step: 250, y: 220, w: 320, at: 0, out: o1 }); S.add(card(mkr('Enggan bekerjasama', 54, NAVY, 'center')), { anim: 'pop', x: 190, y: 730, w: 620, at: at(0, 'enggan'), out: o1 });
     ['DIUGUT', 'DICULIK', 'DIBUNUH'].forEach((t, i) => S.add(slab(t, 100), { anim: 'stamp', x: 1080, y: 230 + i * 210, w: 720, at: at(0, t), rot: i % 2 ? 1.5 : -1.5, sfx: 'stamp', out: o1 }));
-    S.add(calendar(D, '5', 'JULAI 1949'), { anim: 'pop', x: 110, y: 230, w: 400, at: at(1, '5 Julai'), out: o2 }); S.add(card(`${mkr('SHEUM CIRCUS', 52, RED, 'center')}${body('Kampar, Perak', 46, 'center')}`), { anim: 'pop', x: 80, y: 680, w: 520, at: at(1, 'Sheum'), out: o2 });
+    S.add(calendar(D, '5', 'JULAI 1949'), { anim: 'pop', x: 110, y: 230, w: 400, at: 1, out: o2 }); S.add(card(`${mkr('SHEUM CIRCUS', 52, RED, 'center')}${body('Kampar, Perak', 46, 'center')}`), { anim: 'pop', x: 80, y: 680, w: 520, at: at(1, 'Sheum'), out: o2 });
     S.add(K.boom(D, 'BOM!'), { anim: 'zoom', x: 660, y: 240, w: 480, at: at(1, 'bom tangan'), sfx: 'boom', out: o2 });
     [['46', 'cedera parah', '46'], ['4', 'orang mati', '4 orang mati']].forEach(([n, t, w], i) => S.add(card(`<div style="display:flex;align-items:center;gap:30px">${num(n, 170)}${mkr(t, 60)}</div>`, { h: 240, color: i ? 'gold' : '' }), { anim: 'slideR', x: 1200, y: 270 + i * 280, w: 650, at: at(1, w), out: o2 }));
     S.add(mkr('Mangsa orang awam <span class="red">1948–1960</span>', 64), { anim: 'wipe', x: 110, y: 200, w: 1700, at: 2 });
@@ -397,7 +397,7 @@ export const DRAW = [
   (S, { D }, at) => {
     const o1 = O(1), o2 = O(2);
     head(S, '<span class="red">Politik 2:</span> Penubuhan MCA');
-    S.add(who(tcl(D, { pose: 'present' }), 'TAN CHENG LOCK', '', 370, 50), { anim: 'slideL', x: 90, y: 200, w: 520, at: at(0, 'Tan Cheng'), out: o2 }); S.illus({ x: 110, y: 210, at: at(0, 'Tan Cheng'), out: o2 });
+    S.add(who(tcl(D, { pose: 'present' }), 'TAN CHENG LOCK', '', 370, 50), { anim: 'slideL', x: 90, y: 200, w: 520, at: 0, out: o2 }); S.illus({ x: 110, y: 210, at: 0, out: o2 });
     S.add(hall(D, 'MCA'), { anim: 'pop', x: 680, y: 230, w: 640, at: at(0, 'Malayan'), out: o1 }); S.add(body('<b>Malayan Chinese Association</b><br>Kuala Lumpur', 52, 'center'), { anim: 'fade', x: 660, y: 720, w: 690, at: at(0, 'Malayan'), sfx: false, out: o1 }); S.add(calendar(D, '27', 'FEB 1949'), { anim: 'pop', x: 1420, y: 280, w: 400, at: at(0, '27 Februari'), out: o1 });
     S.add(card(mkr('Bukan semua orang Cina<br><span class="red">menyokong komunis</span>', 82, NAVY, 'center'), { color: 'gold', pad: '46px 20px' }), { anim: 'pop', x: 690, y: 300, w: 1150, at: at(1, 'bukan semua'), out: o2 });
     S.add(kampungBaru(D), { anim: 'pop', x: 110, y: 290, w: 780, at: at(2, 'menempatkan') }); S.add(card(`${mkr('500 ribu', 110, RED, 'center')}${mkr('penduduk ke Kampung Baru', 50, NAVY, 'center')}`), { anim: 'pop', x: 90, y: 660, w: 820, at: at(2, '500 ribu'), sfx: 'ding' });
@@ -485,9 +485,9 @@ export const DRAW = [
   (S, { D }, at) => {
     const o1 = O(1);
     head(S, '5 tokoh <span class="red">wajib ingat</span>', { out: o1 });
-    strip(S, [[officer(D), 190, '<b>GENT</b><br>isytihar darurat', at(0, 'Gent')], [officer(D, { sash: GOLD }), 190, '<b>GURNEY</b><br>lancar Rancangan Briggs', at(0, 'Gurney')], [D.person({ hat: 'songkok', hatColor: '#5E7D3A', shirt: '#5E7D3A', pants: NAVY }), 190, '<b>BRIGGS</b><br>Pengarah Operasi', at(0, 'Briggs Pengarah')], [officer(D, { shirt: GREY }), 190, '<b>TEMPLER</b><br>perang saraf', at(0, 'Templer')], [tunku(D), 190, '<b>TUNKU</b><br>Rundingan Baling', at(0, 'Tunku'), 'gold']], { fs: 42, num: false, from: 0, out: o1 }); S.illus({ x: 1690, y: 200, at: 0, d: 0.5, out: o1 });
+    strip(S, [[officer(D), 190, '<b>GENT</b><br>isytihar darurat', 0], [officer(D, { sash: GOLD }), 190, '<b>GURNEY</b><br>lancar Rancangan Briggs', at(0, 'Gurney')], [D.person({ hat: 'songkok', hatColor: '#5E7D3A', shirt: '#5E7D3A', pants: NAVY }), 190, '<b>BRIGGS</b><br>Pengarah Operasi', at(0, 'Briggs Pengarah')], [officer(D, { shirt: GREY }), 190, '<b>TEMPLER</b><br>perang saraf', at(0, 'Templer')], [tunku(D), 190, '<b>TUNKU</b><br>Rundingan Baling', at(0, 'Tunku'), 'gold']], { fs: 42, num: false, from: 0, out: o1 }); S.illus({ x: 1690, y: 200, at: 0, d: 0.5, out: o1 });
     head(S, '10 kata kunci <span class="red">wajib ingat</span>', { at: 1, d: 0 });
-    [['Comintern', 'Moscow', 'Comintern'], ['PKM', '30 April 1930', 'PKM'], ['Min Yuen', 'pembekal komunis', 'Min Yuen'], ['Kampung Baru', 'Rancangan Briggs', 'Kampung Baru'], ['Kawasan hitam / putih', 'aktif / bebas', 'kawasan hitam'], ['Cawangan Khas', '1950', 'Cawangan'], ['Senoi Praaq', 'Orang Asli', 'Senoi'], ['Home Guard', 'sukarela', 'Home'], ['MCA', '27 Februari 1949', 'MCA'], ['Perang saraf', 'Templer, 1952', 'perang saraf']].forEach(([k, s, w], i) =>
+    [['Comintern', 'Moscow', 'Kata'], ['PKM', '30 April 1930', 'PKM'], ['Min Yuen', 'pembekal komunis', 'Min Yuen'], ['Kampung Baru', 'Rancangan Briggs', 'Kampung Baru'], ['Kawasan hitam / putih', 'aktif / bebas', 'kawasan hitam'], ['Cawangan Khas', '1950', 'Cawangan'], ['Senoi Praaq', 'Orang Asli', 'Senoi'], ['Home Guard', 'sukarela', 'Home'], ['MCA', '27 Februari 1949', 'MCA'], ['Perang saraf', 'Templer, 1952', 'perang saraf']].forEach(([k, s, w], i) =>
       S.add(`<div class="card notape ${i % 3 ? '' : 'gold'}" style="height:118px;padding:8px 26px;display:flex;align-items:center;justify-content:space-between">${mkr(k, 46)}<span class="t-label red" style="font-size:42px">${s}</span></div>`, { anim: 'pop', x: 80 + (i % 2) * 895, y: 210 + Math.floor(i / 2) * 134, w: 870, at: at(1, w) }));
   },
   // 42 – final quiz
