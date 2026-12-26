@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**27 of 251 posts scheduled.** script 27/251 · voice 27/251 · video 27/251 · thumbnail 27/251 · caption 27/251 · product cta 27/251 · follow cta 27/251 · checked 27/251 · scheduled 27/251
+**34 of 251 posts scheduled.** script 34/251 · voice 34/251 · video 34/251 · thumbnail 34/251 · caption 34/251 · product cta 34/251 · follow cta 34/251 · checked 34/251 · scheduled 34/251
 
 ## Extras – 1/6 finished
 
@@ -84,17 +84,17 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_02_uk | 2027-01-29 | Ulang Kaji Bab 2 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B2 | 2027-02-27 | Bab 2 Tingkatan 5 penuh: Perlembagaan Persekutuan |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 3 – 0/13 finished
+## T5 Bab 3 – 7/13 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| t5_03_00 | 2027-02-01 | Raja, Parlimen dan rakyat: siapa buat apa? |  |  |  |  |  |  |  |  |  |
-| t5_03_01 | 2027-02-02 | Johor 1895: undang-undang tubuh untuk menghalang pengaruh British |  |  |  |  |  |  |  |  |  |
-| q5_03_01 | 2027-02-03 | Johor 1895 dan Terengganu 1911: apa persamaannya? |  |  |  |  |  |  |  |  |  |
-| t5_03_02 | 2027-02-03 | Dari Durbar 1897 ke Majlis Raja-Raja 1948 |  |  |  |  |  |  |  |  |  |
-| q5_03_02 | 2027-02-04 | Siapa mempengerusikan Durbar? |  |  |  |  |  |  |  |  |  |
-| t5_03_03 | 2027-02-04 | Siapa memilih Yang di-Pertuan Agong? |  |  |  |  |  |  |  |  |  |
-| q5_03_03 | 2027-02-05 | Berapa tahun tempoh pemerintahan Yang di-Pertuan Agong? |  |  |  |  |  |  |  |  |  |
+| t5_03_00 | 2027-02-01 | Raja, Parlimen dan rakyat: siapa buat apa? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_03_01 | 2027-02-02 | Johor 1895: undang-undang tubuh untuk menghalang pengaruh British | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_03_01 | 2027-02-03 | Johor 1895 dan Terengganu 1911: apa persamaannya? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_03_02 | 2027-02-03 | Dari Durbar 1897 ke Majlis Raja-Raja 1948 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_03_02 | 2027-02-04 | Siapa mempengerusikan Durbar? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_03_03 | 2027-02-04 | Siapa memilih Yang di-Pertuan Agong? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_03_03 | 2027-02-05 | Berapa tahun tempoh pemerintahan Yang di-Pertuan Agong? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | t5_03_04 | 2027-02-05 | Kenapa kuasa negara dibahagi kepada tiga badan? |  |  |  |  |  |  |  |  |  |
 | q5_03_04 | 2027-02-08 | Parlimen ada 3 komponen. Boleh sebut semua? |  |  |  |  |  |  |  |  |  |
 | t5_03_05 | 2027-02-08 | 4 perkara yang menjadikan demokrasi kita unik |  |  |  |  |  |  |  |  |  |
