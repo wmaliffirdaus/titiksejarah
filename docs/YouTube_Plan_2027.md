@@ -63,7 +63,7 @@ Jumlah Shorts ± 280 = lebih kurang 40 minggu. **Selepas 27 Mac, video penuh per
 2. Shorts bawah 175 saat; −14 LUFS; maksimum 5 hashtag; bingkai pertama ialah soalan atau fakta menarik.
 3. Satu babak hanya digunakan sekali. `youtube/shorts.json` ialah rekod rasmi (sumber, babak, tajuk, ID Zernio).
 4. Pelbagaikan format: YouTube mengehadkan pengewangan bagi kandungan templat yang dihasilkan secara besar-besaran.
-5. Pos seminggu sahaja dahulu; pengguna semak, baru jadualkan minggu berikutnya.
+5. Bab 6–10 dan S008–S048 dijadualkan sekali gus dengan kebenaran pengguna (26 Dis 2026). Selepas 13 Feb, kembali kepada semakan mingguan.
 
 ## Sasaran 10,000 subscriber
 - Mula: 5 subscriber (26 Dis 2026).

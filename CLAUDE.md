@@ -195,3 +195,10 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - **YOUTUBE FULL VIDEOS = 1440p (user wants best quality, 2026-12-26)**: render with `TS_SCALE=1.33333333` (2560x1440; `2` = 4K but far slower). 15 min of video = about 23 min to render, in the background, one build at a time.
   Send the user a 1080p review copy, not 720p.
   Bab 4 was re-exported at 1440p and swapped into the same post (`6b2f5955ab74959d46e7d57b`, 2 Jan 02:00 UTC) with `posts_update_post`: resend `media_items` with thumbnail + subtitles and `platforms` with the full platformSpecificData.
+- **BAB 6–10 FULL VIDEOS + SHORTS S008–S048 (user permission 2026-12-26: "continue chapter 6-10 until finish video and shorts")** – status and Zernio IDs: `docs/BabN_YouTube_Penuh.md`, `docs/YouTube_Plan_2027.md`, `youtube/shorts.json`.
+  - v2 workflow: `episodes/bNv2_script.js` (rows of reused `['ep','scene']` + new lines) + `bNv2_draw.js` + `epBNv2.js` through `v2make.js`; shared drawings `v2kit.js`, people `v2cast.js`. Scripts readable in `docs/BabN_V2_Skrip.md`.
+  - Check before rendering: `node engine/build.mjs BNv2 --stills lines --lint` (frame at the end of every line + text overlap report). `data-fit` on a text box shrinks it to fit.
+  - Fix a finished video without a full render: `node engine/build.mjs BNv2 --patch <sceneIdx,…>` (0-based, same `TS_SCALE`), keeps the sound.
+  - Titles, descriptions, tags: `python3 engine/ytdoc.py <bab> [zernioId]`. Thumbnails: `node engine/ytthumb.mjs "thumb_yt_bab.html?bab=N" <file>`.
+  - `engine/yt.py` segment options: `{file, from, to}` (old episode without timeline), `stop: [sec, 'text']` (cut inside a line), `hide: [x,y,w,h,dy]` (cover outdated text), `open: sec` (cover as first frame). `stamp` in shorts.json replaces a cover stamp.
+  - Shorts from S008 on have no separate SRT (captions are already in the picture). A Short that goes out before its chapter's full video must give the date, not say the video "ada di saluran".
