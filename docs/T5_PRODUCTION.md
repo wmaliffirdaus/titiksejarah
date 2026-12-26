@@ -35,6 +35,7 @@ Contact the user only for: an important decision, an outside limit that blocks p
   `build/queue.txt` and run `bash engine/t5queue.sh work` in the background. Do not edit t5render.sh / t5queue.sh while it runs. The machine sleeps when the session is idle.
 - Check: `node engine/t5check.mjs <id>...`, look at frames; full videos also `python3 engine/empty_check.py <mp4>` (pale card outlines are not counted, look at the frame).
 - Covers: `node engine/coversT5.mjs <id>...`; full-video thumbnails `node engine/ytthumb.mjs "thumb_yt_t5.html?bab=N&sub=..." <file>`.
+- Full videos: after each render run `bash engine/t5long.sh <bab> build/longN.png` (levels, empty moments, frame sheet, and it refreshes minutes + chapter times; before the render those are only estimates).
 - YouTube text: `node engine/ytmeta.mjs` -> `youtube/t5.json`. TikTok captions: `plan/t5_captions.json`.
 - Schedule: presigned links named `<id>.mp4/.jpg` (`.srt` for full videos) -> `python3 engine/zup.py` -> `python3 engine/zcard.py <id>` -> `posts_create_post`
   -> `python3 engine/zsync.py` (verifies every reply and marks the tracker). TikTok posts carry `commercialContentType: brand_organic` (own-product label).

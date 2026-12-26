@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**243 of 251 posts scheduled.** script 243/251 · voice 243/251 · video 243/251 · thumbnail 243/251 · caption 243/251 · product cta 243/251 · follow cta 243/251 · checked 243/251 · scheduled 243/251
+**244 of 251 posts scheduled.** script 244/251 · voice 244/251 · video 244/251 · thumbnail 244/251 · caption 244/251 · product cta 244/251 · follow cta 244/251 · checked 244/251 · scheduled 244/251
 
 ## Extras – 6/6 finished ✔
 
@@ -84,7 +84,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_02_uk | 2027-01-29 | Ulang Kaji Bab 2 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B2 | 2027-02-27 | Sejarah Tingkatan 5 Bab 2: Perlembagaan Persekutuan – Video Penuh + 12 Kuiz (KSSM/SPM) | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
-## T5 Bab 3 – 12/13 finished
+## T5 Bab 3 – 13/13 finished ✔
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -100,7 +100,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_03_05 | 2027-02-08 | 4 perkara yang menjadikan demokrasi kita unik | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_03_05 | 2027-02-09 | Budi bicara raja atau atas nasihat? Kuiz 3 soalan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | t5_03_uk | 2027-02-09 | Ulang Kaji Bab 3 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| T5B3 | 2027-03-06 | Sejarah Tingkatan 5 Bab 3: Raja Berperlembagaan dan Demokrasi Berparlimen – Video Penuh + 15 Kuiz |  |  |  |  |  |  |  |  |  |
+| T5B3 | 2027-03-06 | Sejarah Tingkatan 5 Bab 3: Raja Berperlembagaan dan Demokrasi Berparlimen – Video Penuh + 15 Kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
 ## T5 Bab 4 – 10/11 finished
 

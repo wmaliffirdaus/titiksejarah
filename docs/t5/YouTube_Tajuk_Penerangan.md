@@ -400,6 +400,36 @@ Like dan subscribe untuk video seterusnya 👇
 
 #TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
 
+## T5B3: Sejarah Tingkatan 5 Bab 3: Raja Berperlembagaan dan Demokrasi Berparlimen | Video Penuh + 15 Kuiz
+
+- Tarikh: 2027-03-06, 10:00 (waktu Malaysia)
+- Video: `output/T5_Bab3_PENUH_16x9.mp4`
+- Thumbnail: `output/covers/T5_Bab3_PENUH_16x9_thumbnail.jpg`
+- Zernio: `6b304c742c52d8f433135df0`
+
+Raja dan Parlimen: bagaimanakah kedua-duanya mentadbir satu negara?
+
+Belajar keseluruhan Bab 3 Sejarah Tingkatan 5 (KSSM) dalam 15 minit, mengikut susunan buku teks, serta 15 soalan kuiz.
+
+Bab:
+0:00 Pengenalan
+0:47 3.1 Latar Belakang Pemerintahan Beraja dan Demokrasi Berparlimen
+3:19 3.2 Sejarah dan Kedudukan Institusi Majlis Raja-Raja
+5:55 3.3 Yang di-Pertuan Agong dan Raja dalam Perlembagaan Persekutuan
+8:15 3.4 Amalan Demokrasi dan Pengasingan Kuasa
+10:21 3.5 Keunikan Amalan Demokrasi Berparlimen di Negara Kita
+12:33 Rumusan bab dan jawapan
+
+Berapa markah kuiz anda? Tulis ?/15 di komen dan kongsikan dengan rakan sekelas 👇
+
+Bantuan ulang kaji: Bank Soalan Lengkap Titik Sejarah RM34.90, mesej kami di TikTok @titiksejarah.my.
+
+Sumber fakta: Buku Teks Sejarah Tingkatan 5 KSSM, Bab 3. Watak dalam video ialah ilustrasi.
+Titik Sejarah – "Kenali sejarah, fahami masa kini."
+Like dan subscribe untuk bab seterusnya.
+
+#SejarahTingkatan5 #SejarahSPM #SPM2027 #Parlimen #TitikSejarah
+
 ## S069: Mohor Besar Raja-Raja: apa yang ada pada lambang ini?
 
 - Tarikh: 2027-03-06, 19:00 (waktu Malaysia)
