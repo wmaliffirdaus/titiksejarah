@@ -26,6 +26,8 @@ def cuts(segs):
     """[{ep, scenes:[..], until?: 'text'}] -> [(file, t0, t1, subs)]; `until` stops just before the line starting with that text."""
     out = []
     for g in segs:
+        if 'file' in g:   # {file, from, to}: an old episode without a timeline; subtitles come from output/subtitles
+            out.append((f"output/{g['file']}.mp4", g['from'], g['to'], [x for x in srt(g['file']) if g['from'] - 0.3 <= x['start'] < g['to'] - 0.05])); continue
         t = tl(g['ep']); sc = t['scenes']; ids = [s['id'] for s in sc]; want = ids[:-1] if g['scenes'] == '*' else g['scenes']
         run = []
         for i in [ids.index(x) for x in want]:
@@ -37,6 +39,10 @@ def cuts(segs):
                 b = next(s['start'] for s in t['subs'] if a < s['start'] < b and plain(s['text']).startswith(g['until'])) - 0.12
             out.append((src(g['ep']), a, b, [s for s in t['subs'] if a - 0.3 <= s['start'] < b - 0.05]))
     return out
+
+def srt(name):
+    n = lambda v: sum(float(a) * b for a, b in zip(v.replace(',', '.').split(':'), (3600, 60, 1)))
+    return [{'start': n(a), 'end': n(b), 'text': c.replace('\n', ' ')} for a, b, c in re.findall(r'([\d:,]+) --> ([\d:,]+)\n(.+?)(?:\n\n|\Z)', open(f'output/subtitles/{name}.srt').read(), re.S)]
 
 def ts(x): h = int(x // 3600); m = int(x % 3600 // 60); return f'{h:02}:{m:02}:{int(x % 60):02},{int(x * 1000 % 1000):03}'
 
@@ -67,7 +73,9 @@ if __name__ == '__main__':
         bad = 0
         for e in sorted(os.listdir('build')):
             if e.startswith('ep') and os.path.exists(f'build/{e}/timeline.json') and e != 'epyt_end':
-                f = src(e[2:]); x = dur(f) - tl(e[2:])['duration']
+                f = src(e[2:])
+                if not os.path.exists(f) or 'PENUH' in f: continue   # full chapters are not cut into Shorts
+                x = dur(f) - tl(e[2:])['duration']
                 if abs(x) > 0.1: bad += 1; print('MISMATCH', e, f, round(x, 2))
         print('mismatches:', bad)
     if cmd == 'short':

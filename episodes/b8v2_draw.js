@@ -90,7 +90,7 @@ export const DRAW = [
   (S, { D }, at) => {
     const o = O(1);
     S.add(who(tunku(D, { pose: 'present' }), 'TUNKU ABDUL RAHMAN', '', 370, 48), { anim: 'slideL', x: 80, y: 180, w: 620, at: 0, d: -0.2, out: o }); S.illus({ x: 100, y: 160, at: 0, out: o });
-    S.add(num('3/5', 330), { anim: 'stamp', x: 800, y: 110, w: 620, at: at(0, 'tiga perlima'), sfx: 'stamp', out: o }); S.add(mkr('ahli MPP mesti<br><span class="red">dipilih rakyat</span>', 58), { anim: 'wipe', x: 1330, y: 200, w: 550, at: at(0, 'dipilih'), out: o });
+    S.add(num('3/5', 300), { anim: 'stamp', x: 780, y: 120, w: 560, at: at(0, 'tiga perlima'), sfx: 'stamp', out: o }); S.add(mkr('ahli MPP mesti<br><span class="red">dipilih rakyat</span>', 58), { anim: 'wipe', x: 1330, y: 200, w: 550, at: at(0, 'dipilih'), out: o });
     row(S, [D.rakyat(), cina(D), india(D), british(D), british(D)], { x: 790, step: 210, y: 520, w: 240, at: at(0, 'anggota'), out: o }); [0, 1, 2].forEach((i) => S.add(D.check(), { anim: 'stamp', x: 850 + i * 210, y: 440, w: 100, at: at(0, 'dipilih'), d: i * 0.12, sfx: i ? false : 'ding', out: o }));
     head(S, 'Dua cadangan: <span class="red">A atau B</span>?', { at: 1, d: 0 });
     const f = (i, n, k, t, cue, c) => S.add(`<div class="card notape ${c}" style="height:520px;box-sizing:border-box;padding:20px 30px;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly">${mkr(n, 80, NAVY, 'center')}<div style="font-family:Marker;font-size:220px;line-height:1;color:${RED}">${k}</div>${mkr('ahli dipilih rakyat', 56, NAVY, 'center')}${body(t, 44, 'center')}</div>`, { anim: i ? 'slideR' : 'slideL', x: 90 + i * 890, y: 215, w: 850, at: cue });
@@ -213,7 +213,7 @@ export const DRAW = [
   (S, { D }, at) => { quizPair(S, D, 5, 9, [['Berapa umur minimum pengundi pada 1955?', '21 tahun', ['18 tahun', '21 tahun', '25 tahun']], ['Siapakah Setiausaha Tanah Jajahan yang berunding dengan Tunku?', 'Oliver Lyttelton', ['Oliver Lyttelton', 'Malcolm MacDonald', 'T.E. Smith']]]); K.score(S, D, at); },
   // 24 – teaser
   (S, { D }, at) => {
-    stage(S, 80, 130, 780, 720, { ...NOW }); S.add(hall(D, 'KERAJAAN'), { ...NOW, x: 150, y: 200, w: 640, out: { at: at(0, 'perlembagaan'), d: 0 } }); S.add(doc(D, 'PERLEMBAGAAN', { fs: 46, seal: '1957' }), { anim: 'zoom', x: 220, y: 160, w: 500, at: at(0, 'perlembagaan') }); S.add(D.question(RED), { anim: 'pop', x: 380, y: 400, w: 170, at: at(0, 'Siapa'), z: 5 });
+    stage(S, 80, 130, 780, 720, { ...NOW }); S.add(hall(D, 'KERAJAAN'), { ...NOW, x: 150, y: 200, w: 640, out: { at: at(0, 'perlembagaan'), d: 0 } }); S.add(doc(D, 'PERLEMBAGAAN', { fs: 40, seal: '1957' }), { anim: 'zoom', x: 220, y: 160, w: 500, at: at(0, 'perlembagaan') }); S.add(D.question(RED), { anim: 'pop', x: 380, y: 400, w: 170, at: at(0, 'Siapa'), z: 5 });
     S.add(mkr('Negara merdeka memerlukan…', 60, CREAM, 'center'), { anim: 'fade', x: 910, y: 160, w: 960, at: at(0, 'negara merdeka') }); S.add(slab('PERLEMBAGAAN', 130), { anim: 'stamp', x: 920, y: 300, w: 930, at: at(0, 'perlembagaan'), rot: -2, sfx: 'stamp' }); S.add(mkr('Siapa yang akan menulisnya?', 62, CREAM, 'center'), { anim: 'wipe', x: 910, y: 560, w: 960, at: at(0, 'Siapa') }); S.add(mkr('Bab 9: Perlembagaan Persekutuan<br>Tanah Melayu 1957', 58, GOLD, 'center'), { anim: 'pop', x: 890, y: 700, w: 1000, at: at(0, 'Bab 9') });
   },
 ];

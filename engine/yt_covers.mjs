@@ -13,6 +13,8 @@ for (const s of list) {
   await pg.goto(`http://127.0.0.1:${srv.address().port}/engine/cover.html?ep=${s.cover}`, { waitUntil: 'networkidle' });
   await pg.waitForFunction(() => window.__done === true);
   await pg.addStyleTag({ content: '.ep{display:none!important}' });
+  // a clip has no mini quiz unless it says so, and `stamp` in shorts.json replaces a stamp about something outside the clip
+  await pg.evaluate((stamp) => { document.querySelectorAll('.sub').forEach((e) => { e.innerHTML = e.innerHTML.replace(/\s*\+\s*Kuiz Mini/i, ''); }); if (stamp) document.querySelector('.stamp').textContent = stamp; }, s.stamp || '');
   await pg.screenshot({ path: path.join(ROOT, 'output/youtube/shorts', `${s.id}.jpg`), type: 'jpeg', quality: 92 });
 }
 await br.close(); srv.close(); console.log('covers', list.length);

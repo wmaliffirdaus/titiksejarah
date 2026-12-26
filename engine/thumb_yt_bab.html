@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8"><title>YouTube thumbnail Bab 6-10</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Hand';src:url(fonts/PatrickHand.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden}
+#t{position:relative;width:1280px;height:720px;background:#172C63;color:#F3EBDD;font-family:'Marker';overflow:hidden}
+#t::before{content:'';position:absolute;inset:0;background:radial-gradient(rgba(243,235,221,.10) 2.5px,transparent 3px) 0 0/40px 40px}
+.abs{position:absolute}
+.chip{background:#F5C928;color:#172C63;font-size:42px;padding:6px 26px;border-radius:14px;transform:rotate(-2deg);display:inline-block;white-space:nowrap}
+.doc{width:300px;height:372px;background:#FFFDF7;border:6px solid #172C63;outline:5px solid #F3EBDD;color:#172C63;text-align:center;font-size:36px;line-height:1.1;padding-top:26px;box-sizing:border-box}
+.doc i{display:block;height:5px;background:#B8BFCC;margin:20px 34px 0;border-radius:3px}
+.doc svg{position:absolute;left:44px;bottom:24px;width:210px}
+.yr{font-size:84px;color:#F5C928;text-align:center;width:300px;line-height:1}
+.dp{background:#fff;border:6px solid #F3EBDD;width:150px}.dp img{display:block;width:150px}
+
+.stage{left:662px;top:44px;width:570px;height:500px;background:#F3EBDD;border:7px solid #F5C928;border-radius:26px;box-sizing:border-box}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.t-big{white-space:nowrap}.chip{font-size:37px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script></head><body>
+<div id="t"></div>
+<script type="module">
+// node engine/ytthumb.mjs "thumb_yt_bab.html?bab=6" <video file name>
+import { D, setSeed } from './doodles.js';
+import { calendar, doc } from '../episodes/widelib.js';
+import { soldier, gerila } from '../episodes/b6lib.js';
+import { ballot } from '../episodes/b7lib.js';
+import * as K from '../episodes/v2kit.js';
+import { tunku, tcl, india, cina, british, razak, kids } from '../episodes/v2cast.js';
+const NAVY = '#172C63', GOLD = '#F5C928', RED = '#C93436', PAPER = '#FFFDF7';
+await document.fonts.load('40px Marker'); await document.fonts.load('40px Hand'); await document.fonts.load('700 40px Caveat'); setSeed(7);
+const t = document.getElementById('t'), add = (h, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = h; t.appendChild(d); return d; };
+const pt = (cx, cy, R, r, n) => Array.from({ length: n * 2 }, (_, i) => { const a = -Math.PI / 2 + (i * Math.PI) / n, k = i % 2 ? r : R; return (cx + k * Math.cos(a)) + ',' + (cy + k * Math.sin(a)); }).join(' ');
+const flag = `<svg viewBox="0 0 330 460"><rect x="8" y="4" width="16" height="452" rx="6" fill="#B8BFCC" stroke="${NAVY}" stroke-width="4"/>${Array.from({ length: 11 }, (_, i) => `<rect x="24" y="${14 + i * 15.5}" width="300" height="16" fill="${i % 2 ? PAPER : RED}"/>`).join('')}<rect x="24" y="14" width="150" height="93" fill="${NAVY}"/><path d="M92 27 A34 34 0 1 0 92 94 A28 28 0 1 1 92 27 Z" fill="${GOLD}"/><polygon points="${pt(126, 60, 28, 12, 11)}" fill="${GOLD}"/><rect x="24" y="14" width="300" height="171" fill="none" stroke="${NAVY}" stroke-width="6"/></svg>`;
+const clock = `<svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="138" fill="${PAPER}" stroke="${NAVY}" stroke-width="14"/>${Array.from({ length: 12 }, (_, i) => `<line transform="rotate(${i * 30} 150 150)" x1="150" y1="26" x2="150" y2="48" stroke="${NAVY}" stroke-width="9"/>`).join('')}<line x1="150" y1="150" x2="150" y2="84" stroke="${NAVY}" stroke-width="18" stroke-linecap="round"/><line x1="150" y1="150" x2="150" y2="50" stroke="${RED}" stroke-width="10" stroke-linecap="round"/></svg>`;
+const ring = `<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="76" fill="none" stroke="${NAVY}" stroke-width="42"/><circle cx="100" cy="100" r="76" fill="none" stroke="${GOLD}" stroke-width="28"/></svg>`;
+const five = [D.person({ hat: 'hair', shirt: NAVY, sash: RED }), D.person({ hat: 'hair', shirt: '#3F5DA8', pants: NAVY }), D.person({ hat: 'hair', shirt: PAPER, pants: NAVY }), D.person({ hat: 'hair', shirt: GOLD, pants: NAVY }), D.person({ hat: 'hair', shirt: RED, pants: NAVY })];
+const V = {
+  6: ['Tiga pengurus ladang dibunuh…', 'DARURAT!', '12 tahun: 1948 – 1960', '6.1 – 6.4 + 10 soalan kuiz', () => { add(calendar(D, '16', 'JUN 1948'), 'left:690px;top:70px;width:250px'); add(soldier(D, { prop: null, mood: 'think' }), 'left:950px;top:140px;width:270px'); add(K.fire(D), 'left:745px;top:350px;width:150px'); }],
+  7: ['British letak satu syarat…', 'MERDEKA?', 'Apa yang perlu dibuktikan?', '7.1 – 7.5 + 10 soalan kuiz', () => { [tunku(D), tcl(D), india(D)].forEach((p, i) => add(p, `left:${690 + i * 175}px;top:270px;width:168px`)); add(british(D, { pose: 'point' }), 'left:700px;top:66px;width:150px'); add(D.question(RED), 'left:1000px;top:70px;width:110px'); }],
+  8: ['Gelang emas untuk ke London?', '1 UNDI!', 'mengubah cara kita diperintah', '8.1 – 8.4 + 10 soalan kuiz', () => { add(D.wanita(), 'left:690px;top:90px;width:290px'); add(ring, 'left:945px;top:80px;width:190px'); add(ballot(D), 'left:990px;top:285px;width:225px'); }],
+  9: ['Siapa rangka Perlembagaan kita?', '5 ORANG ASING!', 'Bagaimana ia boleh diterima?', '9.1 – 9.4 + 10 soalan kuiz', () => { add(doc(D, 'PERLEMBAGAAN', { fs: 40, seal: '1957' }), 'left:830px;top:62px;width:232px'); five.forEach((p, i) => add(p, `left:${682 + i * 107}px;top:368px;width:112px`)); add(D.question(RED), 'left:1110px;top:90px;width:100px'); }],
+  10: ['Tengah malam, lampu dipadamkan…', 'MERDEKA!', 'Apa yang sebenarnya berubah?', '10.1 – 10.5 + 10 soalan kuiz', () => { add(clock, 'left:686px;top:80px;width:250px'); add(flag, 'left:965px;top:62px;width:250px'); [...kids(D), razak(D)].forEach((p, i) => add(p, `left:${690 + i * 104}px;top:400px;width:100px`)); }],
+};
+const n = +new URLSearchParams(location.search).get('bab'), [q, big, gold, sub, art] = V[n];
+add(`<span class="chip">SEJARAH T4 · BAB ${n} PENUH</span>`, 'left:52px;top:36px');
+add(q, 'left:52px;top:138px;width:590px;font-size:54px;line-height:1.12');
+const s = add(`<span>${big}</span>`, 'left:44px;top:290px;width:580px;height:170px;background:#C93436;border:8px solid #F3EBDD;border-radius:18px;transform:rotate(-3deg);font-size:130px;line-height:154px;text-align:center;white-space:nowrap;box-sizing:border-box');
+for (let f = 130; s.firstChild.offsetWidth > 530; f -= 2) s.style.fontSize = f + 'px';
+add(gold, 'left:52px;top:500px;width:600px;font-size:46px;line-height:1.12;color:#F5C928');
+add(sub, 'left:52px;top:636px;font-family:Caveat;font-weight:700;font-size:46px;color:#F3EBDD');
+add('', '', 'abs stage'); art();
+add('<img src="../assets/brand/titik-sejarah-dp-square.jpg" style="width:110px">', 'left:700px;top:574px;width:110px', 'abs dp');
+add('TITIK <span style="color:#F5C928">SEJARAH</span>', 'left:842px;top:602px;font-size:52px;white-space:nowrap');
+await document.fonts.ready; await Promise.all([...document.images].map((i) => i.decode())); window.__done = true;
+</script></body></html>
