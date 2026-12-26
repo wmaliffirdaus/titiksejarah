@@ -37,7 +37,7 @@ function makeSceneAPI(sc, tl) {
   };
   const cueOf = (v) => (v == null ? null : typeof v === 'object' ? cue(v) : cue({ at: v }));
   const S = {
-    tl, wide: state.wide, W: state.W, H: state.H,
+    tl, wide: state.wide, W: state.W, H: state.H, land: state.land,
     cue: cueOf,
     bg(name) { sc.div.className = 'scene bg-' + name; },
     add(html, o = {}) {

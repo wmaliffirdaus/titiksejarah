@@ -141,6 +141,8 @@ function srcItems(id) {
   return srcCache[id];
 }
 
+// TS_SCALE=2 exports the 1920x1080 stage at 3840x2160 (4K); the drawings are vectors, so they get sharper, not just bigger.
+const SCALE = Number(process.env.TS_SCALE || 1);
 async function buildEpisode(id, srv, browser) {
   const t0 = Date.now();
   const epFile = path.join(ROOT, 'episodes', `ep${id}.js`);
@@ -226,7 +228,7 @@ async function buildEpisode(id, srv, browser) {
   // ---- browser: events (sfx) + stills/frames
   const base = `http://127.0.0.1:${srv.address().port}/engine/player.html`;
   const openPage = async (br) => {
-    const page = await br.newPage({ viewport: { width: VW, height: VH }, deviceScaleFactor: 1 });
+    const page = await br.newPage({ viewport: { width: VW, height: VH }, deviceScaleFactor: SCALE });
     page.on('pageerror', (e) => console.error('[page error]', e.message));
     page.on('console', (m) => { if (m.type() === 'error') console.error('[console]', m.text()); });
     await page.goto(base);
@@ -246,7 +248,7 @@ async function buildEpisode(id, srv, browser) {
 
   const stills = opt('stills', null);
   if (stills) {
-    const list = stills === 'scenes' ? tl.scenes.map((s) => s.end - 0.3) : stills.split(',').map(Number);
+    const list = stills === 'lines' ? tl.scenes.flatMap((s) => [...s.lineEnds.slice(0, -1).map((x) => x - 0.05), s.end - 0.3]) : stills === 'scenes' ? tl.scenes.map((s) => s.end - 0.3) : stills.split(',').map(Number);
     fs.mkdirSync(path.join(BUILD, 'stills'), { recursive: true });
     for (const s of list) {
       await page.evaluate((x) => window.TS.seek(x), s);
