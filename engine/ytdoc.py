@@ -23,7 +23,7 @@ G={6:dict(f='Bab6_Ancaman_Komunis_dan_Darurat',d='2027-01-16',ds='16 Januari 202
  tags=['Pemasyhuran Kemerdekaan','31 Ogos 1957','Stadium Merdeka','Merdeka','Tunku Abdul Rahman','Negaraku','kedaulatan negara'])}
 n=int(sys.argv[1]); g=G[n]; F=g['f']+'_PENUH_16x9'; ch=open(f'output/{F}_chapters.txt').read().strip()
 d=json.load(open(f'build/epB{n}v2/timeline.json'))['duration']
-title=f"Sejarah Tingkatan 4 Bab {n}: {g['t']} | Video Penuh + 10 Kuiz (KSSM/SPM)"; assert len(title)<=100,len(title)
+title=f"Sejarah Tingkatan 4 Bab {n}: {g['t']} | Video Penuh + 10 Kuiz ({'SPM' if n==9 else 'KSSM/SPM'})"; assert len(title)<=100,len(title)
 desc=f"""{g['h']}
 
 Belajar keseluruhan Bab {n} Sejarah Tingkatan 4 (KSSM) dalam {g['m']} minit: {g['b']}, serta 10 soalan kuiz.
