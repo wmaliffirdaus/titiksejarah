@@ -2,33 +2,33 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**0 of 251 posts scheduled.** script 0/251 · voice 0/251 · video 0/251 · thumbnail 0/251 · caption 0/251 · product cta 0/251 · follow cta 0/251 · checked 0/251 · scheduled 0/251
+**11 of 251 posts scheduled.** script 11/251 · voice 11/251 · video 11/251 · thumbnail 11/251 · caption 11/251 · product cta 11/251 · follow cta 11/251 · checked 11/251 · scheduled 11/251
 
-## Extras – 0/6 finished
+## Extras – 1/6 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| t5_trailer | 2027-01-13 | Tingkatan 5 bermula esok: 10 bab, satu siri |  |  |  |  |  |  |  |  |  |
+| t5_trailer | 2027-01-13 | Tingkatan 5 bermula esok: 10 bab, satu siri | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | r5_1 | 2027-03-08 | Kuiz Raya: 5 soalan Bab 1, boleh dapat 5/5? |  |  |  |  |  |  |  |  |  |
 | r5_2 | 2027-03-09 | Kuiz Raya: 5 soalan Bab 2, boleh dapat 5/5? |  |  |  |  |  |  |  |  |  |
 | r5_3 | 2027-03-10 | Kuiz Raya: 5 soalan Bab 3, boleh dapat 5/5? |  |  |  |  |  |  |  |  |  |
 | r5_4 | 2027-03-11 | Kuiz Raya: 5 soalan Bab 4, boleh dapat 5/5? |  |  |  |  |  |  |  |  |  |
 | r5_5 | 2027-03-12 | Kuiz Raya: 5 soalan Bab 5, boleh dapat 5/5? |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 1 – 0/11 finished
+## T5 Bab 1 – 10/11 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| t5_01_00 | 2027-01-14 | Satu perkataan yang membezakan negara merdeka dengan tanah jajahan |  |  |  |  |  |  |  |  |  |
-| t5_01_01 | 2027-01-15 | Daulah atau daulat? Bunyi hampir sama, asalnya berbeza |  |  |  |  |  |  |  |  |  |
-| q5_01_01 | 2027-01-18 | Jean Bodin atau Ibnu Khaldun? Kuiz tokoh kedaulatan |  |  |  |  |  |  |  |  |  |
-| t5_01_02 | 2027-01-18 | 4 ciri yang mesti ada sebelum sebuah negara digelar berdaulat |  |  |  |  |  |  |  |  |  |
-| q5_01_02 | 2027-01-19 | Siapa Ketua Utama Negara? Kuiz ciri negara berdaulat |  |  |  |  |  |  |  |  |  |
-| t5_01_03 | 2027-01-19 | Apa kaitan Olimpik 1972 dengan kedaulatan negara? |  |  |  |  |  |  |  |  |  |
-| q5_01_03 | 2027-01-20 | Kepentingan negara berdaulat: pilihan mana yang salah? |  |  |  |  |  |  |  |  |  |
-| t5_01_04 | 2027-01-20 | Pertahankan negara bukan tugas tentera sahaja: 4 langkah |  |  |  |  |  |  |  |  |  |
-| q5_01_04 | 2027-01-21 | Peranan rakyat atau peranan kerajaan? Kuiz 3 soalan |  |  |  |  |  |  |  |  |  |
-| t5_01_uk | 2027-01-21 | Ulang Kaji Bab 1 dalam 3 minit + kuiz |  |  |  |  |  |  |  |  |  |
+| t5_01_00 | 2027-01-14 | Satu perkataan yang membezakan negara merdeka dengan tanah jajahan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_01_01 | 2027-01-15 | Daulah atau daulat? Bunyi hampir sama, asalnya berbeza | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_01_01 | 2027-01-18 | Jean Bodin atau Ibnu Khaldun? Kuiz tokoh kedaulatan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_01_02 | 2027-01-18 | 4 ciri yang mesti ada sebelum sebuah negara digelar berdaulat | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_01_02 | 2027-01-19 | Siapa Ketua Utama Negara? Kuiz ciri negara berdaulat | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_01_03 | 2027-01-19 | Apa kaitan Olimpik 1972 dengan kedaulatan negara? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_01_03 | 2027-01-20 | Kepentingan negara berdaulat: pilihan mana yang salah? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_01_04 | 2027-01-20 | Pertahankan negara bukan tugas tentera sahaja: 4 langkah | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_01_04 | 2027-01-21 | Peranan rakyat atau peranan kerajaan? Kuiz 3 soalan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_01_uk | 2027-01-21 | Ulang Kaji Bab 1 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B1 | 2027-02-20 | Bab 1 Tingkatan 5 penuh: Kedaulatan Negara |  |  |  |  |  |  |  |  |  |
 
 ## Weekend practice – 0/32 finished
