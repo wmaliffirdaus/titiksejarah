@@ -6,7 +6,7 @@ from t5_data import *
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 START = date(2027,1,14); BREAK = (date(2027,3,8), date(2027,3,12)); RAMADAN = (date(2027,2,8), date(2027,3,9))
 YT_FROM = date(2027,2,14)
-CRED = {"Introduction":350,"Teaching":650,"Quiz":250,"Chapter revision":550,"Kertas 1":1580,"Kertas 2":1000,"Trailer":120,"Holiday quiz":0,"Long-form":800,"Shorts":0}
+CRED = {"Introduction":350,"Teaching":650,"Quiz":250,"Chapter revision":550,"Kertas 1":1580,"Kertas 2":1000,"Trailer":120,"Holiday quiz":0,"Long-form":800,"Shorts":60}
 def wd(d):  # next weekday outside the break
     while d.weekday() > 4 or BREAK[0] <= d <= BREAK[1]: d += td(1)
     return d

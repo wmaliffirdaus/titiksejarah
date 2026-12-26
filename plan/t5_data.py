@@ -27,25 +27,25 @@ CH = {
  ("5.2","Perkembangan Idea dan Usaha Pembentukan Malaysia","Idea penyatuan ini timbul pada 1887, bukan 1961","27 Mei 1961: siapa, di mana, umum apa?"),
  ("5.3","Reaksi Tempatan dan Negara Jiran terhadap Pembentukan Malaysia","Ada yang menyokong, ada yang membantah: sebabnya apa?","Sokong atau bantah? Kuiz reaksi Gagasan Malaysia"),
  ("5.4","Langkah Pembentukan Malaysia","Suruhanjaya Cobbold: 35 pusat, satu persoalan besar","JSKM, Cobbold, JAK: siapa buat apa?"),
- ("5.5","Perjanjian Julai 1963 dan Peristiwa Pengisytiharan Malaysia","Dari London 9 Julai ke 16 September 1963","Laporan PBB siap pada tarikh berapa?"),
+ ("5.5","Perjanjian Julai 1963 dan Peristiwa Pengisytiharan Malaysia","Dari London 9 Julai ke 16 September 1963","Perjanjian Malaysia ditandatangani di London atau Kuala Lumpur?"),
  ("5.6","Konfrontasi dan Usaha Menangani","Konfrontasi: Tebedu, Kalabakan, Labis","Bila konfrontasi tamat secara rasmi?")]),
 6: ("Cabaran Selepas Pembentukan Malaysia", "Baru dua tahun, Malaysia sudah diuji", [
  ("6.1","Cabaran Dalaman Malaysia","Sarawak 1966: Ketua Menteri dipecat, kemudian menang di mahkamah","Krisis Sarawak 1966: susun peristiwa"),
  ("6.2","Pemisahan Singapura","9 Ogos 1965: Singapura bukan lagi sebahagian Malaysia","Malaysian Malaysia: apa maksudnya?"),
- ("6.3","Menangani Ancaman Komunis","Darurat tamat 1960, tetapi ancaman komunis belum","Perjanjian damai Hat Yai: tahun berapa?"),
- ("6.4","Isu Pembangunan dan Ekonomi","Rancangan Malaysia Pertama: apa yang mahu dibaiki?","Rancangan Malaysia Pertama: dari tahun berapa hingga berapa?"),
+ ("6.3","Menangani Ancaman Komunis","Darurat tamat 1960, tetapi ancaman komunis belum","Hat Yai 1989 atau Sarawak 1990: perjanjian yang mana?"),
+ ("6.4","Isu Pembangunan dan Ekonomi","Rancangan Malaysia Pertama: apa yang mahu dibaiki?","Kadar kelahiran dan ekonomi: apa kaitannya?"),
  ("6.5","Tragedi Hubungan antara Kaum","13 Mei 1969: apa yang negara kita pelajari","MAGERAN: apa tugasnya?")]),
 7: ("Membina Kesejahteraan Negara", "Selepas 1969: bagaimana negara membina semula perpaduan?", [
  ("7.1","Perpaduan dan Integrasi Nasional","Majlis Muhibah dan MAPEN: dua badan, satu matlamat","Mana ditubuhkan dahulu: Majlis Muhibah atau MAPEN?"),
  ("7.2","Dasar Pendidikan Kebangsaan","Razak, Rahman Talib, Jawatankuasa Kabinet: 3 laporan yang membentuk sekolah kita","KBSR, KBSM, KSSR, KSSM: susun kronologi"),
  ("7.3","Bahasa Melayu sebagai Bahasa Ilmu dan Bahasa Perpaduan","UKM 1970 dan perjalanan bahasa Melayu sebagai bahasa ilmu","Dewan Bahasa dan Pustaka: apa nama asalnya?"),
- ("7.4","Dasar Kebudayaan Kebangsaan","3 prinsip Dasar Kebudayaan Kebangsaan yang mesti diingat","Kongres Kebudayaan Kebangsaan: tahun berapa?"),
- ("7.5","Sukan sebagai Alat Perpaduan","Piala Thomas 1992: bila satu negara bersorak bersama","SUKMA pertama: tahun berapa?"),
- ("7.6","Rukun Negara sebagai Tonggak Kesejahteraan Negara","5 prinsip anda hafal. 5 matlamat Rukun Negara pula?","Rukun Negara diisytiharkan pada tarikh berapa?")]),
+ ("7.4","Dasar Kebudayaan Kebangsaan","3 prinsip Dasar Kebudayaan Kebangsaan yang mesti diingat","Yang mana BUKAN prinsip Dasar Kebudayaan Kebangsaan?"),
+ ("7.5","Sukan sebagai Alat Perpaduan","Piala Thomas 1992: bila satu negara bersorak bersama","Sukan dan perpaduan: jawapan mana paling tepat?"),
+ ("7.6","Rukun Negara sebagai Tonggak Kesejahteraan Negara","5 prinsip anda hafal. 5 matlamat Rukun Negara pula?","Matlamat atau prinsip? Kuiz Rukun Negara")]),
 8: ("Membina Kemakmuran Negara", "Kemiskinan 49.3% menjadi 7.2%: apa yang berubah?", [
  ("8.1","Pembentukan DEB","Serampang dua mata: apa maksudnya dalam DEB?","2 matlamat DEB: boleh sebut kedua-duanya?"),
  ("8.2","Pelaksanaan DEB","Buku Hijau 1974 dan PNB 1978: DEB dalam tindakan","Rancangan Buku Hijau: tentang apa?"),
- ("8.3","Pembentukan DPN","DEB berakhir pada 1990. Apa selepas itu?","DPN dilancarkan pada tahun berapa?"),
+ ("8.3","Pembentukan DPN","DEB berakhir pada 1990. Apa selepas itu?","DEB sudah ada. Jadi kenapa perlu DPN?"),
  ("8.4","Pelaksanaan DPN","Bagaimana DPN menyambung kerja DEB?","DEB atau DPN? 3 soalan banding"),
  ("8.5","Pencapaian DEB dan DPN","Dari Proton Saga ke Perodua: hasil DEB dan DPN","Kadar kemiskinan: isi nombor yang hilang")]),
 9: ("Dasar Luar Malaysia", "Bagaimana sebuah negara memilih kawan di peringkat dunia?", [
@@ -56,11 +56,11 @@ CH = {
  ("9.5","Cabaran Mengukuhkan Dasar Luar","Tun Razak ke China, 1974: kenapa lawatan ini penting?","AMDA, FPDA, PETRONAS: padankan"),
  ("9.6","Malaysia dalam ASEAN","ASA, MAPHILINDO, ASEAN: kenapa yang ketiga berjaya?","5 negara pengasas ASEAN: sebut semua"),
  ("9.7","Malaysia dalam Pergerakan Negara-negara Tanpa Pihak (NAM)","NAM: tidak memihak mana-mana blok kuasa","Sidang Kemuncak NAM ke-13: di mana?"),
- ("9.8","Malaysia dalam OIC","Setiausaha Agung pertama OIC ialah pemimpin kita","OIC: ditubuhkan pada tahun berapa?")]),
+ ("9.8","Malaysia dalam OIC","Setiausaha Agung pertama OIC ialah pemimpin kita","NAM atau OIC? 3 petunjuk, satu jawapan")]),
 10: ("Kecemerlangan Malaysia di Persada Dunia", "Malaysia di mata dunia: 5 cerita dalam bab terakhir", [
  ("10.1","Malaysia dalam Isu Global Kontemporari","Dua kes pulau di mahkamah dunia: 2002 dan 2008","Sipadan-Ligitan atau Batu Putih: mana milik Malaysia?"),
  ("10.2","Peranan Malaysia dalam Hubungan Ekonomi Antarabangsa","Kenapa Malaysia menolak bantuan IMF?","AFTA, IMT-GT, BIMP-EAGA: padankan"),
- ("10.3","Pelibatan Rakyat dalam Isu Kemanusiaan dan Keamanan","MERCY Malaysia: rakyat kita membantu dunia","MERCY Malaysia ditubuhkan pada tahun berapa?"),
+ ("10.3","Pelibatan Rakyat dalam Isu Kemanusiaan dan Keamanan","MERCY Malaysia: rakyat kita membantu dunia","MERCY Malaysia dan Mavi Marmara: siapa buat apa?"),
  ("10.4","Usaha Mengekalkan Kelestarian Global","Deklarasi Langkawi 1989: dari pulau kita kepada dunia","Langkawi 1989 atau Agenda 21 1992?"),
  ("10.5","Wawasan Malaysia Menuju Masa Hadapan","Komuniti ASEAN 2015: ke mana selepas ini?","Wawasan masa hadapan: 3 soalan nilai")]),
 }
@@ -80,7 +80,7 @@ WK = [
  ("Yang mana matlamat DEB?","Esei 20 m","pelaksanaan DEB"),
  ("Strategi DPN: pilih yang betul","Struktur 10 m","pencapaian DEB dan DPN"),
  ("Susun ASA, MAPHILINDO, ASEAN","Esei 20 m","Malaysia dalam PBB dan ASEAN"),
- ("NAM atau OIC?","Struktur 10 m","Malaysia dalam NAM dan OIC"),
+ ("Tunku dan OIC: fakta mana yang betul?","Struktur 10 m","Malaysia dalam NAM dan OIC"),
  ("AFTA atau IMT-GT?","Esei 20 m","kelestarian global dan wawasan negara"),
 ]
 # YouTube Shorts from 14 Feb. (chapter label, needs subtopic, type, title, source)
@@ -159,7 +159,7 @@ SH = [
  # Bab 8 (17-23 Apr)
  (8,"8.2",F,"Kenapa nama Ramly ada dalam Bab 8 Sejarah?","EP 8.2"),
  (8,"UK",R,"Bab 8 Tingkatan 5 dalam 60 saat: DEB dan DPN","Ulang Kaji Bab 8"),
- (8,"8.5",Q,"Proton Saga dilancarkan pada tahun berapa?","Kuiz 8.5"),
+ (8,"8.5",Q,"Proton Saga atau Perodua: mana datang dahulu?","Kuiz 8.5"),
  (8,"8.3",M,"DEB 1970 atau DPN 1991? Beza dalam 30 saat","EP 8.3"),
  (8,"8.5",F,"49.3% kepada 17.1%: cerita di sebalik angka kemiskinan","EP 8.5"),
  (8,"8.1",S,"Serampang dua mata: pilih dua yang betul","Kertas 1 #12"),

@@ -213,7 +213,7 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
 - **FORM 5 (T5) PLAN 14 JAN – 2 MAY 2027: PROPOSED, WAITING FOR THE USER'S APPROVAL (2026-12-26).** Do not produce, upload or schedule anything from it before approval.
   Files: `docs/Titik_Sejarah_Pelan_Tingkatan5_2027.pdf` + `.xlsx`; source `plan/t5_data.py` (titles), `plan/t5_plan.py` (dates + checks), `plan/t5_out.py`, `plan/t5_pdf.mjs`.
   Rebuild: `python3 plan/t5_out.py && node plan/t5_pdf.mjs plan/t5_plan.html docs/Titik_Sejarah_Pelan_Tingkatan5_2027.pdf`.
-  Recommended pace: chapter episode Mon–Fri 8 PM (9:30 PM in Ramadan), quiz next weekday 5:30 PM, Kertas 1 Sat, Kertas 2 Sun; ends 30 Apr. One post a day instead ends 13 July. Needs ~105k ElevenLabs credits (+15% spare).
+  Recommended pace: chapter episode Mon–Fri 8 PM (9:30 PM in Ramadan), quiz next weekday 5:30 PM, Kertas 1 Sat, Kertas 2 Sun; ends 30 Apr. One post a day instead ends 13 July. Needs ~110k ElevenLabs credits (+15% spare). Bundle price after SPM 2026 (13 Jan) must be confirmed by the user before any promo line is recorded. Captions for this series use #SPM2027.
   Topical question sets for T5 Bab 1–10 (Kertas 1: 40, Kertas 2: 10 struktur + 6 esei) are in the user's Drive, titles "T5 Bab NN – Kertas 1/2 – Soalan / Skema Jawapan Cadangan".
   Form 5 textbook: online page = printed page + 10. 52 subtopics (4,4,5,4,6,5,6,5,8,5).
   Zernio: MCP address switches from API v1 to v2 on 7 March 2027 (v1 itself keeps working, per their guide). Test in the week of 22 Feb.
