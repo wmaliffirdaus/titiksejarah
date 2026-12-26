@@ -56,7 +56,7 @@ export const score = (S, D, at) => {
 };
 // winding road with stops drawn one by one. stops: [x, y, label, text, cue, icon svg, icon width, icon height above the stop, last?]
 export const trail = (S, D, stops, o = {}) => {
-  S.svg(road(D, `M-40 ${stops[0][1] + 60} C 40 ${stops[0][1] + 60} ${stops[0][0] - 80} ${stops[0][1]} ${stops[0][0]} ${stops[0][1]}`), { ...NOW, x: 0, y: 0, w: 1920, sfx: false });
+  S.svg(road(D, `M-40 ${stops[0][1] + 60} C 40 ${stops[0][1] + 60} ${stops[0][0] - 80} ${stops[0][1]} ${stops[0][0]} ${stops[0][1]}`), { ...NOW, ...(o.from != null ? { at: o.from, d: 0, anim: 'draw' } : {}), x: 0, y: 0, w: 1920, sfx: false });
   stops.forEach(([x, y, yr, t, c, ic, iw, dy], i) => {
     if (i) { const [a, b] = stops[i - 1]; S.svg(road(D, `M${a} ${b} C ${(a + x) / 2} ${b} ${(a + x) / 2} ${y} ${x} ${y}`), { x: 0, y: 0, w: 1920, at: c, d: -0.35, dur: 0.6, sfx: 'pencil', z: 1 }); }
     const tw = o.tw || 300, lx = Math.max(20, Math.min(x - tw / 2, 1900 - tw));
