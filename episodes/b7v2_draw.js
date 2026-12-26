@@ -28,7 +28,7 @@ export const DRAW = [
     stage(S, 150, 520, 940, 340, { at: at(1, 'perpaduan'), d: 0.2, out: o2 }); row(S, kids(D), { x: 175, step: 220, y: 540, w: 235, at: at(1, 'perpaduan'), d: 0.25, out: o2 }); S.add(D.check(), { anim: 'stamp', x: 1360, y: 400, w: 240, at: at(1, 'perpaduan'), d: 0.3, out: o2 });
     S.add(mkr('Rakyat yang berlainan…', 100, CREAM, 'center'), { anim: 'wipe', x: 60, y: 110, w: 1800, at: 2, out: o3 });
     [['BAHASA', bubble('أ · 文 · அ · A', 62), 440, 'bahasa'], ['SEKOLAH', school(D), 400, 'sekolah'], ['IMPIAN', D.bulb(), 210, 'impian']].forEach(([t, s, w, c], i) => S.add(`<div class="card notape ${i === 1 ? 'gold' : ''}" style="height:560px;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly"><div style="width:${w}px">${s}</div>${mkr(t, 88, i === 1 ? NAVY : RED, 'center')}</div>`, { anim: 'pop', x: 80 + i * 595, y: 270, w: 570, at: at(2, c), out: o3 }));
-    S.add(D.burst(), { anim: 'fade', x: 360, y: -100, w: 1200, at: 3, sfx: false, cls: 'burst', out: o4 });
+    S.add(D.burst(), { anim: 'fade', x: 360, y: -100, w: 1200, at: 3, sfx: false, cls: 'burst', out: o4 }); S.add(mkr('TITIK <span style="color:#F5C928">SEJARAH</span>', 200, CREAM, 'center'), { anim: 'pop', x: 100, y: 290, w: 1720, at: 3, out: at(3, 'Usaha', -0.03) });
     S.add(slab('USAHA KE ARAH<br>KEMERDEKAAN', 170), { anim: 'stamp', x: 290, y: 200, w: 1340, at: at(3, 'Usaha'), rot: -2, sfx: 'stamp', out: o4 }); S.add(mkr('Bab 7 · Sejarah Tingkatan 4', 70, GOLD, 'center'), { anim: 'fade', x: 100, y: 710, w: 1720, at: at(3, 'Bab 7'), out: o4 });
     K.tenIntro(S, 4, at);
   },
