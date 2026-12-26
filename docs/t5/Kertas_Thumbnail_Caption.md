@@ -451,3 +451,33 @@ Kertas 2 Siri 15: cara jawab struktur 10 markah tentang NAM dan OIC. Set Latihan
 Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 16: AFTA atau IMT-GT?
+
+- Tarikh: 2027-05-01, 20:00
+- Video: `output/T5_K1_16_AFTA_atau_IMT_GT.mp4`
+- Thumbnail: `output/covers/T5_K1_16_AFTA_atau_IMT_GT_cover.jpg`
+- Zernio: `6b3033b5bf5c823e1f2d5fa3`
+
+AFTA atau IMT-GT? Boleh bezakan? 🧩
+
+Kertas 1 Siri 16: 8 soalan objektif Bab 10 dengan sebab setiap jawapan. Set Latihan Titik Sejarah.
+
+Berapa markah anda daripada 8? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 16: cara jawab kelestarian global dan wawasan negara
+
+- Tarikh: 2027-05-02, 20:00
+- Video: `output/T5_K2_16_Esei_Kelestarian_Wawasan.mp4`
+- Thumbnail: `output/covers/T5_K2_16_Esei_Kelestarian_Wawasan_cover.jpg`
+- Zernio: `6b3033b82213dedf0290009b`
+
+Nama tokoh sahaja belum cukup! ✍️
+
+Kertas 2 Siri 16: cara jawab esei 20 markah tentang kelestarian global dan wawasan. Set Latihan Titik Sejarah.
+
+Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5

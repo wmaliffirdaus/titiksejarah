@@ -2,18 +2,18 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**144 of 251 posts scheduled.** script 144/251 · voice 144/251 · video 144/251 · thumbnail 144/251 · caption 144/251 · product cta 144/251 · follow cta 144/251 · checked 144/251 · scheduled 144/251
+**163 of 251 posts scheduled.** script 163/251 · voice 163/251 · video 163/251 · thumbnail 163/251 · caption 163/251 · product cta 163/251 · follow cta 163/251 · checked 163/251 · scheduled 163/251
 
-## Extras – 1/6 finished
+## Extras – 6/6 finished ✔
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | t5_trailer | 2027-01-13 | Tingkatan 5 bermula esok: 10 bab, satu siri | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| r5_1 | 2027-03-08 | Kuiz Raya: 5 soalan Bab 1, boleh dapat 5/5? |  |  |  |  |  |  |  |  |  |
-| r5_2 | 2027-03-09 | Kuiz Raya: 5 soalan Bab 2, boleh dapat 5/5? |  |  |  |  |  |  |  |  |  |
-| r5_3 | 2027-03-10 | Kuiz Raya: 5 soalan Bab 3, boleh dapat 5/5? |  |  |  |  |  |  |  |  |  |
-| r5_4 | 2027-03-11 | Kuiz Raya: 5 soalan Bab 4, boleh dapat 5/5? |  |  |  |  |  |  |  |  |  |
-| r5_5 | 2027-03-12 | Kuiz Raya: 5 soalan Bab 5, boleh dapat 5/5? |  |  |  |  |  |  |  |  |  |
+| r5_1 | 2027-03-08 | Kuiz Raya: 5 soalan Bab 1, boleh dapat 5/5? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| r5_2 | 2027-03-09 | Kuiz Raya: 5 soalan Bab 2, boleh dapat 5/5? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| r5_3 | 2027-03-10 | Kuiz Raya: 5 soalan Bab 3, boleh dapat 5/5? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| r5_4 | 2027-03-11 | Kuiz Raya: 5 soalan Bab 4, boleh dapat 5/5? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| r5_5 | 2027-03-12 | Kuiz Raya: 5 soalan Bab 5, boleh dapat 5/5? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
 ## T5 Bab 1 – 11/11 finished ✔
 
@@ -31,7 +31,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_01_uk | 2027-01-21 | Ulang Kaji Bab 1 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B1 | 2027-02-20 | Sejarah Tingkatan 5 Bab 1: Kedaulatan Negara – Video Penuh + 12 Kuiz (KSSM/SPM) | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
-## Weekend practice – 30/32 finished
+## Weekend practice – 32/32 finished ✔
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -65,8 +65,8 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | k5_2_14 | 2027-04-18 | Kertas 2 #14: cara jawab Malaysia dalam PBB dan ASEAN | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_15 | 2027-04-24 | Kertas 1 #15: Tunku dan OIC: fakta mana yang betul? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_2_15 | 2027-04-25 | Kertas 2 #15: cara jawab Malaysia dalam NAM dan OIC | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| k5_1_16 | 2027-05-01 | Kertas 1 #16: AFTA atau IMT-GT? |  |  |  |  |  |  |  |  |  |
-| k5_2_16 | 2027-05-02 | Kertas 2 #16: cara jawab kelestarian global dan wawasan negara |  |  |  |  |  |  |  |  |  |
+| k5_1_16 | 2027-05-01 | Kertas 1 #16: AFTA atau IMT-GT? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_2_16 | 2027-05-02 | Kertas 2 #16: cara jawab kelestarian global dan wawasan negara | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
 ## T5 Bab 2 – 10/11 finished
 
@@ -307,20 +307,20 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_09_uk | 2027-04-21 | Ulang Kaji Bab 9 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B9 | 2027-04-24 | Sejarah Tingkatan 5 Bab 9: Dasar Luar Malaysia – Video Penuh + 16 Kuiz (KSSM/SPM) |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 10 – 0/13 finished
+## T5 Bab 10 – 12/13 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| t5_10_00 | 2027-04-22 | Malaysia di mata dunia: 5 cerita dalam bab terakhir |  |  |  |  |  |  |  |  |  |
-| t5_10_01 | 2027-04-23 | Dua kes pulau di mahkamah dunia: 2002 dan 2008 |  |  |  |  |  |  |  |  |  |
-| q5_10_01 | 2027-04-26 | Sipadan-Ligitan atau Batu Putih: mana milik Malaysia? |  |  |  |  |  |  |  |  |  |
-| t5_10_02 | 2027-04-26 | Kenapa Malaysia menolak bantuan IMF? |  |  |  |  |  |  |  |  |  |
-| q5_10_02 | 2027-04-27 | AFTA, IMT-GT, BIMP-EAGA: padankan |  |  |  |  |  |  |  |  |  |
-| t5_10_03 | 2027-04-27 | MERCY Malaysia: rakyat kita membantu dunia |  |  |  |  |  |  |  |  |  |
-| q5_10_03 | 2027-04-28 | MERCY Malaysia dan Mavi Marmara: siapa buat apa? |  |  |  |  |  |  |  |  |  |
-| t5_10_04 | 2027-04-28 | Deklarasi Langkawi 1989: dari pulau kita kepada dunia |  |  |  |  |  |  |  |  |  |
-| q5_10_04 | 2027-04-29 | Langkawi 1989 atau Agenda 21 1992? |  |  |  |  |  |  |  |  |  |
-| t5_10_05 | 2027-04-29 | Komuniti ASEAN 2015: ke mana selepas ini? |  |  |  |  |  |  |  |  |  |
-| q5_10_05 | 2027-04-30 | Wawasan masa hadapan: 3 soalan nilai |  |  |  |  |  |  |  |  |  |
-| t5_10_uk | 2027-04-30 | Ulang Kaji Bab 10 dalam 3 minit + kuiz |  |  |  |  |  |  |  |  |  |
+| t5_10_00 | 2027-04-22 | Malaysia di mata dunia: 5 cerita dalam bab terakhir | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_10_01 | 2027-04-23 | Dua kes pulau di mahkamah dunia: 2002 dan 2008 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_10_01 | 2027-04-26 | Sipadan-Ligitan atau Batu Putih: mana milik Malaysia? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_10_02 | 2027-04-26 | Kenapa Malaysia menolak bantuan IMF? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_10_02 | 2027-04-27 | AFTA, IMT-GT, BIMP-EAGA: padankan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_10_03 | 2027-04-27 | MERCY Malaysia: rakyat kita membantu dunia | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_10_03 | 2027-04-28 | MERCY Malaysia dan Mavi Marmara: siapa buat apa? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_10_04 | 2027-04-28 | Deklarasi Langkawi 1989: dari pulau kita kepada dunia | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_10_04 | 2027-04-29 | Langkawi 1989 atau Agenda 21 1992? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_10_05 | 2027-04-29 | Komuniti ASEAN 2015: ke mana selepas ini? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_10_05 | 2027-04-30 | Wawasan masa hadapan: 3 soalan nilai | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_10_uk | 2027-04-30 | Ulang Kaji Bab 10 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B10 | 2027-05-01 | Sejarah Tingkatan 5 Bab 10: Kecemerlangan Malaysia di Persada Dunia – Video Penuh + 15 Kuiz |  |  |  |  |  |  |  |  |  |
