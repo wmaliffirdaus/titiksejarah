@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**11 of 251 posts scheduled.** script 11/251 · voice 11/251 · video 11/251 · thumbnail 11/251 · caption 11/251 · product cta 11/251 · follow cta 11/251 · checked 11/251 · scheduled 11/251
+**17 of 251 posts scheduled.** script 17/251 · voice 17/251 · video 17/251 · thumbnail 17/251 · caption 17/251 · product cta 17/251 · follow cta 17/251 · checked 17/251 · scheduled 17/251
 
 ## Extras – 1/6 finished
 
@@ -31,14 +31,14 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_01_uk | 2027-01-21 | Ulang Kaji Bab 1 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B1 | 2027-02-20 | Bab 1 Tingkatan 5 penuh: Kedaulatan Negara |  |  |  |  |  |  |  |  |  |
 
-## Weekend practice – 0/32 finished
+## Weekend practice – 4/32 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| k5_1_01 | 2027-01-16 | Kertas 1 #1: Daulah atau daulat: berani jawab? |  |  |  |  |  |  |  |  |  |
-| k5_2_01 | 2027-01-17 | Kertas 2 #1: cara jawab konsep kedaulatan |  |  |  |  |  |  |  |  |  |
-| k5_1_02 | 2027-01-23 | Kertas 1 #2: Olimpik 1972 membuktikan apa? |  |  |  |  |  |  |  |  |  |
-| k5_2_02 | 2027-01-24 | Kertas 2 #2: cara jawab kepentingan dan langkah mempertahankan kedaulatan |  |  |  |  |  |  |  |  |  |
+| k5_1_01 | 2027-01-16 | Kertas 1 #1: Daulah atau daulat: berani jawab? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_2_01 | 2027-01-17 | Kertas 2 #1: cara jawab konsep kedaulatan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_1_02 | 2027-01-23 | Kertas 1 #2: Olimpik 1972 membuktikan apa? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_2_02 | 2027-01-24 | Kertas 2 #2: cara jawab kepentingan dan langkah mempertahankan kedaulatan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_03 | 2027-01-30 | Kertas 1 #3: Yang mana ciri moden Perlembagaan? |  |  |  |  |  |  |  |  |  |
 | k5_2_03 | 2027-01-31 | Kertas 2 #3: cara jawab ciri utama Perlembagaan |  |  |  |  |  |  |  |  |  |
 | k5_1_04 | 2027-02-06 | Kertas 1 #4: Durbar atau Majlis Raja-Raja? |  |  |  |  |  |  |  |  |  |
@@ -68,12 +68,12 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | k5_1_16 | 2027-05-01 | Kertas 1 #16: AFTA atau IMT-GT? |  |  |  |  |  |  |  |  |  |
 | k5_2_16 | 2027-05-02 | Kertas 2 #16: cara jawab kelestarian global dan wawasan negara |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 2 – 0/11 finished
+## T5 Bab 2 – 2/11 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| t5_02_00 | 2027-01-22 | Undang-undang mana paling tinggi di Malaysia? Ceritanya bermula di sini |  |  |  |  |  |  |  |  |  |
-| t5_02_01 | 2027-01-25 | Hukum Kanun Melaka bertemu undang-undang Inggeris |  |  |  |  |  |  |  |  |  |
+| t5_02_00 | 2027-01-22 | Undang-undang mana paling tinggi di Malaysia? Ceritanya bermula di sini | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_02_01 | 2027-01-25 | Hukum Kanun Melaka bertemu undang-undang Inggeris | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_02_01 | 2027-01-26 | Charter of Justice 1807, 1826, 1855: yang mana satu? |  |  |  |  |  |  |  |  |  |
 | t5_02_02 | 2027-01-26 | Perak 1877: mesyuarat yang menjadi titik tolak undang-undang negara |  |  |  |  |  |  |  |  |  |
 | q5_02_02 | 2027-01-27 | Suruhanjaya Reid ikut model pemerintahan mana? |  |  |  |  |  |  |  |  |  |
