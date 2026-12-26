@@ -54,10 +54,10 @@ export const DRAW = [
     head(S, 'Idea 1: <span class="red">Melayu Raya</span>');
     S.add(slab('MELAYU RAYA', 90, GOLD), { anim: 'stamp', x: 230, y: 560, w: 620, at: at(0, 'Melayu Raya'), rot: -2, sfx: 'stamp' });
     S.add(card(mkr('penyatuan bangsa dan dunia Melayu', 40, NAVY, 'center'), { pad: '10px 16px' }), { anim: 'wipe', x: 90, y: 740, w: 890, at: at(0, 'penyatuan') });
-    const box = (y, yr, ab, full, p, nm, c1, c2, c3) => { S.add(card(`<div style="display:flex;align-items:center;gap:26px"><div style="width:180px;flex:none">${p}</div><div style="flex:1"><div style="display:flex;align-items:center;gap:22px">${mkr(ab, 84, RED)}<span class="pill" style="font-size:44px">${yr}</span></div>${body(full, 40)}${mkr(nm, nm.length > 21 ? 35 : 46)}</div></div>`, { h: 300 }), { anim: 'slideR', x: 1040, y, w: 820, at: c1 }); };
-    box(200, '1938', 'KMM', 'Kesatuan Melayu Muda', D.person({ hat: 'songkok', shirt: '#3F5DA8', pants: NAVY }), 'Ibrahim Haji Yaakob', at(0, 'Kesatuan')); box(520, '1945', 'PKMM', 'Parti Kebangsaan Melayu Malaya', D.person({ hat: 'songkok', shirt: PAPER, pants: NAVY }), 'Dr. Burhanuddin al-Helmi', at(1, 'PKMM'));
-    S.add(bubble('“Merdeka”', 48), { anim: 'pop', x: 1540, y: 716, w: 300, at: at(1, 'Merdeka'), z: 5 });
-    S.illus({ x: 1060, y: 846, at: 1 });
+    const box = (y, yr, ab, full, p, nm, c1, c2, c3) => { S.add(card(`<div style="display:flex;align-items:center;gap:26px"><div style="width:180px;flex:none">${p}</div><div style="flex:1"><div style="display:flex;align-items:center;gap:22px">${mkr(ab, 84, RED)}<span class="pill" style="font-size:44px">${yr}</span></div>${body(full, 40)}${mkr(nm, nm.length > 21 ? 35 : 46)}</div></div>`, { h: 268 }), { anim: 'slideR', x: 1040, y, w: 820, at: c1 }); };
+    box(200, '1938', 'KMM', 'Kesatuan Melayu Muda', D.person({ hat: 'songkok', shirt: '#3F5DA8', pants: NAVY }), 'Ibrahim Haji Yaakob', at(0, 'Kesatuan')); box(492, '1945', 'PKMM', 'Parti Kebangsaan Melayu Malaya', D.person({ hat: 'songkok', shirt: PAPER, pants: NAVY }), 'Dr. Burhanuddin al-Helmi', at(1, 'PKMM'));
+    S.add(bubble('“Merdeka”', 48), { anim: 'pop', x: 1500, y: 780, w: 300, at: at(1, 'Merdeka'), z: 5 });
+    S.illus({ x: 1060, y: 800, at: 1 });
   },
   // 4 – two slogans: API and UMNO
   (S, { D }, at) => {

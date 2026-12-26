@@ -1,6 +1,6 @@
 # Bab 7 – Video penuh YouTube (Sabtu 23 Januari 2027, 10:00 pagi)
 
-**Status:** belum dijadualkan (external_id yt-B7)
+**Status:** dijadualkan, Zernio `6b2f847f97ae131f0ef47442` (external_id yt-B7)
 **Fail:** `output/Bab7_Usaha_ke_Arah_Kemerdekaan_PENUH_16x9.mp4` (2560×1440, 30 fps, 14:15)
 **Thumbnail:** `output/covers/Bab7_Usaha_ke_Arah_Kemerdekaan_PENUH_16x9_thumbnail.jpg`
 
