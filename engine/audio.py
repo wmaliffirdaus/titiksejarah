@@ -8,7 +8,7 @@ Builds the full soundtrack for one episode:
 
 Usage: python3 engine/audio.py job.json   ->  writes job["out"] (44.1 kHz stereo WAV)
 """
-import json, sys, wave
+import json, os, sys, wave
 import numpy as np
 
 SR = 44100
@@ -253,6 +253,21 @@ def sfx(kind):
     return np.zeros(1)
 
 
+SFX_B = {}
+
+
+def sfx_set(kind, which):
+    """which == 'b': designed sounds from assets/sfx_b (level-matched to the old ones); used by the Form 5 series only.
+    ding, boom, riser, intro and outro have no file there and stay as they are."""
+    if which == "b":
+        if kind not in SFX_B:
+            f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "sfx_b", kind + ".wav")
+            SFX_B[kind] = read_wav(f) if os.path.exists(f) else None
+        if SFX_B[kind] is not None:
+            return SFX_B[kind]
+    return sfx(kind)
+
+
 def read_wav(path):
     with wave.open(path) as w:
         x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
@@ -354,7 +369,7 @@ def main():
         if any(abs(ev["t"] - v) < 0.12 for v in last.values()):
             continue
         last[kind] = ev["t"]
-        s = sfx(kind) * job.get("sfxGain", 0.6)
+        s = sfx_set(kind, job.get("sfxSet")) * job.get("sfxGain", 0.6)
         i = int(ev["t"] * SR)
         if i >= n:
             continue

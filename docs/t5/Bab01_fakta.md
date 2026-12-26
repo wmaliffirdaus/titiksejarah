@@ -1,0 +1,10 @@
+# T5 Bab 1 Kedaulatan Negara: fact sheet (textbook p.2–17, read 26 Dec 2026)
+- **1.1 (p.4–7)** Kedaulatan = kekuasaan tertinggi dan kewibawaan negara yang bebas. Yunani supernuus/superanus (agung, tertinggi) · Inggeris sovereignty (kuasa penuh terhadap pemerintahan) · Arab daulah (kuasa pemerintahan sesebuah kerajaan) · Melayu daulat (kekuasaan tertinggi terhadap pemerintahan negara). Jelas sejak Kesultanan Melayu Melaka; 31 Ogos 1957; 16 Sept 1963.
+  Tokoh: Aristotle (kuasa tertinggi, kerajaan terikat undang-undang) · Ibnu Khaldun (semangat kekitaan) · Jean Bodin (kekal, tidak terbatas) · Tunku Abdul Rahman (kebebasan dan keadilan) · Tun Dr. Mohamed Salleh Abas (tanpa telunjuk asing; mantan Ketua Hakim Negara).
+  Jenis: tradisional (kuasa mutlak, raja, taat setia rakyat) · moden (negara bangsa selepas Revolusi Keagungan dan Revolusi Perancis, hak rakyat, kerajaan berperlembagaan) · undang-undang (prinsip ke-4 Rukun Negara) · antarabangsa (pengiktirafan PBB; Deklarasi Hubungan Persahabatan PBB 1970). 17 Sept 1957 = anggota PBB ke-82.
+- **1.2 (p.8–9)** Pemerintahan (Raja Berperlembagaan + Demokrasi Berparlimen; Ketua Utama Negara YDPA; Ketua Kerajaan PM) · Sempadan (garis pemisah; darat, air, udara; Singapura, Thailand, Indonesia, Brunei, Filipina; diakui PBB) · Perundangan (asas Perlembagaan Persekutuan; Parlimen menggubal) · Rakyat (disatukan satu bahasa dan kebudayaan, Rukun Negara, identiti nasional).
+- **1.3 (p.10–11)** Keberkesanan pentadbiran · Kemakmuran ekonomi · Kesejahteraan sosial (bola sepak Olimpik 1972, pemain berbilang kaum) · Kecemerlangan hubungan luar (Tun Hussein Onn–Anwar Sadat, Mesir 1977). Setaraf dengan negara lain.
+- **1.4 (p.12–15)** Kestabilan politik & kemakmuran ekonomi · Perpaduan kaum · Patriotisme · Pertahanan; each has Pemerintah / Rakyat roles. Titah Sultan Nazrin (BH 10 Nov 2018): "Kedaulatan negara bergantung pada warganya yang bersatu".
+- p.17 cabaran: keselamatan, perpaduan kaum, kestabilan politik, ekonomi, pencerobohan, pelarian, dadah, rasuah.
+
+Topical K1 questions used: quizzes 1.1 (Q3,5 ideas), 1.2 (15,21,14 ideas), 1.3 (26,25 ideas), 1.4 (37,38 ideas). K1 #1 and #2 lists: see data files.

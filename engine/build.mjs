@@ -352,7 +352,7 @@ async function buildEpisode(id, srv, browser) {
     const ss = tl.scenes.filter((s) => s.sec === k);
     return { t0: ss[0].start, t1: ss[ss.length - 1].end, ...sec.music };
   }) : undefined;
-  fs.writeFileSync(audioJob, JSON.stringify({ duration: tl.duration, narration, events, out: wav, ...(ep.music || {}), musicSegments }));
+  fs.writeFileSync(audioJob, JSON.stringify({ duration: tl.duration, narration, events, out: wav, ...(ep.music || {}), sfxSet: ep.sfxSet, musicSegments }));
   run('python3', [path.join(ROOT, 'engine/audio.py'), audioJob]);
   // ---- sound: remix only, after --patch moved cues (picture copied untouched)
   if (flag('sound')) {   // check the peak afterwards: must be <= -1 dBTP (Bab 6 needed limit=0.76)
