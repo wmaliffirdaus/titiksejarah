@@ -1,0 +1,1 @@
+{"sounds":[{"name":"stamp","sound":"stamp/press"},{"name":"page","sound":"page/turn"},{"name":"paper","sound":"paper/page"},{"name":"pencil","sound":"pencil/write","dur":0.75},{"name":"tick","want":"a single soft wooden clock tick"},{"name":"pop","want":"a soft fingertip tap on wood"},{"name":"whoosh","sound":"whoosh/sweep"},{"name":"correct","want":"a success sound"}]}

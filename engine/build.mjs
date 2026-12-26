@@ -24,6 +24,7 @@ const opt = (name, def) => { const i = args.indexOf('--' + name); return i >= 0 
 const flag = (name) => args.includes('--' + name);
 const FPS = Number(opt('fps', 30));
 const WORKERS = Number(opt('workers', 3));
+const AF = 'loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.80:level=false:attack=3:release=60';
 const ENGINE = process.env.TS_TTS || (fs.existsSync('/usr/share/mbrola/ma1/ma1') ? 'mbrola' : 'espeak');
 const ALL = ['01', '02', '03', '04', '05', '06'];
 const SILENT = ENGINE === 'silent';
@@ -353,6 +354,15 @@ async function buildEpisode(id, srv, browser) {
   }) : undefined;
   fs.writeFileSync(audioJob, JSON.stringify({ duration: tl.duration, narration, events, out: wav, ...(ep.music || {}), musicSegments }));
   run('python3', [path.join(ROOT, 'engine/audio.py'), audioJob]);
+  // ---- sound: remix only, after --patch moved cues (picture copied untouched)
+  if (flag('sound')) {   // check the peak afterwards: must be <= -1 dBTP (Bab 6 needed limit=0.76)
+    const outF = path.join(OUT, ep.file + '.mp4'), tmpF = path.join(dir, 'sound.mp4');
+    run('ffmpeg', ['-y', '-v', 'error', '-i', outF, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
+      '-af', AF, '-ar', '44100', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', tmpF]);
+    fs.renameSync(tmpF, outF);
+    console.log(`ep${id}: new sound in ${outF} in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
+    return { id, duration: tl.duration, file: outF };
+  }
 
   // ---- frames (parallel workers, each its own browser process)
   const nFrames = Math.ceil(tl.duration * FPS);
@@ -386,7 +396,7 @@ async function buildEpisode(id, srv, browser) {
   fs.mkdirSync(OUT, { recursive: true });
   const outF = path.join(OUT, ep.file + '.mp4');
   run('ffmpeg', ['-y', '-v', 'error', '-i', video, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
-    '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.80:level=false:attack=3:release=60', '-ar', '44100', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', outF]);
+    '-af', AF, '-ar', '44100', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', outF]);
   console.log(`\nep${id}: ${outF} (${mmss(tl.duration)}) in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
   return { id, duration: tl.duration, file: outF };
 }
