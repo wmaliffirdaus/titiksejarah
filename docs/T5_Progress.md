@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**217 of 251 posts scheduled.** script 217/251 · voice 217/251 · video 217/251 · thumbnail 217/251 · caption 217/251 · product cta 217/251 · follow cta 217/251 · checked 217/251 · scheduled 217/251
+**243 of 251 posts scheduled.** script 243/251 · voice 243/251 · video 243/251 · thumbnail 243/251 · caption 243/251 · product cta 243/251 · follow cta 243/251 · checked 243/251 · scheduled 243/251
 
 ## Extras – 6/6 finished ✔
 
@@ -118,7 +118,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_04_uk | 2027-02-17 | Ulang Kaji Bab 4 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B4 | 2027-03-20 | Sejarah Tingkatan 5 Bab 4: Sistem Persekutuan – Video Penuh + 12 Kuiz (KSSM/SPM) |  |  |  |  |  |  |  |  |  |
 
-## YouTube Shorts – 52/78 finished
+## YouTube Shorts – 78/78 finished ✔
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -174,32 +174,32 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | S098 | 2027-04-04 | Ringkasan kilat Bab 6 Tingkatan 5: Cabaran Selepas Malaysia | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | S099 | 2027-04-05 | Siapa Ketua Menteri Sarawak dalam krisis 1966? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | S100 | 2027-04-06 | Sri Aman 1973 atau Hat Yai 1989? Jangan tertukar | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| S101 | 2027-04-07 | RASCOM: kenapa Rajang menjadi tumpuan? |  |  |  |  |  |  |  |  |  |
-| S102 | 2027-04-08 | Siapa mengetuai MAGERAN? |  |  |  |  |  |  |  |  |  |
-| S103 | 2027-04-09 | Apa pengajaran 13 Mei untuk generasi kita? |  |  |  |  |  |  |  |  |  |
-| S104 | 2027-04-10 | Feri Malaysia 1986: kapal untuk integrasi nasional |  |  |  |  |  |  |  |  |  |
-| S105 | 2027-04-11 | Ringkasan kilat Bab 7 Tingkatan 5: Kesejahteraan Negara |  |  |  |  |  |  |  |  |  |
-| S106 | 2027-04-12 | Prinsip keempat Rukun Negara ialah…? |  |  |  |  |  |  |  |  |  |
-| S107 | 2027-04-13 | Matlamat atau prinsip Rukun Negara? Bukan perkara yang sama |  |  |  |  |  |  |  |  |  |
-| S108 | 2027-04-14 | Dewan Bahasa dan Pustaka bermula di Johor Bahru |  |  |  |  |  |  |  |  |  |
-| S109 | 2027-04-15 | Susun kronologi: tiga laporan pendidikan |  |  |  |  |  |  |  |  |  |
-| S110 | 2027-04-16 | Bagaimana sukan menyatukan rakyat? Jawab gaya SPM |  |  |  |  |  |  |  |  |  |
-| S111 | 2027-04-17 | Kenapa nama Ramly ada dalam Bab 8 Sejarah? |  |  |  |  |  |  |  |  |  |
-| S112 | 2027-04-18 | Ringkasan kilat Bab 8 Tingkatan 5: DEB dan DPN |  |  |  |  |  |  |  |  |  |
-| S113 | 2027-04-19 | Proton Saga atau Perodua: mana datang dahulu? |  |  |  |  |  |  |  |  |  |
-| S114 | 2027-04-20 | DEB 1970 atau DPN 1991? Jangan tertukar |  |  |  |  |  |  |  |  |  |
-| S115 | 2027-04-21 | 49.3% kepada 17.1%: cerita di sebalik angka kemiskinan |  |  |  |  |  |  |  |  |  |
-| S116 | 2027-04-22 | Serampang dua mata: pilih dua yang betul |  |  |  |  |  |  |  |  |  |
-| S117 | 2027-04-23 | Kenapa pembangunan perlu seimbang? |  |  |  |  |  |  |  |  |  |
-| S118 | 2027-04-24 | Tahun 424: P'an-p'an sudah menghantar utusan ke China |  |  |  |  |  |  |  |  |  |
-| S119 | 2027-04-25 | Ringkasan kilat Bab 9 Tingkatan 5: Dasar Luar |  |  |  |  |  |  |  |  |  |
-| S120 | 2027-04-26 | 8 Ogos 1967: 5 negara mana menubuhkan ASEAN? |  |  |  |  |  |  |  |  |  |
-| S121 | 2027-04-27 | AMDA atau FPDA: mana datang dahulu? |  |  |  |  |  |  |  |  |  |
-| S122 | 2027-04-28 | Beijing 1974: Tun Razak membuka lembaran baharu |  |  |  |  |  |  |  |  |  |
-| S123 | 2027-04-29 | Pasukan pengaman Malaysia: pilih negara yang betul |  |  |  |  |  |  |  |  |  |
-| S124 | 2027-04-30 | Kenapa Malaysia tidak memihak mana-mana blok kuasa? |  |  |  |  |  |  |  |  |  |
-| S125 | 2027-05-01 | Satu kes pulau menang, satu lagi kalah. Yang mana? |  |  |  |  |  |  |  |  |  |
-| S126 | 2027-05-02 | Ringkasan kilat Bab 10 Tingkatan 5: Persada Dunia |  |  |  |  |  |  |  |  |  |
+| S101 | 2027-04-07 | RASCOM: kenapa Rajang menjadi tumpuan? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S102 | 2027-04-08 | Siapa mengetuai MAGERAN? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S103 | 2027-04-09 | Apa pengajaran 13 Mei untuk generasi kita? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S104 | 2027-04-10 | Feri Malaysia 1986: kapal untuk integrasi nasional | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S105 | 2027-04-11 | Ringkasan kilat Bab 7 Tingkatan 5: Kesejahteraan Negara | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S106 | 2027-04-12 | Prinsip keempat Rukun Negara ialah…? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S107 | 2027-04-13 | Matlamat atau prinsip Rukun Negara? Bukan perkara yang sama | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S108 | 2027-04-14 | Dewan Bahasa dan Pustaka bermula di Johor Bahru | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S109 | 2027-04-15 | Susun kronologi: tiga laporan pendidikan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S110 | 2027-04-16 | Bagaimana sukan menyatukan rakyat? Jawab gaya SPM | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S111 | 2027-04-17 | Kenapa nama Ramly ada dalam Bab 8 Sejarah? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S112 | 2027-04-18 | Ringkasan kilat Bab 8 Tingkatan 5: DEB dan DPN | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S113 | 2027-04-19 | Proton Saga atau Perodua: mana datang dahulu? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S114 | 2027-04-20 | DEB 1970 atau DPN 1991? Jangan tertukar | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S115 | 2027-04-21 | 49.3% kepada 17.1%: cerita di sebalik angka kemiskinan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S116 | 2027-04-22 | Serampang dua mata: pilih dua yang betul | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S117 | 2027-04-23 | Kenapa pembangunan perlu seimbang? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S118 | 2027-04-24 | Tahun 424: P'an-p'an sudah menghantar utusan ke China | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S119 | 2027-04-25 | Ringkasan kilat Bab 9 Tingkatan 5: Dasar Luar | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S120 | 2027-04-26 | 8 Ogos 1967: 5 negara mana menubuhkan ASEAN? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S121 | 2027-04-27 | AMDA atau FPDA: mana datang dahulu? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S122 | 2027-04-28 | Beijing 1974: Tun Razak membuka lembaran baharu | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S123 | 2027-04-29 | Pasukan pengaman Malaysia: pilih negara yang betul | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S124 | 2027-04-30 | Kenapa Malaysia tidak memihak mana-mana blok kuasa? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S125 | 2027-05-01 | Satu kes pulau menang, satu lagi kalah. Yang mana? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S126 | 2027-05-02 | Ringkasan kilat Bab 10 Tingkatan 5: Persada Dunia | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
 ## T5 Bab 5 – 14/15 finished
 

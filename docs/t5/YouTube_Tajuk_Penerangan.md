@@ -974,3 +974,445 @@ Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok
 Like dan subscribe untuk video seterusnya 👇
 
 #TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S101: RASCOM: kenapa Rajang menjadi tumpuan?
+
+- Tarikh: 2027-04-07, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S101.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S101_cover.jpg`
+- Zernio: `6b30474aea92ac9811966b3b`
+
+RASCOM. Kenapa kawasan Rajang di Sarawak menjadi tumpuan?
+
+Ancaman komunis, Bab 6 Sejarah Tingkatan 5. Video penuh Bab 6 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S102: Siapa mengetuai MAGERAN?
+
+- Tarikh: 2027-04-08, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S102.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S102_cover.jpg`
+- Zernio: `6b30474de98b5c681981bd95`
+
+Selepas 13 Mei 1969, MAGERAN dibentuk. Siapa pengerusinya?
+
+MAGERAN, Bab 6 Sejarah Tingkatan 5. Video penuh Bab 6 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S103: Apa pengajaran 13 Mei untuk generasi kita?
+
+- Tarikh: 2027-04-09, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S103.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S103_cover.jpg`
+- Zernio: `6b30474f6073680014dd1cf8`
+
+Apakah pengajaran daripada peristiwa 13 Mei 1969, untuk generasi kita?
+
+Bab 6 Sejarah Tingkatan 5. Video penuh Bab 6 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S104: Feri Malaysia 1986: kapal untuk integrasi nasional
+
+- Tarikh: 2027-04-10, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S104.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S104_cover.jpg`
+- Zernio: `6b304751994e6f50092727c6`
+
+Pernah dengar tentang Feri Malaysia? Kapal ini menghubungkan satu negara.
+
+Integrasi nasional, Bab 7 Sejarah Tingkatan 5. Video penuh Bab 7 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S105: Ringkasan kilat Bab 7 Tingkatan 5: Kesejahteraan Negara
+
+- Tarikh: 2027-04-11, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S105.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S105_cover.jpg`
+- Zernio: `6b3047536073680014dd1d04`
+
+Satu bab, ringkasan kilat. Bab 7 Tingkatan 5, Membina Kesejahteraan Negara. Mula!
+
+Bab 7 Sejarah Tingkatan 5. Video penuh Bab 7 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S106: Prinsip keempat Rukun Negara ialah…?
+
+- Tarikh: 2027-04-12, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S106.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S106_cover.jpg`
+- Zernio: `6b3047559f774f09be8e73ad`
+
+Prinsip keempat Rukun Negara. Jawab tanpa menyebut dari awal!
+
+Rukun Negara, Bab 7 Sejarah Tingkatan 5. Video penuh Bab 7 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S107: Matlamat atau prinsip Rukun Negara? Bukan perkara yang sama
+
+- Tarikh: 2027-04-13, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S107.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S107_cover.jpg`
+- Zernio: `6b3047579f774f09be8e73b3`
+
+Rukun Negara ada lima matlamat, dan lima prinsip. Bukan perkara yang sama!
+
+Rukun Negara, Bab 7 Sejarah Tingkatan 5. Video penuh Bab 7 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S108: Dewan Bahasa dan Pustaka bermula di Johor Bahru
+
+- Tarikh: 2027-04-14, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S108.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S108_cover.jpg`
+- Zernio: `6b304759994e6f5009272808`
+
+Dewan Bahasa dan Pustaka tidak bermula di Kuala Lumpur. Nama asalnya pun lain!
+
+Bahasa Melayu, Bab 7 Sejarah Tingkatan 5. Video penuh Bab 7 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S109: Susun kronologi: tiga laporan pendidikan
+
+- Tarikh: 2027-04-15, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S109.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S109_cover.jpg`
+- Zernio: `6b30475cea92ac9811966b84`
+
+Kabinet, Razak, Rahman Talib. Susun tiga laporan pendidikan ini!
+
+Dasar Pendidikan, Bab 7 Sejarah Tingkatan 5. Video penuh Bab 7 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S110: Bagaimana sukan menyatukan rakyat? Jawab gaya SPM
+
+- Tarikh: 2027-04-16, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S110.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S110_cover.jpg`
+- Zernio: `6b30475e994e6f500927281c`
+
+Bagaimanakah sukan menyatukan rakyat? Ini contoh jawapan KBAT.
+
+Bab 7 Sejarah Tingkatan 5. Video penuh Bab 7 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S111: Kenapa nama Ramly ada dalam Bab 8 Sejarah?
+
+- Tarikh: 2027-04-17, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S111.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S111_cover.jpg`
+- Zernio: `6b304760eaadc4d8f0201942`
+
+Nama Ramly ada dalam buku teks Sejarah Tingkatan 5. Kenapa?
+
+Industri Kecil dan Sederhana, Bab 8 Sejarah Tingkatan 5. Video penuh Bab 8 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S112: Ringkasan kilat Bab 8 Tingkatan 5: DEB dan DPN
+
+- Tarikh: 2027-04-18, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S112.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S112_cover.jpg`
+- Zernio: `6b304762ea92ac9811966ba0`
+
+Satu bab, ringkasan kilat. Bab 8 Tingkatan 5, DEB dan DPN. Mula!
+
+Bab 8 Sejarah Tingkatan 5. Video penuh Bab 8 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S113: Proton Saga atau Perodua: mana datang dahulu?
+
+- Tarikh: 2027-04-19, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S113.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S113_cover.jpg`
+- Zernio: `6b304764ccfbc1c8e6430130`
+
+Proton Saga, atau Perodua. Yang mana datang dahulu?
+
+Kenderaan nasional, Bab 8 Sejarah Tingkatan 5. Video penuh Bab 8 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S114: DEB 1970 atau DPN 1991? Jangan tertukar
+
+- Tarikh: 2027-04-20, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S114.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S114_cover.jpg`
+- Zernio: `6b304766eaadc4d8f0201953`
+
+DEB, atau DPN? Bezakan dalam tiga puluh saat.
+
+Beza DEB dan DPN, Bab 8 Sejarah Tingkatan 5. Video penuh Bab 8 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S115: 49.3% kepada 17.1%: cerita di sebalik angka kemiskinan
+
+- Tarikh: 2027-04-21, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S115.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S115_cover.jpg`
+- Zernio: `6b3047686073680014dd1d80`
+
+Tahun 1970, hampir separuh isi rumah negara kita miskin. Tiga puluh tahun kemudian?
+
+Pencapaian DEB dan DPN, Bab 8 Sejarah Tingkatan 5. Video penuh Bab 8 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S116: Serampang dua mata: pilih dua yang betul
+
+- Tarikh: 2027-04-22, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S116.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S116_cover.jpg`
+- Zernio: `6b30476ab3754b5068e4dc7f`
+
+Serampang dua mata DEB. Pilih pasangan yang betul!
+
+Dasar Ekonomi Baru, Bab 8 Sejarah Tingkatan 5. Video penuh Bab 8 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S117: Kenapa pembangunan perlu seimbang?
+
+- Tarikh: 2027-04-23, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S117.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S117_cover.jpg`
+- Zernio: `6b30476d5154bb404d15e6ab`
+
+Kenapa pembangunan negara perlu seimbang? Ini contoh jawapan KBAT.
+
+Bab 8 Sejarah Tingkatan 5. Video penuh Bab 8 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S118: Tahun 424: P'an-p'an sudah menghantar utusan ke China
+
+- Tarikh: 2027-04-24, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S118.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S118_cover.jpg`
+- Zernio: `6b3047705154bb404d15e6cb`
+
+Tahun 424 Masihi. Sebuah kerajaan awal sudah menghantar utusan ke China!
+
+Latar belakang dasar luar, Bab 9 Sejarah Tingkatan 5. Video penuh Bab 9 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S119: Ringkasan kilat Bab 9 Tingkatan 5: Dasar Luar
+
+- Tarikh: 2027-04-25, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S119.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S119_cover.jpg`
+- Zernio: `6b3047727edd1d6557b7ad6b`
+
+Satu bab, ringkasan kilat. Bab 9 Tingkatan 5, Dasar Luar Malaysia. Mula!
+
+Bab 9 Sejarah Tingkatan 5. Video penuh Bab 9 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S120: 8 Ogos 1967: 5 negara mana menubuhkan ASEAN?
+
+- Tarikh: 2027-04-26, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S120.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S120_cover.jpg`
+- Zernio: `6b3047766c945bea101a45d1`
+
+8 Ogos 1967. Lima negara menubuhkan ASEAN. Boleh sebut semuanya?
+
+ASEAN, Bab 9 Sejarah Tingkatan 5. Video penuh Bab 9 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S121: AMDA atau FPDA: mana datang dahulu?
+
+- Tarikh: 2027-04-27, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S121.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S121_cover.jpg`
+- Zernio: `6b3047786c945bea101a45dd`
+
+AMDA, atau FPDA. Yang mana datang dahulu?
+
+Pertahanan, Bab 9 Sejarah Tingkatan 5. Video penuh Bab 9 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S122: Beijing 1974: Tun Razak membuka lembaran baharu
+
+- Tarikh: 2027-04-28, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S122.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S122_cover.jpg`
+- Zernio: `6b30477ae98b5c681981bdf5`
+
+Dasar kita dahulu antikomunis. Jadi, kenapa Tun Razak ke China pada 1974?
+
+Politik antarabangsa, Bab 9 Sejarah Tingkatan 5. Video penuh Bab 9 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S123: Pasukan pengaman Malaysia: pilih negara yang betul
+
+- Tarikh: 2027-04-29, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S123.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S123_cover.jpg`
+- Zernio: `6b30477cccfbc1c8e643014a`
+
+Pasukan pengaman Malaysia sudah berkhidmat sejak 1960. Di negara mana ia bermula?
+
+Misi pengaman PBB, Bab 9 Sejarah Tingkatan 5. Video penuh Bab 9 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S124: Kenapa Malaysia tidak memihak mana-mana blok kuasa?
+
+- Tarikh: 2027-04-30, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S124.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S124_cover.jpg`
+- Zernio: `6b30477ee98b5c681981be00`
+
+Dua blok kuasa besar dunia. Kenapa Malaysia memilih untuk tidak memihak?
+
+Dasar berkecuali, Bab 9 Sejarah Tingkatan 5. Video penuh Bab 9 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S125: Satu kes pulau menang, satu lagi kalah. Yang mana?
+
+- Tarikh: 2027-05-01, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S125.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S125_cover.jpg`
+- Zernio: `6b304780bf7ee4065db2ed08`
+
+Dua kes pulau di mahkamah antarabangsa. Satu menang, satu lagi kalah. Yang mana?
+
+Pertindihan sempadan, Bab 10 Sejarah Tingkatan 5. Video penuh Bab 10 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S126: Ringkasan kilat Bab 10 Tingkatan 5: Persada Dunia
+
+- Tarikh: 2027-05-02, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S126.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S126_cover.jpg`
+- Zernio: `6b3047825154bb404d15e733`
+
+Bab terakhir, ringkasan kilat. Bab 10 Tingkatan 5, Malaysia di persada dunia. Mula!
+
+Bab 10 Sejarah Tingkatan 5. Video penuh Bab 10 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
