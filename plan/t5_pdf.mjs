@@ -1,0 +1,4 @@
+import { createRequire } from 'module'; const { chromium } = createRequire('/usr/lib/node_modules/')('playwright');
+import path from 'path'; const f = path.resolve(process.argv[2]), out = path.resolve(process.argv[3]); const b = await chromium.launch(); const p = await b.newPage(); await p.goto('file://' + f); await p.evaluate(() => document.fonts.ready);
+console.log('overflow:', await p.evaluate(() => [...document.querySelectorAll('section')].map((s, i) => { const last = Math.max(...[...s.children].filter(e => e.className !== 'pg').map(e => e.getBoundingClientRect().bottom)) - s.getBoundingClientRect().top; return [i + 1, Math.round((s.clientHeight - 26 - last)), s.scrollWidth - s.clientWidth] }).filter(x => x[1] < 0 || x[2] > 0)));
+await p.pdf({ path: out, preferCSSPageSize: true, printBackground: true }); await b.close();
