@@ -1,0 +1,3 @@
+#!/bin/bash
+# Record all new narration for the given episodes, one after another (credits are spent; stored lines are free): bash engine/t5voice.sh <id>...
+cd "$(dirname "$0")/.."; for i in "$@"; do TS_TTS=eleven node engine/build.mjs $i --stills 1 --allow-new-tts > build/voice_$i.txt 2>&1 && echo "$i voiced" || { echo "$i FAILED"; tail -3 build/voice_$i.txt; }; done
