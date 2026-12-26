@@ -74,11 +74,11 @@ export default {
       draw(S, { D }) {
         S.text('Siapa & <span class="red">Mengapa?</span>', { size: 'h2', x: 60, y: 295, w: 960, at: 0, d: -0.3 });
         [[D.sultan(), 'Raja-raja Melayu', 0.1], [D.rakyat({ pose: 'cheer' }), 'Orang Melayu', 0.32], [officer(D), 'Bekas pegawai British', 0.62]].forEach(([sv, l, f], i) => {
-          S.svg(sv, { x: 110 + i * 320, y: 380, w: 150, at: f, dur: 0.6, sfx: 'pop' });
-          S.text(l, { size: 'label', x: 40 + i * 320, y: 590, w: 300, align: 'center', at: f, d: 0.2, style: 'font-size:38px' });
+          S.svg(sv, { x: 120 + i * 320, y: 375, w: 130, at: f, dur: 0.6, sfx: 'pop' });
+          S.text(l, { size: 'label', x: 40 + i * 320, y: 558, w: 300, align: 'center', at: f, d: 0.2, style: 'font-size:36px;line-height:1.05' });
         });
         const c = [['Penjajahan <b>secara mutlak</b>', 1, 0.3], ['Sultan hilang <span class="hl">kedaulatan</span> & kuasa politik', 2, 0.05], ['<i>Jus soli</i> <span class="hl">terlalu longgar</span>', 2, 0.6], ['Cara MacMichael <span class="hl">tidak sah</span>', 3, 0.3]];
-        c.forEach(([t, k, f], i) => S.card(numCard(i + 1, t, i % 2 ? NAVY : RED, 38), { anim: 'slideL', x: 60 + (i % 2) * 490, y: 680 + Math.floor(i / 2) * 230, w: 470, at: k + f, pad: '8px 18px', notape: true }));
+        c.forEach(([t, k, f], i) => S.card(numCard(i + 1, t, i % 2 ? NAVY : RED, 38), { anim: 'slideL', x: 60 + (i % 2) * 490, y: 690 + Math.floor(i / 2) * 225, w: 470, at: k + f, pad: '8px 18px', notape: true }));
       },
     },
     {
@@ -226,8 +226,8 @@ export default {
         S.svg(D.palace(), { x: 60, y: 390, w: 380, at: 0, d: 0.3 });
         S.card('<div class="t-h3" style="font-size:40px">Kelab Sultan Sulaiman</div><div class="t-body" style="font-size:38px">Kampung Baru, Kuala Lumpur</div><div class="tw red" style="font-size:26px">1–4 MAC 1946</div>', { anim: 'slideR', x: 470, y: 400, w: 550, at: 0, d: 0.5 });
         S.card('<div style="display:flex;align-items:center;gap:20px"><div class="t-big" style="font-size:110px;color:#C93436">41</div><div class="t-body" style="font-size:44px">pertubuhan Melayu · setuju tubuh <span class="hl">badan induk</span></div></div>', { color: 'gold', anim: 'pop', x: 60, y: 700, w: 960, at: 1, d: 0.1 });
-        S.stamp('UMNO', { x: 60, y: 950, w: 340, at: 2, d: 0.35, fs: 110, style: 'text-align:center' });
-        S.card('<div class="t-h3" style="font-size:40px">11 MEI 1946</div><div class="t-body" style="font-size:40px">Istana Besar Johor Bahru</div>', { anim: 'slideR', x: 440, y: 960, w: 580, at: 2, d: 0.2 });
+        S.stamp('UMNO', { x: 60, y: 955, w: 330, at: 2, d: 0.35, fs: 84, style: 'text-align:center' });
+        S.card('<div class="t-h3" style="font-size:40px">11 MEI 1946</div><div class="t-body" style="font-size:40px">Istana Besar Johor Bahru</div>', { anim: 'slideR', x: 450, y: 960, w: 570, at: 2, d: 0.2 });
       },
     },
     {

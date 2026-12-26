@@ -265,6 +265,51 @@ async function buildEpisode(id, srv, browser) {
   if (ep.sections) writeChapters(ep, tl);
   if (flag('docs')) return { id, duration: tl.duration };
 
+  // ---- patch: re-render only some scenes of an already finished video and splice them in at keyframes (picture only: same timeline, same sound)
+  const patch = opt('patch', null);
+  if (patch) {
+    const outF = path.join(OUT, ep.file + '.mp4'), tmp = path.join(dir, 'patch');
+    fs.rmSync(tmp, { recursive: true, force: true }); fs.mkdirSync(tmp, { recursive: true });
+    const keys = run('ffprobe', ['-v', 'error', '-select_streams', 'v', '-skip_frame', 'nokey', '-show_entries', 'frame=pts_time', '-of', 'csv=p=0', outF]).split('\n').map((x) => Math.round(parseFloat(x) * FPS)).filter((x) => x >= 0);
+    const N = Number(run('ffprobe', ['-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=nb_frames', '-of', 'csv=p=0', outF]));
+    if (Math.abs(N - Math.ceil(tl.duration * FPS)) > 2) throw new Error(`patch: timeline (${Math.ceil(tl.duration * FPS)} frames) does not match ${outF} (${N} frames)`);
+    // scene numbers (0-based), widened to the nearest keyframes, overlapping ranges merged
+    const R = [];
+    for (const n of patch.split(',').map(Number).sort((a, b) => a - b)) {
+      const s = tl.scenes[n], a = Math.max(0, ...keys.filter((k) => k <= Math.floor((s.start - 0.05) * FPS))), b = Math.min(N, ...keys.filter((k) => k >= Math.ceil((s.end + 0.75) * FPS)));
+      if (R.length && a <= R[R.length - 1][1]) R[R.length - 1][1] = Math.max(b, R[R.length - 1][1]); else R.push([a, b]);
+    }
+    const cuts = [...new Set(R.flat())].filter((x) => x > 0 && x < N).sort((a, b) => a - b), edge = [0, ...cuts, N];
+    run('ffmpeg', ['-y', '-v', 'error', '-i', outF, '-map', '0:v', '-c', 'copy', '-f', 'segment', '-segment_frames', cuts.join(','), '-reset_timestamps', '1', path.join(tmp, 'p%03d.mp4')]);
+    const parts = edge.slice(0, -1).map((a, i) => ({ a, b: edge[i + 1], f: path.join(tmp, `p${String(i).padStart(3, '0')}.mp4`), redo: R.some(([x, y]) => a >= x && edge[i + 1] <= y) }));
+    const todo = parts.filter((p) => p.redo);
+    console.log(`  patch: ${todo.map((p) => `${mmss(p.a / FPS)}-${mmss(p.b / FPS)}`).join(', ')} (${todo.reduce((x, p) => x + p.b - p.a, 0)} of ${N} frames)`);
+    await Promise.all(Array.from({ length: Math.min(WORKERS, todo.length) }, async () => {
+      const br = await chromium.launch(), pg = await openPage(br);
+      for (let p; (p = todo.shift());) {
+        const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', String(process.env.TS_CRF || 20), '-pix_fmt', 'yuv420p', '-r', String(FPS), '-threads', '1', p.f], { stdio: ['pipe', 'inherit', 'inherit'] });
+        const done = new Promise((r, j) => ff.on('close', (c) => (c === 0 ? r() : j(new Error('ffmpeg ' + c)))));
+        let last = null, buf = null;
+        for (let f = p.a; f < p.b; f++) {
+          const sig = await pg.evaluate((x) => window.TS.seek(x), f / FPS);
+          if (sig !== last) { buf = await pg.screenshot({ type: 'jpeg', quality: 90 }); last = sig; }
+          if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r));
+        }
+        ff.stdin.end(); await done;
+      }
+      await br.close();
+    }));
+    fs.writeFileSync(path.join(tmp, 'list.txt'), parts.map((p) => `file '${p.f}'`).join('\n'));
+    const vid = path.join(tmp, 'video.mp4'), fin = path.join(tmp, 'final.mp4');
+    run('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(tmp, 'list.txt'), '-c', 'copy', vid]);
+    run('ffmpeg', ['-y', '-v', 'error', '-i', vid, '-i', outF, '-map', '0:v', '-map', '1:a', '-c', 'copy', '-movflags', '+faststart', fin]);
+    const M = Number(run('ffprobe', ['-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=nb_frames', '-of', 'csv=p=0', fin]));
+    if (M !== N) throw new Error(`patch: ${M} frames instead of ${N}; ${outF} left unchanged`);
+    fs.renameSync(fin, outF); fs.rmSync(tmp, { recursive: true, force: true });
+    console.log(`ep${id}: patched ${outF} in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
+    return { id, duration: tl.duration, file: outF };
+  }
+
   // ---- audio
   const audioJob = path.join(dir, 'audio.json');
   const wav = path.join(dir, 'audio.wav');
