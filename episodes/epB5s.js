@@ -18,7 +18,7 @@ export default {
         const out = { at: 0.999, d: 0.15 };
         S.add('<div style="font-family:Marker;color:#F3EBDD;font-size:92px;line-height:1.13">“Saya telah menurunkan tandatangan oleh sebab saya</div>', { ...NOW, x: 110, y: 110, w: 960, out });
         S.add('<div style="border:8px dashed #F5C928;border-radius:16px;height:226px"></div>', { ...NOW, x: 110, y: 570, w: 860, rot: -2, out });
-        S.add('<div style="background:#C93436;color:#F3EBDD;border:8px solid #F3EBDD;border-radius:16px;font-family:Marker;font-size:150px;line-height:210px;white-space:nowrap;height:226px;text-align:center;box-sizing:border-box">DIPAKSA…”</div>', { anim: 'stamp', x: 110, y: 570, w: 860, at: 0.36, rot: -2, sfx: 'stamp', out });
+        S.add('<div style="background:#C93436;color:#F3EBDD;border:8px solid #F3EBDD;border-radius:16px;font-family:Marker;font-size:138px;line-height:210px;white-space:nowrap;height:226px;text-align:center;box-sizing:border-box">DIPAKSA…”</div>', { anim: 'stamp', x: 110, y: 570, w: 860, at: 0.36, rot: -2, sfx: 'stamp', out });
         S.svg(D.sultan({ pose: 'present', mood: 'sad' }), { ...NOW, x: 1080, y: 170, w: 500, out });
         S.add(doc(D, 'MALAYAN|UNION'), { ...NOW, x: 1480, y: 330, w: 340, rot: 4, out });
         S.svg(sign(), { x: 1525, y: 652, w: 190, at: 0, d: 0.5, dur: 1.1, rot: 4, out });
@@ -26,7 +26,7 @@ export default {
         S.tag('SULTAN PERAK', 'surat bantahan baginda', { x: 1120, y: 810, w: 440, at: 0.72, out });
         // line 2: the question that drives the whole chapter
         S.add(doc(D, 'MALAYAN|UNION'), { anim: 'slideL', x: 150, y: 210, w: 470, at: 1, d: 0, rot: -3 });
-        S.add('<div style="font-family:Marker;color:#F5C928;font-size:70px;text-align:center">1946</div>', { anim: 'pop', x: 150, y: 110, w: 470, at: 1, d: 0.1, sfx: false });
+        S.add('<div style="font-family:Marker;color:#F5C928;font-size:70px;text-align:center">1945</div>', { anim: 'pop', x: 150, y: 110, w: 470, at: 1, d: 0.1, sfx: false });
         S.add(D.cross(), { anim: 'stamp', x: 235, y: 320, w: 310, at: 1, d: 0.7 });
         S.arrow(690, 520, 1200, 520, { at: 1, d: 1.2, color: GOLD, bend: -0.2, dur: 0.9 });
         S.add('<div style="font-family:Marker;color:#F3EBDD;font-size:62px;text-align:center;line-height:1.1">Mengapa British<br><span class="gold">berubah fikiran?</span></div>', { anim: 'pop', x: 650, y: 600, w: 620, at: 1, d: 0.6 });

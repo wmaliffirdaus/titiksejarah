@@ -1,7 +1,8 @@
 // Bab 5 full-chapter script, version 2 ("Dua tandatangan"). Facts: Buku Teks Sejarah Tingkatan 4 KSSM, ms. 124-137.
+// On screen at each section start: "5.x + full title". Quiz scenes show "PUSINGAN n · SOALAN 1/2" (stored voice says satu/dua) plus the running score /10.
 // [section, visual, lines]. A string = NEW narration. ['02', 'jk'] = stored narration of scene "jk" in epb5_02 (0 credits); a third item picks lines.
 export const SCRIPT = [
-  ['BUKA', 'Sultan dan dokumen; cop DIPAKSA; dua dokumen 1946 / 1948', [
+  ['BUKA', 'Sultan dan dokumen; cop DIPAKSA; dua dokumen 1945 / 1948', [
     'Sultan Perak pernah menulis: "Saya telah menurunkan tandatangan oleh sebab saya **dipaksa**."',
     'Itu perjanjian **Malayan Union**. Tetapi pada **21 Januari 1948**, Raja-raja Melayu menandatangani satu perjanjian **baharu**.',
     'Apa yang berlaku di antara **dua tandatangan** itu? Dan siapakah yang **diketepikan**?',
@@ -21,7 +22,7 @@ export const SCRIPT = [
     'Mereka melaungkan kemerdekaan sejak **penghujung tahun 1930-an**, mahu menyatukan seluruh Tanah Melayu, dan **enggan berkompromi** dengan penjajah.',
     'Mereka juga memperjuangkan **hak semua kaum** dan kebebasan bersuara. Ahmad Boestamam menerbitkan akhbar **Suara Rakyat**, dan ahli PKMM dianggarkan melebihi **53 ribu orang** pada Julai 1947.']],
   ['5.1', 'Barisan AMCJA tiba; dua barisan bercantum', [['02', 'amcja'],
-    'Anggotanya termasuk **PMFTU**, **MDU** yang dipengerusikan John Eber, dan **MIC** yang diketuai John Thivy. Bagi mereka, British **tunduk** kepada tuntutan UMNO.']],
+    'Anggota AMCJA termasuk **PMFTU**, **MDU** yang dipengerusikan John Eber, dan **MIC** yang diketuai John Thivy. Bagi mereka, British **tunduk** kepada tuntutan UMNO.']],
   ['5.1', 'Dua kertas cadangan bercantum menjadi buku Perlembagaan Rakyat', [
     'Pada akhir **Mac 1947**, cadangan PUTERA dan AMCJA **digabungkan**.', ['02', 'rakyat', [0, 1]]]],
   ['5.1', 'Buku dibuka: lapan ikon lagi muncul pada dua muka surat', [
@@ -29,10 +30,10 @@ export const SCRIPT = [
     'Agama Islam dan adat Melayu diketuai sepenuhnya oleh **orang Melayu**, dengan perhatian khas kepada kemajuan politik dan ekonomi mereka.',
     'Pertahanan dan hal ehwal luar menjadi tanggungjawab bersama **British**. Kewarganegaraannya dinamakan **Melayu**, dan benderanya berlatar **merah dan putih**.']],
   ['5.1', 'Cop DITOLAK; deretan kedai menutup pintu satu demi satu', [['02', 'rakyat', [2]],
-    '**Hartal** ialah tindakan menutup kedai dan memberhentikan semua kegiatan ekonomi: protes **tanpa keganasan**. Hartal dilaksanakan di bandar utama dengan sokongan **Dewan Perniagaan Cina**.']],
+    '**Hartal** ialah tindakan menutup kedai dan memberhentikan semua kegiatan ekonomi: protes **tanpa keganasan**. Seruan dibuat pada **20 September 1947**, dan hartal dilaksanakan di bandar utama dengan sokongan **Dewan Perniagaan Cina**.']],
   ['5.1', 'Kuiz 1 dan 2; papan markah /10', [['02', 'kuiz1'], ['02', 'kuiz2']]],
 
-  ['5.2', 'Kembali ke dokumen 1946 yang dipangkah', [['03', 'hook', [1]]]],
+  ['5.2', 'Kembali ke dokumen Malayan Union yang dipangkah', [['03', 'hook', [1]]]],
   ['5.2', 'Faktor 1: lautan orang; dua Ahli Parlimen memerhati', [['03', 'rasmi'],
     'Gammans dan **Rees Williams** menyaksikan sendiri bantahan itu, lalu melaporkannya kepada **Parlimen British**. Mereka turut menyampaikan **surat Sultan Perak** yang kita dengar tadi!']],
   ['5.2', 'Faktor 2: perjumpaan di Kuala Kangsar; lima cadangan', [['03', 'cadangan'],
@@ -48,18 +49,18 @@ export const SCRIPT = [
   ['5.3', 'Ciri 1: peta 9 + 2 negeri menyala, Singapura terpisah; carta kuasa', [['04', 'pentadbiran'],
     'Pesuruhjaya Tinggi mempunyai **kuasa eksekutif**. Majlis Mesyuarat mempunyai ahli rasmi dan tidak rasmi, manakala ahli Majlis Perundangan terdiri daripada **pelbagai kaum**. Kerajaan Persekutuan pula mengurus hal **kewangan**.']],
   ['5.3', 'Ciri 2 dan 3: perjalanan satu rang undang-undang ke Majlis Raja-Raja', [['04', 'raja'],
-    'Bidang kuasa Majlis Perundangan Persekutuan: hal ehwal luar, ketenteraman awam, kehakiman, perdagangan, komunikasi dan percukaian.']],
-  ['5.3', 'Ciri 4: pintu kewarganegaraan dengan dua laluan', [['04', 'warga'],
+    'Majlis Perundangan Persekutuan diketuai oleh **Pesuruhjaya Tinggi**. Bidang kuasanya: hal ehwal luar, ketenteraman awam, kehakiman, perdagangan, komunikasi dan percukaian.']],
+  ['5.3', 'Ciri 4: pintu kewarganegaraan dengan dua laluan', [['04', 'warga', [0]],
     '**Rakyat Raja** ialah orang Melayu dan Orang Asli yang lahir dan tinggal di negeri Melayu yang mempunyai sultan. **Rakyat British** pula lahir di Melaka, Pulau Pinang atau tanah jajahan British yang lain.',
-    'Bagi yang lahir di luar negeri, status **ayahnya** menjadi syarat. Pemohon pendaftaran pula mesti **tiada rekod jenayah**.']],
+    'Bagi yang lahir di luar negeri, status **ayahnya** menjadi syarat.', ['04', 'warga', [1]], 'Pemohon juga mesti **tiada rekod jenayah**.']],
   ['5.3', 'Perbandingan penuh skrin Malayan Union / PTM 1948', [['04', 'banding']]],
   ['5.3', 'Kuiz 5 dan 6; papan markah', [['04', 'kuiz1'], ['04', 'kuiz2']]],
 
   ['5.4', 'Jalan bersambung dari 1948 ke 1957', [['05', 'hook']]],
-  ['5.4', 'Sembilan takhta dalam Majlis Raja-Raja', [['05', 'raja-melayu'],
-    'Majlis ini dianggotai **sembilan orang Raja Melayu**, dan raja perlu dirujuk dalam perkara di bawah kuasa kerajaan Persekutuan.']],
-  ['5.4', 'Pintu kewarganegaraan dibuka; meja CLC pelbagai kaum', [['05', 'warga-kaum'],
-    'Kebanyakan cadangan CLC dimasukkan ke dalam usul perundangan yang **diluluskan** oleh Majlis Perundangan Persekutuan.']],
+  ['5.4', 'Sembilan takhta dalam Majlis Raja-Raja', [['05', 'raja-melayu', [0]],
+    'Majlis ini dianggotai **sembilan orang Raja Melayu**, dan raja perlu dirujuk dalam perkara di bawah kuasa kerajaan Persekutuan.', ['05', 'raja-melayu', [1]]]],
+  ['5.4', 'Pintu kewarganegaraan dibuka; meja CLC pelbagai kaum', [['05', 'warga-kaum', [0, 1]],
+    'Kebanyakan cadangan CLC dimasukkan ke dalam usul perundangan yang **diluluskan** oleh Majlis Perundangan Persekutuan.', ['05', 'warga-kaum', [2]]]],
   ['5.4', 'Kuiz 7 dan 8; papan markah', [['05', 'kuiz1'], ['05', 'kuiz2']]],
 
   ['TUTUP', 'Dua dokumen dari babak pertama kembali; jawapan muncul di antaranya', [

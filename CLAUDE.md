@@ -187,4 +187,5 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   (2) one central question asked in the first seconds and answered at the end, (3) native 16:9 scenes with one big picture each (`episodes/widelib.js`, `reuse()` keeps
   the stored voice = 0 credits), (4) credits only for missing facts and story bridges, (5) running quiz score, share prompt, next-chapter teaser.
   Bab 5 pilot: sample `episodes/epB5s.js`, script `episodes/b5v2_script.js`, audit `docs/Bab5_V2_Semakan_dan_Skrip.md`; cost check `node engine/v2count.mjs 5 [out.md]` (needs `build/epb5_0N/timeline.json`).
-  Waiting for the user's approval of look + credits before generating voice.
+  `episodes/epB5v2.js` = draft skeleton (lines final, drawings to do); mixed stored/new scenes use per-line `src: [ep, sceneIdx, lineIdx]`. Dry run 26 Dec: 32 new lines, ~1,741 credits, 63 reused.
+  Stored-voice mappings are now committed in `voice/keys/`. Waiting for the user to approve the look + credits before generating voice.

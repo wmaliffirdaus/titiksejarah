@@ -163,8 +163,10 @@ async function buildEpisode(id, srv, browser) {
     const voiceTag = ENGINE === 'eleven' ? ['', process.env.TS_ELEVEN_VOICE || 'NHFTLozDZneDWyQjRGAO', process.env.TS_ELEVEN_MODEL || 'eleven_multilingual_v2', process.env.TS_ELEVEN_TAG || '', String(l.tempo || process.env.TS_ELEVEN_TEMPO || '1.10'), process.env.TS_ELEVEN_STYLE || '', process.env.TS_ELEVEN_SPEED || '', 'v2s35y35', process.env.TS_ELEVEN_STABILITY || ''].join('|') : '';
     l.key = crypto.createHash('sha1').update(ENGINE + '|' + l.say + voiceTag + (ENGINE === 'human' ? '|' + l.id : '')).digest('hex').slice(0, 16);
     // compilation scenes reuse the exact audio of their source episode (same text, same stored voice line)
-    if (s.srcEp) {
-      const src = srcItems(s.srcEp).get(`${s.srcEp}-${String(s.srcIdx + 1).padStart(2, '0')}-${li + 1}`);
+    // (a line may carry its own source in mixed scenes: { text, src: ['b5_02', sceneIdx, lineIdx] })
+    const ref = l.src || (s.srcEp ? [s.srcEp, s.srcIdx, li] : null);
+    if (ref) {
+      const src = srcItems(ref[0]).get(`${ref[0]}-${String(ref[1] + 1).padStart(2, '0')}-${ref[2] + 1}`);
       if (src && src.text === l.say) l.key = src.key;
       else console.warn(`  ! ${l.id}: no stored source line for "${l.say.slice(0, 50)}"`);
     }

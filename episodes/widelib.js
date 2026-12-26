@@ -7,7 +7,7 @@ const mk = (x, y, s, size, o = {}) => `<text x="${x}" y="${y}" font-family="${o.
 // agreement document: title lines (split by |), text rows, dashed signature line. viewBox 420x540
 export const doc = (D, title, o = {}) => {
   const L = title.split('|');
-  const rows = Array.from({ length: o.rows ?? 5 }, (_, i) => D.R.line(56, 90 + L.length * 44 + i * 34, i % 3 === 2 ? 270 : 364, 90 + L.length * 44 + i * 34, { strokeWidth: 3, stroke: '#9AA5BF', roughness: 0.8 })).join('');
+  const rows = Array.from({ length: o.rows ?? 5 }, (_, i) => D.R.line(56, 90 + L.length * 44 + i * 34, i % 3 === 2 ? 270 : 364, 90 + L.length * 44 + i * 34, { strokeWidth: 3, stroke: '#B8BFCC', roughness: 0.8 })).join('');
   return `<svg viewBox="0 0 420 540">${D.R.rect(14, 14, 392, 512, { fill: o.fill || PAPER, strokeWidth: 5 })}${L.map((l, i) => mk(210, 82 + i * 46, l, o.fs || 38, { c: o.c || NAVY })).join('')}${rows}${D.R.line(60, 462, 300, 462, { strokeWidth: 3 })}${mk(62, 498, 'Tandatangan', 28, { font: 'Caveat', w: 700, a: 'start' })}${o.seal ? D.R.circle(346, 452, 78, { fill: RED, strokeWidth: 4 }) + mk(346, 464, o.seal, 26, { c: GOLD }) : ''}</svg>`;
 };
 // generic pen signature (a scribble, not anyone's real signature)
@@ -22,7 +22,7 @@ export const shop = (D, name, c = GOLD, goods = 0) => {
     () => [0, 1, 2].map((i) => D.R.path(`M${60 + i * 80} 424 L${66 + i * 80} 372 L${114 + i * 80} 372 L${120 + i * 80} 424 Z`, { fill: PAPER, strokeWidth: 3 })).join(''),
     () => [0, 1, 2, 3].map((i) => D.R.rect(56 + i * 60, 352, 40, 72, { fill: [RED, GOLD, PAPER, NAVY][i], strokeWidth: 3 })).join(''),
   ][goods % 3]();
-  return `<svg viewBox="0 0 340 500">${D.R.rect(14, 60, 312, 430, { fill: CREAM, strokeWidth: 5 })}${D.R.poly([[4, 64], [40, 12], [300, 12], [336, 64]], { fill: c === RED ? NAVY : RED, strokeWidth: 5 })}${[70, 210].map((x) => D.R.rect(x, 88, 60, 74, { fill: '#DCE3EE', strokeWidth: 4 }) + D.R.line(x + 30, 88, x + 30, 162, { strokeWidth: 3 })).join('')}${D.R.rect(26, 182, 288, 50, { fill: c, strokeWidth: 4 })}${mk(170, 218, name, name.length > 10 ? 27 : 32, { c: c === GOLD || c === PAPER ? NAVY : CREAM })}${D.R.rect(36, 246, 268, 240, { fill: '#5B4A3A', strokeWidth: 4 })}${D.R.rect(40, 424, 260, 60, { fill: WOOD, strokeWidth: 4 })}${g}</svg>`;
+  return `<svg viewBox="0 0 340 500">${D.R.rect(14, 60, 312, 430, { fill: CREAM, strokeWidth: 5 })}${D.R.poly([[4, 64], [40, 12], [300, 12], [336, 64]], { fill: c === RED ? NAVY : RED, strokeWidth: 5 })}${[70, 210].map((x) => D.R.rect(x, 88, 60, 74, { fill: '#DCE3EE', strokeWidth: 4 }) + D.R.line(x + 30, 88, x + 30, 162, { strokeWidth: 3 })).join('')}${D.R.rect(26, 182, 288, 50, { fill: c, strokeWidth: 4 })}${mk(170, 218, name, name.length > 10 ? 27 : 32, { c: c === GOLD || c === PAPER ? NAVY : CREAM })}${D.R.rect(36, 246, 268, 240, { fill: '#172C63', strokeWidth: 4 })}${D.R.rect(40, 424, 260, 60, { fill: WOOD, strokeWidth: 4 })}${g}</svg>`;
 };
 export const shutter = (D) => `<svg viewBox="0 0 276 246">${D.R.rect(4, 4, 268, 238, { fill: '#B8BFCC', strokeWidth: 5 })}${[34, 64, 94, 124, 154, 184, 214].map((y) => D.R.line(8, y, 268, y, { strokeWidth: 3 })).join('')}${D.R.circle(138, 222, 16, { fill: NAVY })}</svg>`;
 // tear-off calendar page

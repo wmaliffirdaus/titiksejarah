@@ -14,19 +14,19 @@ Status: **menunggu kelulusan pengguna** sebelum suara baharu dijana. Tarikh siar
 | 5.1 | **Sumbangan Nasionalis Melayu Radikal** | **Tiada langsung** | Ditambah |
 | 5.1 | Gabungan PUTERA-AMCJA | Ada, tanpa ahli gabungan AMCJA | Ditambah PMFTU, MDU, MIC |
 | 5.1 | Cadangan PUTERA-AMCJA / Perlembagaan Rakyat (10 perkara) | 2 daripada 10 | 10 daripada 10 |
-| 5.1 | Hartal: maksud, sokongan Dewan Perniagaan Cina | Tarikh sahaja | Lengkap |
+| 5.1 | Hartal: maksud, seruan 20 September 1947, sokongan Dewan Perniagaan Cina | Tarikh 20 Oktober sahaja | Lengkap |
 | 5.2 | Penentangan orang Melayu | Ada, tanpa Rees Williams dan laporan ke Parlimen | Lengkap |
 | 5.2 | Cadangan Raja-raja Melayu dan UMNO (5 perkara) | 3 daripada 5 | 5 daripada 5 |
 | 5.2 | Sokongan pentadbir British | Ada, tanpa rundingan Mei dan 18 Julai 1946 | Lengkap |
 | 5.3 | Pentadbiran | Ada, tanpa kuasa eksekutif, keahlian majlis, kewangan | Lengkap |
 | 5.3 | Kuasa Raja-raja Melayu | Ada | Kekal |
-| 5.3 | Perundangan | Ada, tanpa bidang kuasa | Lengkap |
+| 5.3 | Perundangan | Ada, tanpa ketua majlis dan bidang kuasa | Lengkap |
 | 5.3 | Kewarganegaraan | Ada, tanpa maksud rakyat Raja / rakyat British | Ditambah |
 | 5.4 | Empat kesan | Ada | Kekal, dengan butiran Majlis Raja-Raja dan CLC |
 
 Sengaja tidak dibaca dalam narasi: senarai penuh nama dan jawatan ahli Jawatankuasa Kerja, penasihat dan pemerhati, senarai asal cadangan
-PUTERA dan AMCJA sebelum digabungkan (isinya bertindih dengan 10 perkara Perlembagaan Rakyat), lokasi cawangan PKMM, dan syarat kewarganegaraan
-"naturalised". Perkara ini akan dipaparkan sebagai teks pada skrin.
+PUTERA dan AMCJA sebelum digabungkan (isinya bertindih dengan 10 perkara Perlembagaan Rakyat), lokasi cawangan PKMM, ahli tidak rasmi
+yang dilantik oleh Pesuruhjaya Tinggi, serta syarat kewarganegaraan bagi penduduk asal dan "naturalised". Perkara ini akan dipaparkan sebagai teks pada skrin.
 
 ## 2. Apa yang berubah
 
@@ -40,13 +40,15 @@ PUTERA dan AMCJA sebelum digabungkan (isinya bertindih dengan 10 perkara Perlemb
 
 ## 3. Skrip penuh
 
-Kiraan: new lines 31, characters 4274, credits ~1710, length ~15:00
+Kiraan (disahkan oleh semakan enjin): 32 baris baharu, 4,351 aksara, kira-kira 1,741 kredit ElevenLabs. 63 baris lama diguna semula (0 kredit). Anggaran panjang video: 15 minit.
+
+Teks pada skrin di permulaan setiap subtopik: nombor dan tajuk penuh. Kuiz memaparkan "PUSINGAN n · SOALAN 1/2" bersama markah terkumpul /10.
 
 "sedia ada" = suara yang sudah dibayar dan disimpan. "BAHARU" = perlu dijana.
 
 ### BUKA
 
-**Visual:** Sultan dan dokumen; cop DIPAKSA; dua dokumen 1946 / 1948
+**Visual:** Sultan dan dokumen; cop DIPAKSA; dua dokumen 1945 / 1948
 
 - **BAHARU** · Sultan Perak pernah menulis: "Saya telah menurunkan tandatangan oleh sebab saya dipaksa."
 - **BAHARU** · Itu perjanjian Malayan Union. Tetapi pada 21 Januari 1948, Raja-raja Melayu menandatangani satu perjanjian baharu.
@@ -97,7 +99,7 @@ Kiraan: new lines 31, characters 4274, credits ~1710, length ~15:00
 
 - sedia ada · Golongan bukan Melayu pula menubuhkan AMCJA, dipengerusikan oleh Tan Cheng Lock, kerana Jawatankuasa Kerja tiada wakil bukan Melayu.
 - sedia ada · AMCJA kemudian bergabung dengan PUTERA.
-- **BAHARU** · Anggotanya termasuk PMFTU, MDU yang dipengerusikan John Eber, dan MIC yang diketuai John Thivy. Bagi mereka, British tunduk kepada tuntutan UMNO.
+- **BAHARU** · Anggota AMCJA termasuk PMFTU, MDU yang dipengerusikan John Eber, dan MIC yang diketuai John Thivy. Bagi mereka, British tunduk kepada tuntutan UMNO.
 
 **Visual:** Dua kertas cadangan bercantum menjadi buku Perlembagaan Rakyat
 
@@ -114,7 +116,7 @@ Kiraan: new lines 31, characters 4274, credits ~1710, length ~15:00
 **Visual:** Cop DITOLAK; deretan kedai menutup pintu satu demi satu
 
 - sedia ada · Namun, British menolaknya. PUTERA-AMCJA pun mengadakan hartal, dan 20 Oktober 1947 menjadi Hari Hartal Se-Malaya.
-- **BAHARU** · Hartal ialah tindakan menutup kedai dan memberhentikan semua kegiatan ekonomi: protes tanpa keganasan. Hartal dilaksanakan di bandar utama dengan sokongan Dewan Perniagaan Cina.
+- **BAHARU** · Hartal ialah tindakan menutup kedai dan memberhentikan semua kegiatan ekonomi: protes tanpa keganasan. Seruan dibuat pada 20 September 1947, dan hartal dilaksanakan di bandar utama dengan sokongan Dewan Perniagaan Cina.
 
 **Visual:** Kuiz 1 dan 2; papan markah /10
 
@@ -126,7 +128,7 @@ Kiraan: new lines 31, characters 4274, credits ~1710, length ~15:00
 
 ### 5.2
 
-**Visual:** Kembali ke dokumen 1946 yang dipangkah
+**Visual:** Kembali ke dokumen Malayan Union yang dipangkah
 
 - sedia ada · Mengapa British akhirnya bersetuju menubuhkan Persekutuan Tanah Melayu?
 
@@ -178,14 +180,15 @@ Kiraan: new lines 31, characters 4274, credits ~1710, length ~15:00
 
 - sedia ada · Kedua, kuasa Raja-raja Melayu. Majlis Raja-Raja dibentuk, dan di peringkat negeri, sultan mengesahkan rang undang-undang.
 - sedia ada · Ketiga, perundangan. Rang undang-undang Persekutuan perlu mendapat perkenan Raja-raja Melayu melalui Majlis Raja-Raja.
-- **BAHARU** · Bidang kuasa Majlis Perundangan Persekutuan: hal ehwal luar, ketenteraman awam, kehakiman, perdagangan, komunikasi dan percukaian.
+- **BAHARU** · Majlis Perundangan Persekutuan diketuai oleh Pesuruhjaya Tinggi. Bidang kuasanya: hal ehwal luar, ketenteraman awam, kehakiman, perdagangan, komunikasi dan percukaian.
 
 **Visual:** Ciri 4: pintu kewarganegaraan dengan dua laluan
 
 - sedia ada · Keempat, kewarganegaraan diperketat. Prinsip jus soli hanya terbuka kepada rakyat Raja dan rakyat British.
-- sedia ada · Melalui pendaftaran pula, pemohon mesti bermastautin 15 tahun daripada 20 tahun, berkelakuan baik, menguasai bahasa Melayu dan bahasa Inggeris, serta taat setia.
 - **BAHARU** · Rakyat Raja ialah orang Melayu dan Orang Asli yang lahir dan tinggal di negeri Melayu yang mempunyai sultan. Rakyat British pula lahir di Melaka, Pulau Pinang atau tanah jajahan British yang lain.
-- **BAHARU** · Bagi yang lahir di luar negeri, status ayahnya menjadi syarat. Pemohon pendaftaran pula mesti tiada rekod jenayah.
+- **BAHARU** · Bagi yang lahir di luar negeri, status ayahnya menjadi syarat.
+- sedia ada · Melalui pendaftaran pula, pemohon mesti bermastautin 15 tahun daripada 20 tahun, berkelakuan baik, menguasai bahasa Melayu dan bahasa Inggeris, serta taat setia.
+- **BAHARU** · Pemohon juga mesti tiada rekod jenayah.
 
 **Visual:** Perbandingan penuh skrin Malayan Union / PTM 1948
 
@@ -208,15 +211,15 @@ Kiraan: new lines 31, characters 4274, credits ~1710, length ~15:00
 **Visual:** Sembilan takhta dalam Majlis Raja-Raja
 
 - sedia ada · Kesan pertama: kedudukan Raja-raja Melayu dikembalikan. Majlis Raja-Raja dipengerusikan oleh seorang daripada Raja-raja Melayu.
-- sedia ada · Kesan kedua: kedudukan istimewa orang Melayu diiktiraf, bersama kepentingan sah kaum lain.
 - **BAHARU** · Majlis ini dianggotai sembilan orang Raja Melayu, dan raja perlu dirujuk dalam perkara di bawah kuasa kerajaan Persekutuan.
+- sedia ada · Kesan kedua: kedudukan istimewa orang Melayu diiktiraf, bersama kepentingan sah kaum lain.
 
 **Visual:** Pintu kewarganegaraan dibuka; meja CLC pelbagai kaum
 
 - sedia ada · Kesan ketiga: membuka ruang kewarganegaraan kepada orang bukan Melayu.
 - sedia ada · Kesan keempat: kerjasama kaum, melalui Jawatankuasa Hubungan Antara Kaum, atau CLC, yang memupuk persefahaman pemimpin pelbagai kaum.
-- sedia ada · Akhirnya, Persekutuan 1948 merintis Perlembagaan 1957, yang membawa kemerdekaan!
 - **BAHARU** · Kebanyakan cadangan CLC dimasukkan ke dalam usul perundangan yang diluluskan oleh Majlis Perundangan Persekutuan.
+- sedia ada · Akhirnya, Persekutuan 1948 merintis Perlembagaan 1957, yang membawa kemerdekaan!
 
 **Visual:** Kuiz 7 dan 8; papan markah
 
