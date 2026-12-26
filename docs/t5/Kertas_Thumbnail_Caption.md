@@ -181,3 +181,33 @@ Kertas 2 Siri 6: cara jawab esei 20 markah tentang kerjasama Persekutuan dan neg
 Simpan untuk ulang kaji. Bahagian mana paling susah? Komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 7: Susun langkah pembentukan Malaysia
+
+- Tarikh: 2027-02-27, 21:30
+- Video: `output/T5_K1_07_Pembentukan_Malaysia.mp4`
+- Thumbnail: `output/covers/T5_K1_07_Pembentukan_Malaysia_cover.jpg`
+- Zernio: `6b300f48ad1ad1fff4f2aa70`
+
+Tebedu, Labis, Kalabakan: mana dulu? 🧩
+
+Kertas 1 Siri 7: 8 soalan objektif Bab 5 dengan sebab setiap jawapan. Set Latihan Titik Sejarah.
+
+Berapa markah anda daripada 8? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 7: cara jawab langkah pembentukan Malaysia
+
+- Tarikh: 2027-02-28, 21:30
+- Video: `output/T5_K2_07_Struktur_Langkah_Pembentukan_Malaysia.mp4`
+- Thumbnail: `output/covers/T5_K2_07_Struktur_Langkah_Pembentukan_Malaysia_cover.jpg`
+- Zernio: `6b300f4b21e377120d44f106`
+
+Soalan minta kerja DAN laporan. Anda tulis satu sahaja? ✍️
+
+Kertas 2 Siri 7: cara jawab struktur 10 markah tentang Suruhanjaya Cobbold. Set Latihan Titik Sejarah.
+
+Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5

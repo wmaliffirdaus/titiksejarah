@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**64 of 251 posts scheduled.** script 64/251 · voice 64/251 · video 64/251 · thumbnail 64/251 · caption 64/251 · product cta 64/251 · follow cta 64/251 · checked 64/251 · scheduled 64/251
+**72 of 251 posts scheduled.** script 72/251 · voice 72/251 · video 72/251 · thumbnail 72/251 · caption 72/251 · product cta 72/251 · follow cta 72/251 · checked 72/251 · scheduled 72/251
 
 ## Extras – 1/6 finished
 
@@ -31,7 +31,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_01_uk | 2027-01-21 | Ulang Kaji Bab 1 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B1 | 2027-02-20 | Sejarah Tingkatan 5 Bab 1: Kedaulatan Negara – Video Penuh + 12 Kuiz (KSSM/SPM) | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
-## Weekend practice – 12/32 finished
+## Weekend practice – 14/32 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -47,8 +47,8 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | k5_2_05 | 2027-02-14 | Kertas 2 #5: cara jawab pembahagian kuasa Persekutuan dan negeri | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_06 | 2027-02-20 | Kertas 1 #6: FELDA atau FELCRA? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_2_06 | 2027-02-21 | Kertas 2 #6: cara jawab kerjasama Persekutuan dan negeri | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| k5_1_07 | 2027-02-27 | Kertas 1 #7: Susun langkah pembentukan Malaysia |  |  |  |  |  |  |  |  |  |
-| k5_2_07 | 2027-02-28 | Kertas 2 #7: cara jawab langkah pembentukan Malaysia |  |  |  |  |  |  |  |  |  |
+| k5_1_07 | 2027-02-27 | Kertas 1 #7: Susun langkah pembentukan Malaysia | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_2_07 | 2027-02-28 | Kertas 2 #7: cara jawab langkah pembentukan Malaysia | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_08 | 2027-03-06 | Kertas 1 #8: RASCOM diwujudkan kerana apa? |  |  |  |  |  |  |  |  |  |
 | k5_2_08 | 2027-03-07 | Kertas 2 #8: cara jawab menangani ancaman komunis |  |  |  |  |  |  |  |  |  |
 | k5_1_09 | 2027-03-13 | Kertas 1 #9: Boleh dapat 8/8 selepas cuti? |  |  |  |  |  |  |  |  |  |
@@ -201,7 +201,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | S125 | 2027-05-01 | Satu kes pulau menang, satu lagi kalah. Yang mana? |  |  |  |  |  |  |  |  |  |
 | S126 | 2027-05-02 | Ringkasan kilat Bab 10 Tingkatan 5: Persada Dunia |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 5 – 8/15 finished
+## T5 Bab 5 – 14/15 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -213,12 +213,12 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_05_03 | 2027-02-23 | Ada yang menyokong, ada yang membantah: sebabnya apa? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_05_03 | 2027-02-24 | Sokong atau bantah? Kuiz reaksi Gagasan Malaysia | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | t5_05_04 | 2027-02-24 | Suruhanjaya Cobbold: 35 pusat, satu persoalan besar | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| q5_05_04 | 2027-02-25 | JSKM, Cobbold, JAK: siapa buat apa? |  |  |  |  |  |  |  |  |  |
-| t5_05_05 | 2027-02-25 | Dari London 9 Julai ke 16 September 1963 |  |  |  |  |  |  |  |  |  |
-| q5_05_05 | 2027-02-26 | Perjanjian Malaysia ditandatangani di London atau Kuala Lumpur? |  |  |  |  |  |  |  |  |  |
-| t5_05_06 | 2027-02-26 | Konfrontasi: Tebedu, Kalabakan, Labis |  |  |  |  |  |  |  |  |  |
-| q5_05_06 | 2027-03-01 | Bila konfrontasi tamat secara rasmi? |  |  |  |  |  |  |  |  |  |
-| t5_05_uk | 2027-03-01 | Ulang Kaji Bab 5 dalam 3 minit + kuiz |  |  |  |  |  |  |  |  |  |
+| q5_05_04 | 2027-02-25 | JSKM, Cobbold, JAK: siapa buat apa? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_05_05 | 2027-02-25 | Dari London 9 Julai ke 16 September 1963 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_05_05 | 2027-02-26 | Perjanjian Malaysia ditandatangani di London atau Kuala Lumpur? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_05_06 | 2027-02-26 | Konfrontasi: Tebedu, Kalabakan, Labis | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_05_06 | 2027-03-01 | Bila konfrontasi tamat secara rasmi? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_05_uk | 2027-03-01 | Ulang Kaji Bab 5 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B5 | 2027-03-27 | Sejarah Tingkatan 5 Bab 5: Pembentukan Malaysia – Video Penuh + 12 Kuiz (KSSM/SPM) |  |  |  |  |  |  |  |  |  |
 
 ## T5 Bab 6 – 0/13 finished

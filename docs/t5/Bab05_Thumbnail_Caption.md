@@ -121,3 +121,93 @@ Subtopik 5.4: JSKM, Suruhanjaya Cobbold, JAK dan referendum Singapura. Siapa bua
 Kenapa rakyat perlu ditanya dahulu? Komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## JSKM, Cobbold, JAK: siapa buat apa?
+
+- Tarikh: 2027-02-25, 17:30
+- Video: `output/T5_Bab5_Kuiz_5.4.mp4`
+- Thumbnail: `output/covers/T5_Bab5_Kuiz_5.4_cover.jpg`
+- Zernio: `6b300f3f77f3edff26e6ae4d`
+
+JSKM, Cobbold, JAK: siapa buat apa? 🤯
+
+Kuiz 5.4: 3 soalan langkah pembentukan Malaysia.
+
+Berapa betul? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Dari London 9 Julai ke 16 September 1963
+
+- Tarikh: 2027-02-25, 21:30
+- Video: `output/T5_Bab5_05_Subtopik_5.5.mp4`
+- Thumbnail: `output/covers/T5_Bab5_05_Subtopik_5.5_cover.jpg`
+- Zernio: `6b300f4128786151539ba224`
+
+Hari Malaysia lewat 16 hari. Kenapa? 📅
+
+Subtopik 5.5: Perjanjian Malaysia 9 Julai 1963 di London, misi PBB, dan pengisytiharan 16 September 1963.
+
+Kerusi Parlimen Sarawak, Sabah, Singapura: berapa? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Perjanjian Malaysia ditandatangani di London atau Kuala Lumpur?
+
+- Tarikh: 2027-02-26, 17:30
+- Video: `output/T5_Bab5_Kuiz_5.5.mp4`
+- Thumbnail: `output/covers/T5_Bab5_Kuiz_5.5_cover.jpg`
+- Zernio: `6b300f4432fa8651af0297d7`
+
+Perjanjian Malaysia: ditandatangani di London atau Kuala Lumpur? ✍️
+
+Kuiz 5.5: 3 soalan, jawab sebelum masa tamat.
+
+Berapa betul? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Konfrontasi: Tebedu, Kalabakan, Labis
+
+- Tarikh: 2027-02-26, 21:30
+- Video: `output/T5_Bab5_06_Subtopik_5.6.mp4`
+- Thumbnail: `output/covers/T5_Bab5_06_Subtopik_5.6_cover.jpg`
+- Zernio: `6b300f4621e377120d44f0e9`
+
+Tebedu, Kalabakan, Labis: apa yang berlaku? 🛡️
+
+Subtopik 5.6: konfrontasi 1963 hingga 1966 dan cara diplomatik yang menamatkannya.
+
+Kenapa rundingan, bukan perang? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Bila konfrontasi tamat secara rasmi?
+
+- Tarikh: 2027-03-01, 17:30
+- Video: `output/T5_Bab5_Kuiz_5.6.mp4`
+- Thumbnail: `output/covers/T5_Bab5_Kuiz_5.6_cover.jpg`
+- Zernio: `6b300f4d28786151539ba257`
+
+Bila konfrontasi tamat secara rasmi? 🤝
+
+Kuiz 5.6: 3 soalan konfrontasi.
+
+4 Ogos atau 11 Ogos 1966? Jawab di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Ulang Kaji Bab 5 dalam 3 minit + kuiz
+
+- Tarikh: 2027-03-01, 21:30
+- Video: `output/T5_Bab5_07_Ulang_Kaji.mp4`
+- Thumbnail: `output/covers/T5_Bab5_07_Ulang_Kaji_cover.jpg`
+- Zernio: `6b300f4f32fa8651af02980b`
+
+Bab 5 dalam 2 minit + 3 soalan uji diri ✅
+
+Pembentukan Malaysia: semua subtopik 5.1 hingga 5.6 dalam satu video.
+
+Berapa betul daripada 3? Tulis markah di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
