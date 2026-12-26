@@ -61,3 +61,33 @@ Latihan Kertas 2 Siri 2: formula fakta, huraian, contoh dan rumusan untuk soalan
 Simpan dulu, cuba tulis malam ini. Komen ESEI kalau nak lagi 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 3: Yang mana ciri moden Perlembagaan?
+
+- Tarikh: 2027-01-30, 20:00
+- Video: `output/T5_K1_03_Perlembagaan_Persekutuan.mp4`
+- Thumbnail: `output/covers/T5_K1_03_Perlembagaan_Persekutuan_cover.jpg`
+- Zernio: `6b2fcbae6b784861fb6b2ea1`
+
+Yang mana ciri moden Perlembagaan? Ramai tertukar! 👀
+
+Latihan Kertas 1 Siri 3: 8 soalan Bab 2 Perlembagaan Persekutuan, dengan sebab setiap jawapan.
+
+Berapa daripada 8? Komen markah anda 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 3: cara jawab ciri utama Perlembagaan
+
+- Tarikh: 2027-01-31, 20:00
+- Video: `output/T5_K2_03_Struktur_Ciri_Perlembagaan.mp4`
+- Thumbnail: `output/covers/T5_K2_03_Struktur_Ciri_Perlembagaan_cover.jpg`
+- Zernio: `6b2fcbb2ffedbf230d1f6654`
+
+Kuasa Agong dan kuasa raja: boleh bandingkan untuk 4 markah? ✍️
+
+Latihan Kertas 2 Siri 3: cara jawab soalan struktur 10 markah, ciri utama Perlembagaan.
+
+Anda mula dengan persamaan atau perbezaan? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5

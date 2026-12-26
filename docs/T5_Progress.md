@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**17 of 251 posts scheduled.** script 17/251 · voice 17/251 · video 17/251 · thumbnail 17/251 · caption 17/251 · product cta 17/251 · follow cta 17/251 · checked 17/251 · scheduled 17/251
+**27 of 251 posts scheduled.** script 27/251 · voice 27/251 · video 27/251 · thumbnail 27/251 · caption 27/251 · product cta 27/251 · follow cta 27/251 · checked 27/251 · scheduled 27/251
 
 ## Extras – 1/6 finished
 
@@ -31,7 +31,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_01_uk | 2027-01-21 | Ulang Kaji Bab 1 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B1 | 2027-02-20 | Bab 1 Tingkatan 5 penuh: Kedaulatan Negara |  |  |  |  |  |  |  |  |  |
 
-## Weekend practice – 4/32 finished
+## Weekend practice – 6/32 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -39,8 +39,8 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | k5_2_01 | 2027-01-17 | Kertas 2 #1: cara jawab konsep kedaulatan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_02 | 2027-01-23 | Kertas 1 #2: Olimpik 1972 membuktikan apa? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_2_02 | 2027-01-24 | Kertas 2 #2: cara jawab kepentingan dan langkah mempertahankan kedaulatan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| k5_1_03 | 2027-01-30 | Kertas 1 #3: Yang mana ciri moden Perlembagaan? |  |  |  |  |  |  |  |  |  |
-| k5_2_03 | 2027-01-31 | Kertas 2 #3: cara jawab ciri utama Perlembagaan |  |  |  |  |  |  |  |  |  |
+| k5_1_03 | 2027-01-30 | Kertas 1 #3: Yang mana ciri moden Perlembagaan? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_2_03 | 2027-01-31 | Kertas 2 #3: cara jawab ciri utama Perlembagaan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_04 | 2027-02-06 | Kertas 1 #4: Durbar atau Majlis Raja-Raja? |  |  |  |  |  |  |  |  |  |
 | k5_2_04 | 2027-02-07 | Kertas 2 #4: cara jawab Yang di-Pertuan Agong dan pengasingan kuasa |  |  |  |  |  |  |  |  |  |
 | k5_1_05 | 2027-02-13 | Kertas 1 #5: Tanah: Senarai Negeri atau Persekutuan? |  |  |  |  |  |  |  |  |  |
@@ -68,20 +68,20 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | k5_1_16 | 2027-05-01 | Kertas 1 #16: AFTA atau IMT-GT? |  |  |  |  |  |  |  |  |  |
 | k5_2_16 | 2027-05-02 | Kertas 2 #16: cara jawab kelestarian global dan wawasan negara |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 2 – 2/11 finished
+## T5 Bab 2 – 10/11 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | t5_02_00 | 2027-01-22 | Undang-undang mana paling tinggi di Malaysia? Ceritanya bermula di sini | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | t5_02_01 | 2027-01-25 | Hukum Kanun Melaka bertemu undang-undang Inggeris | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| q5_02_01 | 2027-01-26 | Charter of Justice 1807, 1826, 1855: yang mana satu? |  |  |  |  |  |  |  |  |  |
-| t5_02_02 | 2027-01-26 | Perak 1877: mesyuarat yang menjadi titik tolak undang-undang negara |  |  |  |  |  |  |  |  |  |
-| q5_02_02 | 2027-01-27 | Suruhanjaya Reid ikut model pemerintahan mana? |  |  |  |  |  |  |  |  |  |
-| t5_02_03 | 2027-01-27 | 4 ciri tradisional + 3 ciri moden: cara ingat tanpa tertukar |  |  |  |  |  |  |  |  |  |
-| q5_02_03 | 2027-01-28 | Bahasa Melayu: ciri tradisional atau moden? |  |  |  |  |  |  |  |  |  |
-| t5_02_04 | 2027-01-28 | 1963 lawan 1965: dua pindaan, dua sebab berbeza |  |  |  |  |  |  |  |  |  |
-| q5_02_04 | 2027-01-29 | Mahkamah Tinggi Borneo: pindaan 1963 atau 1965? |  |  |  |  |  |  |  |  |  |
-| t5_02_uk | 2027-01-29 | Ulang Kaji Bab 2 dalam 3 minit + kuiz |  |  |  |  |  |  |  |  |  |
+| q5_02_01 | 2027-01-26 | Charter of Justice 1807, 1826, 1855: yang mana satu? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_02_02 | 2027-01-26 | Perak 1877: mesyuarat yang menjadi titik tolak undang-undang negara | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_02_02 | 2027-01-27 | Suruhanjaya Reid ikut model pemerintahan mana? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_02_03 | 2027-01-27 | 4 ciri tradisional + 3 ciri moden: cara ingat tanpa tertukar | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_02_03 | 2027-01-28 | Bahasa Melayu: ciri tradisional atau moden? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_02_04 | 2027-01-28 | 1963 lawan 1965: dua pindaan, dua sebab berbeza | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_02_04 | 2027-01-29 | Mahkamah Tinggi Borneo: pindaan 1963 atau 1965? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_02_uk | 2027-01-29 | Ulang Kaji Bab 2 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B2 | 2027-02-27 | Bab 2 Tingkatan 5 penuh: Perlembagaan Persekutuan |  |  |  |  |  |  |  |  |  |
 
 ## T5 Bab 3 – 0/13 finished
