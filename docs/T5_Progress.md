@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**72 of 251 posts scheduled.** script 72/251 · voice 72/251 · video 72/251 · thumbnail 72/251 · caption 72/251 · product cta 72/251 · follow cta 72/251 · checked 72/251 · scheduled 72/251
+**84 of 251 posts scheduled.** script 84/251 · voice 84/251 · video 84/251 · thumbnail 84/251 · caption 84/251 · product cta 84/251 · follow cta 84/251 · checked 84/251 · scheduled 84/251
 
 ## Extras – 1/6 finished
 
@@ -221,22 +221,22 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_05_uk | 2027-03-01 | Ulang Kaji Bab 5 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B5 | 2027-03-27 | Sejarah Tingkatan 5 Bab 5: Pembentukan Malaysia – Video Penuh + 12 Kuiz (KSSM/SPM) |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 6 – 0/13 finished
+## T5 Bab 6 – 12/13 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| t5_06_00 | 2027-03-02 | Baru dua tahun, Malaysia sudah diuji |  |  |  |  |  |  |  |  |  |
-| t5_06_01 | 2027-03-03 | Sarawak 1966: Ketua Menteri dipecat, kemudian menang di mahkamah |  |  |  |  |  |  |  |  |  |
-| q5_06_01 | 2027-03-04 | Krisis Sarawak 1966: susun peristiwa |  |  |  |  |  |  |  |  |  |
-| t5_06_02 | 2027-03-04 | 9 Ogos 1965: Singapura bukan lagi sebahagian Malaysia |  |  |  |  |  |  |  |  |  |
-| q5_06_02 | 2027-03-05 | Malaysian Malaysia: apa maksudnya? |  |  |  |  |  |  |  |  |  |
-| t5_06_03 | 2027-03-05 | Darurat tamat 1960, tetapi ancaman komunis belum |  |  |  |  |  |  |  |  |  |
-| q5_06_03 | 2027-03-08 | Hat Yai 1989 atau Sarawak 1990: perjanjian yang mana? |  |  |  |  |  |  |  |  |  |
-| t5_06_04 | 2027-03-15 | Rancangan Malaysia Pertama: apa yang mahu dibaiki? |  |  |  |  |  |  |  |  |  |
-| q5_06_04 | 2027-03-16 | Kadar kelahiran dan ekonomi: apa kaitannya? |  |  |  |  |  |  |  |  |  |
-| t5_06_05 | 2027-03-16 | 13 Mei 1969: apa yang negara kita pelajari |  |  |  |  |  |  |  |  |  |
-| q5_06_05 | 2027-03-17 | MAGERAN: apa tugasnya? |  |  |  |  |  |  |  |  |  |
-| t5_06_uk | 2027-03-17 | Ulang Kaji Bab 6 dalam 3 minit + kuiz |  |  |  |  |  |  |  |  |  |
+| t5_06_00 | 2027-03-02 | Baru dua tahun, Malaysia sudah diuji | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_06_01 | 2027-03-03 | Sarawak 1966: Ketua Menteri dipecat, kemudian menang di mahkamah | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_06_01 | 2027-03-04 | Krisis Sarawak 1966: susun peristiwa | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_06_02 | 2027-03-04 | 9 Ogos 1965: Singapura bukan lagi sebahagian Malaysia | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_06_02 | 2027-03-05 | Malaysian Malaysia: apa maksudnya? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_06_03 | 2027-03-05 | Darurat tamat 1960, tetapi ancaman komunis belum | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_06_03 | 2027-03-08 | Hat Yai 1989 atau Sarawak 1990: perjanjian yang mana? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_06_04 | 2027-03-15 | Rancangan Malaysia Pertama: apa yang mahu dibaiki? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_06_04 | 2027-03-16 | Kadar kelahiran dan ekonomi: apa kaitannya? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_06_05 | 2027-03-16 | 13 Mei 1969: apa yang negara kita pelajari | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| q5_06_05 | 2027-03-17 | MAGERAN: apa tugasnya? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_06_uk | 2027-03-17 | Ulang Kaji Bab 6 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B6 | 2027-04-03 | Sejarah Tingkatan 5 Bab 6: Cabaran Selepas Pembentukan Malaysia – Video Penuh + 15 Kuiz |  |  |  |  |  |  |  |  |  |
 
 ## Kertas 2 – 0/1 finished
