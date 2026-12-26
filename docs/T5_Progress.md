@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**84 of 251 posts scheduled.** script 84/251 · voice 84/251 · video 84/251 · thumbnail 84/251 · caption 84/251 · product cta 84/251 · follow cta 84/251 · checked 84/251 · scheduled 84/251
+**94 of 251 posts scheduled.** script 94/251 · voice 94/251 · video 94/251 · thumbnail 94/251 · caption 94/251 · product cta 94/251 · follow cta 94/251 · checked 94/251 · scheduled 94/251
 
 ## Extras – 1/6 finished
 
@@ -31,7 +31,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_01_uk | 2027-01-21 | Ulang Kaji Bab 1 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B1 | 2027-02-20 | Sejarah Tingkatan 5 Bab 1: Kedaulatan Negara – Video Penuh + 12 Kuiz (KSSM/SPM) | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
-## Weekend practice – 14/32 finished
+## Weekend practice – 18/32 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -49,10 +49,10 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | k5_2_06 | 2027-02-21 | Kertas 2 #6: cara jawab kerjasama Persekutuan dan negeri | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_07 | 2027-02-27 | Kertas 1 #7: Susun langkah pembentukan Malaysia | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_2_07 | 2027-02-28 | Kertas 2 #7: cara jawab langkah pembentukan Malaysia | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| k5_1_08 | 2027-03-06 | Kertas 1 #8: RASCOM diwujudkan kerana apa? |  |  |  |  |  |  |  |  |  |
-| k5_2_08 | 2027-03-07 | Kertas 2 #8: cara jawab menangani ancaman komunis |  |  |  |  |  |  |  |  |  |
-| k5_1_09 | 2027-03-13 | Kertas 1 #9: Boleh dapat 8/8 selepas cuti? |  |  |  |  |  |  |  |  |  |
-| k5_2_09 | 2027-03-14 | Kertas 2 #9: cara jawab soalan KBAT campuran |  |  |  |  |  |  |  |  |  |
+| k5_1_08 | 2027-03-06 | Kertas 1 #8: RASCOM diwujudkan kerana apa? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_2_08 | 2027-03-07 | Kertas 2 #8: cara jawab menangani ancaman komunis | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_1_09 | 2027-03-13 | Kertas 1 #9: Boleh dapat 8/8 selepas cuti? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_2_09 | 2027-03-14 | Kertas 2 #9: cara jawab soalan KBAT campuran | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_10 | 2027-03-20 | Kertas 1 #10: Muhibah atau MAPEN? |  |  |  |  |  |  |  |  |  |
 | k5_2_10 | 2027-03-21 | Kertas 2 #10: cara jawab memulihkan perpaduan selepas 1969 |  |  |  |  |  |  |  |  |  |
 | k5_1_11 | 2027-03-27 | Kertas 1 #11: KBSR dahulu atau KBSM? |  |  |  |  |  |  |  |  |  |
@@ -245,20 +245,20 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | K2KBAT | 2027-03-13 | Kertas 2 Sejarah SPM: Cara Menjawab Soalan KBAT – PESAT + 2 Contoh Lengkap |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 7 – 0/15 finished
+## T5 Bab 7 – 6/15 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| t5_07_00 | 2027-03-18 | Selepas 1969: bagaimana negara membina semula perpaduan? |  |  |  |  |  |  |  |  |  |
-| t5_07_01 | 2027-03-19 | Majlis Muhibah dan MAPEN: dua badan, satu matlamat |  |  |  |  |  |  |  |  |  |
+| t5_07_00 | 2027-03-18 | Selepas 1969: bagaimana negara membina semula perpaduan? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_07_01 | 2027-03-19 | Majlis Muhibah dan MAPEN: dua badan, satu matlamat | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_07_01 | 2027-03-22 | Mana ditubuhkan dahulu: Majlis Muhibah atau MAPEN? |  |  |  |  |  |  |  |  |  |
-| t5_07_02 | 2027-03-22 | Razak, Rahman Talib, Jawatankuasa Kabinet: 3 laporan yang membentuk sekolah kita |  |  |  |  |  |  |  |  |  |
+| t5_07_02 | 2027-03-22 | Razak, Rahman Talib, Jawatankuasa Kabinet: 3 laporan yang membentuk sekolah kita | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_07_02 | 2027-03-23 | KBSR, KBSM, KSSR, KSSM: susun kronologi |  |  |  |  |  |  |  |  |  |
-| t5_07_03 | 2027-03-23 | UKM 1970 dan perjalanan bahasa Melayu sebagai bahasa ilmu |  |  |  |  |  |  |  |  |  |
+| t5_07_03 | 2027-03-23 | UKM 1970 dan perjalanan bahasa Melayu sebagai bahasa ilmu | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_07_03 | 2027-03-24 | Dewan Bahasa dan Pustaka: apa nama asalnya? |  |  |  |  |  |  |  |  |  |
-| t5_07_04 | 2027-03-24 | 3 prinsip Dasar Kebudayaan Kebangsaan yang mesti diingat |  |  |  |  |  |  |  |  |  |
+| t5_07_04 | 2027-03-24 | 3 prinsip Dasar Kebudayaan Kebangsaan yang mesti diingat | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_07_04 | 2027-03-25 | Yang mana BUKAN prinsip Dasar Kebudayaan Kebangsaan? |  |  |  |  |  |  |  |  |  |
-| t5_07_05 | 2027-03-25 | Piala Thomas 1992: bila satu negara bersorak bersama |  |  |  |  |  |  |  |  |  |
+| t5_07_05 | 2027-03-25 | Piala Thomas 1992: bila satu negara bersorak bersama | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_07_05 | 2027-03-26 | Sukan dan perpaduan: jawapan mana paling tepat? |  |  |  |  |  |  |  |  |  |
 | t5_07_06 | 2027-03-26 | 5 prinsip anda hafal. 5 matlamat Rukun Negara pula? |  |  |  |  |  |  |  |  |  |
 | q5_07_06 | 2027-03-29 | Matlamat atau prinsip? Kuiz Rukun Negara |  |  |  |  |  |  |  |  |  |

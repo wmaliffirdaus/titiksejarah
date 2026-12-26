@@ -211,3 +211,63 @@ Kertas 2 Siri 7: cara jawab struktur 10 markah tentang Suruhanjaya Cobbold. Set 
 Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 8: RASCOM diwujudkan kerana apa?
+
+- Tarikh: 2027-03-06, 21:30
+- Video: `output/T5_K1_08_Cabaran_Komunis.mp4`
+- Thumbnail: `output/covers/T5_K1_08_Cabaran_Komunis_cover.jpg`
+- Zernio: `6b3018d9c9bdb8dd7612509c`
+
+RASCOM diwujudkan kerana apa? 🤔
+
+Kertas 1 Siri 8: 8 soalan objektif Bab 6 dengan sebab setiap jawapan. Set Latihan Titik Sejarah.
+
+Berapa markah anda daripada 8? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 8: cara jawab menangani ancaman komunis
+
+- Tarikh: 2027-03-07, 21:30
+- Video: `output/T5_K2_08_Esei_Ancaman_Komunis.mp4`
+- Thumbnail: `output/covers/T5_K2_08_Esei_Ancaman_Komunis_cover.jpg`
+- Zernio: `6b3018dc2302dbccd043da46`
+
+Soalan ada perkataan "sehingga"? Susun jawapan ikut tahun ✍️
+
+Kertas 2 Siri 8: cara jawab esei 20 markah tentang usaha menangani ancaman komunis. Set Latihan Titik Sejarah.
+
+Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 9: Boleh dapat 8/8 selepas cuti?
+
+- Tarikh: 2027-03-13, 20:00
+- Video: `output/T5_K1_09_Campuran_Bab1-5.mp4`
+- Thumbnail: `output/covers/T5_K1_09_Campuran_Bab1-5_cover.jpg`
+- Zernio: `6b3018e0acf519f396c5ab04`
+
+Selepas cuti, boleh dapat 8/8? 💪
+
+Kertas 1 Siri 9: 8 soalan campuran Bab 1 hingga 5 dengan sebab setiap jawapan. Set Latihan Titik Sejarah.
+
+Berapa markah anda daripada 8? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 9: cara jawab soalan KBAT campuran
+
+- Tarikh: 2027-03-14, 20:00
+- Video: `output/T5_K2_09_KBAT_Campuran.mp4`
+- Thumbnail: `output/covers/T5_K2_09_KBAT_Campuran_cover.jpg`
+- Zernio: `6b3018e23a8abfca90fe7bd0`
+
+Jawapan KBAT tidak tertulis terus dalam buku teks. Macam mana mahu jawab? 💡
+
+Kertas 2 Siri 9: tiga jenis arahan KBAT dan cara memulakan jawapan. Set Latihan Titik Sejarah.
+
+Simpan untuk ulang kaji. Arahan mana paling susah? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
