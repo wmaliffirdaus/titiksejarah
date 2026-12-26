@@ -235,6 +235,23 @@ Jawapan anda? Tulis di komen, like dan subscribe 👇
 
 #TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
 
+## S061: Kenapa rakyat perlu pertahankan kedaulatan? Jawab gaya SPM
+
+- Tarikh: 2027-02-26, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S061.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S061_cover.jpg`
+- Zernio: `6b303fff2a48c47640359ab5`
+
+Soalan KBAT. Kenapa rakyat perlu mempertahankan kedaulatan negara? Ini contoh jawapan.
+
+Bab 1 Sejarah Tingkatan 5. Video penuh Bab 1 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
 ## T5B2: Sejarah Tingkatan 5 Bab 2: Perlembagaan Persekutuan | Video Penuh + 12 Kuiz (KSSM/SPM)
 
 - Tarikh: 2027-02-27, 10:00 (waktu Malaysia)
@@ -263,6 +280,244 @@ Titik Sejarah – "Kenali sejarah, fahami masa kini."
 Like dan subscribe untuk bab seterusnya.
 
 #SejarahTingkatan5 #SejarahSPM #SPM2027 #Perlembagaan #TitikSejarah
+
+## S062: Undang-undang Melaka yang sampai ke Pahang, Kedah dan Johor
+
+- Tarikh: 2027-02-27, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S062.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S062_cover.jpg`
+- Zernio: `6b3040022a48c47640359ac1`
+
+Satu undang-undang dari Melaka mempengaruhi empat negeri lain. Undang-undang apa?
+
+Latar belakang, Bab 2 Sejarah Tingkatan 5. Video penuh Bab 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S063: Ringkasan kilat Bab 2 Tingkatan 5: Perlembagaan Persekutuan
+
+- Tarikh: 2027-02-28, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S063.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S063_cover.jpg`
+- Zernio: `6b30400b344b0d94e0838dbe`
+
+Satu bab, ringkasan kilat. Bab 2 Tingkatan 5, Perlembagaan Persekutuan. Mula!
+
+Bab 2 Sejarah Tingkatan 5. Video penuh Bab 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S064: Charter of Justice pertama: Pulau Pinang, Melaka atau Singapura?
+
+- Tarikh: 2027-03-01, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S064.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S064_cover.jpg`
+- Zernio: `6b30400d7bc106d5563b9c57`
+
+Charter of Justice pertama. Pulau Pinang, Melaka, atau Singapura?
+
+Charter of Justice, Bab 2 Sejarah Tingkatan 5. Video penuh Bab 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S065: Kewarganegaraan bukan ciri tradisional. Ini sebabnya
+
+- Tarikh: 2027-03-02, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S065.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S065_cover.jpg`
+- Zernio: `6b30400f7bc106d5563b9c5e`
+
+Bahasa Melayu ialah ciri tradisional. Kewarganegaraan pula, bukan. Kenapa?
+
+Ciri Perlembagaan, Bab 2 Sejarah Tingkatan 5. Video penuh Bab 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S066: Kenapa ada dua Mahkamah Tinggi dalam satu negara?
+
+- Tarikh: 2027-03-03, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S066.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S066_cover.jpg`
+- Zernio: `6b3040114e045bd64ea275a2`
+
+Malaysia satu negara. Kenapa ada dua Mahkamah Tinggi? Jawapannya bermula pada 1963.
+
+Pindaan 1963, Bab 2 Sejarah Tingkatan 5. Video penuh Bab 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S067: Susun kronologi: 1877, 1948, 1957
+
+- Tarikh: 2027-03-04, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S067.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S067_cover.jpg`
+- Zernio: `6b304013ee061a34c19c4845`
+
+Tahun 1877, 1948, 1957. Apa yang berlaku pada setiap tahun ini?
+
+Kronologi, Bab 2 Sejarah Tingkatan 5. Video penuh Bab 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S068: Apa jadi jika negara tiada perlembagaan?
+
+- Tarikh: 2027-03-05, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S068.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S068_cover.jpg`
+- Zernio: `6b3040154f4f0e6fe11298d1`
+
+Apa akan jadi jika sebuah negara tiada perlembagaan? Ini contoh jawapan KBAT.
+
+Bab 2 Sejarah Tingkatan 5. Video penuh Bab 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S069: Mohor Besar Raja-Raja: apa yang ada pada lambang ini?
+
+- Tarikh: 2027-03-06, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S069.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S069_cover.jpg`
+- Zernio: `6b30401704689024bae62251`
+
+Mohor Besar Raja-Raja. Apa yang ada pada mohor ini, dan apa gunanya?
+
+Majlis Raja-Raja, Bab 3 Sejarah Tingkatan 5. Video penuh Bab 3 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Nota Titik Sejarah RM17.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S070: Ringkasan kilat Bab 3 Tingkatan 5: Raja dan Parlimen
+
+- Tarikh: 2027-03-07, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S070.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S070_cover.jpg`
+- Zernio: `6b3040191846653a97969f53`
+
+Satu bab, ringkasan kilat. Bab 3 Tingkatan 5, raja dan Parlimen. Mula!
+
+Bab 3 Sejarah Tingkatan 5. Video penuh Bab 3 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S071: Durbar pertama 1897: di bandar mana?
+
+- Tarikh: 2027-03-08, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S071.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S071_cover.jpg`
+- Zernio: `6b30401b6b9149d85e5debf5`
+
+Tahun 1897, Durbar pertama diadakan. Di bandar mana?
+
+Majlis Raja-Raja, Bab 3 Sejarah Tingkatan 5. Video penuh Bab 3 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S072: Lantik Perdana Menteri atau lantik menteri: mana budi bicara?
+
+- Tarikh: 2027-03-09, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S072.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S072_cover.jpg`
+- Zernio: `6b30401d41fa297afdc217d9`
+
+Melantik Perdana Menteri. Melantik menteri. Yang mana kuasa budi bicara?
+
+Kuasa budi bicara, Bab 3 Sejarah Tingkatan 5. Video penuh Bab 3 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 1 Titik Sejarah RM15.90, mesej kami di TikTok @titiksejarah.my.
+
+Jawapan anda? Tulis di komen, like dan subscribe 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S073: Majlis Raja-Raja: 7 fungsi, boleh sebut semua?
+
+- Tarikh: 2027-03-10, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S073.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S073_cover.jpg`
+- Zernio: `6b30401fe7514ea78d73aa1c`
+
+Majlis Raja-Raja ada tujuh fungsi. Berapa yang anda ingat?
+
+Majlis Raja-Raja, Bab 3 Sejarah Tingkatan 5. Video penuh Bab 3 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S074: Mahkamah mana paling tinggi? Susun hierarki
+
+- Tarikh: 2027-03-11, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S074.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S074_cover.jpg`
+- Zernio: `6b3040216b9149d85e5dec0c`
+
+Lima mahkamah. Yang mana paling tinggi? Jom susun dari atas.
+
+Badan kehakiman, Bab 3 Sejarah Tingkatan 5. Video penuh Bab 3 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Peta Minda Titik Sejarah RM12.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
+
+## S075: Kenapa kuasa tidak boleh dipegang oleh satu pihak?
+
+- Tarikh: 2027-03-12, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S075.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S075_cover.jpg`
+- Zernio: `6b304023e7514ea78d73aa29`
+
+Kenapa kuasa tidak boleh dipegang oleh satu pihak sahaja? Ini contoh jawapan KBAT.
+
+Bab 3 Sejarah Tingkatan 5. Video penuh Bab 3 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #SejarahTingkatan5 #SPM2027 #Shorts
 
 ## K2KBAT: Kertas 2 Sejarah SPM: Cara Menjawab Soalan KBAT | PESAT + 2 Contoh Lengkap
 
@@ -294,3 +549,88 @@ Titik Sejarah – "Kenali sejarah, fahami masa kini."
 Like dan subscribe untuk bab seterusnya.
 
 #SejarahSPM #Kertas2 #KBAT #SPM2027 #TitikSejarah
+
+## S076: Soalan KBAT 8 markah: mula dari mana?
+
+- Tarikh: 2027-03-13, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S076.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S076_cover.jpg`
+- Zernio: `6b30402512ede0d00bc1fb25`
+
+Soalan KBAT, lapan markah. Kertas masih kosong. Mula dari mana?
+
+Teknik menjawab. Video penuh cara menjawab Kertas 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #Kertas2 #KBAT #SPM2027
+
+## S077: NYATAKAN, JELASKAN, HURAIKAN: jangan jawab sama
+
+- Tarikh: 2027-03-14, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S077.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S077_cover.jpg`
+- Zernio: `6b30402704689024bae62271`
+
+Nyatakan. Jelaskan. Huraikan. Jangan jawab dengan cara yang sama!
+
+Kata tugas. Video penuh cara menjawab Kertas 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #Kertas2 #KBAT #SPM2027
+
+## S078: PESAT: 5 huruf untuk cari idea KBAT
+
+- Tarikh: 2027-03-15, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S078.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S078_cover.jpg`
+- Zernio: `6b3040296b9149d85e5dec2e`
+
+Tiada idea untuk soalan KBAT? Ingat lima huruf. P, E, S, A, T.
+
+Cari idea KBAT. Video penuh cara menjawab Kertas 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #Kertas2 #KBAT #SPM2027
+
+## S079: Jawapan panjang tetapi markah sikit? Semak ini
+
+- Tarikh: 2027-03-16, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S079.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S079_cover.jpg`
+- Zernio: `6b30402b6b9149d85e5dec33`
+
+Jawapan dua muka surat, tetapi markah sikit. Semak tiga kesalahan ini.
+
+Kesalahan biasa. Video penuh cara menjawab Kertas 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #Kertas2 #KBAT #SPM2027
+
+## S080: Terlupa fakta dalam Kertas 2? Jangan tinggalkan kosong
+
+- Tarikh: 2027-03-17, 19:00 (waktu Malaysia)
+- Video: `output/youtube/shorts/S080.mp4`
+- Thumbnail: `output/covers/youtube/shorts/S080_cover.jpg`
+- Zernio: `6b30402d50d6d30d90550094`
+
+Terlupa fakta dalam dewan peperiksaan? Jangan tinggalkan kosong.
+
+Terlupa fakta. Video penuh cara menjawab Kertas 2 ada di saluran Titik Sejarah.
+
+Bantuan ulang kaji: Pakej Kertas 2 Titik Sejarah RM24.90, mesej kami di TikTok @titiksejarah.my.
+
+Like dan subscribe untuk video seterusnya 👇
+
+#TitikSejarah #SejarahSPM #Kertas2 #KBAT #SPM2027

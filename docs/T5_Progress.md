@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**177 of 251 posts scheduled.** script 177/251 · voice 177/251 · video 177/251 · thumbnail 177/251 · caption 177/251 · product cta 177/251 · follow cta 177/251 · checked 177/251 · scheduled 177/251
+**197 of 251 posts scheduled.** script 197/251 · voice 197/251 · video 197/251 · thumbnail 197/251 · caption 197/251 · product cta 197/251 · follow cta 197/251 · checked 197/251 · scheduled 197/251
 
 ## Extras – 6/6 finished ✔
 
@@ -118,7 +118,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_04_uk | 2027-02-17 | Ulang Kaji Bab 4 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B4 | 2027-03-20 | Sejarah Tingkatan 5 Bab 4: Sistem Persekutuan – Video Penuh + 12 Kuiz (KSSM/SPM) |  |  |  |  |  |  |  |  |  |
 
-## YouTube Shorts – 12/78 finished
+## YouTube Shorts – 32/78 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -134,26 +134,26 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | S058 | 2027-02-23 | YDPA atau Perdana Menteri: siapa Ketua Kerajaan? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | S059 | 2027-02-24 | Kenapa pasukan bola sepak 1972 ada dalam buku teks Sejarah? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | S060 | 2027-02-25 | Ciri negara berdaulat: pilihan mana SALAH? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| S061 | 2027-02-26 | Kenapa rakyat perlu pertahankan kedaulatan? Jawab gaya SPM |  |  |  |  |  |  |  |  |  |
-| S062 | 2027-02-27 | Undang-undang Melaka yang sampai ke Pahang, Kedah dan Johor |  |  |  |  |  |  |  |  |  |
-| S063 | 2027-02-28 | Ringkasan kilat Bab 2 Tingkatan 5: Perlembagaan Persekutuan |  |  |  |  |  |  |  |  |  |
-| S064 | 2027-03-01 | Charter of Justice pertama: Pulau Pinang, Melaka atau Singapura? |  |  |  |  |  |  |  |  |  |
-| S065 | 2027-03-02 | Kewarganegaraan bukan ciri tradisional. Ini sebabnya |  |  |  |  |  |  |  |  |  |
-| S066 | 2027-03-03 | Kenapa ada dua Mahkamah Tinggi dalam satu negara? |  |  |  |  |  |  |  |  |  |
-| S067 | 2027-03-04 | Susun kronologi: 1877, 1948, 1957 |  |  |  |  |  |  |  |  |  |
-| S068 | 2027-03-05 | Apa jadi jika negara tiada perlembagaan? |  |  |  |  |  |  |  |  |  |
-| S069 | 2027-03-06 | Mohor Besar Raja-Raja: apa yang ada pada lambang ini? |  |  |  |  |  |  |  |  |  |
-| S070 | 2027-03-07 | Ringkasan kilat Bab 3 Tingkatan 5: Raja dan Parlimen |  |  |  |  |  |  |  |  |  |
-| S071 | 2027-03-08 | Durbar pertama 1897: di bandar mana? |  |  |  |  |  |  |  |  |  |
-| S072 | 2027-03-09 | Lantik Perdana Menteri atau lantik menteri: mana budi bicara? |  |  |  |  |  |  |  |  |  |
-| S073 | 2027-03-10 | Majlis Raja-Raja: 7 fungsi, boleh sebut semua? |  |  |  |  |  |  |  |  |  |
-| S074 | 2027-03-11 | Mahkamah mana paling tinggi? Susun hierarki |  |  |  |  |  |  |  |  |  |
-| S075 | 2027-03-12 | Kenapa kuasa tidak boleh dipegang oleh satu pihak? |  |  |  |  |  |  |  |  |  |
-| S076 | 2027-03-13 | Soalan KBAT 8 markah: mula dari mana? |  |  |  |  |  |  |  |  |  |
-| S077 | 2027-03-14 | NYATAKAN, JELASKAN, HURAIKAN: jangan jawab sama |  |  |  |  |  |  |  |  |  |
-| S078 | 2027-03-15 | PESAT: 5 huruf untuk cari idea KBAT |  |  |  |  |  |  |  |  |  |
-| S079 | 2027-03-16 | Jawapan panjang tetapi markah sikit? Semak ini |  |  |  |  |  |  |  |  |  |
-| S080 | 2027-03-17 | Terlupa fakta dalam Kertas 2? Jangan tinggalkan kosong |  |  |  |  |  |  |  |  |  |
+| S061 | 2027-02-26 | Kenapa rakyat perlu pertahankan kedaulatan? Jawab gaya SPM | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S062 | 2027-02-27 | Undang-undang Melaka yang sampai ke Pahang, Kedah dan Johor | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S063 | 2027-02-28 | Ringkasan kilat Bab 2 Tingkatan 5: Perlembagaan Persekutuan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S064 | 2027-03-01 | Charter of Justice pertama: Pulau Pinang, Melaka atau Singapura? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S065 | 2027-03-02 | Kewarganegaraan bukan ciri tradisional. Ini sebabnya | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S066 | 2027-03-03 | Kenapa ada dua Mahkamah Tinggi dalam satu negara? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S067 | 2027-03-04 | Susun kronologi: 1877, 1948, 1957 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S068 | 2027-03-05 | Apa jadi jika negara tiada perlembagaan? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S069 | 2027-03-06 | Mohor Besar Raja-Raja: apa yang ada pada lambang ini? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S070 | 2027-03-07 | Ringkasan kilat Bab 3 Tingkatan 5: Raja dan Parlimen | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S071 | 2027-03-08 | Durbar pertama 1897: di bandar mana? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S072 | 2027-03-09 | Lantik Perdana Menteri atau lantik menteri: mana budi bicara? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S073 | 2027-03-10 | Majlis Raja-Raja: 7 fungsi, boleh sebut semua? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S074 | 2027-03-11 | Mahkamah mana paling tinggi? Susun hierarki | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S075 | 2027-03-12 | Kenapa kuasa tidak boleh dipegang oleh satu pihak? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S076 | 2027-03-13 | Soalan KBAT 8 markah: mula dari mana? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S077 | 2027-03-14 | NYATAKAN, JELASKAN, HURAIKAN: jangan jawab sama | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S078 | 2027-03-15 | PESAT: 5 huruf untuk cari idea KBAT | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S079 | 2027-03-16 | Jawapan panjang tetapi markah sikit? Semak ini | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S080 | 2027-03-17 | Terlupa fakta dalam Kertas 2? Jangan tinggalkan kosong | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | S081 | 2027-03-18 | Isi + Huraian + Contoh: tengok satu ayat jadi jawapan |  |  |  |  |  |  |  |  |  |
 | S082 | 2027-03-19 | Kertas 2: bahagi 150 minit begini |  |  |  |  |  |  |  |  |  |
 | S083 | 2027-03-20 | Sarawak dan Sabah ada kuasa imigresen sendiri. Apa lagi? |  |  |  |  |  |  |  |  |  |
