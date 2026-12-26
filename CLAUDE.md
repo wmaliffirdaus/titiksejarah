@@ -175,3 +175,10 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   **ALL 11 DONE & SCHEDULED (2026-12-25)** on Zernio, 12:00 UTC daily 2–12 Jan, covers set. Actual credits for the batch are in build/credits.csv (lines 362 on). Nothing planned after 12 Jan (exam is 13 Jan).
   Never run two builds at once: engine/audio.py slows to 8–30 min when it competes for the CPU. In k1v3.js the KENAPA card height now uses W-250 (text was cut off at W-190).
   TikTok Stories: no TikTok Story option found in Zernio (documented for Instagram and Facebook only), so stories are posted by hand.
+- **YOUTUBE PLAN (user request 2026-12-26)** — 7 Shorts a week (daily 7 PM MYT = 11:00 UTC) + 1 full-chapter 16:9 video a week (Sat 10 AM MYT = 02:00 UTC), all repurposed, 0 credits.
+  Plan + calendar: docs/YouTube_Plan_2027.md. Ledger (sources, titles, descriptions, Zernio IDs, no repeats): `youtube/shorts.json`. YouTube account in Zernio: `6b2f4d544587157f540ae201`.
+  Tools: `engine/yt.py` (cuts scenes from finished MP4s using timelines), `engine/yt_covers.mjs`, `episodes/ytbab.js` + `epB4..B10.js` (full chapters; layout system taken from branch `claude/project-thread-5efnic`), `epyt_end.js` (Subscribe card).
+  Always set `TS_TTS=eleven` for B builds, otherwise the free robot voice is used silently. build.mjs now has a credit guard: new narration stops the build unless `--allow-new-tts` is given (ask the user first).
+  Bab 1–3 full videos are already on YouTube (REqNGCr1LeM, 8k53Bt1jjfA, 5Cut6omCDQ8). Shorts go in playlist `PLErsscrGY_cQ`, full videos in `PLHTfnH_aYpOk`.
+  YouTube posts: `call_tool` → `posts_create_post` with `media_items[].thumbnail`, `platforms[].platformSpecificData` {title, visibility, madeForKids:false, categoryId:"27", playlistId, defaultLanguage:"ms"}, `scheduled_for`, `external_id: yt-S00n`.
+  Schedule one week at a time; the user reviews before the next week. Set 02 Bahagian 2 MP4 does not match its timeline, so do not cut from it.

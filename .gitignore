@@ -1,3 +1,6 @@
 node_modules/
 build/
 __pycache__/
+output/youtube/
+output/_yt_endcard.mp4
+output/*_PENUH_16x9.mp4
