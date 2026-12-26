@@ -425,7 +425,7 @@ function writeChapters(ep, tl) {
 }
 
 function writeDocs(id, ep, scenes, tl, events, VW = 1080, VH = 1920) {
-  fs.mkdirSync(path.join(OUT, 'subtitles'), { recursive: true });
+  fs.mkdirSync(path.dirname(path.join(OUT, 'subtitles', ep.file)), { recursive: true });
   fs.mkdirSync(path.join(ROOT, 'docs', 'storyboard'), { recursive: true });
   if (!tl.subs.length) return writeBoard(id, ep, scenes, tl, events, VW, VH);
   const srt = tl.subs.map((s, i) => `${i + 1}\n${srtTime(s.start)} --> ${srtTime(s.end)}\n${plain(s.text)}\n`).join('\n');

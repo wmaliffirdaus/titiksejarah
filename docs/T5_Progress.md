@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**163 of 251 posts scheduled.** script 163/251 · voice 163/251 · video 163/251 · thumbnail 163/251 · caption 163/251 · product cta 163/251 · follow cta 163/251 · checked 163/251 · scheduled 163/251
+**177 of 251 posts scheduled.** script 177/251 · voice 177/251 · video 177/251 · thumbnail 177/251 · caption 177/251 · product cta 177/251 · follow cta 177/251 · checked 177/251 · scheduled 177/251
 
 ## Extras – 6/6 finished ✔
 
@@ -68,7 +68,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | k5_1_16 | 2027-05-01 | Kertas 1 #16: AFTA atau IMT-GT? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_2_16 | 2027-05-02 | Kertas 2 #16: cara jawab kelestarian global dan wawasan negara | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
-## T5 Bab 2 – 10/11 finished
+## T5 Bab 2 – 11/11 finished ✔
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -82,7 +82,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_02_04 | 2027-01-28 | 1963 lawan 1965: dua pindaan, dua sebab berbeza | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_02_04 | 2027-01-29 | Mahkamah Tinggi Borneo: pindaan 1963 atau 1965? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | t5_02_uk | 2027-01-29 | Ulang Kaji Bab 2 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| T5B2 | 2027-02-27 | Sejarah Tingkatan 5 Bab 2: Perlembagaan Persekutuan – Video Penuh + 12 Kuiz (KSSM/SPM) |  |  |  |  |  |  |  |  |  |
+| T5B2 | 2027-02-27 | Sejarah Tingkatan 5 Bab 2: Perlembagaan Persekutuan – Video Penuh + 12 Kuiz (KSSM/SPM) | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
 ## T5 Bab 3 – 12/13 finished
 
@@ -118,22 +118,22 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_04_uk | 2027-02-17 | Ulang Kaji Bab 4 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B4 | 2027-03-20 | Sejarah Tingkatan 5 Bab 4: Sistem Persekutuan – Video Penuh + 12 Kuiz (KSSM/SPM) |  |  |  |  |  |  |  |  |  |
 
-## YouTube Shorts – 0/78 finished
+## YouTube Shorts – 12/78 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| S049 | 2027-02-14 | Cerita Tekukur 1920: kisah burung atau mesej tersembunyi? |  |  |  |  |  |  |  |  |  |
-| S050 | 2027-02-15 | Wang pokok pisang: apa jadi pada nilainya? |  |  |  |  |  |  |  |  |  |
-| S051 | 2027-02-16 | 19 undi menyokong Cession Bill. Berapa menentang? |  |  |  |  |  |  |  |  |  |
-| S052 | 2027-02-17 | Isu kasut yang membangkitkan semangat rakyat Burma |  |  |  |  |  |  |  |  |  |
-| S053 | 2027-02-18 | Sybil Kathigasu: jururawat yang membantu gerila |  |  |  |  |  |  |  |  |  |
-| S054 | 2027-02-19 | 4 lambang kedaulatan negara: boleh sebut semua? |  |  |  |  |  |  |  |  |  |
-| S055 | 2027-02-20 | Kedaulatan dalam 4 bahasa: boleh teka? |  |  |  |  |  |  |  |  |  |
-| S056 | 2027-02-21 | Ringkasan kilat Bab 1 Tingkatan 5: Kedaulatan Negara |  |  |  |  |  |  |  |  |  |
-| S057 | 2027-02-22 | Negara kita anggota PBB yang ke berapa? |  |  |  |  |  |  |  |  |  |
-| S058 | 2027-02-23 | YDPA atau Perdana Menteri: siapa Ketua Kerajaan? |  |  |  |  |  |  |  |  |  |
-| S059 | 2027-02-24 | Kenapa pasukan bola sepak 1972 ada dalam buku teks Sejarah? |  |  |  |  |  |  |  |  |  |
-| S060 | 2027-02-25 | Ciri negara berdaulat: pilihan mana SALAH? |  |  |  |  |  |  |  |  |  |
+| S049 | 2027-02-14 | Cerita Tekukur 1920: kisah burung atau mesej tersembunyi? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S050 | 2027-02-15 | Wang pokok pisang: apa jadi pada nilainya? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S051 | 2027-02-16 | 19 undi menyokong Cession Bill. Berapa menentang? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S052 | 2027-02-17 | Isu kasut yang membangkitkan semangat rakyat Burma | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S053 | 2027-02-18 | Sybil Kathigasu: jururawat yang membantu gerila | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S054 | 2027-02-19 | 4 lambang kedaulatan negara: boleh sebut semua? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S055 | 2027-02-20 | Kedaulatan dalam 4 bahasa: boleh teka? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S056 | 2027-02-21 | Ringkasan kilat Bab 1 Tingkatan 5: Kedaulatan Negara | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S057 | 2027-02-22 | Negara kita anggota PBB yang ke berapa? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S058 | 2027-02-23 | YDPA atau Perdana Menteri: siapa Ketua Kerajaan? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S059 | 2027-02-24 | Kenapa pasukan bola sepak 1972 ada dalam buku teks Sejarah? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| S060 | 2027-02-25 | Ciri negara berdaulat: pilihan mana SALAH? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | S061 | 2027-02-26 | Kenapa rakyat perlu pertahankan kedaulatan? Jawab gaya SPM |  |  |  |  |  |  |  |  |  |
 | S062 | 2027-02-27 | Undang-undang Melaka yang sampai ke Pahang, Kedah dan Johor |  |  |  |  |  |  |  |  |  |
 | S063 | 2027-02-28 | Ringkasan kilat Bab 2 Tingkatan 5: Perlembagaan Persekutuan |  |  |  |  |  |  |  |  |  |
@@ -239,11 +239,11 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_06_uk | 2027-03-17 | Ulang Kaji Bab 6 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B6 | 2027-04-03 | Sejarah Tingkatan 5 Bab 6: Cabaran Selepas Pembentukan Malaysia – Video Penuh + 15 Kuiz |  |  |  |  |  |  |  |  |  |
 
-## Kertas 2 – 0/1 finished
+## Kertas 2 – 1/1 finished ✔
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| K2KBAT | 2027-03-13 | Kertas 2 Sejarah SPM: Cara Menjawab Soalan KBAT – PESAT + 2 Contoh Lengkap |  |  |  |  |  |  |  |  |  |
+| K2KBAT | 2027-03-13 | Kertas 2 Sejarah SPM: Cara Menjawab Soalan KBAT – PESAT + 2 Contoh Lengkap | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
 ## T5 Bab 7 – 14/15 finished
 
