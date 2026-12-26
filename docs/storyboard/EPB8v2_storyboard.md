@@ -71,7 +71,7 @@
 | Teks & kata kunci di skrin |  |
 | Animasi |  |
 | Transisi masuk | Helaian kertas baharu meluncur masuk dari kanan (paper slide). |
-| Kesan bunyi | kertas, swish ringan, pop lembut, cop/stamp, ding penekanan, tulisan tangan |
+| Kesan bunyi | kertas, pop lembut, swish ringan, cop/stamp, ding penekanan, tulisan tangan |
 | Muzik latar | Muzik latar diteruskan, rendah di bawah narasi. |
 
 ## Adegan 6 – Sarawak dan Sabah
