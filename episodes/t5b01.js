@@ -5,7 +5,7 @@ import { raja, suit, tcl, razak, onn, british } from './v2cast.js';
 import { soldier } from './b6lib.js';
 const NAME = 'Kedaulatan Negara', bab = 1;
 const T = (no, sub, file, o) => makeT5({ bab, no, sub, name: NAME, id: `t5_01_${no.split('.')[1].padStart(2, '0')}`, file: `T5_Bab1_${file}`, title: `T5 Bab ${no} ${sub}`, ...o });
-const Q = (no, sub, close, intro, qs, music) => makeT5({ bab, no, sub: `Kuiz: ${sub}`, name: NAME, id: `q5_01_${no.split('.')[1].padStart(2, '0')}`, file: `T5_Bab1_Kuiz_${no}`, title: `T5 Kuiz ${no} ${sub}`, close, music, scenes: [intro, ...qs.map((q, i) => soalan(i + 1, qs.length, q))] });
+const Q = (no, sub, close, intro, qs, music) => makeT5({ bab, no, sub: `Kuiz: ${sub}`, short: `Kuiz ${no}`, name: NAME, id: `q5_01_${no.split('.')[1].padStart(2, '0')}`, file: `T5_Bab1_Kuiz_${no}`, title: `T5 Kuiz ${no} ${sub}`, close, music, scenes: [intro, ...qs.map((q, i) => soalan(i + 1, qs.length, q))] });
 const rakyatKita = (D) => A.orang([D.rakyat(), D.person({ hat: 'hair', shirt: RED }), D.person({ hat: 'serban', shirt: GOLD }), D.wanita()]);
 
 const intro = makeT5({ bab, sub: NAME, name: NAME, id: 't5_01_00', file: 'T5_Bab1_00_Pengenalan', title: 'T5 Bab 1 Pengenalan: Kedaulatan Negara', close: ['b1a', 'f3'], music: { key: 60, variant: 0 }, scenes: [
@@ -16,7 +16,7 @@ const intro = makeT5({ bab, sub: NAME, name: NAME, id: 't5_01_00', file: 'T5_Bab
   masa({ id: 'masa', head: 'Kedaulatan <span class="hl">negara kita</span>', lines: ['Kedaulatan kita jelas sejak zaman **Kesultanan Melayu Melaka**.', 'Ia dikukuhkan oleh kemerdekaan pada **31 Ogos 1957**, dan pembentukan Malaysia pada **16 September 1963**.'],
     items: [['MELAKA', 'Kesultanan Melayu Melaka', [0, 'Kesultanan'], (D) => D.palace()], ['1957', 'Kemerdekaan Tanah Melayu<br><b>31 Ogos</b>', [1, 'kemerdekaan'], (D) => D.crown()], ['1963', 'Pembentukan Malaysia<br><b>16 September</b>', [1, 'pembentukan'], (D) => A.jalur(D)]] }),
   kad({ id: 'cabaran', head: 'Cabaran <span class="red">hari ini</span>', pc: 2, lines: ['Cabarannya masih ada: **pencerobohan**, **dadah**, **rasuah**, dan **perpaduan** kaum.', 'Jadi, bab ini bukan cerita lama. Ia tentang **kita**!'],
-    items: [[(D) => A.bot(D), 'Pencerobohan', [0, 'pencerobohan']], [(D) => D.cross(), 'Dadah', [0, 'dadah'], 'gold'], [(D) => A.rasuah(D), 'Rasuah', [0, 'rasuah'], 'gold'], [rakyatKita, 'Perpaduan kaum', [0, 'perpaduan']]] }),
+    items: [[(D) => A.bot(D), 'Pencerobohan', [0, 'pencerobohan']], [(D) => A.dadah(D), 'Dadah', [0, 'dadah'], 'gold'], [(D) => A.rasuah(D), 'Rasuah', [0, 'rasuah'], 'gold'], [rakyatKita, 'Perpaduan kaum', [0, 'perpaduan']]] }),
   tanya({ q: 'Daulah atau daulat:<br>apa bezanya?', lines: ['Kita mula dengan teka-teki. **Daulah** atau **daulat**: apa bezanya? Jawab di komen!'], at: [0, 'Jawab'] }),
 ] });
 
@@ -58,11 +58,11 @@ const e2 = T('1.2', 'Ciri Negara yang Berdaulat', '02_Subtopik_1.2', { close: ['
   besar({ id: 'rakyat', head: '<span class="red">4</span> Mempunyai <span class="hl">rakyat</span>', ic: rakyatKita, still: 1, lines: ['Ciri keempat, **rakyat**. Kita terdiri daripada pelbagai kaum, agama dan adat resam.', 'Yang menyatukan kita: satu bahasa dan kebudayaan, **Rukun Negara**, dan **identiti nasional** yang sama.'],
     notes: [['Pelbagai <b>kaum, agama, adat resam</b>', [0, 'pelbagai']], ['<b>Satu bahasa dan kebudayaan</b>', [1, 'satu bahasa'], 'gold'], ['<b>Rukun Negara</b> + <b>identiti nasional</b>', [1, 'Rukun']]] }),
   ingat({ head: 'Satu ayat, <span class="red">4 ciri</span>', bw: 420, lines: ['Ingat ayat ini: **Pemerintah** jaga **sempadan**, **perundangan** jaga **rakyat**.'],
-    words: [['Pemerintah', 'jaga…', [0, 'Pemerintah']], ['Sempadan', 'darat, air, udara', [0, 'sempadan']], ['Perundangan', 'jaga…', [0, 'perundangan']], ['Rakyat', 'pelbagai kaum', [0, 'rakyat']]] }),
+    words: [['Pemerintah', 'YDPA dan Perdana Menteri', [0, 'Pemerintah']], ['Sempadan', 'darat, air, udara', [0, 'sempadan']], ['Perundangan', 'Perlembagaan Persekutuan', [0, 'perundangan']], ['Rakyat', 'pelbagai kaum', [0, 'rakyat']]] }),
   tanya({ q: 'Bot nelayan asing menangkap ikan di perairan kita tanpa kebenaran.<br><span class="red">Ciri mana tidak dihormati?</span>', lines: ['Cuba jawab. Bot nelayan asing menangkap ikan di perairan kita tanpa kebenaran. Ciri yang mana **tidak dihormati**? Tulis di komen!'], at: [0, 'Tulis'] }),
 ] });
 
-const e3 = T('1.3', 'Kepentingan Mewujudkan Negara Berdaulat', '03_Subtopik_1.3', { close: ['b5b', 'f1'], music: { key: 65, variant: 0 }, scenes: [
+const e3 = T('1.3', 'Kepentingan Mewujudkan Negara Berdaulat', '03_Subtopik_1.3', { short: 'Kepentingan', close: ['b5b', 'f1'], music: { key: 65, variant: 0 }, scenes: [
   hook({ title: 'BOLA SEPAK <span class="red">1972</span><br>dalam buku <span class="hl">Sejarah?</span>', ic: [(D) => A.pasukan(D)], stamp: 'KEDAULATAN!', stampAt: [1, 'kedaulatan'],
     lines: ['Kenapa pasukan **bola sepak 1972** ada dalam buku teks Sejarah?', 'Jawapannya berkait dengan **kedaulatan** negara!'] }),
   tajuk('1.3', 'Kepentingan Mewujudkan Negara Berdaulat', (D) => D.globe()),
@@ -82,7 +82,7 @@ const e3 = T('1.3', 'Kepentingan Mewujudkan Negara Berdaulat', '03_Subtopik_1.3'
 ] });
 
 const PR = (id, n, h, l, a, b) => banding({ id, head: `<span class="red">${n}</span> ${h}`, lines: l, vs: false, A: { t: 'PEMERINTAH', ic: (D) => A.parlimen(D), at: 0, items: a }, B: { t: 'RAKYAT', ic: rakyatKita, at: 2, items: b } });
-const e4 = T('1.4', 'Langkah Mempertahankan Kedaulatan', '04_Subtopik_1.4', { close: ['b1a', 'f2'], music: { key: 60, variant: 2 }, scenes: [
+const e4 = T('1.4', 'Langkah Mempertahankan Kedaulatan', '04_Subtopik_1.4', { short: 'Mempertahankan Kedaulatan', close: ['b1a', 'f2'], music: { key: 60, variant: 2 }, scenes: [
   hook({ title: 'TUGAS TENTERA<br><span class="red">SAHAJA?</span>', ic: [(D) => soldier(D), (D) => D.shield(), (D) => D.question()], stamp: 'TUGAS ANDA JUGA!', stampAt: [1, 'anda'],
     lines: ['Mempertahankan negara, tugas **tentera** sahaja?', 'Tidak! Ini tugas pemerintah, dan tugas **anda** juga.'] }),
   tajuk('1.4', 'Langkah Mempertahankan Kedaulatan', (D) => D.shield()),
@@ -124,7 +124,7 @@ const q4 = Q('1.4', 'Langkah Mempertahankan Kedaulatan', ['b2b', 'fq1'], qh('PEM
 ], { key: 57, variant: 1, bpm: 108 });
 
 const uk = makeT5({ bab, sub: 'Ulang Kaji Bab 1', name: NAME, id: 't5_01_uk', file: 'T5_Bab1_05_Ulang_Kaji', title: 'T5 Bab 1 Ulang Kaji: Kedaulatan Negara', close: ['b6a', 'fb'], music: { key: 60, variant: 1 }, scenes: [
-  hook({ title: 'BAB 1 dalam<br><span class="red">3 MINIT</span>', ic: [(D) => D.crown(), (D) => D.book('BAB 1', RED), (D) => D.shield()], stamp: '+ 3 SOALAN!', stampAt: 1, lines: ['Satu bab penuh **Tingkatan 5**, dalam tiga minit. Sedia?', 'Tunggu sampai akhir: ada **tiga soalan** untuk uji diri!'] }),
+  hook({ title: 'BAB 1 dalam<br><span class="red">2 MINIT</span>', ic: [(D) => D.crown(), (D) => D.book('BAB 1', RED), (D) => D.shield()], stamp: '+ 3 SOALAN!', stampAt: 1, lines: ['Satu bab penuh **Tingkatan 5**, dalam dua minit. Sedia?', 'Tunggu sampai akhir: ada **tiga soalan** untuk uji diri!'] }),
   kad({ id: 'r1', head: '<span class="red">1.1</span> Konsep Kedaulatan', pc: 2, lines: ['Satu titik satu: konsep. Kedaulatan ialah **kekuasaan tertinggi** sesebuah negara yang bebas.', 'Aristotle: **terikat undang-undang**. Ibnu Khaldun: **kekitaan**. Jean Bodin: kuasa **tidak terbatas**.', 'Empat jenis: tradisional, moden, undang-undang, dan **antarabangsa**.'],
     items: [[(D) => D.crown(), '<b>Kekuasaan tertinggi</b>', [0, 'kekuasaan'], 'gold'], [(D) => D.scales(), 'Aristotle: <b>terikat undang-undang</b>', 1], [(D) => A.salam(D), 'Ibnu Khaldun: <b>kekitaan</b>', [1, 'Ibnu']], [(D) => D.scroll('KUASA', { ts: 32 }), 'Jean Bodin: <b>tidak terbatas</b>', [1, 'Jean'], 'gold'], [(D) => D.palace(), 'Tradisional · Moden', [2, 'tradisional']], [(D) => A.pbb(D), 'Undang-undang · Antarabangsa', [2, 'undang'], 'gold']] }),
   kad({ id: 'r2', head: '<span class="red">1.2</span> Ciri Negara Berdaulat', pc: 2, lines: ['Satu titik dua: empat ciri. **Pemerintahan**, **sempadan**, **perundangan** dan **rakyat**.', 'Awas: Ketua **Utama Negara** ialah Yang di-Pertuan Agong. Ketua **Kerajaan** ialah Perdana Menteri!'],

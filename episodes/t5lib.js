@@ -30,7 +30,7 @@ export function fitText(html, o) {
 export const land = (S) => S.W > S.H;
 export const area = (S) => (land(S) ? { x: 60, y: 104, w: 1800, h: 770 } : { x: 50, y: 285, w: 980, h: 1055 });
 // a drawing scaled to fit a w x h box
-export const pic = (svg, w, h) => `<div style="width:${w}px;height:${h}px;flex:none">${svg.replace(/<svg /, '<svg width="100%" height="100%" ')}</div>`;
+export const pic = (svg, w, h) => `<div style="width:${w}px;height:${h}px;flex:none">${svg.replace(/<svg ([^>]*)>/, (m, a) => `<svg ${a.replace(/ ?(width|height|style)="[^"]*"/g, '')} style="display:block;width:${w}px;height:${h}px">`)}</div>`;
 const ink = (color) => (color === 'navy' || color === 'red' ? CREAM : NAVY);
 
 export function head(S, html, o = {}) {
@@ -38,13 +38,15 @@ export function head(S, html, o = {}) {
   S.add(`<div style="height:${h}px;display:flex;align-items:center;justify-content:center">${fitText(html, { w: a.w - 20, h, max: L ? 76 : 80, min: 40, font: 'Marker', lh: 1.06, a: 'center' })}</div>`, { anim: 'wipe', x: a.x, y: a.y - (L ? 0 : 6), w: a.w, at: 0, d: -0.35, ...o.rec });
   return { x: a.x, y: a.y + h + (L ? 14 : 16), w: a.w, h: a.h - h - (L ? 14 : 16) };
 }
+// a full-body person inside a card is cropped to head and shoulders, so the face stays readable on a phone
+const bust = (svg) => (/viewBox="-30 -10 260 340"/.test(svg) ? svg.replace('viewBox="-30 -10 260 340"', 'viewBox="14 0 172 172" data-bust="1"') : svg);
 // one picture card. Wide boxes put the picture on the left, tall boxes on top.
 export function cell(S, b, { ic, t, sub, color = '', num, at, d = -0.12, anim = 'pop', out, max, sfx, rot = 0, k = 0.36 }) {
   const side = ic && b.w / b.h > 1.55, P = 18, iw = side ? Math.min(b.w * k, (b.h - 2 * P) * 1.25) : b.w - 2 * P, ih = side ? b.h - 2 * P - 8 : (b.h - 2 * P) * (t ? 0.54 : 0.96);
   const tw = side ? b.w - iw - 3 * P - 14 : b.w - 2 * P - 12, th = (side || !ic ? b.h - 2 * P - 12 : b.h - ih - 2 * P - 22) - (sub ? 46 : 0);
   const n = num ? `<div style="position:absolute;left:-14px;top:-18px;width:70px;height:70px;border-radius:50%;background:${RED};border:5px solid ${NAVY};color:${CREAM};font-family:Marker;font-size:42px;display:flex;align-items:center;justify-content:center;z-index:2">${num}</div>` : '';
   const txt = t ? `<div style="width:${tw}px">${fitText(t, { w: tw, h: th, max: max || (land(S) ? 58 : 60), a: side ? 'left' : 'center', c: ink(color) })}${sub ? `<div style="font-family:Caveat;font-weight:700;font-size:38px;line-height:1.1;color:${color === 'red' || color === 'navy' ? GOLD : RED};text-align:${side ? 'left' : 'center'}">${sub}</div>` : ''}</div>` : '';
-  S.add(`<div class="card notape ${color}" style="height:${b.h}px;padding:${P}px;display:flex;flex-direction:${side ? 'row' : 'column'};align-items:center;justify-content:${side ? 'flex-start' : 'space-evenly'};gap:${side ? P : 6}px">${n}${ic ? pic(ic, iw, ih) : ''}${txt}</div>`, { anim, x: b.x, y: b.y, w: b.w, at, d, out, sfx, rot });
+  S.add(`<div class="card notape ${color}" style="height:${b.h}px;padding:${P}px;display:flex;flex-direction:${side ? 'row' : 'column'};align-items:center;justify-content:${side ? 'flex-start' : 'space-evenly'};gap:${side ? P : 6}px">${n}${ic ? pic(bust(ic), iw, ih).replace(/(data-bust="1"[^>]*style=")/, '$1overflow:hidden;') : ''}${txt}</div>`, { anim, x: b.x, y: b.y, w: b.w, at, d, out, sfx, rot });
 }
 // split a box into a grid of n cells
 export function split(b, n, cols, gap = 24) {
@@ -208,7 +210,8 @@ export const akhir = (key) => mk({ id: 'akhir', tag: 'akhir', chrome: false, bg:
 export const TEMPO = 1.14;   // engine default (Bab 10) is 1.10; local time-stretch, free to change later
 // kind: 't' teaching/intro/revision (TikTok), 'q' quiz. o.close = [product key, follow key]
 export function makeT5(o) {
-  const pf = { chip: o.chip || `T5 BAB ${o.bab}${o.no ? ` • ${o.no}` : ''}`, sub: o.sub || '' };
+  const sb = o.short || o.sub || '', pf = { chip: o.chip || `T5 BAB ${o.bab}${o.no ? ` • ${o.no}` : ''}`, sub: sb };
+  if (sb.length > 28) throw new Error(`${o.id}: header text too long (${sb.length} > 28): ${sb}`);
   return {
     id: o.id, file: o.file, title: o.title, header: pf, src: o.src || SRC5(o.bab, o.no), voice: { tempo: TEMPO, ...(o.voice || {}) }, sfxSet: 'b', t5: { bab: o.bab, no: o.no, close: o.close, name: o.name },
     lead: 0.55, music: { key: 60, bpm: 104, variant: 0, ...(o.music || {}) }, introSfx: o.introSfx === undefined ? 'intro' : o.introSfx,
