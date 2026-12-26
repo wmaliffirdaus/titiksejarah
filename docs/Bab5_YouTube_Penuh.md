@@ -1,5 +1,6 @@
 # Bab 5 – Video penuh YouTube (Sabtu 9 Januari 2027, 10:00 pagi)
 
+**Status:** dijadualkan, Zernio `6b2f65135a1ace396eab9a6a` (external_id yt-B5)
 **Fail:** `output/Bab5_Persekutuan_Tanah_Melayu_1948_PENUH_16x9.mp4` (2560×1440, 30 fps, 15:07)
 **Thumbnail:** `output/covers/Bab5_Persekutuan_Tanah_Melayu_1948_PENUH_16x9_thumbnail.jpg`
 

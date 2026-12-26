@@ -1,7 +1,7 @@
 # Bab 5 – Semakan kandungan dan skrip baharu (versi YouTube 16:9)
 
 Sumber: Buku Teks Sejarah Tingkatan 4 KSSM, ms. 124–137 (setiap halaman dibaca semula pada 26 Dis 2026).
-Status: **menunggu kelulusan pengguna** sebelum suara baharu dijana. Tarikh siar dicadangkan: Sabtu 9 Jan 2027, 10:00 pagi.
+Status: **siap dan dijadualkan** (diluluskan pengguna 26 Dis 2026; 1,771 kredit digunakan). Tarikh siar: Sabtu 9 Jan 2027, 10:00 pagi.
 
 ## 1. Semakan liputan buku teks
 

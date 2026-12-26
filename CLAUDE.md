@@ -188,4 +188,9 @@ Malaysian history TikTok channel (Bahasa Melayu), KSSM Sejarah Tingkatan 4. Tagl
   the stored voice = 0 credits), (4) credits only for missing facts and story bridges, (5) running quiz score, share prompt, next-chapter teaser.
   Bab 5 pilot: sample `episodes/epB5s.js`, script `episodes/b5v2_script.js`, audit `docs/Bab5_V2_Semakan_dan_Skrip.md`; cost check `node engine/v2count.mjs 5 [out.md]` (needs `build/epb5_0N/timeline.json`).
   `episodes/epB5v2.js` = draft skeleton (lines final, drawings to do); mixed stored/new scenes use per-line `src: [ep, sceneIdx, lineIdx]`. Dry run 26 Dec: 32 new lines, ~1,741 credits, 63 reused.
-  Stored-voice mappings are now committed in `voice/keys/`. Waiting for the user to approve the look + credits before generating voice.
+  Stored-voice mappings are now committed in `voice/keys/`.
+  **Bab 5 DONE & SCHEDULED (2026-12-26)**: `epB5v2.js` + `b5v2_script.js` + `b5v2_draw.js`, 15:07, 1,771 credits, Zernio `6b2f65135a1ace396eab9a6a`, 9 Jan 2027 02:00 UTC (yt-B5). Caption: docs/Bab5_YouTube_Penuh.md.
+  Reuse for Bab 6–10: `widelib.js` (`strip`, `opener`, `quizPair`, `head`, `mkr`, props) + check with `--stills lines` (a frame at the end of every spoken line).
+  On-screen text that paraphrases the textbook must not be in quotation marks.
+- **YOUTUBE FULL VIDEOS = 1440p (user wants best quality, 2026-12-26)**: render with `TS_SCALE=1.33333333` (2560x1440; `2` = 4K but far slower). 15 min of video = about 23 min to render, in the background, one build at a time.
+  Send the user a 1080p review copy, not 720p.

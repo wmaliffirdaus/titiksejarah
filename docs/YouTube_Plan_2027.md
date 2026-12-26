@@ -24,7 +24,7 @@ Jumlah Shorts ± 280 = lebih kurang 40 minggu. **Selepas 27 Mac, video penuh per
 | Tarikh | Video | Status |
 |---|---|---|
 | 02/01 | Bab 4 Era Peralihan Kuasa British | **Dijadualkan** (Zernio `6b2f5955ab74959d46e7d57b`) |
-| 09/01 | Bab 5 Persekutuan Tanah Melayu 1948 | sedia dibina (`B5`) |
+| 09/01 | Bab 5 Persekutuan Tanah Melayu 1948 (versi baharu, 1440p) | **Dijadualkan** (Zernio `6b2f65135a1ace396eab9a6a`) |
 | 16/01 | Bab 6 Ancaman Komunis dan Darurat | sedia dibina (`B6`) |
 | 23/01 | Bab 7 Usaha ke Arah Kemerdekaan | sedia dibina (`B7`) |
 | 30/01 | Bab 8 Pilihan Raya | sedia dibina (`B8`) |
