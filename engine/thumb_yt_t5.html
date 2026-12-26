@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8"><title>YouTube thumbnail Bab 6-10</title>
+<style>
+@font-face{font-family:'Marker';src:url(fonts/PermanentMarker.woff2) format('woff2')}
+@font-face{font-family:'Hand';src:url(fonts/PatrickHand.woff2) format('woff2')}
+@font-face{font-family:'Caveat';src:url(fonts/Caveat.woff2) format('woff2');font-weight:400 700}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden}
+#t{position:relative;width:1280px;height:720px;background:#172C63;color:#F3EBDD;font-family:'Marker';overflow:hidden}
+#t::before{content:'';position:absolute;inset:0;background:radial-gradient(rgba(243,235,221,.10) 2.5px,transparent 3px) 0 0/40px 40px}
+.abs{position:absolute}
+.chip{background:#F5C928;color:#172C63;font-size:42px;padding:6px 26px;border-radius:14px;transform:rotate(-2deg);display:inline-block;white-space:nowrap}
+.doc{width:300px;height:372px;background:#FFFDF7;border:6px solid #172C63;outline:5px solid #F3EBDD;color:#172C63;text-align:center;font-size:36px;line-height:1.1;padding-top:26px;box-sizing:border-box}
+.doc i{display:block;height:5px;background:#B8BFCC;margin:20px 34px 0;border-radius:3px}
+.doc svg{position:absolute;left:44px;bottom:24px;width:210px}
+.yr{font-size:84px;color:#F5C928;text-align:center;width:300px;line-height:1}
+.dp{background:#fff;border:6px solid #F3EBDD;width:150px}.dp img{display:block;width:150px}
+
+.stage{left:662px;top:44px;width:570px;height:500px;background:#F3EBDD;border:7px solid #F5C928;border-radius:26px;box-sizing:border-box}
+.abs svg{display:block;width:100%;height:auto;overflow:visible}
+.t-big{white-space:nowrap}.chip{font-size:37px}
+</style>
+<script src="../node_modules/roughjs/bundled/rough.js"></script></head><body>
+<div id="t"></div>
+<script type="module">
+// node engine/ytthumb.mjs "thumb_yt_bab.html?bab=6" <video file name>
+import { D, setSeed } from './doodles.js';
+import { tunku, razak, onn, tcl, cina, india, british, raja, kids } from '../episodes/v2cast.js';
+import * as A from '../episodes/t5art.js';
+const NAVY = '#172C63', GOLD = '#F5C928', RED = '#C93436', PAPER = '#FFFDF7';
+await document.fonts.load('40px Marker'); await document.fonts.load('40px Hand'); await document.fonts.load('700 40px Caveat'); setSeed(7);
+const t = document.getElementById('t'), add = (h, css, cls = 'abs') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = h; t.appendChild(d); return d; };
+const pt = (cx, cy, R, r, n) => Array.from({ length: n * 2 }, (_, i) => { const a = -Math.PI / 2 + (i * Math.PI) / n, k = i % 2 ? r : R; return (cx + k * Math.cos(a)) + ',' + (cy + k * Math.sin(a)); }).join(' ');
+const at = (h, x, y, w, r = 0) => add(h, `left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg)`), q1 = (x, y, w) => at(D.question(RED), x, y, w);
+const ppl = (y, w) => [tunku(D), cina(D), india(D), D.wanita()].forEach((p, i) => at(p, 686 + i * 132, y, w));
+const V = {
+  1: ['Satu perkataan, 4 bahasa…', 'KEDAULATAN', 'Siapa yang mempertahankannya?', () => { at(A.jalur(D), 690, 80, 250); at(D.shield(), 970, 70, 220); ppl(330, 118); }],
+  2: ['Negara tanpa perlembagaan?', 'APA JADI?', 'Undang-undang tertinggi negara', () => { at(A.kertas(D, '1957', RED, { seal: 1 }), 700, 75, 300); q1(1035, 80, 150); at(A.tukul(D), 1000, 340, 210); }],
+  3: ['Raja dan Parlimen…', 'SIAPA KUASA?', 'Kuasa dibahagi kepada tiga badan', () => { at(raja(D), 690, 90, 230); at(A.parlimen(D), 930, 90, 280); at(A.mahkamah(D), 930, 325, 280); }],
+  4: ['Tanah, sekolah, sempadan…', 'KUASA SIAPA?', '3 senarai yang selalu tertukar', () => { at(A.kertas(D, 'PUSAT', NAVY), 685, 70, 165, -3); at(A.kertas(D, 'NEGERI', RED), 865, 62, 165); at(A.kertas(D, 'BERSAMA', NAVY), 1045, 70, 165, 3); at(A.salam(D), 780, 340, 330); }],
+  5: ['Dirancang 31 Ogos 1963…', '16 SEPTEMBER!', 'Kenapa tarikhnya berubah?', () => { at(A.kertas(D, '16.9.63', RED), 700, 70, 205); at(A.jalur(D), 955, 85, 250); at(tunku(D), 790, 325, 130); [cina, india].forEach((p, i) => at(p(D), 930 + i * 140, 325, 130)); }],
+  6: ['Baru ditubuhkan, sudah diuji…', '5 CABARAN!', 'Bagaimana Malaysia bertahan?', () => { at(D.shield(), 700, 75, 230); at(A.jalur(D), 960, 80, 245); at(A.salam(D), 780, 345, 330); }],
+  7: ['Pelbagai kaum, satu negara…', 'BERSATU!', 'Apa rahsianya?', () => { at(A.jalur(D), 830, 68, 240); ppl(270, 140); }],
+  8: ['49.3% isi rumah miskin (1970)', 'JADI 17.1%!', 'DEB dan DPN: apa bezanya?', () => { at(A.graf(D), 700, 80, 290); at(A.serampang(D), 1040, 70, 140); at(A.kilang(D), 940, 320, 260); }],
+  9: ['Dunia ada dua blok kuasa…', 'TIDAK MEMIHAK!', 'Kenapa Malaysia pilih jalan ini?', () => { at(D.globe(), 840, 75, 230); at(A.bulatan(D, 'A', RED), 690, 130, 130); at(A.bulatan(D, 'B', NAVY), 1085, 130, 130); at(A.salam(D), 780, 340, 330); }],
+  10: ['Dua kes pulau di mahkamah dunia…', 'MENANG? KALAH?', 'Suara Malaysia di persada dunia', () => { at(A.pulau(D), 690, 90, 250); at(A.pulau(D), 965, 90, 250); at(A.tukul(D), 720, 320, 210); at(D.globe(), 970, 310, 210); }],
+  0: ['Hafal fakta, markah masih rendah?', 'KERTAS 2', 'Cara menjawab soalan KBAT', () => { at(A.kertas(D, 'KBAT', RED), 700, 70, 270, -3); at(`<div style="width:230px;height:230px;border-radius:50%;background:${RED};color:#F3EBDD;font:76px Marker;display:flex;align-items:center;justify-content:center;border:7px solid ${NAVY}">8/8</div>`, 975, 90, 230); at(D.bulb(), 1015, 335, 150); }],
+};
+const P = new URLSearchParams(location.search), n = +P.get('bab'), [q, big, gold, art] = V[n], sub = P.get('sub');
+add(`<span class="chip">${n ? `SEJARAH T5 · BAB ${n} PENUH` : 'SEJARAH SPM · KERTAS 2'}</span>`, 'left:52px;top:36px');
+add(q, 'left:52px;top:138px;width:590px;font-size:54px;line-height:1.12');
+const s = add(`<span>${big}</span>`, 'left:44px;top:290px;width:580px;height:170px;background:#C93436;border:8px solid #F3EBDD;border-radius:18px;transform:rotate(-3deg);font-size:130px;line-height:154px;text-align:center;white-space:nowrap;box-sizing:border-box');
+for (let f = 130; s.firstChild.offsetWidth > 530; f -= 2) s.style.fontSize = f + 'px';
+add(gold, 'left:52px;top:500px;width:600px;font-size:46px;line-height:1.12;color:#F5C928');
+add(sub, 'left:52px;top:636px;font-family:Caveat;font-weight:700;font-size:46px;color:#F3EBDD');
+add('', '', 'abs stage'); art();
+add('<img src="../assets/brand/titik-sejarah-dp-square.jpg" style="width:110px">', 'left:700px;top:574px;width:110px', 'abs dp');
+add('TITIK <span style="color:#F5C928">SEJARAH</span>', 'left:842px;top:602px;font-size:52px;white-space:nowrap');
+await document.fonts.ready; await Promise.all([...document.images].map((i) => i.decode())); window.__done = true;
+</script></body></html>

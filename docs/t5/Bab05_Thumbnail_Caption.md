@@ -61,3 +61,63 @@ Subtopik 5.2: Lord Brassey, MacDonald, Tunku dan Datu Mustapha, serta 4 rasional
 27 Mei 1961: apa yang berlaku? Komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## 27 Mei 1961: siapa, di mana, umum apa?
+
+- Tarikh: 2027-02-23, 17:30
+- Video: `output/T5_Bab5_Kuiz_5.2.mp4`
+- Thumbnail: `output/covers/T5_Bab5_Kuiz_5.2_cover.jpg`
+- Zernio: `6b300d0b3a9c4105f9f4294d`
+
+1887, 1951, 1955, 1958: siapa? 🕰️
+
+Kuiz 5.2: 3 soalan tentang tokoh dan tahun.
+
+Berapa betul? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Ada yang menyokong, ada yang membantah: sebabnya apa?
+
+- Tarikh: 2027-02-23, 21:30
+- Video: `output/T5_Bab5_03_Subtopik_5.3.mp4`
+- Thumbnail: `output/covers/T5_Bab5_03_Subtopik_5.3_cover.jpg`
+- Zernio: `6b300d0de8d78d493014d954`
+
+Ada yang menyokong, ada yang membantah. Sebabnya apa? 🗣️
+
+Subtopik 5.3: reaksi di Sarawak, Sabah, Singapura, Brunei dan negara jiran.
+
+Kenapa pedagang Singapura menyokong? Jawab di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Sokong atau bantah? Kuiz reaksi Gagasan Malaysia
+
+- Tarikh: 2027-02-24, 17:30
+- Video: `output/T5_Bab5_Kuiz_5.3.mp4`
+- Thumbnail: `output/covers/T5_Bab5_Kuiz_5.3_cover.jpg`
+- Zernio: `6b300d10e8d78d493014d966`
+
+Sokong atau bantah? Pilih cepat! ⚡
+
+Kuiz 5.3: 3 soalan reaksi terhadap pembentukan Malaysia.
+
+Yang mana paling mengelirukan? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Suruhanjaya Cobbold: 35 pusat, satu persoalan besar
+
+- Tarikh: 2027-02-24, 21:30
+- Video: `output/T5_Bab5_04_Subtopik_5.4.mp4`
+- Thumbnail: `output/covers/T5_Bab5_04_Subtopik_5.4_cover.jpg`
+- Zernio: `6b300d12bb5c45d4569a9c52`
+
+5 orang, 35 pusat, 1 soalan besar 📋
+
+Subtopik 5.4: JSKM, Suruhanjaya Cobbold, JAK dan referendum Singapura. Siapa buat apa?
+
+Kenapa rakyat perlu ditanya dahulu? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5

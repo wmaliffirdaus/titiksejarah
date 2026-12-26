@@ -19,13 +19,25 @@ for line in open(T, errors='ignore'):
         try:
             d = json.loads(s); d = json.loads(d['result']) if isinstance(d.get('result'), str) else d.get('result', d)
             p = d.get('post', d)
-            if str(p.get('externalId', '')).startswith('tt-'): X[p['externalId'][3:]] = p
+            if str(p.get('externalId', '')).startswith(('tt-', 'yt-')): X[p['externalId'][3:]] = p
         except Exception: pass
 def fil(i):
     m = re.search(r"file: '([^']*)'", open(f'episodes/ep{i}.js').read()); return m[1]
-bad = 0
+bad = 0; Y = json.load(open('youtube/t5.json'))
 for i, p in X.items():
     if i not in P: print(i, 'not in plan'); continue
+    if i in Y:
+        o = Y[i]; q = P[i]; t = p['platforms'][0]; d = t['platformSpecificData']; m = p['mediaItems'][0]; e = []; sub = json.dumps(m)
+        if p['scheduledFor'] != o['when'].replace('Z', '.000Z'): e.append('time ' + p['scheduledFor'])
+        if p['content'].strip() != o['desc'].strip(): e.append('description')
+        if d.get('title') != o['title'] or d.get('visibility') != 'public' or d.get('madeForKids') is not False or t['platform'] != 'youtube': e.append('title/settings')
+        if d.get('playlistId') != ('PLHTfnH_aYpOk' if o['kind'] == 'long' else 'PLErsscrGY_cQ'): e.append('playlist')
+        if not m['url'].endswith(f'_{i}.mp4') or f'_{i}.jpg' not in sub: e.append('media')
+        if o['kind'] == 'long' and f'_{i}.srt' not in sub: e.append('subtitles')
+        if p['status'] not in ('scheduled', 'published'): e.append(p['status'])
+        if e: bad += 1; print('BAD', i, e); continue
+        for k in K.STEPS: q['steps'][k] = 'done'
+        q['zernio'] = p['_id']; continue
     e = []; q = P[i]; t = p['platforms'][0]; s = t['platformSpecificData'].get('tiktokSettings') or t['platformSpecificData']
     want = (dt.datetime.fromisoformat(f"{q['date']}T{q['time']}") - dt.timedelta(hours=8)).strftime('%Y-%m-%dT%H:%M:00.000Z')
     if p['scheduledFor'] != want: e.append(f"time {p['scheduledFor']} != {want}")
@@ -49,3 +61,8 @@ for b, v in B.items():
         f = fil(i); L += [f"## {q['title'].replace('#', 'Siri ')}", '', f"- Tarikh: {d}, {t}", f'- Video: `output/{f}.mp4`', f'- Thumbnail: `output/covers/{f}_cover.jpg`', f"- Zernio: `{q['zernio']}`", '', C[i], '', TAGS, '']
     open(f'docs/t5/{b}_Thumbnail_Caption.md', 'w').write('\n'.join(L))
 print(len(X), 'replies,', bad, 'bad,', sum(q['steps']['scheduled'] == 'done' for q in P.values()), 'of', len(P), 'scheduled')
+
+L = ['# YouTube Tingkatan 5 – tajuk, penerangan dan thumbnail (automatik melalui Zernio)', '', 'Ditulis oleh `engine/zsync.py`.', '']
+for i, o in sorted(Y.items(), key=lambda x: x[1]['when']):
+    if P[i]['steps']['scheduled'] == 'done': L += [f"## {i}: {o['title']}", '', f"- Tarikh: {P[i]['date']}, {P[i]['time']} (waktu Malaysia)", f"- Video: `{o['video']}`", f"- Thumbnail: `{o['cover']}`", f"- Zernio: `{P[i]['zernio']}`", '', o['desc'], '']
+open('docs/t5/YouTube_Tajuk_Penerangan.md', 'w').write('\n'.join(L))

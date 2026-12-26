@@ -135,6 +135,7 @@ export const ingat = (o) => mk({ id: 'ingat', transition: 'flip', bg: 'gold', ch
   const b = { x: a.x, y: a.y + 170, w: a.w, h: a.h - 170 }, n = o.words.length;
   split(b, n, L ? n : 1, 24).forEach((c, i) => {
     const [big, small, at] = o.words[i];
+    if (i || L) ghost(S, c, 0);
     S.add(`<div class="card notape" style="height:${c.h}px;display:flex;flex-direction:${L ? 'column' : 'row'};align-items:center;justify-content:${L ? 'center' : 'flex-start'};gap:${L ? 14 : 26}px;padding:14px 26px">${L ? fitText(`<span class="red">${big}</span>`, { w: c.w - 60, h: c.h * 0.42, max: 96, font: 'Marker', lh: 1.05, a: 'center' }) : `<div style="width:${o.bw || 330}px;flex:none">${fitText(`<span class="red">${big}</span>`, { w: o.bw || 330, h: c.h - 40, max: 84, font: 'Marker', lh: 1.05 })}</div>`}<div style="${L ? '' : 'flex:1'}">${fitText(small, { w: L ? c.w - 60 : c.w - (o.bw || 330) - 86, h: L ? c.h * 0.4 : c.h - 40, max: 56, a: L ? 'center' : 'left' })}</div></div>`, { anim: 'slideU', x: c.x, y: c.y, w: c.w, at: q(at), d: -0.12 });
   });
 });

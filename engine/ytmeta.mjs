@@ -43,7 +43,7 @@ for (const [id, p] of Object.entries(P)) {
       `${k2 ? 'Rujukan: format Sejarah SPM Kertas 2 (1249/2). Pembahagian masa dan jawapan ialah cadangan Titik Sejarah.' : `Sumber fakta: Buku Teks Sejarah Tingkatan 5 KSSM, Bab ${n}. Watak dalam video ialah ilustrasi.`}\nTitik Sejarah – "Kenali sejarah, fahami masa kini."\nLike dan subscribe untuk bab seterusnya.`,
       k2 ? '#SejarahSPM #Kertas2 #KBAT #SPM2027 #TitikSejarah' : `#SejarahTingkatan5 #SejarahSPM #SPM2027 ${g[2]} #TitikSejarah`].join('\n\n');
     o.tags = k2 ? ['Kertas 2 Sejarah', 'KBAT Sejarah', 'cara menjawab KBAT', 'Sejarah SPM', 'SPM 2027', 'PESAT', 'esei Sejarah', 'Titik Sejarah'] : ['Sejarah Tingkatan 5', `Bab ${n} Sejarah Tingkatan 5`, ...g[3], 'KSSM Sejarah', 'SPM 2027', 'ulang kaji Sejarah', 'Titik Sejarah'];
-    o.video = `output/${E.file}.mp4`; o.cover = `output/covers/${E.file}_thumbnail.jpg`; o.srt = `output/${E.file}.srt`;
+    o.video = `output/${E.file}.mp4`; o.cover = `output/covers/${E.file}_thumbnail.jpg`; o.srt = `output/subtitles/${E.file}.srt`;
   }
   if ((o.desc.match(/#\S+/g) || []).length > 5) throw new Error(id + ' hashtags');
 }

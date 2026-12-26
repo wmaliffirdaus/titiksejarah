@@ -14,6 +14,8 @@ def local(n):
     f = f'episodes/ep{b}.js'
     if os.path.exists(f):
         m = re.search(r"file: '([^']*)'", open(f).read())
+        if m and e == '.srt': return f'output/subtitles/{m[1]}.srt'
+        if m and '16x9' in m[1] and e == '.jpg': return f'output/covers/{m[1]}_thumbnail.jpg'
         if m: return f'output/{m[1]}.mp4' if e == '.mp4' else f'output/covers/{m[1]}_cover.jpg'
 J = {}
 for m in re.finditer(r'"uploadUrl":"(https://[^"]+)","publicUrl":"(https://media\.zernio\.com/temp/\d+_[0-9a-f]+_([^"]+))"', S):
@@ -23,7 +25,7 @@ def up(k):
     if D.get(k) == p: return
     f = local(k)
     if not f or not os.path.exists(f): return f'{k} NO FILE'
-    ct = 'video/mp4' if k.endswith('.mp4') else 'image/jpeg'
+    ct = 'video/mp4' if k.endswith('.mp4') else 'application/x-subrip' if k.endswith('.srt') else 'image/jpeg'
     r = subprocess.run(['curl', '-s', '-o', '/dev/null', '-w', '%{http_code}', '-T', f, '-H', f'Content-Type: {ct}', u], capture_output=True, text=True).stdout
     if r != '200': return f'{k} FAILED {r}'
     D[k] = p; return f'{k} ok {os.path.getsize(f)}'
