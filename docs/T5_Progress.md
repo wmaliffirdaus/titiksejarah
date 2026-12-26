@@ -2,7 +2,7 @@
 
 Written by `plan/t5_track.py`. Do not edit by hand.
 
-**118 of 251 posts scheduled.** script 118/251 · voice 118/251 · video 118/251 · thumbnail 118/251 · caption 118/251 · product cta 118/251 · follow cta 118/251 · checked 118/251 · scheduled 118/251
+**129 of 251 posts scheduled.** script 129/251 · voice 129/251 · video 129/251 · thumbnail 129/251 · caption 129/251 · product cta 129/251 · follow cta 129/251 · checked 129/251 · scheduled 129/251
 
 ## Extras – 1/6 finished
 
@@ -31,7 +31,7 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_01_uk | 2027-01-21 | Ulang Kaji Bab 1 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B1 | 2027-02-20 | Sejarah Tingkatan 5 Bab 1: Kedaulatan Negara – Video Penuh + 12 Kuiz (KSSM/SPM) | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
-## Weekend practice – 22/32 finished
+## Weekend practice – 26/32 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -57,10 +57,10 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | k5_2_10 | 2027-03-21 | Kertas 2 #10: cara jawab memulihkan perpaduan selepas 1969 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_11 | 2027-03-27 | Kertas 1 #11: KBSR dahulu atau KBSM? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_2_11 | 2027-03-28 | Kertas 2 #11: cara jawab Dasar Pendidikan Kebangsaan | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| k5_1_12 | 2027-04-03 | Kertas 1 #12: Yang mana matlamat DEB? |  |  |  |  |  |  |  |  |  |
-| k5_2_12 | 2027-04-04 | Kertas 2 #12: cara jawab pelaksanaan DEB |  |  |  |  |  |  |  |  |  |
-| k5_1_13 | 2027-04-10 | Kertas 1 #13: Strategi DPN: pilih yang betul |  |  |  |  |  |  |  |  |  |
-| k5_2_13 | 2027-04-11 | Kertas 2 #13: cara jawab pencapaian DEB dan DPN |  |  |  |  |  |  |  |  |  |
+| k5_1_12 | 2027-04-03 | Kertas 1 #12: Yang mana matlamat DEB? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_2_12 | 2027-04-04 | Kertas 2 #12: cara jawab pelaksanaan DEB | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_1_13 | 2027-04-10 | Kertas 1 #13: Strategi DPN: pilih yang betul | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| k5_2_13 | 2027-04-11 | Kertas 2 #13: cara jawab pencapaian DEB dan DPN | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | k5_1_14 | 2027-04-17 | Kertas 1 #14: Susun ASA, MAPHILINDO, ASEAN |  |  |  |  |  |  |  |  |  |
 | k5_2_14 | 2027-04-18 | Kertas 2 #14: cara jawab Malaysia dalam PBB dan ASEAN |  |  |  |  |  |  |  |  |  |
 | k5_1_15 | 2027-04-24 | Kertas 1 #15: Tunku dan OIC: fakta mana yang betul? |  |  |  |  |  |  |  |  |  |
@@ -283,22 +283,22 @@ Written by `plan/t5_track.py`. Do not edit by hand.
 | t5_08_uk | 2027-04-07 | Ulang Kaji Bab 8 dalam 3 minit + kuiz | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | T5B8 | 2027-04-17 | Sejarah Tingkatan 5 Bab 8: Membina Kemakmuran Negara – Video Penuh + 15 Kuiz (KSSM/SPM) |  |  |  |  |  |  |  |  |  |
 
-## T5 Bab 9 – 0/19 finished
+## T5 Bab 9 – 7/19 finished
 
 | ID | Date | Title | script | voice | video | thumbnail | caption | product cta | follow cta | checked | scheduled |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| t5_09_00 | 2027-04-08 | Bagaimana sebuah negara memilih kawan di peringkat dunia? |  |  |  |  |  |  |  |  |  |
-| t5_09_01 | 2027-04-09 | Tahun 424 Masihi: utusan P'an-p'an ke China |  |  |  |  |  |  |  |  |  |
+| t5_09_00 | 2027-04-08 | Bagaimana sebuah negara memilih kawan di peringkat dunia? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| t5_09_01 | 2027-04-09 | Tahun 424 Masihi: utusan P'an-p'an ke China | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_09_01 | 2027-04-12 | Hubungan luar sebelum merdeka: kuiz 3 soalan |  |  |  |  |  |  |  |  |  |
-| t5_09_02 | 2027-04-12 | Apa yang menentukan dasar luar Malaysia? |  |  |  |  |  |  |  |  |  |
+| t5_09_02 | 2027-04-12 | Apa yang menentukan dasar luar Malaysia? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_09_02 | 2027-04-13 | Asas dasar luar: pilih gabungan yang betul |  |  |  |  |  |  |  |  |  |
-| t5_09_03 | 2027-04-13 | Dari Congo ke Majlis Keselamatan: Malaysia di PBB |  |  |  |  |  |  |  |  |  |
+| t5_09_03 | 2027-04-13 | Dari Congo ke Majlis Keselamatan: Malaysia di PBB | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_09_03 | 2027-04-14 | Berapa kali Malaysia menganggotai Majlis Keselamatan PBB? |  |  |  |  |  |  |  |  |  |
-| t5_09_04 | 2027-04-14 | Komanwel dan Aparteid: Malaysia bersuara |  |  |  |  |  |  |  |  |  |
+| t5_09_04 | 2027-04-14 | Komanwel dan Aparteid: Malaysia bersuara | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_09_04 | 2027-04-15 | CHOGM 1989 dan Sukan Komanwel 1998: kuiz pantas |  |  |  |  |  |  |  |  |  |
-| t5_09_05 | 2027-04-15 | Tun Razak ke China, 1974: kenapa lawatan ini penting? |  |  |  |  |  |  |  |  |  |
+| t5_09_05 | 2027-04-15 | Tun Razak ke China, 1974: kenapa lawatan ini penting? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_09_05 | 2027-04-16 | AMDA, FPDA, PETRONAS: padankan |  |  |  |  |  |  |  |  |  |
-| t5_09_06 | 2027-04-16 | ASA, MAPHILINDO, ASEAN: kenapa yang ketiga berjaya? |  |  |  |  |  |  |  |  |  |
+| t5_09_06 | 2027-04-16 | ASA, MAPHILINDO, ASEAN: kenapa yang ketiga berjaya? | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | q5_09_06 | 2027-04-19 | 5 negara pengasas ASEAN: sebut semua |  |  |  |  |  |  |  |  |  |
 | t5_09_07 | 2027-04-19 | NAM: tidak memihak mana-mana blok kuasa |  |  |  |  |  |  |  |  |  |
 | q5_09_07 | 2027-04-20 | Sidang Kemuncak NAM ke-13: di mana? |  |  |  |  |  |  |  |  |  |

@@ -331,3 +331,63 @@ Kertas 2 Siri 11: cara jawab struktur 10 markah tentang Dasar Pendidikan Kebangs
 Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
 
 #TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 12: Yang mana matlamat DEB?
+
+- Tarikh: 2027-04-03, 20:00
+- Video: `output/T5_K1_12_Matlamat_DEB.mp4`
+- Thumbnail: `output/covers/T5_K1_12_Matlamat_DEB_cover.jpg`
+- Zernio: `6b3029dc7d9e11f747112ead`
+
+Yang mana matlamat DEB? 🎯
+
+Kertas 1 Siri 12: 8 soalan objektif Bab 8 dengan sebab setiap jawapan. Set Latihan Titik Sejarah.
+
+Berapa markah anda daripada 8? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 12: cara jawab pelaksanaan DEB
+
+- Tarikh: 2027-04-04, 20:00
+- Video: `output/T5_K2_12_Esei_Pelaksanaan_DEB.mp4`
+- Thumbnail: `output/covers/T5_K2_12_Esei_Pelaksanaan_DEB_cover.jpg`
+- Zernio: `6b3029e2bf2ddeec5b8f6917`
+
+Tulis nama agensi sahaja? Separuh markah hilang ✍️
+
+Kertas 2 Siri 12: cara jawab esei 20 markah tentang pelaksanaan DEB. Set Latihan Titik Sejarah.
+
+Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 1 Siri 13: Strategi DPN: pilih yang betul
+
+- Tarikh: 2027-04-10, 20:00
+- Video: `output/T5_K1_13_Strategi_DPN.mp4`
+- Thumbnail: `output/covers/T5_K1_13_Strategi_DPN_cover.jpg`
+- Zernio: `6b3029e5bf2ddeec5b8f6927`
+
+Dua syarikat berkongsi modal: strategi DPN yang mana? 🤝
+
+Kertas 1 Siri 13: 8 soalan objektif Bab 8 dengan sebab setiap jawapan. Set Latihan Titik Sejarah.
+
+Berapa markah anda daripada 8? Tulis di komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
+
+## Kertas 2 Siri 13: cara jawab pencapaian DEB dan DPN
+
+- Tarikh: 2027-04-11, 20:00
+- Video: `output/T5_K2_13_Struktur_Kawasan_Perindustrian.mp4`
+- Thumbnail: `output/covers/T5_K2_13_Struktur_Kawasan_Perindustrian_cover.jpg`
+- Zernio: `6b3029e87ad309f3808cc9e4`
+
+Soalan kata "mengapakah"? Jangan senaraikan nama ✍️
+
+Kertas 2 Siri 13: cara jawab struktur 10 markah tentang pencapaian DEB dan DPN. Set Latihan Titik Sejarah.
+
+Simpan untuk ulang kaji. Ceraian mana paling susah? Komen 👇
+
+#TitikSejarah #SejarahSPM #SPM2027 #SejarahTingkatan5
